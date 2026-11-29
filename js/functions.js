@@ -3137,7 +3137,7 @@ function checkExists(start=-1,end=-1){
 	}
 	let invalid=[
 		-120,//indecipherable
-		-34,-43,1269,1312,//hidden swap
+		-34,-43,1269,1312,4779,4780,4781,//hidden swap
 
 		-16,-24,-63,-72,-79,-81,-82,-107,-121,-135,-141,
 		735,745,756,771,
@@ -3227,6 +3227,8 @@ function checkExists(start=-1,end=-1){
 		6109,//invalid anaphel
 		6199,//invalid cleaver
 		6399,//invalid circle of silence
+		6417,6477,6487,6542,6552,6553,6554,6556,6564,7084,
+		7085,12242,12243,12278,12279,12283,12284,12285,//draw to hand
 		6899,12238,//invalid lunar veil
 		7048,//invalid disparition
 		7169,//invalid revive the saint
@@ -3387,6 +3389,7 @@ function checkMislabel(type,check){
 	}else{
 		let set=[]
 		let skillRegex=[/^\bdeal\s+\d+\s+damage\b/i,/^\badd\s+\d+\s+block\b/i]
+		let drawToHandRegex=/^\bdraw\s+\d+[A-Za-z\s]+to hand\b/i
 		current.overlayManager.overlays[35][0].active=true
 		current.overlayManager.overlays[35][0].activate([0,-99])
 		for(let a=0,la=current.overlayManager.overlays[35][0].cards.length;a<la;a++){
@@ -3405,6 +3408,7 @@ function checkMislabel(type,check){
 				cardData.class==1&&check==7&&cardData.spec.includes(0)&&cardData.cost==0||
 				check==8&&!cardData.spec.includes(64)&&cardData.desc.includes('Another')||
 				check==9&&!cardData.spec.includes(12)&&(cardData.class.length>0||cardData.attack.length>0)||
+				check==10&&drawToHandRegex.test(cardData.desc)||
 				cardData.class==11&&check==11&&skillRegex.some(reg=>reg.test(cardData.desc))
 			){
 				set.push(cardData.name)
@@ -3429,6 +3433,7 @@ function checkMislabel(type,check){
 					cardData.class==1&&check==7&&cardData.spec.includes(0)&&cardData.cost.length==0||
 					check==8&&!cardData.spec.includes(64)&&cardData.desc.includes('Another')||
 					check==9&&!cardData.spec.includes(12)&&(cardData.class.length>0||cardData.attack.length>0)||
+					check==10&&drawToHandRegex.test(cardData.desc)||
 					cardData.class==11&&check==11&&skillRegex.some(reg=>reg.test(cardData.desc))
 				){
 					set.push(cardData.name)
@@ -3455,6 +3460,9 @@ function checkMtg(){
 		}
 		if(types.card[a].mtg.color.some(a=>!set.includes(a))){
 			console.log(types.card[a].name,`C`)
+		}
+		if(types.card[a].mtg.color.some((b,index)=>types.card[a].mtg.color.some((c,index2)=>b==c&&index!=index2))){
+			console.log(types.card[a].name,`Duplicate Color`)
 		}
 		if(types.card[a].name!='Bozo'&&types.card[a].name!=`Ascender's\nBozo`){
 			for(let b=0,lb=types.card[a].mtg.levels.length;b<lb;b++){
@@ -3519,6 +3527,7 @@ function checkMtg(){
 }
 function checkMtgOld(){
 	//this is no longer useful, having been subsumed by outMtgError
+	//also outMtgError got renamed to checkMtg
 	for(let a=0,la=types.card.length;a<la;a++){
 		for(let b=0,lb=types.card[a].mtg.levels.length;b<lb;b++){
 			if(

@@ -12629,6 +12629,25 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12343: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIncreases by ${effect[1]}\nPer Combat Ended\nWith a Curse in Deck`; break
         case 12344: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nEvolve Your Hand For ${effect[1]}\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
         case 12345: string+=`Return ${effect[0]} Random\nNon-Fatigue Card${pl(effect[0])}\nFrom Discard Pile\nto Hand\nTrigger Your History\n${effect[1]} Time${pl(effect[1])}\nElemental Form:\nDouble Both`; break
+        case 12346: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAdd ${effect[1]} Sharp\nWord${pl(effect[1])} to Hand`; break
+        case 12347: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAdd ${effect[1]} Reversal${pl(effect[1])} to Hand`; break
+        case 12348: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${effect[1]} Sharp\nWord${pl(effect[1])} to Hand`; break
+        case 12349: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${effect[1]} Reversal${pl(effect[1])} to Hand`; break
+        case 12350: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nDraw ${effect[1]} Card${pl(effect[1])}\nAdd ${effect[2]} Sharp\nWord${pl(effect[2])} to Hand`; break
+        case 12351: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nDraw ${effect[1]} Card${pl(effect[1])}\nAdd ${effect[2]} Reversal${pl(effect[2])} to Hand`; break
+        case 12352: string+=`Add ${effect[0]} Sharp\nWord${pl(effect[0])} to Hand\nEvery Turn`; break
+        case 12353: string+=`Add ${effect[0]} Reversal${pl(effect[0])} to Hand\nEvery Turn`; break
+        case 12354: string+=`Gain ${effect[0]} Dexterity\nGain ${effect[1]} Frail\nAdd ${effect[2]} Sharp\nWord${pl(effect[2])} to Hand`; break
+        case 12355: string+=`Gain ${effect[0]} Strength\nGain ${effect[1]} Weak\nAdd ${effect[2]} Reversal${pl(effect[2])} to Hand`; break
+        case 12356: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${effect[1]} Sharp\nWord${pl(effect[1])} to Hand\nWhen Exhausted,\nGain ${effect[2]} Pure`; break
+        case 12357: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAdd ${effect[1]} Reversal${pl(effect[1])} to Hand\nWhen Exhausted,\nGain ${effect[2]} Pure`; break
+        case 12358: string+=`Add ${effect[0]} Miracle${pl(effect[0])}\nto Hand\nAdd ${effect[1]} Sharp\nWord${pl(effect[1])} to Hand`; break
+        case 12359: string+=`Add ${effect[0]} Occult${pl(effect[0])}\nto Hand\nDraw ${effect[1]} Sharp\nWord${pl(effect[1])} to Hand`; break
+        case 12360: string+=`Gain ${effect[0]} Energy\nDraw ${effect[1]} Card${pl(effect[1])}\nAdd ${effect[2]} Reversal${pl(effect[2])} to Hand`; break
+        case 12361: string+=`Gain (E) (E)\nDraw ${effect[0]} Card${pl(effect[0])}\nAdd ${effect[1]} Reversal${pl(effect[1])} to Hand`; break
+        case 12362: string+=`Gain (E) (E) (E)\nDraw ${effect[0]} Card${pl(effect[0])}\nAdd ${effect[1]} Reversal${pl(effect[1])} to Hand`; brea
+        case 12363: string+=`Gain ${effect[0]} Dodge\nExhaust a Card\nGain ${variants.mtg?`Mana`:`Energy`} Equal\nto its Cost`; break
+        case 12364: string+=`Add ${effect[0]} Shining\nMoon${pl(effect[0])} to Hand\nEvery Turn`; break
 
         //mark p
         //mark q

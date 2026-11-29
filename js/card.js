@@ -2014,7 +2014,7 @@ class card{
                     this.battle.cardManagers[this.player].hand.add(findName('Dual\nDiscus',types.card),this.level,0)
                 }
             break
-            case 12242: case 12243:
+            case 12242: case 12243: case 12356: case 12357:
                 userCombatant.statusEffect('Pure',this.effect[2])
             break
             case 12244:

@@ -352,7 +352,7 @@ class attack{
             case 12201: case 12202: case 12204: case 12205: case 12206: case 12207: case 12210: case 12211: case 12224: case 12226: case 12231: case 12232: case 12233: case 12234: case 12235: case 12236: case 12237: case 12239: case 12240: case 12242:
             case 12250: case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291:
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
-            case 12324: case 12325: case 12326: case 12338: case 12343:
+            case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -459,7 +459,7 @@ class attack{
             case 11739: case 11740: case 11741: case 11742: case 11744: case 11751: case 11776: case 11790: case 11808: case 11809:
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
-            case 12229: case 12344:
+            case 12229: case 12344: case 12350: case 12351:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -9456,6 +9456,16 @@ class attack{
                             }
                         }
                     break
+                    case 12348: case 12356:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12349: case 12357:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)
+                        }
+                    break
 
                 }
                 //mark 1s
@@ -14386,6 +14396,16 @@ class attack{
                         }
                         this.battle.addSpecificEnergy(1,this.player,0)
                     break
+                    case 12346:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12347:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)
+                        }
+                    break
 
                 }
                 //mark 2s
@@ -17623,6 +17643,18 @@ class attack{
                     break
                     case 12225:
                         this.userManager.draw(this.effect[1]*this.energy)
+                    break
+                    case 12350:
+                        this.userManager.draw(this.effect[1])
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.userManager.hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12351:
+                        this.userManager.draw(this.effect[1])
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.userManager.hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)
+                        }
                     break
 
                 }
@@ -24955,6 +24987,24 @@ class attack{
                     case 12340:
                         this.userCombatant.statusEffect('Dexterity',this.effect[0])
                         this.userManager.allEffectArgs(2,64,[this.effect[1]])
+                    break
+                    case 12354:
+                        this.userCombatant.statusEffect('Dexterity',this.effect[0])
+                        this.userCombatant.statusEffect('Frail',this.effect[1])
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.userManager.hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12355:
+                        this.userCombatant.statusEffect('Strength',this.effect[0])
+                        this.userCombatant.statusEffect('Weak',this.effect[1])
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.userManager.hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12363:
+                        this.userCombatant.statusEffect('Dodge',this.effect[0])
+                        this.userManager.hand.exhaustEnergy(1)
                     break
 
                 }
@@ -41283,13 +41333,13 @@ class attack{
                         }
                     break
                     case 6542:
-                        this.userCombatant.statusEffect('Reversal Per Turn',this.effect[0])
+                        this.userCombatant.statusEffect('Reversal Draw Per Turn',this.effect[0])
                     break
                     case 6556:
-                        this.userCombatant.statusEffect('Sharp Word Per Turn',this.effect[0])
+                        this.userCombatant.statusEffect('Sharp Word Draw Per Turn',this.effect[0])
                     break
                     case 6564:
-                        this.userCombatant.statusEffect('Shining Moon Per Turn',this.effect[0])
+                        this.userCombatant.statusEffect('Shining Moon Draw Per Turn',this.effect[0])
                     break
                     case 6609:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -43166,6 +43216,15 @@ class attack{
                     case 12332:
                         this.battle.addCurrency(this.effect[0],this.player)
                         this.userManager.drawAbstract(this.effect[1],18,0,[[2]])
+                    break
+                    case 12352:
+                        this.userCombatant.statusEffect('Sharp Word Per Turn',this.effect[0])
+                    break
+                    case 12353:
+                        this.userCombatant.statusEffect('Reversal Per Turn',this.effect[0])
+                    break
+                    case 12364:
+                        this.userCombatant.statusEffect('Shining Moon Per Turn',this.effect[0])
                     break
 
                 }
@@ -47831,6 +47890,22 @@ class attack{
                         }
                         for(let a=0,la=this.effect[1];a<la;a++){
                             this.userManager.reserve.drawEffect(this.userManager.hand.addReturn(findName('Sharp\nWord',types.card),0,constants.playerNumber+1))
+                        }
+                    break
+                    case 12358:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.add(findName('Miracle',types.card),0,0)
+                        }
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12359:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.add(findName('Occult',types.card),0,0)
+                        }
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)
                         }
                     break
 

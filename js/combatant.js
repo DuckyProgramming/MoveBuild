@@ -73,7 +73,7 @@ constants.status={
         'Cable Claw Up','Energy Orb Per Turn','Basic Energy','Basic (E)','Bleed Damage','Dust Orb Boost','Armor Per Turn','Max Health Gift','Fragile','Free Card Per Turn',
         'Draw Pull','Power Energy Next Turn','Power (N) Next Turn','Power Strength','Unplayable Discard Damage Random','Silver Block','Mineral Block','Mineral Draw','End of Combat Lose','End of Combat Item',
         'Moriya Talisman Per Turn','Drawn Status Exhaust','Counter Shockwave Once','Counter Shockwave Once Per Turn','Attack Bruise Combat','Pure','Drawn Status Block','Drawn Curse Block','Dodge Draw','All Damage Convert',
-        'Reversal Per Turn','Sharp Word Per Turn','Wheel Flip Top','Shining Moon Per Turn','Intangible in 2 Turns','No Heal','Drawn Status Temporary Strength','Drawn Status Temporary Dexterity','Temporary Card Play Temporary Strength','Temporary Card Play Temporary Strength Next Turn',
+        'Reversal Draw Per Turn','Sharp Draw Word Per Turn','Wheel Flip Top','Shining Moon Draw Per Turn','Intangible in 2 Turns','No Heal','Drawn Status Temporary Strength','Drawn Status Temporary Dexterity','Temporary Card Play Temporary Strength','Temporary Card Play Temporary Strength Next Turn',
         'Retain Duplicate','Power Cost Up','Temporary All Damage Convert','Extra Turn Play Limit Per Turn','Auto Follow-Up','Calm Temporary Strength','Bleed Attack Intent','Rearm Strength','All X Cost Boost','Move Block',
         'Base Attack Vulnerable Combat','Retain Freeze','Orb Hold Tick','Fugue Strength','Cycle Attack','Cycle Defense','Cycle Movement','Cycle Power','Cycle Skill','Speed Strike',
         '2+ Cost Strength','Half Block','Random Mana in 3 Turns','No Extra Turns','No Extra Turns Next Turn','Cost Down Per Turn','Bounce Next Turn','Scry Discard Block','Play Evolve Time','Evolve Temporary Strength',
@@ -111,7 +111,7 @@ constants.status={
         'Base Item Per Turn','Fatigue Discard Exhaust','Assign Draw Worker','Basic Draw Per Turn','Fatigue Cost Down','Fatigue Cost Up','Temporary Strike Boost','Temporary Defend Boost','Shiv Target All','Scry Faith',
         'Faith Draw','Moriya Talisman Temporary Strength','Rapid Invisible Per Turn','3+ Cost Vitality','Accurate Temporary Strength','Fatigue Scry Exhaust','Damage Cap Once','Damage Cap Once Per Turn','Process Draw','Process Block',
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
-        'Pure Per Turn',
+        'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -225,7 +225,7 @@ constants.status={
         0,0,0,0,0,0,2,2,1,0,//109
         0,0,0,0,0,0,2,0,0,0,//110
         1,0,2,2,2,0,0,0,0,0,//111
-        0,
+        0,0,0,0,
     ],
     /*
     0-none
@@ -348,7 +348,7 @@ constants.status={
         2,1,2,2,2,2,2,2,2,2,//109
         2,2,2,2,2,2,0,0,2,2,//110
         3,2,0,0,2,2,2,2,2,2,//111
-        2,
+        2,2,2,2,
     ]
     /*
     0-good
@@ -7404,6 +7404,9 @@ class combatant{
                     case 1103: this.miniStatus('Take Half Damage',this.status.main[this.status.ticker[a]]); break
                     case 1105: this.miniStatus('Turn Damage Cap',this.status.main[this.status.ticker[a]]); break
                     case 1110: this.miniStatus('Pure',this.status.main[this.status.ticker[a]]); break
+                    case 1111: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)}} break
+                    case 1112: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)}} break
+                    case 1113: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Shining\nMoon',types.card),0,constants.playerNumber+1)}} break
                 }
                 //mark tick
                 if(this.status.behavior[this.status.ticker[a]]==6

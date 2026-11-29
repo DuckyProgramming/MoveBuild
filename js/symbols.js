@@ -7409,6 +7409,8 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.bezierVertex(0.5,3,-2,0.5,-4.5,-3)
             layer.bezierVertex(-2,1.5,0.5,5,3,6)
             layer.endShape()
+            layer.fill(75,fade)
+            layer.ellipse(0,0,2)
         break
         case 731:
             layer.fill(225,215,205,fade)
@@ -7419,6 +7421,8 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.bezierVertex(-0.5,3,2,0.5,4.5,-3)
             layer.bezierVertex(2,1.5,-0.5,5,-3,6)
             layer.endShape()
+            layer.fill(75,fade)
+            layer.ellipse(0,0,2)
         break
         case 732:
             layer.fill(255,fade)
@@ -7461,6 +7465,8 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.fill(175,fade)
             layer.ellipse(-1.5,-0.5,3)
             layer.ellipse(2,1,2)
+            layer.fill(75,fade)
+            layer.ellipse(0,0,2)
         break
         case 734:
             layer.fill(50,150,100,fade)
@@ -12294,6 +12300,50 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             }
             layer.fill(80,fade)
             layer.triangle(-2,-1.5,-2,1.5,4,0)
+        break
+        case 1111:
+            layer.fill(225,215,205,fade)
+            layer.beginShape()
+            layer.vertex(-3,1)
+            layer.bezierVertex(0,0,3,-3,6,-7)
+            layer.bezierVertex(3,-2,0,2,-3,4)
+            layer.bezierVertex(-0.5,3,2,0.5,4.5,-3)
+            layer.bezierVertex(2,1.5,-0.5,5,-3,6)
+            layer.endShape()
+        break
+        case 1112:
+            layer.fill(225,215,205,fade)
+            layer.beginShape()
+            layer.vertex(3,1)
+            layer.bezierVertex(0,0,-3,-3,-6,-7)
+            layer.bezierVertex(-3,-2,0,2,3,4)
+            layer.bezierVertex(0.5,3,-2,0.5,-4.5,-3)
+            layer.bezierVertex(-2,1.5,0.5,5,3,6)
+            layer.endShape()
+        break
+        case 1113:
+            layer.fill(225,215,205,fade)
+            layer.beginShape()
+            layer.vertex(0,-1)
+            layer.bezierVertex(-3,-2,-6,-5,-9,-9)
+            layer.bezierVertex(-6,-3,-3,1,0,1)
+            layer.bezierVertex(3,1,6,-3,9,-9)
+            layer.bezierVertex(6,-5,3,-2,0,-1)
+            layer.endShape()
+            layer.beginShape()
+            layer.vertex(0,4)
+            layer.bezierVertex(-3,1,-6,-2,-9,-6)
+            layer.bezierVertex(-6,0,-3,4,0,4)
+            layer.bezierVertex(3,4,6,0,9,-6)
+            layer.bezierVertex(6,-2,3,1,0,2)
+            layer.endShape()
+            layer.fill(245,fade)
+            layer.ellipse(0,0,8)
+            layer.fill(235,fade)
+            layer.ellipse(0,0,7)
+            layer.fill(175,fade)
+            layer.ellipse(-1.5,-0.5,3)
+            layer.ellipse(2,1,2)
         break
 
     }

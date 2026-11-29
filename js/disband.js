@@ -2338,7 +2338,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Sonic\nWave',rarity:-1,list:-8,
+        name:'Sonic\nSurge',rarity:-1,list:-8,
         levels:[
             {effect:[5],attack:1315,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[8],attack:1315,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -68580,7 +68580,7 @@ types.disband=[
             {effect:[1,2],attack:6612,cost:2,target:[0],spec:[2],class:11},
             {effect:[1,3],attack:6612,cost:2,target:[0],spec:[2],class:11},
         ],mtg:{
-            rarity:-1,list:-8,color:[3,3],
+            rarity:-1,list:-8,color:[3],
             levels:[
                 {effect:[1,1],attack:6613,cost:[3,3],target:[0],spec:[2],class:11},
                 {effect:[1,1],attack:6612,cost:[3,3],target:[0],spec:[2],class:11},
@@ -68630,21 +68630,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Reclusive\nSage',rarity:-1,list:-8,
-        levels:[
-            {effect:[1],attack:6564,cost:3,target:[0],spec:[],class:4},
-            {effect:[1],attack:6564,cost:2,target:[0],spec:[],class:4},
-            {effect:[1],attack:6564,cost:2,target:[0],spec:[3],class:4},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2],
-            levels:[
-                {effect:[1],attack:6564,cost:[2,2,-1,-1,-1],target:[0],spec:[],class:4},
-                {effect:[1],attack:6564,cost:[2,-1,-1,-1],target:[0],spec:[],class:4},
-                {effect:[1],attack:6564,cost:[2,-1,-1],target:[0],spec:[3],class:4},
-            ],
-        },
-    },{
-        name:'Solo\nSong',rarity:-1,list:-8,
+        name:'Single\nSong',rarity:-1,list:-8,
         levels:[
             {effect:[1,1,1],attack:8949,cost:0,target:[0],spec:[1],class:11},
             {effect:[1,2,1],attack:8949,cost:0,target:[0],spec:[1],class:11},
@@ -68658,7 +68644,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Turning\nthe Pages',rarity:-1,list:-8,
+        name:'Turning\nthe Times',rarity:-1,list:-8,
         levels:[
             {effect:[2,2,2],attack:7793,cost:1,target:[0],spec:[],class:11},
             {effect:[3,3,3],attack:7793,cost:1,target:[0],spec:[],class:11},
@@ -69957,6 +69943,34 @@ types.disband=[
                 {effect:[3,1],attack:12318,cost:[2,3],target:[2,1,1],spec:[0],class:1},
                 {effect:[4,1],attack:12318,cost:[2,3],target:[2,1,1],spec:[0],class:1},
                 {effect:[5,1],attack:12318,cost:[2,3],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Lunar\nButterfly',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:9532,cost:2,target:[0],spec:[],class:4},
+            {effect:[1],attack:9532,cost:1,target:[0],spec:[],class:4},
+            {effect:[1],attack:9532,cost:1,target:[0],spec:[3],class:4},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[1],attack:9532,cost:[3,4,-1],target:[0],spec:[],class:4},
+                {effect:[1],attack:9532,cost:[14,-1],target:[0],spec:[],class:4},
+                {effect:[1],attack:9532,cost:[-1],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Reclusive\nSage',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:12364,cost:3,target:[0],spec:[],class:4},
+            {effect:[1],attack:12364,cost:2,target:[0],spec:[],class:4},
+            {effect:[1],attack:12364,cost:2,target:[0],spec:[3],class:4},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[1],attack:12364,cost:[2,2,-1,-1,-1],target:[0],spec:[],class:4},
+                {effect:[1],attack:12364,cost:[2,-1,-1,-1],target:[0],spec:[],class:4},
+                {effect:[1],attack:12364,cost:[2,-1,-1],target:[0],spec:[3],class:4},
             ],
         },
     },

@@ -1518,7 +1518,7 @@ types={
         {name:'Duck Sunglasses',internal:'Elite Block',id:474,rarity:0,list:0,mtg:0,world:[0,1],description:'During Elite Combats,\nGain 4 Block Per Turn'},
         {name:'Critical Cube',internal:'25 Damage Weak',id:475,rarity:0,list:0,mtg:0,world:[0,3],description:'Apply 1 Weak When You\nDeal 25 or More Damage'},
         {name:'Hardened Brick',internal:'Death Block',id:476,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 6 Block'},
-        {name:'Golden Chicadee',internal:'Upgrade Currency',id:477,rarity:0,list:0,mtg:0,world:[0,2],description:'When You Upgrade a Card Permanently,\nGain 20 Currency'},
+        {name:'Golden Chickadee',internal:'Upgrade Currency',id:477,rarity:0,list:0,mtg:0,world:[0,2],description:'When You Upgrade a Card Permanently,\nGain 20 Currency'},
         {name:'Bristle',internal:'Block Auto Counter',id:478,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Gain Block,\nCounter 1 All'},
         {name:'Broken Radio',internal:'Combat Farsight',id:479,rarity:0,list:0,mtg:0,world:[0,2],description:'You Can See Enemies in Combats\nFarther Away on the Map'},
 

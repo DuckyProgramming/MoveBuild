@@ -1,6 +1,6 @@
-CS 162 [PREHEX REWORK]
-CS 163 [CLEANING UP]
-CS 164 [ENDSIEG ULTIMATE]
+CS 163 [PREHEX REWORK]
+CS 164 [CLEANING UP]
+CS 165 [ENDSIEG ULTIMATE]
 
 [sagume update / purge / rework]
 [prehex nuked]
@@ -18,9 +18,7 @@ resilient plate - add 4 block, first card played next turn is free
 ticket to the past - take another turn, time pulse things
 mutator - gain 1 strength, exhaust a random card in hand, add a copy of this card to hand
 early entrance - at the start of combat, gain an extra turn, otherwise this card is a brick
-paper recycling - 2 cost, gain 1 dodge, exhaust a card and gain energy equal to its cost
-
-draw to hand is stupid, just add to hand (sagume statuses)
+18 damage anywhere / 3 pure
 
 the darkest of matter
 
