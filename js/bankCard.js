@@ -12584,98 +12584,51 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12298: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nExhaust ${effect[1]} Card${pl(effect[1])}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[2],4)} Health`; break
         case 12299: string+=`Apply ${effect[0]} Poison\nAdd ${effect[1]} Miracle${pl(effect[1])} to Hand`; break
         case 12300: string+=`Apply ${effect[0]} Poison\nTarget Cannot Move\nFor ${effect[1]} Turn${pl(effect[1])}`; break
-
         case 12301: string+=`Heal ${this.calculateEffect(effect[0],4)} Health\nDraw ${effect[1]} Card${pl(effect[1])}\nIf You Lost\nHealth This Turn`; break
-        //7264
         case 12302: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nTake Another Turn\nand Exhaust`; break
-        //1862
         case 12303: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nGain ${effect[1]} Currency\nand Exhaust`; break
-        //61
         case 12304: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nHeal ${this.calculateEffect(effect[1],4)} Health\nand Exhaust`; break
-        //10983
         case 12305: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nPut a Card in Draw\nPile in Your Hand\nIt Costs 0 Temporarily\nand Exhaust`; break
-        //5709
         case 12306: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nGain ${effect[1]} Max Health\nand Exhaust`; break
-        //310
-
         case 12307: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nGain ${effect[1]} Base\nEnergy This Combat\nand Exhaust`; break
         case 12308: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nGain (E) at the\nStart of Your Turn\nand Exhaust`; break
-        //11440-11441
         case 12309: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal, Remove\na Card Permanently\nand Exhaust`; break
-        //5615
         case 12310: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal, Upgrade\na Card Permanently\nand Exhaust`; break
-        //786
         case 12311: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nGain ${effect[1]} Item${pl(effect[1])}\nand Exhaust`; break
-        //10758
         case 12312: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal on an\nElite or Boss Combat,\nGain a Relic\nand Exhaust`; break
-        //934
         case 12313: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal on a Duck,\nGain ${effect[1]} Currency\nand Exhaust`; break
-        //3452
-
         case 12314: string+=`Lose ${effect[0]} Health\nDeal Double Damage\nNext Turn`; break
-        //299
         case 12315: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIgnore Block\nGain ${effect[1]} Energy\nReturn on Extra Turn`; break
-        //9248
         case 12316: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIgnore Block\nGain (R)\nReturn on Extra Turn`; break
         case 12317: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIgnore Block\nGain (R) (N)\nReturn on Extra Turn`; break
-        //4204,4206
         case 12318: string+=`Deal ${this.diceEffect(1,6,2,effect[0])} Damage\nOn 6 (or Higher),\nApply ${effect[1]} Stun`; break
-        //9773
         case 12319: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nGain ${effect[1]} Armor\nWhen Played or Pulled`; break
-        //9197
         case 12320: string+=`Gain ${effect[0]} Radiation\nTrigger Your Radiation`; break
-        //5908
         case 12321: string+=`When You Pull\na Dark Matter,\nDeal ${this.calculateEffect(effect[0],0)} Splash Damage`; break
-        //5912
-
         case 12322: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAdd ${effect[1]} Dark Matter${pl(effect[1])}\nto Hand\nA Random Card\nCosts ${effect[2]} Less`; break
         case 12323: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAdd ${effect[1]} Dark Matter${pl(effect[1])}\nto Hand\nGain (N)`; break
-        //5913
         case 12324: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nFuel ${effect[1]} (${this.fuel}):\nDeals Damage\nin All Directions\nUpgrade ${effect[2]} Random Card${pl(effect[2])}`; break
-        //9172
         case 12325: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nEvolve:\nGain ${effect[1]} Radiation`; break
-        //9172
         case 12326: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDraw ${effect[1]} Card${pl(effect[1])}\nEvolve:\nCosts 1 Less`; break
-        //12104
         case 12327: string+=`Gain ${effect[0]} Dodge\nReturns and Costs 0\non Extra Turn`; break
         case 12328: string+=`Gain ${effect[0]} Dodge\nDraw ${effect[1]} Card${pl(effect[1])}\nReturns and Costs 0\non Extra Turn`; break
-        //3830,5163
         case 12329: string+=`First Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nTake Another Turn`; break
-        //7034
-
         case 12330: string+=`Fatigues are Treated\nas Having Mass`; break
-        //11753
         case 12331: string+=`Split Currency Evenly\nBetween Self and Ally\nDraw ${effect[0]} Card${pl(effect[0])}`; break
-        //9392
         case 12332: string+=`Gain ${effect[0]} Currency\nDraw ${effect[1]} Foil Card${pl(effect[1])}`; break
-        //9528
         case 12333: string+=`Discover an ${effect[0]!=1?effect[0]:``}X${effect[1]>0?`+${effect[1]}`:``}\n${variants.mtg?`Total `:``}Cost Card\nIt Costs 0`; break
-        //7169
         case 12334: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto a Random Enemy\nReturn ${effect[1]} Random\nNon-Fatigue Card${pl(effect[1])}\nFrom Discard Pile\nto Hand`; break
-        //11239
         case 12335: string+=`Gain ${effect[0]} Dodge\nWhen Exhausted,\nDraw ${effect[1]} Card${pl(effect[1])}`; break
-        //30
-
         case 12336: string+=`Gain ${effect[0]} Energy\nPer Status Card\nor Curse in Hand`; break
         case 12337: string+=`Gain (E)\nPer Status Card\nor Curse in Hand`; break
-        //6372-6373
         case 12338: string+=`Exhaust All Status Cards\nand Curses in Hand\nAdd ${this.calculateEffect(effect[0],1)} Block and\nDraw ${effect[1]} Card${pl(effect[1])} Each`; break
-        //12039
-        case 12339: string+=`Gain ${effect[0]} Strength\nEvolve:\nIncreases by ${effect[1]}`; break
-        //12132
-        case 12340: string+=`Gain ${effect[0]} Strength\nEvolve Your Hand For ${effect[1]}`; break
-        //12118
+        case 12339: string+=`Gain ${effect[0]} Dexterity\nEvolve:\nIncreases by ${effect[1]}`; break
+        case 12340: string+=`Gain ${effect[0]} Dexterity\nEvolve Your Hand For ${effect[1]}`; break
         case 12341: string+=`Gain ${effect[0]} Pure\nEvery Turn`; break
-        //6529
         case 12342: string+=`Apply ${effect[0]} Vulnerable\nto All Enemies\nWhen Added, Add ${effect[1]}\nRandom Curse${pl(effect[1])} to Deck`; break
-        //9939,12252
-        case 12343: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIncreases by ${effect[1]}\nPer Combat Entered\nWith a Curse in Deck`; break
-        //1309
-
+        case 12343: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIncreases by ${effect[1]}\nPer Combat Ended\nWith a Curse in Deck`; break
         case 12344: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nEvolve Your Hand For ${effect[1]}\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
-        //11557
         case 12345: string+=`Return ${effect[0]} Random\nNon-Fatigue Card${pl(effect[0])}\nFrom Discard Pile\nto Hand\nTrigger Your History\n${effect[1]} Time${pl(effect[1])}\nElemental Form:\nDouble Both`; break
-        //7793
 
         //mark p
         //mark q

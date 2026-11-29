@@ -1832,7 +1832,7 @@ class card{
             case 2949: case 9817:
                 this.battle.addCurrency(this.effect[1],this.player)
             break
-            case 3300: case 3301: case 4933:
+            case 3300: case 3301: case 4933: case 12335:
                 this.battle.cardManagers[this.player].draw(this.effect[1])
             break
             case 3343: 
@@ -2154,6 +2154,9 @@ class card{
                 if(userCombatant.getStatus('Dark Matter Pull Radiation')>0){
                     userCombatant.statusEffect('Radiation',userCombatant.getStatus('Dark Matter Pull Radiation'))
                 }
+                if(userCombatant.getStatus('Dark Matter Pull Splash')>0){
+                    this.battle.combatantManager.areaAbstract(0,[userCombatant.getStatus('Dark Matter Pull Splash'),userCombatant.id,0],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
+                }
             break
             case 5449:
                 userCombatant.addBlock(this.effect[1])
@@ -2346,6 +2349,10 @@ class card{
                 this.battle.addSepecificEnergy(1,this.player,2)
                 this.battle.addSepecificEnergy(1,this.player,4)
                 this.battle.cardManagers[this.player].draw(this.effect[1])
+            break
+            case 12319:
+                this.battle.combatantManager.areaAbstract(0,[this.effect[0],userCombatant.id,0],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
+                userCombatant.statusEffect('Armor',this.effect[1])
             break
         }
     }
@@ -2739,6 +2746,11 @@ class card{
                     this.effect[1]+=this.effect[2]
                 }
             break
+            case 12343:
+                if(this.battle.cardManagers[this.player].deck.numberAbstract(4,[[6]])>0){
+                    this.effect[0]=this.effect[0]+this.effect[1]
+                }
+            break
         }
     }
     callPurchaseEffect(purchase){
@@ -2952,7 +2964,7 @@ class card{
             case 12025:
                 this.battle.addCurrency(this.effect[2],this.player)
             break
-            case 12252:
+            case 12252: case 12342:
                 for(let a=0,la=this.effect[1];a<la;a++){
                     this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
                 }
@@ -3116,7 +3128,7 @@ class card{
             case 7204:
                 this.costDown(0,[1])
             break
-            case 7441: case 12104: case 12105:
+            case 7441: case 12104: case 12105: case 12326:
                 this.costDown(2,[1])
             break
             case 7729:
@@ -3135,7 +3147,7 @@ class card{
             case 12128:
                 userCombatant.statusEffect('Counter All',this.effect[1])
             break
-            case 12130: case 12131: case 12132: case 12133: case 12135:
+            case 12130: case 12131: case 12132: case 12133: case 12135: case 12339:
                 this.effect[0]+=this.effect[1]
             break
             case 12134:
@@ -3153,6 +3165,9 @@ class card{
             break
             case 12148:
                 userCombatant.statusEffect(this.battle.turn.main==this.player?'Temporary Strength':'Temporary Strength Next Turn',this.effect[1])
+            break
+            case 12325:
+                userCombatant.statusEffect('Radiation',this.effect[1])
             break
         }
     }

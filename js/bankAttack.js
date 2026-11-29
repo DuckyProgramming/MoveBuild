@@ -135,7 +135,7 @@ attack.prototype.update=function(){
         case 11648: case 11661: case 11737: case 11764: case 11769: case 11771: case 11784: case 11785: case 11791: case 11852: case 11861: case 11876: case 11897: case 11903: case 11905: case 11913: case 11914: case 11915: case 11918:
         case 11929: case 11930: case 11934: case 11950: case 11964: case 11965: case 11991: case 11992: case 12006: case 12054: case 12071: case 12072: case 12079: case 12080: case 12083: case 12100: case 12101: case 12104: case 12114:
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
-        case 12265: case 12266: case 12272: case 12286: case 12287: case 12291:
+        case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -311,7 +311,7 @@ attack.prototype.update=function(){
         case 11549: case 11553: case 11562: case 11573: case 11583: case 11611: case 11633: case 11635: case 11637: case 11643: case 11646: case 11649: case 11678: case 11738: case 11770: case 11772: case 11775: case 11778: case 11786:
         case 11803: case 11804: case 11816: case 11817: case 11847: case 11877: case 11893: case 11901: case 11902: case 11931: case 11932: case 11933: case 11951: case 11955: case 11956: case 11960: case 11967: case 11968: case 11996:
         case 12000: case 12013: case 12016: case 12017: case 12018: case 12021: case 12028: case 12042: case 12073: case 12074: case 12102: case 12105: case 12111: case 12129: case 12130: case 12134: case 12137: case 12148: case 12171:
-        case 12215: case 12243: case 12244: case 12245: case 12247: case 12248: case 12249: case 12282:
+        case 12215: case 12243: case 12244: case 12245: case 12247: case 12248: case 12249: case 12282: case 12319: case 12322: case 12323: case 12338:
             //mark 2
             if(
                 this.timer==1&&(
@@ -743,7 +743,7 @@ attack.prototype.update=function(){
         case 11856: case 11883: case 11885: case 11891: case 11894: case 11895: case 11907: case 11924: case 11962: case 11984: case 11985: case 11986: case 11987: case 12002: case 12019: case 12020: case 12043: case 12048: case 12056:
         case 12057: case 12058: case 12059: case 12065: case 12084: case 12094: case 12106: case 12107: case 12108: case 12115: case 12116: case 12118: case 12119: case 12120: case 12121: case 12122: case 12123: case 12127: case 12132:
         case 12143: case 12144: case 12145: case 12146: case 12150: case 12175: case 12179: case 12193: case 12194: case 12195: case 12196: case 12220: case 12228: case 12230: case 12258: case 12260: case 12263: case 12268: case 12269:
-        case 12270: case 12271: case 12290: case 12292:
+        case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340:
             //mark 4
             if(
                 this.timer==1&&(
@@ -880,7 +880,7 @@ attack.prototype.update=function(){
         case 11663: case 11676: case 11697: case 11698: case 11699: case 11707: case 11718: case 11722: case 11723: case 11724: case 11725: case 11746: case 11757: case 11768: case 11779: case 11780: case 11787: case 11788: case 11810: case 11811:
         case 11826: case 11846: case 11866: case 11867: case 11868: case 11869: case 11899: case 11921: case 11939: case 11943: case 11952: case 11993: case 11994: case 12009: case 12010: case 12030: case 12097: case 12109: case 12110: case 12112:
         case 12124: case 12125: case 12133: case 12147: case 12152: case 12153: case 12154: case 12155: case 12162: case 12163: case 12164: case 12165: case 12170: case 12172: case 12173: case 12174: case 12176: case 12181: case 12182: case 12183:
-        case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259:
+        case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1095,6 +1095,7 @@ attack.prototype.update=function(){
         case 11567: case 11568: case 11569: case 11580: case 11593: case 11594: case 11660: case 11664: case 11665: case 11666:
         case 11667: case 11668: case 11669: case 11670: case 11701: case 11761: case 11887: case 11908: case 11922: case 11923:
         case 11954: case 12025: case 12026: case 12027: case 12035: case 12036: case 12068: case 12273: case 12275: case 12280:
+        case 12301:
             //mark 6
             if(
                 this.type==1322&&this.userCombatant.energyParity(this.energy)==0||
@@ -2220,7 +2221,7 @@ attack.prototype.update=function(){
         case 12039: case 12045: case 12046: case 12047: case 12061: case 12063: case 12076: case 12156: case 12157: case 12158:
         case 12159: case 12160: case 12161: case 12197: case 12198: case 12199: case 12200: case 12201: case 12202: case 12204:
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
-        case 12289: case 12299: case 12300:
+        case 12289: case 12299: case 12300: case 12326:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -3203,7 +3204,7 @@ attack.prototype.update=function(){
         case 11980: case 11982: case 12001: case 12007: case 12008: case 12029: case 12031: case 12032: case 12033: case 12034:
         case 12052: case 12053: case 12060: case 12078: case 12081: case 12082: case 12085: case 12086: case 12088: case 12090:
         case 12091: case 12092: case 12093: case 12096: case 12103: case 12141: case 12149: case 12212: case 12213: case 12216:
-        case 12217: case 12218: case 12219: case 12281:
+        case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -13573,7 +13574,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 6419: case 6420: case 11638:
+        case 6419: case 6420: case 11638: case 12334:
             if(this.timer==1){
                 this.userCombatant.startAnimation(32)
                 this.procedure[0]=this.battle.combatantManager.getRandom(1,[])
@@ -13598,6 +13599,11 @@ attack.prototype.update=function(){
                     case 11638:
                         if(this.limit%3==2){
                             this.battle.addCurrency(this.effect[1],this.player)
+                        }
+                    break
+                    case 12334:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.discard.randomEffect(16,[this.userManager.hand.cards,'Fatigue'])
                         }
                     break
                 }
@@ -15114,7 +15120,7 @@ attack.prototype.update=function(){
             }
         break
         case 9037: case 9038: case 9039: case 9041: case 9042: case 9043: case 9044: case 9045: case 9046: case 9047:
-        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050:
+        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344:
             if(this.timer==1){
                 this.userCombatant.startAnimation(15)
             }
@@ -15223,6 +15229,9 @@ attack.prototype.update=function(){
                     break
                     case 11557:
                         this.battle.setTurn(this.battle.turn.total-this.effect[1])
+                    break
+                    case 12344:
+                        this.userManager.allEffectArgs(2,64,[this.effect[1]])
                     break
                 }
             }else if(this.timer>=10*this.targetDistance+25){
@@ -15429,7 +15438,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 9172:
+        case 9172: case 12324:
             if(this.timer==1){
                 this.procedure[0]=this.fuel>=this.effect[1]?0:1
             }
@@ -16327,7 +16336,8 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 10264:
+        case 10264: case 12302: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311:
+        case 12312:
             if(this.timer==1){
                 this.userCombatant.startAnimation(2)
                 for(let a=0,la=this.userManager.hand.cards.length;a<la;a++){
@@ -17349,6 +17359,54 @@ attack.prototype.update=function(){
                     }
                 }
             }else if(this.timer>=75){
+                this.remove=true
+            }
+        break
+        case 12303:
+            if(this.timer==1){
+                this.userCombatant.startAnimation(21)
+                for(let a=0,la=this.userManager.hand.cards.length;a<la;a++){
+                    if(this.userManager.hand.cards[a].id==this.id){
+                        this.procedure[0]=this.userManager.hand.cards[a]
+                    }
+                }
+            }
+            this.userCombatant.runAnimation(1/30,21)
+            if(this.timer==15){
+                this.targetCombatant.takeDamage(this.effect[0],this.user)
+                if(this.targetCombatant.life<=0){
+                    switch(this.type){
+                        case 12303: 
+                            this.battle.addCurrency(this.effect[1],this.player)
+                            if(this.procedure[0]!=undefined&&this.userManager.hand.sendAbstract(this.userManager.exhaust.cards,this.effect[0],26,0,[this.procedure[0].id])==0){
+                                if(this.userManager.discard.sendAbstract(this.userManager.exhaust.cards,this.effect[0],26,0,[this.procedure[0].id])==0){
+                                    this.userManager.reserve.sendAbstract(this.userManager.exhaust.cards,this.effect[0],26,0,[this.procedure[0].id])
+                                }
+                            }
+                        break
+                    }
+                }
+            }else if(this.timer>=30){
+                this.remove=true
+            }
+        break
+        case 12313:
+            if(this.timer==1){
+                this.userCombatant.startAnimation(25)
+                for(let a=0,la=this.userManager.hand.cards.length;a<la;a++){
+                    if(this.userManager.hand.cards[a].id==this.id){
+                        this.procedure[0]=this.userManager.hand.cards[a]
+                    }
+                }
+            }
+            if(this.timer<=10||this.timer>20&&this.timer<=30){
+                this.userCombatant.runAnimation(1/10,25)
+            }
+            if(this.timer==15){
+                this.battle.particleManager.particles.push(new particle(this.battle.layer,this.userCombatant.position.x+this.userCombatant.graphics.arms[1-this.userCombatant.animSet.hand].bottom.x,this.userCombatant.position.y+this.userCombatant.graphics.arms[1-this.userCombatant.animSet.hand].bottom.y,6,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+30),this.distance/30-2]))
+            }else if(this.timer==5*this.targetDistance+15){
+                this.selfCall(9)
+            }else if(this.timer>=max(30,5*this.targetDistance+25)){
                 this.remove=true
             }
         break

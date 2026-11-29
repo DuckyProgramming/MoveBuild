@@ -69931,6 +69931,34 @@ types.disband=[
                 {effect:[33],attack:9921,cost:[2,2],target:[0],spec:[],class:2},
             ],
         },
+    },{
+        name:'Hand of\nHappiness',rarity:-1,list:-8,
+        levels:[
+            {effect:[9,15],attack:12304,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[14,20],attack:12304,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[18,25],attack:12304,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[14,15],attack:12304,cost:[1,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[21,20],attack:12304,cost:[1,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[26,25],attack:12304,cost:[1,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Stun\nRoll',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,1],attack:12318,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[3,1],attack:12318,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[4,1],attack:12318,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,3],
+            levels:[
+                {effect:[3,1],attack:12318,cost:[2,3],target:[2,1,1],spec:[0],class:1},
+                {effect:[4,1],attack:12318,cost:[2,3],target:[2,1,1],spec:[0],class:1},
+                {effect:[5,1],attack:12318,cost:[2,3],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
     },
 
     //mark di
