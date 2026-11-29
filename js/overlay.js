@@ -27,7 +27,8 @@ class overlay{
                 this.cards=[]
                 this.sets=[]
                 this.takable=1
-                this.options=variants.unary||variants.domain?1:3
+                //this.options=variants.unary||variants.domain?1:3
+                this.options=variants.unary?1:variants.domain?2:3
                 this.additionalOptions=0
                 this.prune=false
                 this.reroll=0
@@ -327,7 +328,8 @@ class overlay{
                     ){
                         this.options=args[3]
                     }else{
-                        this.options=variants.unary?1:3
+                        //this.options=variants.unary?1:3
+                        this.options=variants.unary?1:variants.domain?2:3
                     }
                     if(this.battle.relicManager.active[46][this.player+1]>0&&this.args[0]==0){
                         this.options+=this.battle.relicManager.active[46][this.player+1]
@@ -363,7 +365,8 @@ class overlay{
                         case 0: case 7:
                             list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[this.player].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[this.player].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[this.player].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[this.player].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[this.player].listing.card[this.battle.player[this.player]])
                             let effectiveRarity=variants.commoners&&floor(random(0,3))!=0?0:args[1]
-                            let effectiveOptions=this.options+this.battle.relicManager.active[172][this.player+1]+this.battle.relicManager.active[458][this.player+1]+this.battle.relicManager.active[504][this.player+1]//this.battle.relicManager.active[503][this.player+1]
+                            let effectiveOptions=this.options+this.battle.relicManager.active[172][this.player+1]+this.battle.relicManager.active[458][this.player+1]+this.battle.relicManager.active[504][this.player+1]+(variants.domain?this.battle.nodeManager.world+1:0)
+                            //this.battle.relicManager.active[503][this.player+1]
                             let list2=[]
                             if(this.args[0]==0){
                                 list2=copyArray(this.battle.cardManagers[this.player].listing.dev)
@@ -441,8 +444,8 @@ class overlay{
                                     }
                                 }
                             }
-                            if(this.args[0]==0&&this.battle.relicManager.hasRelic(458,this.player)){
-                                for(let a=0,la=this.battle.relicManager.active[458][this.player+1];a<la;a++){
+                            if(this.args[0]==0&&(this.battle.relicManager.hasRelic(458,this.player)||variants.domain)){
+                                for(let a=0,la=this.battle.relicManager.active[458][this.player+1]+(variants.domain?this.battle.nodeManager.world+1:0);a<la;a++){
                                     list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[this.player].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[this.player].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[this.player].listing.mtg[1][this.battle.relicManager.detail[458][this.player][a]]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[this.player].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[this.player].listing.card[this.battle.relicManager.detail[458][this.player][a]])
                                     if(list[args[1]].length>0){
                                         let index=floor(random(0,list[args[1]].length))

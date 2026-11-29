@@ -5113,7 +5113,7 @@ After a few hours, you decide to part ways.`,
             },
         ],
     },{
-        name:'Prententious Designer',id:156,list:0,
+        name:'Pretentious Designer',id:156,list:0,
         pages:[
             {
                 desc:

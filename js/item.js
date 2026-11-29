@@ -580,9 +580,9 @@ class item{
                     this.layer.text('0',9,0)
                 break
                 case 'Basic Cards':
-                    displaySymbol(this.layer,-12,0,18,0,0.6,this.fade)
+                    displaySymbol(this.layer,12,0,18,0,0.6,this.fade)
                     displaySymbol(this.layer,0,0,19,0,0.6,this.fade)
-                    displaySymbol(this.layer,12,0,20,0,0.6,this.fade)
+                    displaySymbol(this.layer,-12,0,20,0,0.6,this.fade)
                 break
                 case 'Retain Hand':
                     displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
@@ -944,6 +944,11 @@ class item{
                     this.layer.fill(0)
                     this.layer.textSize(10)
                     this.layer.text('1x3',0,0)
+                break
+                case 'Free Basic Cards':
+                    displaySymbol(this.layer,-12,0,18,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,0,19,0,0.6,this.fade)
+                    displaySymbol(this.layer,12,0,20,0,0.6,this.fade)
                 break
 
                 //mark b

@@ -122,7 +122,9 @@ class nodeManager{
         this.scroll=this.layer.height/2-150
         if(variants.domain){
             for(let a=0,la=this.battle.players;a<la;a++){
-                this.battle.relicManager.addRelic(458,a)
+                //this.battle.relicManager.addRelic(458,a)
+                this.battle.overlayManager.overlays[134][a].active=true
+                this.battle.overlayManager.overlays[134][a].activate([])
             }
         }
         if(this.world==3){

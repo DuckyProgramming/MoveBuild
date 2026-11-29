@@ -2888,7 +2888,9 @@ function quickItem(type,player){
 	current.itemManager.addItem(type,player)
 }
 function qi(name){
-	current.itemManager.addItem(findName(name,types.item),0)
+	for(let a=0,la=current.players;a<la;a++){
+		current.itemManager.addItem(findName(name,types.item),a)
+	}
 }
 function cursed(){
 	for(let a=0,la=current.combatantManager.combatants.length;a<la;a++){
@@ -3135,13 +3137,14 @@ function checkExists(start=-1,end=-1){
 	}
 	let invalid=[
 		-120,//indecipherable
+		-34,-43,1269,1312,//hidden swap
 
-		-16,-24,-63,-79,-81,-82,-107,-121,-135,-141,
+		-16,-24,-63,-72,-79,-81,-82,-107,-121,-135,-141,
 		735,745,756,771,
 		1074,1095,1576,
 		2338,2435,2777,2783,2843,2879,2918,2967,2969,
-		3017,3030,3086,3091,3117,3122,3133,3243,3310,3377,3443,3448,3450,3499,3537,3545,3546,3777,3808,3994,3982,
-		4043,4044,4051,4054,4055,4056,4057,4139,4184,4185,4274,4504,4505,4506,4552,4553,4581,4582,4583,4587,4588,4589,4619,
+		3017,3030,3086,3091,3093,3117,3122,3133,3243,3310,3377,3443,3448,3450,3499,3537,3545,3546,3777,3808,3994,3982,
+		4043,4044,4051,4054,4055,4056,4057,4139,4184,4185,4274,4504,4505,4506,4551,4552,4553,4581,4582,4583,4587,4588,4589,4619,
 		5247,5327,5328,5329,5330,5368,5369,5370,5393,5433,5584,5647,5648,5724,5725,5860,5861,
 		6063,6192,6360,6388,6521,6560,6618,6649,6806,6858,6975,
 		7178,7236,7742,7743,8108,
@@ -3165,6 +3168,7 @@ function checkExists(start=-1,end=-1){
 		526,//invalid charge soruce
 		531,532,//invalid severance
 		564,//invalid cheap shot
+		613,614,864,891,//skewed odds
 		651,657,//invalid close in, keep distance
 		671,//invalid charge source
 		770,//invalid credence
@@ -3173,6 +3177,7 @@ function checkExists(start=-1,end=-1){
 		853,//invalid energy recoil
 		865,4800,//invalid luminous
 		870,871,//invalid frenzy
+		897,1007,1153,1424,1535,1773,1910,1926,
 		916,//invalid overcharge
 		1098,//invalid ii - the priestess
 		1123,//invalid nothings
@@ -3224,6 +3229,7 @@ function checkExists(start=-1,end=-1){
 		6399,//invalid circle of silence
 		6899,12238,//invalid lunar veil
 		7048,//invalid disparition
+		7169,//invalid revive the saint
 		7196,7197,7198,7199,7200,7201,7672,11937,12006,12100,
 		12111,12113,12114,//x = evolve
 		7268,//invalid big time
@@ -3397,6 +3403,8 @@ function checkMislabel(type,check){
 				//cardData.class==11&&check==6&&cardData.spec.includes(2)&&cardData.spec.includes(4)||
 				check==6&&cardData.spec.includes(2)&&cardData.spec.includes(4)||
 				cardData.class==1&&check==7&&cardData.spec.includes(0)&&cardData.cost==0||
+				check==8&&!cardData.spec.includes(64)&&cardData.desc.includes('Another')||
+				check==9&&!cardData.spec.includes(12)&&(cardData.class.length>0||cardData.attack.length>0)||
 				cardData.class==11&&check==11&&skillRegex.some(reg=>reg.test(cardData.desc))
 			){
 				set.push(cardData.name)
@@ -3419,6 +3427,8 @@ function checkMislabel(type,check){
 					//cardData.class==11&&check==6&&cardData.spec.includes(2)&&cardData.spec.includes(4)||
 					check==6&&cardData.spec.includes(2)&&cardData.spec.includes(4)||
 					cardData.class==1&&check==7&&cardData.spec.includes(0)&&cardData.cost.length==0||
+					check==8&&!cardData.spec.includes(64)&&cardData.desc.includes('Another')||
+					check==9&&!cardData.spec.includes(12)&&(cardData.class.length>0||cardData.attack.length>0)||
 					cardData.class==11&&check==11&&skillRegex.some(reg=>reg.test(cardData.desc))
 				){
 					set.push(cardData.name)

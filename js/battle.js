@@ -282,10 +282,12 @@ class battle{
         this.cardManagers.forEach(cardManager=>cardManager.initialDeck())
     }
     initial(){
-        for(let a=0,la=100;a<la;a++){
+        /*for(let a=0,la=100;a<la;a++){
             this.nodeManager.initialListing()
             this.nodeManager.setupMap()
-        }
+        }*/
+        this.nodeManager.initialListing()
+        this.nodeManager.setupMap()
         this.resetAnim()
         if(variants.chaos){
             for(let a=0,la=types.card.length;a<la;a++){
@@ -972,7 +974,7 @@ class battle{
         if(variants.cyclicDraw||variants.blackjack){
             this.cardManagers[this.turn.main].regenDrops()
         }
-        this.relicManager.activate(2,[this.turn.total,this.turn.main,this.cardManagers[this.turn.main].hand.lastTurnPlayed])
+        //this.relicManager.activate(2,[this.turn.total,this.turn.main,this.cardManagers[this.turn.main].hand.lastTurnPlayed])
         this.turn.time=game.turnTime
     }
     endTurn(){
@@ -1049,7 +1051,9 @@ class battle{
                 if(extra){
                     this.cardManagers[this.turn.main].bufferedTurn=30
                 }else{
+                    this.freshTurn()
                     this.newTurn()
+                    this.freshTurnPost()
                 }
             }
         }
@@ -1143,13 +1147,9 @@ class battle{
         //this.cardManagers.forEach(cardManager=>cardManager.allEffect(2,63))
         this.cardManagers.forEach(cardManager=>cardManager.allEffectArgs(2,87,[old,value]))
     }
-    subTurn(){
+    freshTurn(){
         let combatant=this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(this.turn.main)]
-        combatant.tick()
-        this.attackManager.deTarget()
-        if(this.tutorialManager.active){
-            this.cardManagers[this.turn.main].allEffect(2,103)
-        }else if(combatant.life>0&&!combatant.dead){
+        if(!this.tutorialManager.active&&combatant.life>0&&!combatant.dead){
             if(this.turn.total<=1+this.relicManager.active[448][this.turn.main+1]){
                 if(!variants.initiative){
                     let level=this.relicManager.hasRelic(587,this.turn.main)?1:0
@@ -1181,7 +1181,51 @@ class battle{
                     this.cardManagers[this.turn.main].hand.add(findName('Slot\nShift',types.card),0,0)
                 }
             }
+        }
+    }
+    freshTurnPost(){
+        this.relicManager.activate(2,[this.turn.total,this.turn.main,this.cardManagers[this.turn.main].hand.lastTurnPlayed])
+    }
+    subTurn(){
+        let combatant=this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(this.turn.main)]
+        combatant.tick()
+        this.attackManager.deTarget()
+        if(this.tutorialManager.active){
+            this.cardManagers[this.turn.main].allEffect(2,103)
+        }else if(combatant.life>0&&!combatant.dead){
+            /*if(this.turn.total<=1+this.relicManager.active[448][this.turn.main+1]){
+                if(!variants.initiative){
+                    let level=this.relicManager.hasRelic(587,this.turn.main)?1:0
+                    for(let a=0,la=1+(this.relicManager.hasRelic(141,this.turn.main)?-1:0)+(this.relicManager.hasRelic(107,this.turn.main)?1:0);a<la;a++){
+                        if(this.modded(257)){
+                            this.cardManagers[this.turn.main].hand.add(findName('Fatigue',types.card),level,constants.playerNumber+1)
+                        }else{
+                            this.cardManagers[this.turn.main].hand.add(findName('Initiative',types.card),level,0)
+                        }
+                    }
+                }
+            }
+            if(this.turn.total==1){
+                switch(this.encounter.name){
+                    case 'Rewriter': case '-h Rewriter':
+                        this.cardManagers[this.turn.main].hand.add(findName('Rewrite',types.card),0,0)
+                    break
+                    case 'Duck Hunt':
+                        for(let a=0,la=3;a<la;a++){
+                            this.dropDrawShuffle(this.turn.main,findName('Hunting\nRifle',types.card),0,0)
+                        }
+                    break
+                    case 'Shield Prison Guard':
+                        this.cardManagers[this.turn.main].hand.add(findName('Handcuffed',types.card),0,constants.playerNumber+1)
+                    break
+                }
+                this.cardManagers[this.turn.main].switchCheck()
+                if(variants.witch){
+                    this.cardManagers[this.turn.main].hand.add(findName('Slot\nShift',types.card),0,0)
+                }
+            }*/
             if((this.turn.total==1||!variants.witch)&&!variants.blackjack){
+                //this above if statement just deals with deprecated variants, in reality this always runs
                 this.cardManagers[this.turn.main].allEffect(3,47)
                 if(this.cardManagers[this.turn.main].reserve.cards.length+this.cardManagers[this.turn.main].discard.cards.length<this.cardManagers[this.turn.main].drawAmount&&this.cardManagers[this.turn.main].hand.cards.length>0&&this.cardManagers[this.turn.main].hand.numberAbstract(13,[])>0){
                     this.cardManagers[this.turn.main].bufferedTurn=30
@@ -1245,10 +1289,15 @@ class battle{
         this.combatantManager.activateCombatants(0,0)
         this.updateTargetting()
         this.turnManager.clear()
-        this.subTurn()
+        /*this.subTurn()
         this.cardManagers[this.turn.main].allEffect(3,39)
-        this.cardManagers[0].regenDrops()
-        this.relicManager.activate(2,[this.turn.total,this.turn.main,this.cardManagers[this.turn.main].hand.lastTurnPlayed])
+        if(variants.cyclicDraw||variants.blackjack){
+            this.cardManagers[0].regenDrops()
+        }*/
+        //this.relicManager.activate(2,[this.turn.total,this.turn.main,this.cardManagers[this.turn.main].hand.lastTurnPlayed])
+        this.freshTurn()
+        this.newTurn()
+        this.freshTurnPost()
         this.relicManager.activate(0,[this.turn.total,this.encounter.class])
         this.loadReinforce()
         /*for(let a=0,la=this.energy.gen.length;a<la;a++){

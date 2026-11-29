@@ -1767,7 +1767,7 @@ types={
         {name:'Replacement Papers',internal:'Edition',id:74,rarity:2,list:0,menu:true,temp:false,mtg:0,description:'Edition a Card'},
         {name:'Full Medkit',internal:'Heal All',id:75,rarity:1,list:0,menu:true,temp:false,mtg:0,description:'Heal All Health'},
         {name:'Advance Coupon',internal:'3 Free Items',id:76,rarity:-1,list:0,menu:true,temp:false,mtg:0,description:'Make 3 Things Free\nat the Next Shop'},
-        {name:'Starter Pack',internal:'Basic Cards',id:77,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Add 1 Strike, Defend,\nand Step to Hand'},
+        {name:'Intro Pack',internal:'Basic Cards',id:77,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Add 1 Strike, Defend,\nand Step to Hand'},
         {name:'Equilibrium System',internal:'Retain Hand',id:78,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Retain Your Hand This Turn'},
         {name:'Unfinished Potion',internal:'Nothings',id:79,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Add 3 1-11 of Nothings to Hand'},
 
@@ -1821,6 +1821,7 @@ types={
         {name:'Perfect Stone',internal:'Upgrade All',id:122,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Upgrade All Cards This Combat'},
         {name:'Melted Mortar',internal:'Double Block',id:123,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Add Block Equal to Your Block'},
         {name:'Confetti',internal:'1 Damage All 3 Times',id:124,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Deal [1D] to All Enemies 3 Times'},
+        {name:'Starter Pack',internal:'Free Basic Cards',id:125,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Add 1 Strike, Defend,\nand Step to Hand\nThey Cost 0'},
 
         {name:'Starflame Prototype',internal:'5 Strength/Burn',id:1001,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Gain 5 Strength,\nShuffle 5 Burns into Draw'},
         {name:'Cola',internal:'15 Heal/No Block',id:1002,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Heal 15 HP\nCan No Longer Gain Block'},
@@ -8589,7 +8590,8 @@ be chosen when a "random" card is selected.
 `Triggers when a card with Mass is randomly selected.`,
         },{name:'Radiation',mtg:0,basic:false,desc:
 `Deals splash down around yourself at the start of your turn.
-Stacks degrade by half, rounded up, each turn.`,
+Decrements each turn.`
+//Stacks degrade by half, rounded up, each turn.`,
         },{name:'Bounce',mtg:0,basic:false,desc:
 `Acts like block, but counters equal to amount of Bounce spent.
 If no targetable user can be countered, still blocks

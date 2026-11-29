@@ -749,6 +749,13 @@ class itemManager{
                     this.battle.combatantManager.allEffect(43,[effectiveness,userCombatant.id])
                 }
             break
+            case 125:
+                for(let a=0,la=effectiveness;a<la;a++){
+                    this.battle.cardManagers[player].hand.addAbstract(findName('Strike',types.card),0,this.battle.player[player],0,[1],[])
+                    this.battle.cardManagers[player].hand.addAbstract(findName('Defend',types.card),0,this.battle.player[player],0,[1],[])
+                    this.battle.cardManagers[player].hand.addAbstract(findName('Step',types.card),0,this.battle.player[player],0,[1],[])
+                }
+            break
 
             //mark p
 
@@ -1015,7 +1022,15 @@ class itemManager{
             case 'battle':
                 for(let a=0,la=this.items.length;a<la;a++){
                     for(let b=0,lb=this.items[a].length;b<lb;b++){
-                        if(dist(inputs.rel.x,inputs.rel.y,this.items[a][b].position.x,this.items[a][b].position.y)<20*this.items[a][b].size&&this.items[a][b].name!='Mundane Dust'&&this.items[a][b].type>=2&&this.up[a]&&this.battle.attackManager.attacks.length<=0&&this.battle.attackManager.targetInfo[0]==0){
+                        if(
+                            dist(inputs.rel.x,inputs.rel.y,this.items[a][b].position.x,this.items[a][b].position.y)<20*this.items[a][b].size&&
+                            this.items[a][b].name!='Mundane Dust'&&
+                            this.items[a][b].type>=2&&
+                            this.up[a]&&
+                            this.battle.attackManager.attacks.length<=0&&
+                            this.battle.attackManager.targetInfo[0]==0&&
+                            (this.battle.result.victory||a==this.battle.turn.main)
+                        ){
                             let type=this.items[a][b].type
                             this.total[a]--
                             this.items[a][b].type=1
