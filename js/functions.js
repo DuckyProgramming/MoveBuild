@@ -3202,6 +3202,7 @@ function checkExists(start=-1,end=-1){
 		2022,//invalid freeze roll
 		2023,//invalid burn roll
 		2024,//invalid shock roll
+		2121,//myopia, using a deprecated subcard
 		2286,//invalid pleonasm
 		2386,2387,//invalid rng
 		2431,2753,3476,//invalid concealed step, extending strike, extending step
@@ -3212,6 +3213,7 @@ function checkExists(start=-1,end=-1){
 		3080,//star, showering starlight proxy
 		3146,//invalid forward front
 		3154,//invalid blueshift
+		3250,//spare strike, using a deprecated subcard
 		3298,//invalid fall into poverty
 		3338,//invalid columns of creation
 		3357,//invalid black keys

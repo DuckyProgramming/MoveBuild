@@ -9631,6 +9631,62 @@ types.invalid=[
                 {effect:[1],attack:3,cost:[],target:[1,1,1],spec:[1],class:3},
             ],
         },
+    },{
+        name:'Spare\nHits',rarity:-1,list:-8,
+        levels:[
+            {effect:[3],attack:3250,cost:1,target:[0],spec:[],class:11},
+            {effect:[4],attack:3250,cost:1,target:[0],spec:[],class:11},
+            {effect:[5],attack:3250,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[3],attack:3250,cost:[-1],target:[0],spec:[],class:11},
+                {effect:[4],attack:3250,cost:[-1],target:[0],spec:[],class:11},
+                {effect:[5],attack:3250,cost:[-1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Spare\nStrike',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,1],attack:1,cost:1,target:[2,1,1],spec:[0,62],class:1},
+            {effect:[9,1],attack:1,cost:1,target:[2,1,1],spec:[0,62],class:1},
+            {effect:[11,1],attack:1,cost:1,target:[2,1,1],spec:[0,62],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[8,1],attack:1,cost:[-1],target:[2,1,1],spec:[0,62],class:1},
+                {effect:[12,1],attack:1,cost:[-1],target:[2,1,1],spec:[0,62],class:1},
+                {effect:[15,1],attack:1,cost:[-1],target:[2,1,1],spec:[0,62],class:1},
+            ],
+        },
+    },{
+        name:'Acuity',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:2121,cost:0,target:[0],spec:[5],class:8},
+            {effect:[2],attack:2121,cost:0,target:[0],spec:[5],class:8},
+            {effect:[3],attack:2121,cost:0,target:[0],spec:[5],class:8},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[1],attack:2121,cost:[],target:[0],spec:[5],class:8},
+                {effect:[2],attack:2121,cost:[],target:[0],spec:[5],class:8},
+                {effect:[3],attack:2121,cost:[],target:[0],spec:[5],class:8},
+            ],
+        },
+    },{
+        name:'Myopia',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:257,cost:0,target:[0],spec:[2,5],class:8},
+            {effect:[2],attack:257,cost:0,target:[0],spec:[2,5],class:8},
+            {effect:[3],attack:257,cost:0,target:[0],spec:[2,5],class:8},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[1],attack:257,cost:[],target:[0],spec:[2,5],class:8},
+                {effect:[2],attack:257,cost:[],target:[0],spec:[2,5],class:8},
+                {effect:[3],attack:257,cost:[],target:[0],spec:[2,5],class:8},
+            ],
+        },
     },
 
     //mark er

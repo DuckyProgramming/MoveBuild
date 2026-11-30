@@ -11246,8 +11246,9 @@ class attack{
                         this.battle.overlayManager.overlays[47][this.player].active=true
                         this.battle.overlayManager.overlays[47][this.player].activate([1])
                     break
-                    case 3278: case 4160: case 9681: case 10797:
+                    case 3278:
                         this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                        this.userCombatant.loseHealth(this.effect[2])
                     break
                     case 3296:
                         this.userCombatant.statusEffect('Counter Gun',this.effect[1])
@@ -11533,6 +11534,9 @@ class attack{
                             this.userManager.addRandomAbstract(2,0,0,0,1,[0],[3,2,0])
                         }
                     break
+                    case 4160: case 9681: case 10797:
+                        this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                    break
                     case 4164:
                         this.userCombatant.statusEffect('(W) Next Turn',1)
                         this.userCombatant.statusEffect('(B) Next Turn',1)
@@ -11630,6 +11634,7 @@ class attack{
                     break
                     case 4507:
                         this.battle.addSpecificEnergy(1,this.player,0)
+                        this.userCombatant.loseHealth(this.effect[1])
                     break
                     case 4513:
                         for(let a=0,la=this.effect[1];a<la;a++){

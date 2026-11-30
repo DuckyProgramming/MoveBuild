@@ -530,10 +530,10 @@ class combatant{
             this.fade=1
         }
         this.turnsAlive=0
-        if(this.battle.players>0&&this.battle.initialized){
+        /*if(this.battle.players>0&&this.battle.initialized){
             this.initialBuff()
         }
-        this.alwaysBuff()
+        this.alwaysBuff()*/
     }
     save(){
         let composite={
@@ -684,7 +684,8 @@ class combatant{
         }
     }
     initialBuff(){
-        if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)){
+        //if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)){
+        if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)&&!this.construct){
             let mult=1+constrain(normalDistribution(),-5,5)*0.05
             this.life=round(this.life*mult)
             this.base.life=round(this.base.life*mult)
@@ -1884,8 +1885,8 @@ class combatant{
                 }
             }
         }
-    }
-    alwaysBuff(){
+    /*}
+    alwaysBuff(){*/
         if(variants.lowhealth){
             this.subHealthBuff(0.2)
         }
@@ -5298,7 +5299,8 @@ class combatant{
                 if(this.id<this.battle.players){
                     this.battle.stats.block[this.id]+=block
                     this.battle.relicManager.activate(18,[block,this.id])
-                }else if(this.battle.relicManager.hasRelic(518,-1)){
+                //}else if(this.battle.relicManager.hasRelic(518,-1)){
+                }else if(this.team==0&&this.battle.relicManager.hasRelic(518,-1)){
                     this.loseHealth(this.battle.relicManager.active[518][0]*3)
                 }
                 /*if(this.status.main[49]>0){

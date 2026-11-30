@@ -8,22 +8,10 @@ CS 166 [ENDSIEG ULTIMATE]
 sakuyaB instead
 
 mutator - gain 1 strength, exhaust a random card in hand, add a copy of this card to hand
-early entrance - at the start of combat, gain an extra turn, otherwise this card is a brick
-deja vu - put a card in hand on top of the draw pile and evolve it 1 time
 
 the darkest of matter
 
 daiyousei is confusing, maybe kill wisdom
 
-stasis?
-
-split microcosm
-split chronoburst
-split ammonite
-split seismic activity
-split time to grow
-split primordial soup
-split conditional time
-new scrap card (prev was scrap clock)
 
 

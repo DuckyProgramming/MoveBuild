@@ -3523,7 +3523,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 3275: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Vulnerable\nApply ${effect[2]} Frail\nDiscard the Card\nto the Right`; break
         case 3276: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nExhaust a Card\nFrom Discard Pile`; break
         case 3277: string+=`Remove the Newest Card\nFrom Deck Permanently\nGain a Card Reward\nFrom Any Character`; break
-        case 3278: string+=`Add ${this.calculateEffect(effect[0],3)} Block\nGain ${effect[1]} Energy\nNext Turn`; break
+        case 3278: string+=`Add ${this.calculateEffect(effect[0],3)} Block\nGain ${effect[1]} Energy\nNext Turn\nLose ${effect[2]} Health`; break
         case 3279: string+=`Apply ${effect[0]} Weak\nA Random Card\nCosts ${effect[1]} Less`; break
         case 3280: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nIf Something is Ahead,\nSwap With it`; break
         case 3281: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nDraw ${effect[1]} More Card${pl(effect[1])} of\nthe Same Class`; break
@@ -4787,7 +4787,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 4504: string+=`Gain (E) (W) (B)\n(K) (G) (R) (N)\nDraw ${effect[0]} Card${pl(effect[0])}\nAdd an Out of Time\nto Discard Pile`; break
         case 4505: string+=`Gain (E) (E) (E) (E)\n(W) (B) (K) (G) (R)\nDraw ${effect[0]} Card${pl(effect[0])}\nAdd an Out of Time\nto Discard Pile`; break
         case 4506: string+=`Gain (E) (E) (E) (E) (E)\n(E) (E) (E) (E) (E)\nDraw ${effect[0]} Card${pl(effect[0])}\nAdd an Out of Time\nto Discard Pile`; break
-        case 4507: string+=`Add ${this.calculateEffect(effect[0],3)} Block\nGain (N)`; break
+        case 4507: string+=`Add ${this.calculateEffect(effect[0],3)} Block\nGain (N)\nLose ${effect[1]} Health`; break
         case 4508: string+=`When You Play\na 3+ ${variants.mtg?`Total `:``}Cost Card,\nGain ${effect[0]} Vigor`; break
         case 4509: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nWhen You Play a\n3+ ${variants.mtg?`Total `:``}Cost Card`; break
         case 4510: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nLeftmost Card in Hand:\nGain (N) (N)`; break
@@ -11128,12 +11128,12 @@ card.prototype.description=function(attack,effect,spec,target){
         case 10830: string+=`Build a Multiturret+`; break
         case 10831: string+=`Build a Repulse Turret+`; break
         case 10832: string+=`Build a Machine Gun+`; break
-        case 10833: string+=`Build a Miniturret`; break
-        case 10834: string+=`Build a Shotgun`; break
-        case 10835: string+=`Build a Metal Box`; break
-        case 10836: string+=`Build a Teleporter Start`; break
-        case 10837: string+=`Build a Teleporter End`; break
-        case 10838: string+=`Build an Armored Turret`; break
+        case 10833: string+=`Build a Miniturret+`; break
+        case 10834: string+=`Build a Shotgun+`; break
+        case 10835: string+=`Build a Metal Box+`; break
+        case 10836: string+=`Build a Teleporter Start+`; break
+        case 10837: string+=`Build a Teleporter End+`; break
+        case 10838: string+=`Build an Armored Turret+`; break
         case 10839: string+=`Build an Exploding Wall+`; break
         case 10840: string+=`Build an Upgrader+`; break
         case 10841: string+=`Build a Doubler+`; break
@@ -12669,11 +12669,62 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12383: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain (E) (E) (E) and\nDraw ${effect[1]} More Card${pl(effect[1])}\nNext Turn`; break
         case 12384: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nThe First Card Played\nNext Turn is Free`; break
         case 12385: string+=`Next ${effect[0]!=1?`${effect[0]} `:``}Card${pl(effect[0])}\nPlayed ${effect[0]!=1?`are`:`is`} Duplicated\nWhen Evolved,\nGain ${effect[1]} Radiation`; break
-        case 12386: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Vulnerable\nIf Played on an Extra Turn:\nGain ${effect[2]} Energy`; break
-        case 12387: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Vulnerable\nIf Played on an Extra Turn:\nGain (E) (E) (E) (E) (E)`; break
+        case 12386: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Vulnerable\nIf Played on an Extra Turn,\nGain ${effect[2]} Energy`; break
+        case 12387: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Vulnerable\nIf Played on an Extra Turn,\nGain (E) (E) (E) (E) (E)`; break
         case 12388: string+=`Gain ${effect[0]} Currency\nEvolve Your Hand For ${effect[1]}`; break
         case 12389: string+=`If You Have\nNo Skills in Hand,\nDraw ${effect[0]} Card${pl(effect[0])}`; break
         case 12390: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Radiation`; break
+
+        case 12391: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${this.calculateEffect(effect[1],1)} Block\nGain ${effect[2]} Radiation`; break
+        //3244
+        case 12392: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Radiation\nEvolve:\nDamage Increases by ${effect[2]}`; break
+        //12139
+        case 12393: string+=`Take Another Turn\nPut a Card in Draw\nPile in Your Hand\non That Turn`; break
+        case 12394: string+=`Take Another Turn\nPut a Card in Discard\nPile in Your Hand\non That Turn`; break
+        //12375
+        case 12395: string+=`Gain ${effect[0]} Radiation\nWhen Vanished,\nChoose a Rare Card\nof Equivalent Level\nto Add Permanently`; break
+        //10918
+        case 12396: string+=`Gain ${effect[0]} Armor\nEvolve:\nDraw ${effect[1]} Card${pl(effect[1])}`; break
+        //11649
+
+        case 12397: string+=`Whenever You Take\nan Extra Turn,\nGain ${effect[0]} Energy`; break
+        case 12398: string+=`Whenever You Take\nan Extra Turn,\nGain (E)`; break
+        //3442
+        case 12399: string+=`Gain ${effect[0]} Energy\nEvolve:\nGain ${effect[1]} Energy`; break
+        //12120
+        case 12400: string+=`Gain (E) (E)\nEvolve:\nGain (E)`; break
+        case 12401: string+=`Gain (E) (E) (E)\nEvolve:\nGain (E)`; break
+        case 12402: string+=`Gain (E) (E) (E) (E)\nEvolve:\nGain (E)`; break
+        //12121-12123
+        case 12403: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nIf Played on an Extra Turn,\nCounter ${effect[1]} Once`; break
+        //11633
+        case 12404: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Played on an Extra Turn,\nDraw ${effect[1]} Card${pl(effect[1])}`; break
+        //11786
+        case 12405: string+=`Apply ${effect[0]} Vulnerable\nGain Temporary\nStrength Equal to\nTarget's Vulnerable`; break
+        //8482
+        case 12406: string+=`Gain ${effect[0]} Intangible\nGain ${effect[1]} Radiation`; break
+        //11477
+
+        case 12407: string+=`Apply ${effect[0]} Weak\nReturn on Extra Turn`; break
+        //5051
+        case 12408: string+=`While in Your Deck,\nTake Another Turn at\nthe Start of Combat`; break
+        //7655
+        case 12409: string+=`Add ${this.calculateEffect(effect[0],3)} Block\nAdd ${this.calculateEffect(effect[1],3)} Block\nNext Turn`; break
+        //3278
+        case 12410: string+=`Evolve Your Hand For ${effect[0]}\nGain ${effect[1]} Energy\nNext Turn`; break
+        case 12411: string+=`Evolve Your Hand For ${effect[0]}\nGain (N) Next Turn`; break
+        case 12412: string+=`Evolve Your Hand For ${effect[0]}\nGain (E) (N) Next Turn`; break
+        case 12413: string+=`Evolve Your Hand For ${effect[0]}\nGain (E) (G) (N) Next Turn`; break
+        //11788
+        case 12414: string+=`Put an Evolve\nCard in Discard\nPile in Your Hand`; break
+        //10104
+        case 12415: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nEvolve:\nGain ${effect[1]} Temporary\nDexterity`; break
+        //12148
+
+        case 12416: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain ${effect[1]} Radiation`; break
+        //9227
+        case 12417: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal, Next ${effect[1]!=1?`${effect[1]} `:``}Attack${pl(effect[1])}\nDeal${effect[1]==1?`s`:``} Double Damage`; break
+        //4958
 
         //mark p
         //mark q

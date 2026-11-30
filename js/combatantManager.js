@@ -1412,6 +1412,7 @@ class combatantManager{
     }
     addCombatant(x,y,relativeX,relativeY,tileX,tileY,type,team,direction,minion){
         this.combatants.push(new combatant(this.layer,this.battle,x,y,relativeX,relativeY,tileX,tileY,type,team,this.id,round(direction/60-1/2)*60+30,minion))
+        this.combatants[this.combatants.length-1].initialBuff()
         if(this.id<this.battle.players){
             this.playerCombatantIndex[this.id]=this.combatants.length-1
         }
@@ -1432,6 +1433,7 @@ class combatantManager{
                 this.combatants[this.combatants.length-1].support=true
             break
         }
+        this.combatants[this.combatants.length-1].initialBuff()
         if(this.id<this.battle.players){
             this.playerCombatantIndex[this.id]=this.combatants.length-1
         }
@@ -1446,6 +1448,7 @@ class combatantManager{
         this.combatants.push(new combatant(this.layer,this.battle,x,y,relativeX,relativeY,tileX,tileY,type,team,this.id,round(direction/60-1/2)*60+30,minion))
         this.combatants[this.combatants.length-1].construct=true
         this.combatants[this.combatants.length-1].builder=builder
+        this.combatants[this.combatants.length-1].initialBuff()
         if(this.combatants[this.combatants.length-1].spec.includes(17)){
             this.combatants[this.combatants.length-1].autoAim()
         }else{
@@ -1535,6 +1538,7 @@ class combatantManager{
                     this.bank.push(this.combatants[a])
                     if(this.combatants[a].team>0&&!this.combatants[a].construct&&!this.combatants[a].support){
                         this.combatants.splice(a,1,new combatant(this.layer,this.battle,this.combatants[a].position.x,this.combatants[a].position.y,this.combatants[a].relativePosition.x,this.combatants[a].relativePosition.y,this.combatants[a].tilePosition.x,this.combatants[a].tilePosition.y,this.combatants[a].type,this.combatants[a].team,this.combatants[a].id,this.combatants[a].goal.anim.direction,this.combatants[a].minion))
+                        this.combatants[a].initialBuff()
                         this.combatants[a].life=this.bankHP[a]
                     }else{
                         this.combatants.splice(a,1)
