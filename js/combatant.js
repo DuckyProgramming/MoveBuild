@@ -111,7 +111,7 @@ constants.status={
         'Base Item Per Turn','Fatigue Discard Exhaust','Assign Draw Worker','Basic Draw Per Turn','Fatigue Cost Down','Fatigue Cost Up','Temporary Strike Boost','Temporary Defend Boost','Shiv Target All','Scry Faith',
         'Faith Draw','Moriya Talisman Temporary Strength','Rapid Invisible Per Turn','3+ Cost Vitality','Accurate Temporary Strength','Fatigue Scry Exhaust','Damage Cap Once','Damage Cap Once Per Turn','Process Draw','Process Block',
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
-        'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn',
+        'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -225,7 +225,7 @@ constants.status={
         0,0,0,0,0,0,2,2,1,0,//109
         0,0,0,0,0,0,2,0,0,0,//110
         1,0,2,2,2,0,0,0,0,0,//111
-        0,0,0,0,
+        0,0,0,0,2,2,
     ],
     /*
     0-none
@@ -348,7 +348,7 @@ constants.status={
         2,1,2,2,2,2,2,2,2,2,//109
         2,2,2,2,2,2,0,0,2,2,//110
         3,2,0,0,2,2,2,2,2,2,//111
-        2,2,2,2,
+        2,2,2,2,2,2,
     ]
     /*
     0-good
@@ -487,8 +487,8 @@ class combatant{
             behavior:constants.status.behavior,
             class:constants.status.class,
         }
-        this.turnStatus=[0,0,0,0,0,0,0]
-        //dodges,taken,life lost,heal,highrolls,lowrolls,accurate
+        this.turnStatus=[0,0,0,0,0,0,0,0]
+        //dodges,taken,life lost,heal,highrolls,lowrolls,accurate,extra turns
         this.resetTempStatus()
         this.interiorStatus=[0,0,0,0]
         //repeat extra turn 1,has done damage,total faith,total mantra
@@ -588,7 +588,7 @@ class combatant{
         this.ringing=0
         this.caffeine=0
 
-        this.turnStatus=[0,0,0,0,0,0,0]
+        this.turnStatus=[0,0,0,0,0,0,0,0]
         this.status.misc=[0,0]
     }
     resetInfo(){
@@ -7019,7 +7019,7 @@ class combatant{
         }
     }
     endTurn(){
-        this.turnStatus=[0,0,0,0,0,0,0]
+        this.turnStatus=[0,0,0,0,0,0,0,0]
     }
     tick(sub){
         switch(this.name){
@@ -7305,7 +7305,8 @@ class combatant{
                     case 653: if(this.id<this.battle.players){this.battle.cardManagers[this.id].hand.exhaust(this.status.main[this.status.ticker[a]])} break
                     case 657: this.miniStatus('Lose Health Next Turn',this.status.main[this.status.ticker[a]]); break
                     case 661: if(this.charge<=5){this.addBlock(this.status.main[this.status.ticker[a]])} break
-                    case 665: this.miniStatus('Radiation',this.status.main[this.status.ticker[a]]); break
+                    case 665: case 1114:
+                        this.miniStatus('Radiation',this.status.main[this.status.ticker[a]]); break
                     case 668: this.enterStance(2); break
                     case 684: if(this.id<this.battle.players){this.battle.cardManagers[this.id].hand.duplicateSelect(this.status.main[this.status.ticker[a]])} break
                     case 690: if(this.status.main[findName('Control',this.status.name)]==0){this.miniStatus('Control',this.status.main[this.status.ticker[a]])} break
@@ -7314,7 +7315,8 @@ class combatant{
                     case 695: this.battle.combatantManager.allEffect(48,['Shock',this.status.main[this.status.ticker[a]]]); break
                     case 701: for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.holdOrb(3)} break
                     case 706: this.miniStatus('Armor',this.status.main[this.status.ticker[a]]); break
-                    case 709: this.miniStatus('Free Card',this.status.main[this.status.ticker[a]]); break
+                    case 709: case 1115:
+                        this.miniStatus('Free Card',this.status.main[this.status.ticker[a]]); break
                     case 710: if(this.id<this.battle.players){this.battle.overlayManager.overlays[8][this.id].active=true;this.battle.overlayManager.overlays[8][this.id].activate()} break
                     case 720: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.drop(this.id,findName('Moriya\nTalisman',types.card),0,0)}} break
                     case 723: this.miniStatus('Counter Shockwave Once',this.status.main[this.status.ticker[a]]); break
@@ -7634,6 +7636,7 @@ class combatant{
         if(this.status.main[424]>0){
             this.addBlock(this.status.main[424])
         }
+        this.turnStatus[7]++
     }
     flashColor(color){
         if(this.infoAnim.flash[0]==0&&this.infoAnim.flash[1]==0&&this.infoAnim.flash[2]==0&&this.infoAnim.flash[3]==0){

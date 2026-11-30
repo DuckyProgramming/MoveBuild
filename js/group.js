@@ -2321,7 +2321,7 @@ class group{
                 break
                 case 44:
                     if(args.includes(this.cards[a].attack)){
-                        this.send(this.battle.cardManagers[this.player].hand.cards,a,a+1,this.cards[a].attack==5163||this.cards[a].attack==6511||this.cards[a].attack==10917||this.cards[a].attack==11448||this.cards[a].attack==12327||this.cards[a].attack==12328?4:1)
+                        this.send(this.battle.cardManagers[this.player].hand.cards,a,a+1,this.cards[a].attack==5163||this.cards[a].attack==6511||this.cards[a].attack==10917||this.cards[a].attack==11448||this.cards[a].attack==12327||this.cards[a].attack==12328||this.cards[a].attack==12371?4:1)
                         a--
                         la--
                     }

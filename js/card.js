@@ -3166,7 +3166,7 @@ class card{
             case 12148:
                 userCombatant.statusEffect(this.battle.turn.main==this.player?'Temporary Strength':'Temporary Strength Next Turn',this.effect[1])
             break
-            case 12325:
+            case 12325: case 12385:
                 userCombatant.statusEffect('Radiation',this.effect[1])
             break
         }
@@ -3539,12 +3539,12 @@ class card{
             case 4808:
                 this.effect[1]=0
             break
-            case 4997: case 8798:
+            case 4997: case 8798: case 12372:
                 if(this.limit%4==0){
                     this.exhaust=true
                 }
             break
-            case 4998: case 8799:
+            case 4998: case 8799: case 12373:
                 if(this.limit%3==0){
                     this.exhaust=true
                 }

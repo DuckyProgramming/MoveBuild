@@ -3162,7 +3162,9 @@ function checkExists(start=-1,end=-1){
 		62,//invalid enlighten
 		116,665,4180,4181,//invalid false surrender
 		188,440,1239,1255,1841,2813,3201,3488,3579,//damage taken up/down
+		274,//break off, using a deprecated subcard
 		275,//invalid crescent
+		352,//ally pack, using deprecated subcards
 		423,//invalid unbalanced
 		507,//invalid clawchain
 		526,//invalid charge soruce
@@ -3173,6 +3175,7 @@ function checkExists(start=-1,end=-1){
 		671,//invalid charge source
 		770,//invalid credence
 		772,773,4883,4898,//invalid amass
+		779,//start off, using a deprecated subcard
 		792,//invalid conjure blade
 		853,//invalid energy recoil
 		865,4800,//invalid luminous

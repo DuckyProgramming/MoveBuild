@@ -1,39 +1,29 @@
-CS 163 [PREHEX REWORK]
-CS 164 [CLEANING UP]
-CS 165 [ENDSIEG ULTIMATE]
+CS 164 [PREHEX REWORK]
+CS 165 [CLEANING UP]
+CS 166 [ENDSIEG ULTIMATE]
 
 [sagume update / purge / rework]
 [prehex nuked]
 
 sakuyaB instead
 
-deja vu - put a card in hand on top of the draw pile and evolve it 1 time
-locked time - take another turn, retain energy this turn
-loyalty - 12 block, return and costs 0 on extra turn (time detective)
-change gear - take another turn, get initiatve on that turn
-conditional time - every 4 times played, gain an extra turn and exhaust
-charge core - 6 damage, draw 1 more card next turn, costs 1 less
-suspension - add 6 block, next turn gain 1 energy and draw 1 card
-resilient plate - add 4 block, first card played next turn is free
-ticket to the past - take another turn, time pulse things
 mutator - gain 1 strength, exhaust a random card in hand, add a copy of this card to hand
 early entrance - at the start of combat, gain an extra turn, otherwise this card is a brick
-18 damage anywhere / 3 pure
+deja vu - put a card in hand on top of the draw pile and evolve it 1 time
 
 the darkest of matter
 
+daiyousei is confusing, maybe kill wisdom
+
 stasis?
 
-split neolithic
 split microcosm
-split archaic meteor
 split chronoburst
-split interest payment
 split ammonite
 split seismic activity
 split time to grow
 split primordial soup
+split conditional time
 new scrap card (prev was scrap clock)
-replace pulsating time, etc
 
 

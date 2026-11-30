@@ -12345,6 +12345,29 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.ellipse(-1.5,-0.5,3)
             layer.ellipse(2,1,2)
         break
+        case 1114:
+            layer.fill(255,200,0,fade)
+            layer.arc(0,0,10,10,-180,-120)
+            layer.arc(0,0,10,10,-60,0)
+            layer.arc(0,0,10,10,60,120)
+            layer.fill(40,fade)
+            layer.arc(0,0,10,10,0,60)
+            layer.arc(0,0,10,10,-120,-60)
+            layer.arc(0,0,10,10,120,180)
+            layer.triangle(0,6,1,8,-1,8)
+        break
+        case 1115:
+            layer.fill(150,fade)
+            layer.rect(0,0,7.5,10,2)
+            if(variants.mtg){
+                displayMtgManaSymbol(layer,0,0,0,0,0.3,fade,-1,[])
+            }else{
+                layer.fill(200,255,255,fade)
+                layer.quad(-3.2,0,0,-4,3.2,0,0,4)
+            }
+            layer.noStroke()
+            layer.triangle(0,5,1,7,-1,7)
+        break
 
     }
     //mark s
