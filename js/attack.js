@@ -353,7 +353,7 @@ class attack{
             case 12250: case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291:
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
-            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417:
+            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -9503,6 +9503,12 @@ class attack{
                             this.userCombatant.statusEffect('Double Damage',this.effect[1])
                         }
                     break
+                    case 12421:
+                        this.userCombatant.statusEffect('Knowledge',this.effect[1])
+                        if(this.userCombatant.elemental){
+                            this.userCombatant.addBlock(this.effect[2])
+                        }
+                    break
 
                 }
                 //mark 1s
@@ -12101,7 +12107,7 @@ class attack{
                         this.userCombatant.heal(this.effect[1])
                         this.userCombatant.statusEffect('Temporary Dexterity',this.effect[2])
                     break
-                    case 5872:
+                    case 5872: case 12425:
                         this.userCombatant.heal(this.effect[1])
                     break
                     case 5894:
@@ -32187,6 +32193,21 @@ class attack{
                     case 12418:
                         this.userCombatant.statusEffect('Discard Pull',1)
                     break
+                    case 12420:
+                        this.userCombatant.statusEffect('Knowledge',this.effect[0])
+                        if(this.userCombatant.elemental){
+                            this.userCombatant.statusEffect('History',this.effect[1])
+                        }
+                    break
+                    case 12424:
+                        this.userCombatant.statusEffect('Knowledge',this.effect[0])
+                    break
+                    case 12428:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.statusEffect('Knowledge',this.effect[2])
+                        this.userCombatant.statusEffect('History',this.effect[3])
+                    break
 
                 }
                 //mark 5
@@ -34223,6 +34244,16 @@ class attack{
                     case 12405:
                         this.targetCombatant.statusEffect('Weak',this.effect[0])
                         this.userCombatant.statusEffect('Temporary Strength',this.targetCombatant.getStatus('Weak'))
+                    break
+                    case 12426:
+                        this.userCombatant.statusEffect('Knowledge',this.effect[0])
+                        this.userCombatant.statusEffect('History',this.effect[1])
+                        this.userCombatant.removeAllStatuses([1,3])
+                    break
+                    case 12427:
+                        this.userCombatant.statusEffect('History',this.effect[0])
+                        this.userManager.draw(this.effect[1])
+                        this.userManager.hand.rewindTop(this.effect[2])
                     break
 
                 }
@@ -43409,6 +43440,30 @@ class attack{
                         this.battle.addCurrency(this.effect[0],this.player)
                         this.userManager.allEffectArgs(2,64,[this.effect[1]])
                     break
+                    case 12423:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.battle.dropDrawShuffle(this.player,findName('Vitality',types.card),0,0)
+                        }
+                        this.userCombatant.statusEffect('Knowledge',this.effect[1])
+                    break
+                    case 12430:
+                        this.userManager.hand.rewind(this.effect[0])
+                        this.userCombatant.statusEffect('Knowledge',this.effect[1])
+                        this.userCombatant.statusEffect('History',this.effect[2]*this.battle.counter.killed)
+                    break
+                    case 12431:
+                        this.userCombatant.statusEffect('History',this.effect[0])
+                        if(this.userCombatant.elemental){
+                            this.userManager.hand.exhaust(this.effect[1])
+                        }
+                    break
+                    case 12432:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('History',this.effect[1])
+                        if(this.userCombatant.elemental){
+                            this.userManager.hand.exhaust(this.effect[2])
+                        }
+                    break
 
                 }
                 //mark 11
@@ -48098,6 +48153,13 @@ class attack{
                     case 12406:
                         this.userCombatant.statusEffect('Intangible',this.effect[0])
                         this.userCombatant.statusEffect('Radiation',this.effect[1])
+                    break
+                    case 12429:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        if(this.userCombatant.getStatus('Knowledge')>0){
+                            this.userManager.draw(this.effect[1])
+                            this.userManager.hand.rewind(this.effect[2])
+                        }
                     break
 
                 }

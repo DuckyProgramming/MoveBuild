@@ -2818,7 +2818,9 @@ function wish(value){
 function histogram(histogram){
 	stage.scene='histogram'
 	graphics.test=histogram
-	if(!isLooping()){
+	if(isLooping()){
+		types.card=[...types.card,...types.invalid]
+	}else{
 		draw()
 	}
 }
@@ -3173,6 +3175,7 @@ function checkExists(start=-1,end=-1){
 		613,614,864,891,//skewed odds
 		651,657,//invalid close in, keep distance
 		671,//invalid charge source
+		702,//use teleporter start, using a deprecated subcard
 		770,//invalid credence
 		772,773,4883,4898,//invalid amass
 		779,//start off, using a deprecated subcard
@@ -3192,6 +3195,8 @@ function checkExists(start=-1,end=-1){
 		1331,1332,//blood hearts
 		1369,//invalid high vis jacket
 		1461,//invalid overconfidence
+		1623,//first fist, using a deprecated subcard
+		1606,//diabetic, using a deprecated subcard
 		1691,1692,1693,1694,//theme
 		1701,//invalid sneeze
 		1739,2053,//invalid password
@@ -3215,6 +3220,7 @@ function checkExists(start=-1,end=-1){
 		3146,//invalid forward front
 		3154,//invalid blueshift
 		3250,//spare strike, using a deprecated subcard
+		3287,//inductive knife, using a deprecated subcard
 		3298,//invalid fall into poverty
 		3338,//invalid columns of creation
 		3357,//invalid black keys
@@ -3228,10 +3234,12 @@ function checkExists(start=-1,end=-1){
 		5752,//invalid light it up
 		5781,//invalid omnipotence
 		5868,//invalid halflife
+		5999,//macro beam, using a deprecated subcard
 		6032,//invalid seven hakus
 		6100,6333,//slash of future (now primed pulse)
 		6109,//invalid anaphel
 		6199,//invalid cleaver
+		6319,//wine and miracle, using a deprecated subcard
 		6399,//invalid circle of silence
 		6417,6477,6487,6542,6552,6553,6554,6556,6564,7084,
 		7085,12242,12243,12278,12279,12283,12284,12285,//draw to hand

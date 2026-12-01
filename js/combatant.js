@@ -7186,7 +7186,8 @@ class combatant{
                     case 302: this.miniStatus('Bleed',this.status.main[this.status.ticker[a]]); break
                     case 303: this.miniStatus('Bleed Next Turn',this.status.main[this.status.ticker[a]]); break
                     case 304: if(this.status.main[findList('Cannot Move',this.status.name)]>0){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Shiv',types.card),0,0)}} break
-                    case 307: if(this.id<this.battle.players){this.battle.cardManagers[this.id].tempDraw.main+=constrain(floor(this.status.main[this.status.ticker[a]]/3),0,1+this.getStatus('Wisdom'))}; break
+                    //case 307: if(this.id<this.battle.players){this.battle.cardManagers[this.id].tempDraw.main+=constrain(floor(this.status.main[this.status.ticker[a]]/3),0,1+this.getStatus('Wisdom'))}; break
+                    case 307: if(this.id<this.battle.players){this.battle.cardManagers[this.id].tempDraw.main+=floor(this.status.main[this.status.ticker[a]]/5)}; break
                     case 311: this.miniStatus('History',this.status.main[this.status.ticker[a]]); break
                     case 316: if(this.id<this.battle.players){this.battle.cardManagers[this.id].hand.rewind(this.status.main[this.status.ticker[a]])}; break
                     case 328: case 828:

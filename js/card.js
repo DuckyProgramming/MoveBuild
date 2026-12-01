@@ -1756,6 +1756,9 @@ class card{
                 this.battle.addSpecificEnergy(2,this.player,6)
                 this.battle.cardManagers[this.player].draw(this.effect[0])
             break
+            case 12425:
+                userCombatant.statusEffect('Knowledge',this.effect[2])
+            break
         }
         if(userCombatant.getStatus('Rewind Cost Down')>0&&this.getCost(0)>0){
             this.costDown(0,[userCombatant.getStatus('Rewind Cost Down')])

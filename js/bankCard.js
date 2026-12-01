@@ -12703,6 +12703,19 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12417: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal, Next ${effect[1]!=1?`${effect[1]} `:``}Attack${pl(effect[1])}\nDeal${effect[1]==1?`s`:``} Double Damage`; break
         case 12418: string+=`Next Turn,\nPut a Card in Discard\nPile in Your Hand`; break
         case 12419: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nIncreases by ${effect[1]} When\nDrawn During Your Turn`; break
+        case 12420: string+=`Gain ${effect[0]} Knowledge\nElemental Form:\nGain ${effect[1]} History`; break
+        case 12421: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Knowledge\nElemental Form:\nAdd ${this.calculateEffect(effect[2],1)} Block`; break
+        case 12422: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n${effect[1]} Time${pl(effect[1])}\nGain ${effect[2]} Knowledge\nElemental Form:\nGain ${effect[3]} Vision`; break
+        case 12423: string+=`Shuffle ${effect[0]} Vitalit${effect[0]!=1?`ies`:``}\ninto Draw Pile\nGain ${effect[1]} Knowledge`; break
+        case 12424: string+=`Gain ${effect[0]} Knowledge`; break
+        case 12425: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nHeal ${this.calculateEffect(effect[1],4)} Health\nRewound:\nGain ${effect[2]} Knowledge`; break
+        case 12426: string+=`Gain ${effect[0]} Knowledge\nGain ${effect[1]} History\nRemove All of\nYour Debuffs`; break
+        case 12427: string+=`Gain ${effect[0]} History\nDraw ${effect[1]} Card${pl(effect[1])}\nRewind ${effect[2]} Card${pl(effect[2])} to\nthe Top of Draw Pile`; break
+        case 12428: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Vision\nGain ${effect[2]} Knowledge\nGain ${effect[3]} History`; break
+        case 12429: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto Any Enemy\nDraw ${effect[1]} Card${pl(effect[1])} and\nRewind ${effect[2]} Card${pl(effect[2])} if\nYou Have Knowledge`; break
+        case 12430: string+=`Rewind ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Knowledge\nGain ${effect[2]} History\nPer Enemy Defeated\nThis Combat`; break
+        case 12431: string+=`Gain ${effect[0]} History\nElemental Form:\nExhaust ${effect[1]} Card${pl(effect[1])}`; break
+        case 12432: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} History\nElemental Form:\nExhaust ${effect[2]} Card${pl(effect[2])}`; break
 
         //mark p
         //mark q

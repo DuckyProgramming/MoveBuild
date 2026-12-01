@@ -6485,7 +6485,7 @@ Eventually you'll get to eating them.`,
                 optionDesc:['Add a Lindt to Deck'],
                 link:[-1],
             },{
-                desc:`You're not will to waste money right now.`,
+                desc:`You're not willing to waste money right now.`,
                 option:['Exit'],
                 optionDesc:[''],
                 link:[-1],

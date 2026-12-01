@@ -136,7 +136,7 @@ attack.prototype.update=function(){
         case 11929: case 11930: case 11934: case 11950: case 11964: case 11965: case 11991: case 11992: case 12006: case 12054: case 12071: case 12072: case 12079: case 12080: case 12083: case 12100: case 12101: case 12104: case 12114:
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
-        case 12379: case 12384: case 12392: case 12404: case 12415: case 12417:
+        case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -313,7 +313,7 @@ attack.prototype.update=function(){
         case 11803: case 11804: case 11816: case 11817: case 11847: case 11877: case 11893: case 11901: case 11902: case 11931: case 11932: case 11933: case 11951: case 11955: case 11956: case 11960: case 11967: case 11968: case 11996:
         case 12000: case 12013: case 12016: case 12017: case 12018: case 12021: case 12028: case 12042: case 12073: case 12074: case 12102: case 12105: case 12111: case 12129: case 12130: case 12134: case 12137: case 12148: case 12171:
         case 12215: case 12243: case 12244: case 12245: case 12247: case 12248: case 12249: case 12282: case 12319: case 12322: case 12323: case 12338: case 12346: case 12347: case 12371: case 12380: case 12381: case 12382: case 12383:
-        case 12396: case 12403: case 12409: case 12416: case 12419:
+        case 12396: case 12403: case 12409: case 12416: case 12419: case 12425:
             //mark 2
             if(
                 this.timer==1&&(
@@ -885,7 +885,7 @@ attack.prototype.update=function(){
         case 11826: case 11846: case 11866: case 11867: case 11868: case 11869: case 11899: case 11921: case 11939: case 11943: case 11952: case 11993: case 11994: case 12009: case 12010: case 12030: case 12097: case 12109: case 12110: case 12112:
         case 12124: case 12125: case 12133: case 12147: case 12152: case 12153: case 12154: case 12155: case 12162: case 12163: case 12164: case 12165: case 12170: case 12172: case 12173: case 12174: case 12176: case 12181: case 12182: case 12183:
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
-        case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418:
+        case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1100,7 +1100,7 @@ attack.prototype.update=function(){
         case 11567: case 11568: case 11569: case 11580: case 11593: case 11594: case 11660: case 11664: case 11665: case 11666:
         case 11667: case 11668: case 11669: case 11670: case 11701: case 11761: case 11887: case 11908: case 11922: case 11923:
         case 11954: case 12025: case 12026: case 12027: case 12035: case 12036: case 12068: case 12273: case 12275: case 12280:
-        case 12301: case 12405:
+        case 12301: case 12405: case 12426: case 12427:
             //mark 6
             if(
                 this.type==1322&&this.userCombatant.energyParity(this.energy)==0||
@@ -3210,7 +3210,7 @@ attack.prototype.update=function(){
         case 12052: case 12053: case 12060: case 12078: case 12081: case 12082: case 12085: case 12086: case 12088: case 12090:
         case 12091: case 12092: case 12093: case 12096: case 12103: case 12141: case 12149: case 12212: case 12213: case 12216:
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
-        case 12353: case 12364: case 12388:
+        case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -5280,7 +5280,7 @@ attack.prototype.update=function(){
         case 11571: case 11582: case 11592: case 11599: case 11749: case 11760: case 11765: case 11766: case 11889: case 11890:
         case 11904: case 11906: case 11938: case 11940: case 11976: case 11977: case 11989: case 11990: case 12004: case 12011:
         case 12023: case 12024: case 12062: case 12166: case 12167: case 12168: case 12169: case 12214: case 12222: case 12234:
-        case 12240: case 12256: case 12257: case 12278: case 12279: case 12358: case 12359: case 12365: case 12406:
+        case 12240: case 12256: case 12257: case 12278: case 12279: case 12358: case 12359: case 12365: case 12406: case 12429:
             //mark 12
             if(this.type==2265&&this.userManager.exhaust.cards.length<5){
                 this.remove=true
@@ -6309,7 +6309,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 793: case 908: case 1893: case 2316: case 2734: case 2808: case 5752: case 7480: case 11729:
+        case 793: case 908: case 1893: case 2316: case 2734: case 2808: case 5752: case 7480: case 11729: case 12422:
             if(this.effect[1]<=0){
                 this.remove=true
             }else{
@@ -6336,6 +6336,12 @@ attack.prototype.update=function(){
                             break
                             case 2808:
                                 this.userManager.hand.add(findName('Spiked',types.card),0,constants.playerNumber+1)
+                            break
+                            case 12422:
+                                this.userCombatant.statusEffect('Knowledge',this.effect[2])
+                                if(this.userCombatant.elemental){
+                                    this.userCombatant.vision+=this.effect[3]
+                                }
                             break
                         }
                     }

@@ -1,16 +1,15 @@
 CS 165 [CLEANING UP]
 CS 166 [ENDSIEG ULTIMATE]
 
-[sagume update / purge / rework]
-[prehex nuked]
-
 sakuyaB instead
 
 mutator - gain 1 strength, exhaust a random card in hand, add a copy of this card to hand
 
 the darkest of matter
 
-daiyousei is confusing, maybe kill wisdom
+wisdom bad
 
+outdated prehex tutorial
+outdated daiyousei tutorial
 
 

@@ -8576,11 +8576,12 @@ Costs 2 to play and retains. Range 1-3.`,
 `Has a 50% chance to miss each attack.
 Decrements after each miss.`,
         },{name:'Knowledge',mtg:0,basic:false,desc:
-`For every 3 Knowledge you have, draw 1 more card each turn.
-Caps at +1, cap is raised by 1 for each Wisdom you have.`,
-        },{name:'Wisdom',mtg:0,basic:false,desc:
+`For every 5 Knowledge you have, draw 1 more card each turn.`
+//`For every 3 Knowledge you have, draw 1 more card each turn.`
+//Caps at +1, cap is raised by 1 for each Wisdom you have.`,
+        },/*{name:'Wisdom',mtg:0,basic:false,desc:
 `Raises the cap on extra draw gained from Knowledge.`,
-        },{name:'Chocolate Chip',mtg:0,basic:false,desc:
+        },*/{name:'Chocolate Chip',mtg:0,basic:false,desc:
 `Deals splash damage when you add block.`,
         },{name:'Mass',mtg:0,basic:false,desc:
 `If a card with Mass is present, it will always
