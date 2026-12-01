@@ -4431,7 +4431,7 @@ class group{
                     this.sendAmounts[sendId]+=card.effect[1]
                 }
             break
-            case 5271:
+            case 5271: case 12419:
                 if(!this.battle.cardManagers[this.player].tempDraw.active){
                     card.effect[0]+=card.effect[1]
                 }

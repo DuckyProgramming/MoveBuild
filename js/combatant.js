@@ -111,7 +111,8 @@ constants.status={
         'Base Item Per Turn','Fatigue Discard Exhaust','Assign Draw Worker','Basic Draw Per Turn','Fatigue Cost Down','Fatigue Cost Up','Temporary Strike Boost','Temporary Defend Boost','Shiv Target All','Scry Faith',
         'Faith Draw','Moriya Talisman Temporary Strength','Rapid Invisible Per Turn','3+ Cost Vitality','Accurate Temporary Strength','Fatigue Scry Exhaust','Damage Cap Once','Damage Cap Once Per Turn','Process Draw','Process Block',
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
-        'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn',
+        'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
+        'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -225,7 +226,8 @@ constants.status={
         0,0,0,0,0,0,2,2,1,0,//109
         0,0,0,0,0,0,2,0,0,0,//110
         1,0,2,2,2,0,0,0,0,0,//111
-        0,0,0,0,2,2,
+        0,0,0,0,2,2,1,0,0,0,//112
+        0,0,0,0,0,
     ],
     /*
     0-none
@@ -348,7 +350,8 @@ constants.status={
         2,1,2,2,2,2,2,2,2,2,//109
         2,2,2,2,2,2,0,0,2,2,//110
         3,2,0,0,2,2,2,2,2,2,//111
-        2,2,2,2,2,2,
+        2,2,2,2,2,2,2,2,2,2,//112
+        2,2,2,2,2,
     ]
     /*
     0-good
@@ -7411,6 +7414,7 @@ class combatant{
                     case 1111: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)}} break
                     case 1112: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)}} break
                     case 1113: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Shining\nMoon',types.card),0,constants.playerNumber+1)}} break
+                    case 1116: if(this.id<this.battle.players){this.battle.overlayManager.overlays[7][this.id].active=true;this.battle.overlayManager.overlays[7][this.id].activate()} break
                 }
                 //mark tick
                 if(this.status.behavior[this.status.ticker[a]]==6
@@ -7637,6 +7641,38 @@ class combatant{
     extraTurn(){
         if(this.status.main[424]>0){
             this.addBlock(this.status.main[424])
+        }
+        if(this.status.main[1117]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addEnergy(this.status.main[1117],this.id)
+            this.status.main[4]+=this.status.main[1117]
+        }
+        if(this.status.main[1118]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1118],this.id,0)
+            this.status.main[507]+=this.status.main[1118]
+        }
+        if(this.status.main[1119]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1119],this.id,1)
+            this.status.main[502]+=this.status.main[1119]
+        }
+        if(this.status.main[1120]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1120],this.id,2)
+            this.status.main[503]+=this.status.main[1120]
+        }
+        if(this.status.main[1121]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1121],this.id,3)
+            this.status.main[504]+=this.status.main[1121]
+        }
+        if(this.status.main[1122]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1122],this.id,4)
+            this.status.main[505]+=this.status.main[1122]
+        }
+        if(this.status.main[1123]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1123],this.id,5)
+            this.status.main[506]+=this.status.main[1123]
+        }
+        if(this.status.main[1124]>0&&this.id>=0&&this.id<this.battle.players){
+            //this.battle.addSpecificEnergy(this.status.main[1124],this.id,6)
+            this.status.main[501]+=this.status.main[1124]
         }
         this.turnStatus[7]++
     }
@@ -9283,31 +9319,31 @@ class combatant{
                 this.caffeine-=3+this.status.main[findList('Caffeine Tolerance',this.status.name)]
                 //this.loseHealth(6)
                 this.loseHealth(3)
-                if(this.status.main[914]>0){
+                if(this.status.main[914]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addEnergy(this.status.main[914],this.id)
                 }
-                if(this.status.main[915]>0){
+                if(this.status.main[915]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[915],this.id,0)
                 }
-                if(this.status.main[916]>0){
+                if(this.status.main[916]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[916],this.id,3)
                 }
-                if(this.status.main[917]>0){
+                if(this.status.main[917]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[917],this.id,6)
                 }
                 if(this.status.main[918]>0){
                     this.statusEffect('Strength',this.status.main[918])
                 }
-                if(this.status.main[931]>0){
+                if(this.status.main[931]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[931],this.id,1)
                 }
-                if(this.status.main[932]>0){
+                if(this.status.main[932]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[932],this.id,2)
                 }
-                if(this.status.main[933]>0){
+                if(this.status.main[933]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[933],this.id,4)
                 }
-                if(this.status.main[934]>0){
+                if(this.status.main[934]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.addSpecificEnergy(this.status.main[934],this.id,5)
                 }
                 if(this.status.main[1022]>0){

@@ -353,7 +353,7 @@ class attack{
             case 12250: case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291:
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
-            case 12387: case 12390:
+            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -9490,6 +9490,19 @@ class attack{
                     case 12384:
                         this.userCombatant.statusEffect('Free Card Next Turn',1)
                     break
+                    case 12392:
+                        this.userCombatant.statusEffect('Radiation',this.effect[1])
+                    break
+                    case 12404:
+                        if(this.userCombatant.turnStatus[7]>0){
+                            this.userManager.draw(this.effect[1])
+                        }
+                    break
+                    case 12417:
+                        if(this.targetCombatant.life<=0){
+                            this.userCombatant.statusEffect('Double Damage',this.effect[1])
+                        }
+                    break
 
                 }
                 //mark 1s
@@ -9498,7 +9511,7 @@ class attack{
                 switch(this.type){
                     case 13: case 235: case 968: case 2289: case 2778: case 3278: case 3512: case 3998: case 4507: case 4624:
                     case 5167: case 5168: case 5301: case 6566: case 9440: case 9461: case 9462: case 9523: case 9664: case 9681:
-                    case 9682: case 10111: case 11480:
+                    case 9682: case 10111: case 11480: case 12409:
                         this.userCombatant.addBlock(this.effect[0]*this.energy)
                     break
                     case 141: case 10472:
@@ -9658,7 +9671,7 @@ class attack{
                         }
                         this.userCombatant.addBlock(roll2,this.user)
                     break
-                    case 1861: case 2469: case 3600: case 10397: case 10398: case 10473: case 11504: case 11649:
+                    case 1861: case 2469: case 3600: case 10397: case 10398: case 10473: case 11504: case 11649: case 12396:
                         this.userCombatant.statusEffect('Armor',this.effect[0])
                     break
                     case 1876:
@@ -14455,6 +14468,17 @@ class attack{
                         this.userCombatant.statusEffect('(E) Next Turn',3)
                         this.userCombatant.statusEffect('Temporary Draw',this.effect[1])
                     break
+                    case 12403:
+                        if(this.userCombatant.turnStatus[7]>0){
+                            this.userCombatant.statusEffect('Counter Once',this.effect[1])
+                        }
+                    break
+                    case 12409:
+                        this.userCombatant.statusEffect('Block Next Turn',this.effect[1]*this.energy)
+                    break
+                    case 12416:
+                        this.userCombatant.statusEffect('Radiation',this.effect[1])
+                    break
 
                 }
                 //mark 2s
@@ -17727,7 +17751,7 @@ class attack{
                     case -89:
                     case 41: case 807: case 820: case 821: case 822: case 2827: case 3253: case 4013: case 5272: case 5331:
                     case 5473: case 5559: case 5810: case 5887: case 6214: case 7293: case 7390: case 9003: case 9450: case 9466:
-                    case 9502: case 10654: case 10759: case 11471: case 12120:
+                    case 9502: case 10654: case 10759: case 11471: case 12120: case 12399:
                         this.battle.addEnergy(this.effect[0],this.player)
                     break
                     /*
@@ -25081,6 +25105,23 @@ class attack{
                         this.userCombatant.statusEffect('Extra Turn',1)
                         this.userManager.allEffectArgs(2,64,[this.effect[0]])
                     break
+                    case 12393:
+                        this.userCombatant.statusEffect('Extra Turn',1)
+                        this.userCombatant.statusEffect('Draw Pull',1)
+                    break
+                    case 12394:
+                        this.userCombatant.statusEffect('Extra Turn',1)
+                        this.userCombatant.statusEffect('Discard Pull',1)
+                    break
+                    case 12397:
+                        this.userCombatant.statusEffect('Extra Turn Energy',this.effect[0])
+                    break
+                    case 12398:
+                        this.userCombatant.statusEffect('Extra Turn (E)',1)
+                    break
+                    case 12400: case 12401: case 12402:
+                        this.battle.addEnergy(this.type-12398,this.player,6)
+                    break
 
                 }
                 //mark 4
@@ -32120,6 +32161,32 @@ class attack{
                             this.userManager.draw(this.effect[0])
                         }
                     break
+                    case 12410:
+                        this.userManager.allEffectArgs(2,64,[this.effect[0]])
+                        this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                    break
+                    case 12411:
+                        this.userManager.allEffectArgs(2,64,[this.effect[0]])
+                        this.userCombatant.statusEffect('(N) Next Turn',1)
+                    break
+                    case 12412:
+                        this.userManager.allEffectArgs(2,64,[this.effect[0]])
+                        this.userCombatant.statusEffect('(E) Next Turn',1)
+                        this.userCombatant.statusEffect('(N) Next Turn',1)
+                    break
+                    case 12413:
+                        this.userManager.allEffectArgs(2,64,[this.effect[0]])
+                        this.userCombatant.statusEffect('(E) Next Turn',1)
+                        this.userCombatant.statusEffect('(G) Next Turn',1)
+                        this.userCombatant.statusEffect('(N) Next Turn',1)
+                    break
+                    case 12414:
+                        this.battle.overlayManager.overlays[192][this.player].active=true
+                        this.battle.overlayManager.overlays[192][this.player].activate([79])
+                    break
+                    case 12418:
+                        this.userCombatant.statusEffect('Discard Pull',1)
+                    break
 
                 }
                 //mark 5
@@ -34153,6 +34220,10 @@ class attack{
                             this.userManager.draw(this.effect[1])
                         }
                     break
+                    case 12405:
+                        this.targetCombatant.statusEffect('Weak',this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Strength',this.targetCombatant.getStatus('Weak'))
+                    break
 
                 }
                 //mark 6
@@ -34618,6 +34689,7 @@ class attack{
                             this.targetCombatant.statusEffect('Burn',total12064*this.effect[1])
                         }
                     break
+
                 }
                 //mark 13
             break
@@ -38990,13 +39062,18 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.userCombatant.statusEffect('Radiation',this.effect[1])
                     break
+                    case 12391:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        this.userCombatant.addBlock(this.effect[1])
+                        this.userCombatant.statusEffect('Radiation',this.effect[2])
+                    break
 
                 }
                 //mark 8
             break
             case 8:
                 switch(this.type){
-                    case 66:
+                    case 66: case 12407:
                         this.targetCombatant.statusEffect('Weak',this.effect[0])
                     break
                     case 68:
@@ -48018,6 +48095,10 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.userCombatant.statusEffect('Pure',this.effect[1])
                     break
+                    case 12406:
+                        this.userCombatant.statusEffect('Intangible',this.effect[0])
+                        this.userCombatant.statusEffect('Radiation',this.effect[1])
+                    break
 
                 }
                 //mark 12
@@ -48696,6 +48777,9 @@ class attack{
                         }else{
                             this.battle.setTurn(this.battle.turn.total-this.effect[0])
                         }
+                    break
+                    case 12395:
+                        this.userCombatant.statusEffect('Radiation',this.effect[0])
                     break
                 }
             break

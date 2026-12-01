@@ -12674,57 +12674,35 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12388: string+=`Gain ${effect[0]} Currency\nEvolve Your Hand For ${effect[1]}`; break
         case 12389: string+=`If You Have\nNo Skills in Hand,\nDraw ${effect[0]} Card${pl(effect[0])}`; break
         case 12390: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Radiation`; break
-
         case 12391: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${this.calculateEffect(effect[1],1)} Block\nGain ${effect[2]} Radiation`; break
-        //3244
         case 12392: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Radiation\nEvolve:\nDamage Increases by ${effect[2]}`; break
-        //12139
         case 12393: string+=`Take Another Turn\nPut a Card in Draw\nPile in Your Hand\non That Turn`; break
         case 12394: string+=`Take Another Turn\nPut a Card in Discard\nPile in Your Hand\non That Turn`; break
-        //12375
         case 12395: string+=`Gain ${effect[0]} Radiation\nWhen Vanished,\nChoose a Rare Card\nof Equivalent Level\nto Add Permanently`; break
-        //10918
         case 12396: string+=`Gain ${effect[0]} Armor\nEvolve:\nDraw ${effect[1]} Card${pl(effect[1])}`; break
-        //11649
-
         case 12397: string+=`Whenever You Take\nan Extra Turn,\nGain ${effect[0]} Energy`; break
         case 12398: string+=`Whenever You Take\nan Extra Turn,\nGain (E)`; break
-        //3442
         case 12399: string+=`Gain ${effect[0]} Energy\nEvolve:\nGain ${effect[1]} Energy`; break
-        //12120
         case 12400: string+=`Gain (E) (E)\nEvolve:\nGain (E)`; break
         case 12401: string+=`Gain (E) (E) (E)\nEvolve:\nGain (E)`; break
         case 12402: string+=`Gain (E) (E) (E) (E)\nEvolve:\nGain (E)`; break
-        //12121-12123
         case 12403: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nIf Played on an Extra Turn,\nCounter ${effect[1]} Once`; break
-        //11633
         case 12404: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Played on an Extra Turn,\nDraw ${effect[1]} Card${pl(effect[1])}`; break
-        //11786
-        case 12405: string+=`Apply ${effect[0]} Vulnerable\nGain Temporary\nStrength Equal to\nTarget's Vulnerable`; break
-        //8482
+        case 12405: string+=`Apply ${effect[0]} Weak\nGain Temporary\nStrength Equal to\nTarget's Weak`; break
         case 12406: string+=`Gain ${effect[0]} Intangible\nGain ${effect[1]} Radiation`; break
-        //11477
-
         case 12407: string+=`Apply ${effect[0]} Weak\nReturn on Extra Turn`; break
-        //5051
         case 12408: string+=`While in Your Deck,\nTake Another Turn at\nthe Start of Combat`; break
-        //7655
         case 12409: string+=`Add ${this.calculateEffect(effect[0],3)} Block\nAdd ${this.calculateEffect(effect[1],3)} Block\nNext Turn`; break
-        //3278
         case 12410: string+=`Evolve Your Hand For ${effect[0]}\nGain ${effect[1]} Energy\nNext Turn`; break
         case 12411: string+=`Evolve Your Hand For ${effect[0]}\nGain (N) Next Turn`; break
         case 12412: string+=`Evolve Your Hand For ${effect[0]}\nGain (E) (N) Next Turn`; break
         case 12413: string+=`Evolve Your Hand For ${effect[0]}\nGain (E) (G) (N) Next Turn`; break
-        //11788
         case 12414: string+=`Put an Evolve\nCard in Discard\nPile in Your Hand`; break
-        //10104
         case 12415: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nEvolve:\nGain ${effect[1]} Temporary\nDexterity`; break
-        //12148
-
         case 12416: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain ${effect[1]} Radiation`; break
-        //9227
         case 12417: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal, Next ${effect[1]!=1?`${effect[1]} `:``}Attack${pl(effect[1])}\nDeal${effect[1]==1?`s`:``} Double Damage`; break
-        //4958
+        case 12418: string+=`Next Turn,\nPut a Card in Discard\nPile in Your Hand`; break
+        case 12419: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nIncreases by ${effect[1]} When\nDrawn During Your Turn`; break
 
         //mark p
         //mark q

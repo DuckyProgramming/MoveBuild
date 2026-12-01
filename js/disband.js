@@ -3822,34 +3822,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Credit\nCard',rarity:-1,list:-8,
-        levels:[
-            {effect:[5],attack:1087,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[8],attack:1087,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[10],attack:1087,cost:1,target:[2,1,1],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[4],attack:1087,cost:[1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[6],attack:1087,cost:[1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[8],attack:1087,cost:[1],target:[2,1,1],spec:[0,1],class:1},
-            ],
-        },
-    },{
-        name:'Credit',rarity:-1,list:-8,
-        levels:[
-            {effect:[5],attack:10,cost:1,target:[0],spec:[1],class:11},
-            {effect:[8],attack:10,cost:1,target:[0],spec:[1],class:11},
-            {effect:[10],attack:10,cost:1,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[4],attack:10,cost:[1],target:[0],spec:[1],class:11},
-                {effect:[6],attack:10,cost:[1],target:[0],spec:[1],class:11},
-                {effect:[8],attack:10,cost:[1],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
         name:'Shackle',rarity:-1,list:-8,
         levels:[
             {effect:[6],attack:68,cost:0,target:[2,1,1],spec:[1],class:11},
@@ -54798,7 +54770,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Paleolithic',rarity:-1,list:-8,
+        name:'Palaiologos',rarity:-1,list:-8,
         levels:[
             {effect:[1,1],attack:7495,cost:1,target:[0],spec:[],class:11},
             {effect:[1,1],attack:7495,cost:0,target:[0],spec:[],class:11},
@@ -69764,7 +69736,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Entrance',rarity:-1,list:-8,
+        name:'Grand\nEntrance',rarity:-1,list:-8,
         levels:[
             {effect:[20],attack:336,cost:0,target:[0],spec:[1,3],class:1},
             {effect:[30],attack:336,cost:0,target:[0],spec:[1,3],class:1},
@@ -69971,6 +69943,34 @@ types.disband=[
                 {effect:[18,1],attack:4958,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[26,1],attack:4958,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[32,1],attack:4958,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Recruitment',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,1],attack:9967,cost:1,target:[0],spec:[],class:11},
+            {effect:[3,1],attack:9967,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,1],attack:9967,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[1,1],attack:9967,cost:[1],target:[0],spec:[],class:11},
+                {effect:[2,1],attack:9967,cost:[1],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:9967,cost:[1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Cadre',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,1],attack:9968,cost:1,target:[0],spec:[],class:11},
+            {effect:[3,1],attack:9968,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,1],attack:9968,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[1,1],attack:9968,cost:[2],target:[0],spec:[],class:11},
+                {effect:[2,1],attack:9968,cost:[2],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:9968,cost:[2],target:[0],spec:[],class:11},
             ],
         },
     },

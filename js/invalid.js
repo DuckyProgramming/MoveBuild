@@ -9687,6 +9687,34 @@ types.invalid=[
                 {effect:[3],attack:257,cost:[],target:[0],spec:[2,5],class:8},
             ],
         },
+    },{
+        name:'Credit\nCard',rarity:-1,list:-8,
+        levels:[
+            {effect:[5],attack:1087,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[8],attack:1087,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[10],attack:1087,cost:1,target:[2,1,1],spec:[0,1],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[4],attack:1087,cost:[1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[6],attack:1087,cost:[1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[8],attack:1087,cost:[1],target:[2,1,1],spec:[0,1],class:1},
+            ],
+        },
+    },{
+        name:'Credit',rarity:-1,list:-8,
+        levels:[
+            {effect:[5],attack:10,cost:1,target:[0],spec:[1],class:11},
+            {effect:[8],attack:10,cost:1,target:[0],spec:[1],class:11},
+            {effect:[10],attack:10,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[4],attack:10,cost:[1],target:[0],spec:[1],class:11},
+                {effect:[6],attack:10,cost:[1],target:[0],spec:[1],class:11},
+                {effect:[8],attack:10,cost:[1],target:[0],spec:[1],class:11},
+            ],
+        },
     },
 
     //mark er

@@ -12368,6 +12368,90 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.noStroke()
             layer.triangle(0,5,1,7,-1,7)
         break
+        case 1116:
+            layer.fill(125,fade)
+            layer.stroke(100,fade)
+            layer.strokeWeight(1)
+            layer.rect(0,0,4.5,6,1)
+            layer.fill(40,fade)
+            layer.rect(-2,0,6,2)
+            layer.triangle(1,-3,1,3,5,0)
+        break
+        case 1117:
+            layer.fill(200,255,255,fade)
+            layer.quad(-4,0,0,-5,4,0,0,5)
+            layer.fill(225,255,255,fade)
+            layer.quad(-3.2,0,0,-4,3.2,0,0,4)
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1118:
+            displayMtgManaSymbol(layer,0,0,0,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1119:
+            displayMtgManaSymbol(layer,0,0,1,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1120:
+            displayMtgManaSymbol(layer,0,0,2,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1121:
+            displayMtgManaSymbol(layer,0,0,3,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1122:
+            displayMtgManaSymbol(layer,0,0,4,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1123:
+            displayMtgManaSymbol(layer,0,0,5,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
+        case 1124:
+            displayMtgManaSymbol(layer,0,0,6,0,0.4,fade,-1,[])
+            layer.noFill()
+            layer.stroke(40,fade)
+            layer.strokeWeight(1.5)
+            layer.ellipse(0,0,10)
+            layer.line(0,0,0,-3.25)
+            layer.line(0,0,2,2)
+        break
 
     }
     //mark s

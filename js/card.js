@@ -2109,7 +2109,7 @@ class card{
             case 5537: case 5976: case 6103: case 6306: case 6403: case 7246: case 7247: case 7248: case 7275: case 8432:
             case 8433: case 8803: case 8876: case 8877: case 8878: case 8879: case 8880: case 8881: case 8882: case 9155:
             case 9523: case 9524: case 9525: case 9785: case 10505: case 10918: case 11003: case 11259: case 11302: case 11321:
-            case 11745: case 11966:
+            case 11745: case 11966: case 12395:
                 this.battle.overlayManager.overlays[3][this.player].active=true
                 this.battle.overlayManager.overlays[3][this.player].activate([this.level,2,0])
             break
@@ -2650,6 +2650,9 @@ class card{
             case 12258:
                 userCombatant.statusEffect('Frail',this.effect[1])
             break
+            case 12408:
+                userCombatant.statusEffect('Extra Turn',1)
+            break
         }
         return false
     }
@@ -3136,7 +3139,7 @@ class card{
             break
             case 8630:
                 userCombatant.addBlock(this.effect[1])
-                userCombatant.statusEffect((this.battle.turn.main==this.player?'Temporary Strength':'Temporary Strength Next Turn'),this.effect[2])
+                userCombatant.statusEffect((this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0?'Temporary Strength':'Temporary Strength Next Turn'),this.effect[2])
             break
             case 12119: case 12121: case 12122: case 12123:
                 this.battle.setTurn(this.battle.turn.total-this.effect[0])
@@ -3153,7 +3156,7 @@ class card{
             case 12134:
                 userCombatant.statusEffect('Armor',this.effect[1])
             break
-            case 12136: case 12137: case 12138: case 12139: case 12142:
+            case 12136: case 12137: case 12138: case 12139: case 12142: case 12392:
                 this.effect[0]+=this.effect[2]
             break
             case 12140:
@@ -3164,10 +3167,34 @@ class card{
                 this.battle.combatantManager.randomEnemyEffect(3,[this.effect[0],userCombatant.id])
             break
             case 12148:
-                userCombatant.statusEffect(this.battle.turn.main==this.player?'Temporary Strength':'Temporary Strength Next Turn',this.effect[1])
+                userCombatant.statusEffect(this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0?'Temporary Strength':'Temporary Strength Next Turn',this.effect[1])
             break
             case 12325: case 12385:
                 userCombatant.statusEffect('Radiation',this.effect[1])
+            break
+            case 12396:
+                if(this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0){
+                    this.battle.cardManagers[this.player].draw(this.effect[1])
+                }else{
+                    userCombatant.statusEffect('Temporary Draw',this.effect[1])
+                }
+            break
+            case 12399:
+                if(this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0){
+                    this.battle.addEnergy(this.effect[1],this.player)
+                }else{
+                    userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                }
+            break
+            case 12400: case 12401: case 12402:
+                if(this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0){
+                    this.battle.addSpecificEnergy(1,this.player,6)
+                }else{
+                    userCombatant.statusEffect('(E) Next Turn',1)
+                }
+            break
+            case 12415:
+                userCombatant.statusEffect(this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0?'Temporary Dexterity':'Temporary Dexterity Next Turn',this.effect[1])
             break
         }
     }

@@ -3182,6 +3182,7 @@ function checkExists(start=-1,end=-1){
 		870,871,//invalid frenzy
 		897,1007,1153,1424,1535,1773,1910,1926,
 		916,//invalid overcharge
+		1087,//credit card, using a deprecated subcard
 		1098,//invalid ii - the priestess
 		1123,//invalid nothings
 		1250,//invalid magic switch
