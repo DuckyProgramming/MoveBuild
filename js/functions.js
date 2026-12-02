@@ -3180,6 +3180,7 @@ function checkExists(start=-1,end=-1){
 		772,773,4883,4898,//invalid amass
 		779,//start off, using a deprecated subcard
 		792,//invalid conjure blade
+		830,//attack shard s3, using a deprecated subcard
 		853,//invalid energy recoil
 		865,4800,//invalid luminous
 		870,871,//invalid frenzy
@@ -3271,7 +3272,7 @@ function checkExists(start=-1,end=-1){
 
 		83,84,85,86,3595,7962,9974,10352,11671,11679,
 		11680,11681,11682,11975,12040,12041,12044,12049,
-		12050,12098,//items
+		12050,12098,12433,//items
 	]
 	//771,1095,2338,3443,3450,3545,3546,4054,4055,4056,
 	//4057,4139,6649,8556,8678,//add "a" (rather than a number)

@@ -382,7 +382,8 @@ class itemManager{
                 userCombatant.statusEffect('Control',1*effectiveness)
             break
             case 27:
-                this.battle.tileManager.typeArea(1,userCombatant.tilePosition)
+                this.battle.cardManagers[player].hand.selfCall(6,[12433,[],11,[8,1,1]])
+                //this.battle.tileManager.typeArea(1,userCombatant.tilePosition)
             break
             case 28:
                 userCombatant.statusEffect('Armor',10*effectiveness)

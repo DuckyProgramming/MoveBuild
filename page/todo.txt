@@ -1,15 +1,9 @@
 CS 165 [CLEANING UP]
 CS 166 [ENDSIEG ULTIMATE]
 
-sakuyaB instead
-
 mutator - gain 1 strength, exhaust a random card in hand, add a copy of this card to hand
+terminal velocity but only triggers on an extra turn
 
 the darkest of matter
-
-wisdom bad
-
-outdated prehex tutorial
-outdated daiyousei tutorial
 
 

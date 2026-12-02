@@ -12716,6 +12716,9 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12430: string+=`Rewind ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Knowledge\nGain ${effect[2]} History\nPer Enemy Defeated\nThis Combat`; break
         case 12431: string+=`Gain ${effect[0]} History\nElemental Form:\nExhaust ${effect[1]} Card${pl(effect[1])}`; break
         case 12432: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} History\nElemental Form:\nExhaust ${effect[2]} Card${pl(effect[2])}`; break
+        case 12433: string+=`Create Spike Tiles\n3 Tiles Wide`; break
+        case 12434: string+=`Gain Currency\nEqual to Your\nMissing Health`; break
+        case 12435: string+=`Gain Currency\nEqual to Your\nMissing Health\nHeal ${this.calculateEffect(effect[0],4)} Health`; break
 
         //mark p
         //mark q

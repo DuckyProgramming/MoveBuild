@@ -34,7 +34,8 @@ class tutorialManager{
                 this.battle.combatantManager.combatants[this.battle.combatantManager.combatants.length-1].setMaxHP(5)
                 this.popups=[
                     [],
-                    [{x:this.quickTile(1,1).x,y:this.quickTile(1,1).y-50,size:60}],
+                    //[{x:this.quickTile(1,1).x,y:this.quickTile(1,1).y-50,size:60}],
+                    [{x:this.quickTile(2,2).x,y:this.quickTile(2,2).y-50,size:60}],
                     [{x:100,y:500,size:90}],
                     [{x:this.quickTile(1,1).x,y:this.quickTile(1,1).y-50,size:60}],
                     [{x:this.quickTile(2,1).x,y:this.quickTile(2,1).y-50,size:60}],
@@ -110,7 +111,8 @@ Relics (permanent buff), Items (single use), Upgrade a Card`,
 /*`Most tiles will be either fights, elites or bosses.
 Those tiles all involve combat against various levels of enemies.`,*/
 `To complete a run of ${constants.gameName}, you must defeat 4 worlds.
-Each world consists of a series of rooms, laid out on this map.`,
+Each world consists of a series of rooms, laid out on this map.
+Worlds 1-3 are about equal in size, while World 4 is very short.`,
 `Let's start with some of the non-combat nodes.
 First, enter the rest site.`,
 `Rest sites give you several options for benefits.
@@ -159,7 +161,7 @@ Often times, they will increase the energy you gain per turn.`,
                 this.battle.cardManagers[0].reserve.cards=[]
                 this.battle.cardManagers[0].deck.cards=[]
                 this.battle.combatantManager.combatants[this.battle.combatantManager.combatants.length-1].setMaxHP(99)
-                this.popups=[[],[],[],[],[],[],[],[],[],[],[]]
+                this.popups=[[],[],[],[],[],[],[],[],[],[]]
                 this.pages=[
 `Cards will often have attributes attached to them.
 You may have seen some of them already (such as Fatigue).`,
@@ -181,12 +183,13 @@ End your turn, the card should disappear, and not appear in your discard pile.`,
 Drawing cards usually have this effect in their card text,
 so Quickdraw is used only as an attribute added by upgrade.`,*/
 `Replenish cards don't cost any of your draw space.
-This is because when you draw them, you immediately draw another card.`,
+This is because when you draw them, you immediately draw another card.
+Play the Tile, it will draw 2 cards instead of 1 because of Replenish.`,
 `Unplayable cards can't be played from your hand.
 Sometimes, they have passive effects, other times, they do nothing.`,
-`Unplayable cards aren't the same as cards known as "bricks",
+/*`Unplayable cards aren't the same as cards known as "bricks",
 which is a common term used to refer to any card that is useless,
-even if that card could be played.`,
+even if that card could be played.`,*/
 `END OF TUTORIAL`,
                 ]
             break
@@ -300,14 +303,27 @@ and discover what it does.`,
                 this.battle.setupBattle(types.encounter[findName('Little Guy',types.encounter)])
                 this.battle.cardManagers[0].reserve.cards=[]
                 this.battle.cardManagers[0].deck.cards=[]
-                this.popups=[[],[],[],[],[],[],[],[],[],[]]
+                this.popups=[
+                    [],
+                    [],
+                    [],
+                    [],
+                    [],
+                    [],
+                    [],
+                    [],
+                    [{x:this.quickTile(1,0).x,y:this.quickTile(1,0).y,size:40},{x:this.quickTile(2,2).x,y:this.quickTile(2,2).y,size:40}],
+                    []
+                ]
                 this.pages=[
 `There are a variety of enemies in ${constants.gameName}. The main types of combats
 are Enemies, Elites, and Bosses, in that order of difficulty. You usually
 have a lot of choice regarding fighting Enemies and Elites.`,
-`The first battle in each world is a set easier starting battle,
+/*`The first battle in each world is a set easier starting battle,
 and the next few battles in World 1 also are slightly easier combats.
-World 4 is short and doesn't include any standard battles.`,
+World 4 is short and doesn't include any standard battles.`,*/
+`The first few battles in each world come from an easier pool,
+and the next couple battles in World 1 also are slightly easier combats.`,
 `It's worth noting that combats are determined entirely randomly,
 except that the same combat cannot appear twice in the same run.
 You can view the enemy inside a combat node just before entering it.`,
@@ -316,17 +332,19 @@ This means that they may turn around, move, or even attack when you move.
 Such enemies are harder to avoid and more dangerous to battle.`,
 `You can tell if they have these abilities by reading their descriptions.
 Also, enemies that turn to face you have a yellow order tag,
-and those that move when you move had a red order tag.`,
+and those that move when you move have a red order tag.`,
 `Enemy intents are varied and complex, but the symbols used to represent them
 should give a decent idea of what they do. Reading their descriptions should
 be enough to understand them, as they're mostly self-explanatory.`,
 `On multiplayer, or when another sort of ally is present, enemies
 will select a target that they will go after. This can change mid-combat.`,
 `Attacking enemies will only activate if they have a player or another valid
-(non-enemy) target. Once activated for that turn, they will attack regardless
-of what they hit (as long as some valid target still exists.)`,
+(non-enemy) target in their sight. Once activated for that turn, they will
+attack regardless of what target is now in their range, if there is one.`,
+//(as long as some valid target still exists.)`,
 `This makes it possible to get enemies to hit each other by
-manipulating their positions or angles they face.`,
+manipulating their positions or angles they face. Here, move next to the
+back enemy and move back to the center to get him to attack his ally.`,
 /*`Basic enemies like these tend not to be very reactive to the player.
 You can often simply move out of their lines of sight and outmaneuver them.
 But this will not always be the case. Some enemies will turn to face you.`,
@@ -913,41 +931,58 @@ when they are played or when another card is played.`,
                 this.battle.cardManagers[0].deck.cards=[]
                 //this.battle.combatantManager.combatants[this.battle.combatantManager.combatants.length-1].setMaxHP(10)
                 this.battle.combatantManager.combatants[this.battle.combatantManager.combatants.length-1].setMaxHP(50)
-                this.popups=[[],[],[],[],[],[],[],[],[],[]]
+                this.popups=[[],[],[],[],[],[],[],[],[]]
                 this.pages=[
 `Prehextorica, the Recollection, can make use of several game mechanics.
-His gimmicks include: the Turn Number, Extra Turns, and Evolve.`,
+His gimmicks include: Extra Turns, Radiation, and Evolve.`,
+//His gimmicks include: the Turn Number, Extra Turns, and Evolve.`,
 //His gimmicks include: the Turn Number and Extra Turns.`,
 //His gimmicks include: the turn number, and Weak.`,
-`Prehextorica can benefit from the current turn number, in the bottom left corner.
-It counts up by 1 normally and starts at 1, but Prehextorica's cards can change that.`,
+/*`Prehextorica can benefit from the current turn number, in the bottom left corner.
+It counts up by 1 normally and starts at 1, but Prehextorica's cards can change that.`,*/
 /*`The desired turn can range from a late turn or even to turn 0. Keep in mind Initiative
 and Start of Combat effects trigger on turn 1 and may repeat if the turn number rewinds.
 The turn number can go as high as possible but cannot precede turn 0.`,*/
-`Prehextorica prefers controlling the turn number, often turning it backward.
+/*`Prehextorica prefers controlling the turn number, often turning it backward.
 In fact, the turn number can go lower than 0 if necessary.
-Note that on turn 1 and all earlierturns , you get Initiative.`,
+Note that on turn 1 and all earlierturns , you get Initiative.`,*/
 //Note that every time Turn 1 comes back around, you get Initiative again.`,
 //`Many cards work with the turn number. Some prefer high or low turn numbers.
-`Many cards work with the turn number. Some prefer very low.
+/*`Many cards work with the turn number. Some prefer very low.
 Others work with turns of a specific nature, usually even turns.
 With enough manipulation or planning ahead, any turn number can be reached.`,
 `Generally, it's a good idea to plan ahead what turns you want to be on.
 You can always fall back on the turn increasing by 1 each turn though,
-so moving backward in time is difficult but rewarding.`,
+so moving backward in time is difficult but rewarding.`,*/
 /*`Other cards may work with simply having the turn number change more,
 rather than having it be at a specific place.`,*/
 /*`Finally, many cards have different effects based on the parity of the turn,
 so they can be useful most of the time, but planning ahead still helps.`,*/
-`It's also possible, as Prehextorica, to take a large amount
+//`It's also possible, as Prehextorica, to take a large amount
+`As Prehextorica, it's possible to take a large amount
 of extra turns. This enables you to have a lot more time to act,
 but getting the turns can be expensive in terms of energy.`,
-`Importantly, extra turns don't increment the turn number.
+/*`Importantly, extra turns don't increment the turn number.
 This lets you stay on a certain number for a longer period of time,
-setting the turn number to what you want and leveraging it.`,
-`Finally, several of Prehextorica's cards have the Evolve keyword.
+setting the turn number to what you want and leveraging it.`,*/
+`By itself, extra turns are very powerful. Each turn gives
+you a full refill of energy and a fresh hand of cards, giving
+you a ton of freedom to get more done before enemies can act.`,
+`However, nobody has access to infinite time.
+Almost all cards that give an extra turn also exhaust,
+meaning you will eventually run out of time.`,
+`One way to convert your extra turns into damage is Radiation.
+A status effect that deals splash damage around you every turn,
+Radiation also decreases by 1 after it triggers.`,
+`If you take extra turns, that gives you more time for
+Radiation to stack up and deal consistent damage to enemies.
+Each extra turn is an additional tick of Radiation.`,
+/*`Finally, several of Prehextorica's cards have the Evolve keyword.
 If one of these cards is unplayed when your turn ends, it returns to your draw pile.
-It also increases its evolve quantity by one, improving the card's effect.`,
+It also increases its evolve quantity by one, improving the card's effect.`,*/
+`Finally, several of Prehextorica's cards have the Evolve keyword.
+If one of these cards is unplayed when your turn ends, it evolves.
+This can be an immediate benefit or an increase to the card's effect.`,
 `Taking extra turns can be a useful way to spend more time evolving your cards.
 Furthermore, some cards can cause others to evolve.`,
 `END OF TUTORIAL`,
@@ -1031,7 +1066,8 @@ back their burnt form, saving you the trouble of processing them.`,
                 this.popups=[[],[],[],[],[],[],[]]
                 this.pages=[
 `Daiyousei, the Embodiment, permits playstyles that involve aggression or passivity.
-Her gimmicks include: Vision/Elemental Form, History, Knowledge/Wisdom`,
+Her gimmicks include: Vision/Elemental Form, History, and Knowledge.`,
+//Her gimmicks include: Vision/Elemental Form, History, Knowledge/Wisdom`,
 `Whenever you play a card, you gain 1 Vision. There are also cards that can grant Vision.
 When you have 12 Vision, lose 12 Vision, gain 1 Awakening, and enter Elemental Form.`,
 /*`While in Elemental Form, you have 1 additional Strength. You lose 1 Awakening per turn.
@@ -1045,9 +1081,12 @@ Most of the time, Rewinding a card will shuffle it in.`,
 `History is a status effect that you can apply to yourself.
 Whenever you draw or Rewind a card, History deals damage to a random enemy.
 History decays quickly - you lose half of it, rounded up, every turn.`,
-`Knowledge and Wisdom are two status applied to the self that interact together.
+/*`Knowledge and Wisdom are two status applied to the self that interact together.
 You draw 1 more card per turn for every 3 Knowledge you have, capped at 2 more per turn.
-Wisdom increases the cap on Knowledge, but more Knowledge is needed first.`,
+Wisdom increases the cap on Knowledge, but more Knowledge is needed first.`,*/
+`Knowledge is another status effect that you can apply to yourself.
+You draw 1 more card per turn for every 5 Knowledge you gain. Since you're
+going to be rewinding cards, you might as well draw them back faster.`,
 `END OF TUTORIAL`,
                 ]
             break
@@ -1627,12 +1666,12 @@ while staying aware of when they can feed a quick combo.`,
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Placeholder\nUnplayable',types.card),0,0)
                     break
-                    case 9:
+                    /*case 9:
                         this.battle.cardManagers[0].allEffect(2,2)
                         for(let a=0,la=6;a<la;a++){
                             this.battle.cardManagers[0].hand.add(findName('-h Brick',types.card),0,0)
                         }
-                    break
+                    break*/
                 }
             break
             case 3:
@@ -2278,21 +2317,21 @@ while staying aware of when they can feed a quick combo.`,
             break
             case 20:
                 switch(this.page){
-                    case 2:
+                    /*case 2:
                         //this.battle.cardManagers[0].hand.add(findName('Supremum',types.card),0,13)
                         this.battle.cardManagers[0].hand.add(findName('Infimum',types.card),0,13)
-                    break
+                    break*/
                     /*case 3:
                         this.battle.cardManagers[0].hand.add(findName('Restraint',types.card),0,13)
                         this.battle.cardManagers[0].hand.add(findName('Supremum',types.card),0,13)
                         this.battle.cardManagers[0].hand.add(findName('Time\nFlies',types.card),0,13)
                         this.battle.setEnergy(99,0)
                     break*/
-                    case 3:
+                    /*case 3:
                         this.battle.cardManagers[0].hand.add(findName('Terminal\nVelocity',types.card),0,13)
                         this.battle.cardManagers[0].hand.add(findName('Polar\nStar',types.card),0,13)
                         this.battle.setEnergy(99,0)
-                    break
+                    break*/
                     /*case 4:
                         this.battle.combatantManager.resetCombatants()
                         this.battle.combatantManager.summonCombatantDefinite({x:1,y:1},findName('NumberDummy',types.combatant),30)
@@ -2300,18 +2339,29 @@ while staying aware of when they can feed a quick combo.`,
                         this.battle.cardManagers[0].hand.add(findName('Polar\nStar',types.card),0,13)
                         this.battle.cardManagers[0].hand.add(findName('Quaternary\nStar',types.card),0,13)
                     break*/
-                    case 5:
-                        this.battle.cardManagers[0].allEffect(2,2)
+                    case 1:
+                        this.battle.cardManagers[0].hand.add(findName('Vault',types.card),0,13)
+                    break
+                    case 2:
                         this.battle.cardManagers[0].hand.add(findName('Vault',types.card),0,13)
                         this.battle.cardManagers[0].hand.add(findName('Time\nDetective',types.card),0,13)
                     break
-                    case 7:
+                    case 4:
+                        this.battle.cardManagers[0].allEffect(2,2)
+                        this.battle.cardManagers[0].hand.add(findName('Fragile\nLandscape',types.card),0,13)
+                    break
+                    case 5:
+                        this.battle.cardManagers[0].allEffect(2,2)
+                        this.battle.cardManagers[0].hand.add(findName('Gridlock',types.card),0,13)
+                        this.battle.cardManagers[0].hand.add(findName('Vault',types.card),0,13)
+                    break
+                    case 6:
                         this.battle.cardManagers[0].reserve.cards=[]
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Protozoa',types.card),0,13)
                     break
-                    case 8:
-                        this.battle.cardManagers[0].hand.add(findName('Protozoa',types.card),0,13)
+                    case 7:
+                        this.battle.cardManagers[0].hand.add(findName('Protozoa',types.card),0,13)  
                         this.battle.cardManagers[0].hand.add(findName('Deep\nDefense',types.card),0,13)
                     break
                 }
@@ -2406,18 +2456,21 @@ while staying aware of when they can feed a quick combo.`,
                         this.battle.combatantManager.summonCombatantDefinite({x:1,y:1},findName('NumberDummy',types.combatant),50)
                         this.battle.combatantManager.combatants[this.battle.combatantManager.combatants.length-1].setMaxHP(10)
                         this.battle.cardManagers[0].allEffect(2,2)
+                        /*this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,15)
                         this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,15)
-                        this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,15)
-                        this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,15)
+                        this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,15)*/
                         this.battle.cardManagers[0].hand.add(findName('Passage\nof Time',types.card),0,15)
                     break
                     case 4:
+                        this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Flow of\nHistory',types.card),0,15)
                         this.battle.cardManagers[0].hand.add(findName('Passage\nof Time',types.card),0,15)
                     break
                     case 5:
-                        this.battle.cardManagers[0].hand.add(findName('Pyramid',types.card),0,15)
-                        this.battle.cardManagers[0].hand.add(findName('Pyramid',types.card),0,15)
+                        /*this.battle.cardManagers[0].hand.add(findName('Pyramid',types.card),0,15)
+                        this.battle.cardManagers[0].hand.add(findName('Pyramid',types.card),0,15)*/
+                        this.battle.cardManagers[0].allEffect(2,2)
+                        this.battle.cardManagers[0].hand.add(findName(`Teacher's\nDedication`,types.card),0,15)
                     break
                 }
             break

@@ -2226,7 +2226,7 @@ attack.prototype.update=function(){
         case 12039: case 12045: case 12046: case 12047: case 12061: case 12063: case 12076: case 12156: case 12157: case 12158:
         case 12159: case 12160: case 12161: case 12197: case 12198: case 12199: case 12200: case 12201: case 12202: case 12204:
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
-        case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391:
+        case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -3210,7 +3210,7 @@ attack.prototype.update=function(){
         case 12052: case 12053: case 12060: case 12078: case 12081: case 12082: case 12085: case 12086: case 12088: case 12090:
         case 12091: case 12092: case 12093: case 12096: case 12103: case 12141: case 12149: case 12212: case 12213: case 12216:
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
-        case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432:
+        case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432: case 12434: case 12435:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||

@@ -460,7 +460,7 @@ class attack{
             case 11739: case 11740: case 11741: case 11742: case 11744: case 11751: case 11776: case 11790: case 11808: case 11809:
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
-            case 12229: case 12344: case 12350: case 12351:
+            case 12229: case 12344: case 12350: case 12351: case 12433:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -38345,18 +38345,19 @@ class attack{
                             this.userManager.hand.add(findName('Unbuild',types.card),0,0)
                         }
                     break
-                    case 10563:
-                        this.targetTile.addType(19)
+                    case 10563: case 12433:
+                        let type10563=this.type==12433?1:19
+                        this.targetTile.addType(type10563)
                         let offset10563=[transformDirection(0,this.relativeDirection-120),transformDirection(0,this.relativeDirection+120)]
                         let index10563=[
                             this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset10563[0][0],this.targetTile.tilePosition.y+offset10563[0][1]),
                             this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset10563[1][0],this.targetTile.tilePosition.y+offset10563[1][1])
                         ]
                         if(index10563[0]>=0){
-                            this.battle.tileManager.tiles[index10563[0]].addType(19)
+                            this.battle.tileManager.tiles[index10563[0]].addType(type10563)
                         }
                         if(index10563[1]>=0){
-                            this.battle.tileManager.tiles[index10563[1]].addType(19)
+                            this.battle.tileManager.tiles[index10563[1]].addType(type10563)
                         }
                     break
                     case 10585:
@@ -43463,6 +43464,13 @@ class attack{
                         if(this.userCombatant.elemental){
                             this.userManager.hand.exhaust(this.effect[2])
                         }
+                    break
+                    case 12434:
+                        this.battle.addCurrency(floor(this.userCombatant.base.life-this.userCombatant.life),this.player)
+                    break
+                    case 12435:
+                        this.battle.addCurrency(floor(this.userCombatant.base.life-this.userCombatant.life),this.player)
+                        this.userCombatant.heal(this.effect[0])
                     break
 
                 }

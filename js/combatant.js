@@ -687,8 +687,8 @@ class combatant{
         }
     }
     initialBuff(){
-        //if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)){
-        if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)&&!this.construct){
+        //if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)&&!this.construct){
+        if(!this.spec.includes(2)&&!this.spec.includes(12)&&!this.spec.includes(26)&&this.team==0){
             let mult=1+constrain(normalDistribution(),-5,5)*0.05
             this.life=round(this.life*mult)
             this.base.life=round(this.base.life*mult)
@@ -1842,7 +1842,8 @@ class combatant{
             switch(this.name){
                 case 'Medic':
                     this.spec.splice(this.spec.indexOf(13),1)
-                    this.spec.push(26)
+                    //this.spec.push(26)
+                    this.spec.push(30)
                 break
                 case 'Smith':
                     this.spec.splice(this.spec.indexOf(14),1)
@@ -4517,7 +4518,10 @@ class combatant{
                         }
                         if(preBlock>0&&this.block<=0&&0<=user&&user<this.battle.players){
                             if(this.battle.relicManager.hasRelic(124,user)){
-                                this.statusEffect('Vulnerable',2)
+                                this.statusEffect('Vulnerable',2*this.battle.relicManager.active[124][user+1])
+                            }
+                            if(this.battle.relicManager.hasRelic(623,user)){
+                                this.statusEffect('Vulnerable',this.battle.relicManager.active[623][user+1])
                             }
                         }
                     }
@@ -5113,7 +5117,7 @@ class combatant{
                         this.spec.includes(24)||
                         this.battle.relicManager.hasRelic(492,-1)&&(
                             this.spec.includes(13)||this.spec.includes(14)||this.spec.includes(15)||this.spec.includes(16)||this.spec.includes(21)||
-                            this.spec.includes(22)||this.spec.includes(25)||this.spec.includes(26)||this.spec.includes(27)||this.spec.includes(28)
+                            this.spec.includes(22)||this.spec.includes(25)||this.spec.includes(27)||this.spec.includes(28)||this.spec.includes(30)
                         )
                     )&&this.life<=0&&user>=0&&user<this.battle.players
                 ){
@@ -5149,11 +5153,11 @@ class combatant{
                             if(this.spec.includes(25)){
                                 reward.push({type:0,value:[50]})
                             }
-                            if(this.spec.includes(26)){
-                                reward.push({type:4,value:[10]})
-                            }
                             if(this.spec.includes(27)){
                                 reward.push({type:5,value:[1]})
+                            }
+                            if(this.spec.includes(30)){
+                                reward.push({type:4,value:[10]})
                             }
                         }
                         if(reward.length>0){
@@ -9144,9 +9148,11 @@ class combatant{
                                 case 23: this.layer.text('Creates a Copy of Self Each Turn',40,305+ticker); break
                                 case 24: this.layer.text('On Survival, Gain 25 Currency\nIf Killed by Player, Gain 5 Currency',40,305+ticker); break
                                 case 25: this.layer.text('On Survival, Gain 50 Currency',40,305+ticker); break
-                                case 26: this.layer.text('On Survival, Heal 10 HP',40,305+ticker); break
+                                //26 = tutorial man
                                 case 27: this.layer.text('On Survival, Upgrade a Card',40,305+ticker); break
                                 case 29: this.layer.text('Gains Abilities Based on Current Intent:\nBlock, Dodge, Counter, Moves When You Move',40,308+ticker); break
+                                case 30: this.layer.text('On Survival, Heal 10 HP',40,305+ticker); break
+
                             }
                             ticker+=this.spec[a]==29?16:10
                         }

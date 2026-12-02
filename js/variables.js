@@ -1130,7 +1130,7 @@ types={
         {name:'Power Shell',internal:'X 2 Increase',id:121,rarity:-1,list:0,mtg:0,world:[0,3],description:'X Cost Cards\nGet +2 to X'},
         {name:'Rusty Gear',internal:'Starting Control',id:122,rarity:3,list:0,mtg:0,world:[0,3],description:'Gain 1 Control\non Turn 1'},
         {name:'Shattered Mirror',internal:'Duplicate Card',id:123,rarity:-1,list:0,mtg:0,world:[1,3],description:'When Taken,\nDuplicate a Card'},
-        {name:'Tweezers',internal:'Block Break Vulnerable',id:124,rarity:0,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 2 Vulnerable`},
+        {name:'Tweezlers',internal:'Block Break 2 Vulnerable',id:124,rarity:-1,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 2 Vulnerable`},
         {name:'Waffle',internal:'10 Max HP Full Heal',id:125,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Gain 10 Max\nHP and Heal All HP'},
         {name:'Napkin Rng',internal:'Starting Colorless',id:126,rarity:-1,list:0,mtg:0,world:[0,3],description:'Choose 1 Common Colorless Card\nto Add to Hand on Turn 1'},
         {name:'Rock of Duckontonlek',internal:'Relic Pack',id:127,rarity:3,list:0,mtg:0,world:[0,3],description:'When Taken, Gain 3 Relics\nand Become Cursed - Hoarding'},
@@ -1170,7 +1170,7 @@ types={
         {name:'Holy Water',internal:'3 Starting Miracles',id:158,rarity:4,list:0,mtg:1,world:[0,3],description:'Add 3 Miracles\non Turn 1'},
         {name:'Pentaxon',internal:'Random',id:159,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken, Gain a Rare Item,\n300 Currency, 10 Max HP, a Rare Card,\nand Upgrade a Random Card'},
 
-        {name:'Watermelon',internal:'50 Max HP',id:160,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 50 Max HP'},
+        {name:'Wintermelon',internal:'50 Max HP',id:160,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 50 Max HP'},
         {name:'Bent Pliers',internal:'Upgrade Random Turn',id:161,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every Turn, Upgrade a Random\nCard in Your Hand'},
         {name:'Audric Codex',internal:'Duplicate Random Turn',id:162,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every Turn, Duplicate a Random\nCard in Your Hand'},
         {name:'Mark of Infinition',internal:'No Heal',id:163,rarity:-2,list:0,mtg:0,world:[0,3],description:'You Can No Longer Heal'},
@@ -1678,7 +1678,8 @@ types={
 
         {name:'Jacks',internal:'Triple Ethereal Free Card',id:620,rarity:3,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nAdd 3 Ethereal Copies of a\nRandom Card in Deck to Hand\nThey Cost 0 Temporarily'},
         {name:'Dissection Tools',internal:'Elite Money',id:621,rarity:1,list:0,mtg:0,world:[0,2],description:'Elites Give 50% More Currency'},
-        //561
+        {name:'Watermelon',internal:'40 Max HP',id:622,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 40 Max HP'},
+        {name:'Tweezers',internal:'Block Break Vulnerable',id:623,rarity:0,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 1 Vulnerable`},
 
         //mark mtg mark r
     ],item:[
@@ -1712,7 +1713,8 @@ types={
         {name:'Ash',internal:'3 Frail',id:24,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Apply 3 Frail\nRange 1-3'},
         {name:'Decaf',internal:'Draw 3',id:25,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Draw 3 Cards'},
         {name:'Rusted Gear',internal:'1 Control',id:26,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Gain 1 Control'},
-        {name:'Spike Pads',internal:'Spike Tiles',id:27,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Place Spikes on\nAll Adjacent Tiles'},
+        //{name:'Spike Pads',internal:'Spike Tiles',id:27,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Place Spikes on\nAll Adjacent Tiles'},
+        {name:'Spike Pads',internal:'Spike Tiles',id:27,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Crate Spike Tiles\n3 Tiles Wide'},
         {name:'Metal Plating',internal:'10 Armor',id:28,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Gain 10 Armor'},
         {name:'Rigged Die',internal:'Redraw',id:29,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Redraw Your Hand'},
 
@@ -8184,7 +8186,8 @@ When no cards are available, shuffles discard pile into draw pile.`,
         },{name:'Discard',mtg:0,basic:false,desc:
 `Moves cards to discard pile.`,
         },{name:'Exhaust',mtg:0,basic:false,desc:
-`Moves cards to exhaust pile, which is hidden.
+//`Moves cards to exhaust pile, which is hidden.
+`Moves cards to exhaust pile.
 Exhausted cards are gone and can only be accessed through certain cards.`,
         },{name:'Unplayable',mtg:0,basic:false,desc:
 `Cards with unplayable cannot be played.
@@ -8211,7 +8214,7 @@ Most attack cards have range, as do most enemy attacks.`,
 Retained cards will not deduct from next turn's draw.
 Appears naturally or applied by cards.`,
         },{name:'Exhaust (Card)',mtg:0,basic:false,desc:
-`A card with exhaust will exhaust itself when played.
+`A card with exhaust will exhaust itself when played (going to the exhaust pile).
 This means it effectively leaves play and can only be accessed by certain cards.`,
         },{name:'Slimed',mtg:0,basic:false,desc:
 `Slimed cards do not display any useful text.
@@ -8680,6 +8683,11 @@ Continues activating as long as you have the inputs.`,
         },{name:'Accurate',mtg:0,basic:false,desc:
 `Triggers when a card is at the center of your hand, in terms of card count.
 If you have an even number of cards in hand, both center cards count.`,
+        },{name:'Armor',mtg:0,basic:false,desc:
+`Combatants with armor add block equal to their armor each turn.
+When they are hit, their armor decreases by 1.`,
+        },{name:'Metallicize',mtg:0,basic:false,desc:
+`Combatants with metallicize add block equal to their metallicize each turn.`,
         },
         //mark dict
     ],diff:[

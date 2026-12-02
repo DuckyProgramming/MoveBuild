@@ -1,5 +1,6 @@
 function setup(){
-    createCanvas(windowWidth-50,windowHeight-50)
+    //createCanvas(windowWidth-50,windowHeight-50)
+    createCanvas(windowWidth,windowHeight)
     setupConstants(0)
     setupGraphics()
 

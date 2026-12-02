@@ -954,6 +954,9 @@ class relicManager{
                 this.battle.overlayManager.overlays[15][player].activate([])
                 this.battle.overlayManager.overlays[15][player].args[1]=4
             break
+            case 622:
+                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(40)
+            break
 
             //mark a
         }
@@ -1434,6 +1437,9 @@ class relicManager{
             break
             case 610:
                 this.battle.cardManagers[player].deck.unDoubleEffect(1)
+            break
+            case 622:
+                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(40)
             break
 
         }

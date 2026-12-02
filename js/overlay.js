@@ -1798,6 +1798,10 @@ class overlay{
                     }
                 }
             break
+            case 6:
+                this.text=''
+                this.suggestions=[]
+            break
             case 7:
                 this.battle.combatantManager.combatants[this.player].reset()
                 this.battle.combatantManager.combatants[this.player].infoAnim.life=0
@@ -4911,9 +4915,9 @@ class overlay{
                             this.page<ceil(this.battle.cardManagers[this.player].reserve.cards.length/15)-1&&(
                                 this.args[0]==0||this.args[0]==6||this.args[0]==9||this.args[0]==18||this.args[0]==22||
                                 this.args[0]==25||this.args[0]==30||this.args[0]==45||this.args[0]==58||this.args[0]==60||
-                                this.args[0]==63||this.args[0]==74||this.args[0]==94||this.args[0]==95||this.args[0]==100||
-                                this.args[0]==103||this.args[0]==104||this.args[0]==114||this.args[0]==122||this.args[0]==124||
-                                this.args[0]==127
+                                this.args[0]==63||this.args[0]==74||this.args[0]==94||this.args[0]==95||this.args[0]==96||
+                                this.args[0]==100||this.args[0]==103||this.args[0]==104||this.args[0]==114||this.args[0]==122||
+                                this.args[0]==124||this.args[0]==127
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].discard.cards.length/15)-1&&(
                                 this.args[0]==1||this.args[0]==5||this.args[0]==11||this.args[0]==19||this.args[0]==21||
@@ -6655,9 +6659,9 @@ class overlay{
                             this.page<ceil(this.battle.cardManagers[this.player].reserve.cards.length/15)-1&&(
                                 this.args[0]==0||this.args[0]==6||this.args[0]==9||this.args[0]==18||this.args[0]==22||
                                 this.args[0]==25||this.args[0]==30||this.args[0]==45||this.args[0]==58||this.args[0]==60||
-                                this.args[0]==63||this.args[0]==74||this.args[0]==94||this.args[0]==95||this.args[0]==100||
-                                this.args[0]==103||this.args[0]==104||this.args[0]==114||this.args[0]==122||this.args[0]==124||
-                                this.args[0]==127
+                                this.args[0]==63||this.args[0]==74||this.args[0]==94||this.args[0]==95||this.args[0]==96||
+                                this.args[0]==100||this.args[0]==103||this.args[0]==104||this.args[0]==114||this.args[0]==122||
+                                this.args[0]==124||this.args[0]==127
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].discard.cards.length/15)-1&&(
                                 this.args[0]==1||this.args[0]==5||this.args[0]==11||this.args[0]==19||this.args[0]==21||

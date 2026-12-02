@@ -9883,6 +9883,34 @@ types.invalid=[
                 {effect:[52],attack:1,cost:[-1],target:[2,1,1],spec:[0,1,2],class:1},
             ],
         },
+    },{
+        name:'Attack\nShard S3',rarity:-1,list:-8,
+        levels:[
+            {effect:[10],attack:830,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[15],attack:830,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[19],attack:830,cost:1,target:[2,1,1],spec:[0,26],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[16],attack:830,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[24],attack:830,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[30],attack:830,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+            ],
+        },
+    },{
+        name:'Restrike',rarity:-1,list:-8,
+        levels:[
+            {effect:[6],attack:1,cost:0,target:[2,1,1],spec:[1,2],class:1},
+            {effect:[9],attack:1,cost:0,target:[2,1,1],spec:[1,2],class:1},
+            {effect:[11],attack:1,cost:0,target:[2,1,1],spec:[1,2],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[7],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
+                {effect:[11],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
+                {effect:[14],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
+            ],
+        },
     },
 
     //mark er

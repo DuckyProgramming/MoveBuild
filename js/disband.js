@@ -6358,15 +6358,15 @@ types.disband=[
     },{
         name:'Attack\nShard S2',rarity:-1,list:-8,
         levels:[
-            {effect:[10],attack:830,cost:1,target:[2,1,1],spec:[0,26],class:1},
-            {effect:[15],attack:830,cost:1,target:[2,1,1],spec:[0,26],class:1},
-            {effect:[19],attack:830,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[10,1],attack:8919,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[15,1],attack:8919,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[19,1],attack:8919,cost:1,target:[2,1,1],spec:[0,26],class:1},
         ],mtg:{
             rarity:-1,list:-8,color:[4],
             levels:[
-                {effect:[16],attack:830,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
-                {effect:[24],attack:830,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
-                {effect:[30],attack:830,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[16,1],attack:8919,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[24,1],attack:8919,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[30,1],attack:8919,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
             ],
         },
     },{
@@ -6717,20 +6717,6 @@ types.disband=[
                 {effect:[3],attack:-27,cost:[],target:[0],spec:[4,5],class:5},
                 {effect:[3],attack:-27,cost:[],target:[0],spec:[4,5],class:5},
                 {effect:[4],attack:-27,cost:[],target:[0],spec:[4,5],class:5},
-            ],
-        },
-    },{
-        name:'Restrike',rarity:-1,list:-8,
-        levels:[
-            {effect:[6],attack:1,cost:0,target:[2,1,1],spec:[1,2],class:1},
-            {effect:[9],attack:1,cost:0,target:[2,1,1],spec:[1,2],class:1},
-            {effect:[11],attack:1,cost:0,target:[2,1,1],spec:[1,2],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[7],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
-                {effect:[11],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
-                {effect:[14],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
             ],
         },
     },{
@@ -69999,6 +69985,20 @@ types.disband=[
                 {effect:[1],attack:10922,cost:[4],target:[0],spec:[2],class:11},
                 {effect:[2],attack:10922,cost:[4],target:[0],spec:[2],class:11},
                 {effect:[3],attack:10922,cost:[4],target:[0],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Metacognition',rarity:-1,list:-8,
+        levels:[
+            {effect:[9,1],attack:12307,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[14,1],attack:12307,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[18,1],attack:12307,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[14],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[21],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[26],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },

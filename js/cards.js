@@ -4308,15 +4308,15 @@ types.card=[
     },{
         name:'Disco\nBall',rarity:0,list:1,
         levels:[
-            {effect:[8,1],attack:8839,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[12,1],attack:8839,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[15,1],attack:8839,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[9,1],attack:8839,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[14,1],attack:8839,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[18,1],attack:8839,cost:1,target:[2,1,1],spec:[0],class:1},
         ],mtg:{
             rarity:0,list:-1,color:[2],
             levels:[
                 {effect:[14],attack:8840,cost:[2,2],target:[2,1,1],spec:[0],class:1},
-                {effect:[20],attack:8841,cost:[2,2],target:[2,1,1],spec:[0],class:1},
-                {effect:[24],attack:8842,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[21],attack:8841,cost:[2,2],target:[2,1,1],spec:[0],class:1},
+                {effect:[26],attack:8842,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },{
@@ -5935,13 +5935,13 @@ types.card=[
             ],
         },
     },{
-        name:'Sorrow',rarity:2,list:2,
+        name:'Sorrow',rarity:1,list:2,
         levels:[
             {effect:[],attack:801,cost:2,target:[2,1,2],spec:[],class:11},
             {effect:[],attack:801,cost:1,target:[2,1,2],spec:[],class:11},
             {effect:[],attack:801,cost:1,target:[2,1,2],spec:[2],class:11},
         ],mtg:{
-            rarity:2,list:2,color:[3],
+            rarity:1,list:2,color:[3],
             levels:[
                 {effect:[],attack:801,cost:[3,3,-1],target:[2,1,2],spec:[],class:11},
                 {effect:[],attack:801,cost:[3,-1],target:[2,1,2],spec:[],class:11},
@@ -6761,20 +6761,6 @@ types.card=[
             ],
         },
     },{
-        name:'Lapis\nEye',rarity:1,list:2,
-        levels:[
-            {effect:[1,1],attack:10334,cost:1,target:[0],spec:[],class:11},
-            {effect:[2,1],attack:10334,cost:1,target:[0],spec:[],class:11},
-            {effect:[2,2],attack:10334,cost:1,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:1,list:-1,color:[2],
-            levels:[
-                {effect:[2,1],attack:10334,cost:[2,2],target:[0],spec:[],class:11},
-                {effect:[3,1],attack:10334,cost:[2,2],target:[0],spec:[],class:11},
-                {effect:[3,2],attack:10334,cost:[2,2],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Relegation',rarity:0,list:2,
         levels:[
             {effect:[20],attack:10560,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -7248,6 +7234,20 @@ types.card=[
                 {effect:[14,3],attack:12306,cost:[5,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[21,4],attack:12306,cost:[5,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[26,5],attack:12306,cost:[5,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Insurance\nFraud',rarity:2,list:2,
+        levels:[
+            {effect:[],attack:12434,cost:1,target:[0],spec:[1],class:11},
+            {effect:[2],attack:12435,cost:1,target:[0],spec:[1],class:11},
+            {effect:[4],attack:12435,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:2,list:2,color:[3],
+            levels:[
+                {effect:[],attack:12434,cost:[3,-1],target:[0],spec:[1],class:11},
+                {effect:[2],attack:12435,cost:[3,-1],target:[0],spec:[1],class:11},
+                {effect:[4],attack:12435,cost:[3,-1],target:[0],spec:[1],class:11},
             ],
         },
     },
@@ -30117,13 +30117,13 @@ types.card=[
             ],
         },
     },{
-        name:'Bulwark',rarity:1,list:13,
+        name:'Bulwark',rarity:0,list:13,
         levels:[
             {effect:[2,1],attack:6991,cost:1,target:[0],spec:[],class:2},
             {effect:[3,1],attack:6991,cost:1,target:[0],spec:[],class:2},
             {effect:[4,1],attack:6991,cost:1,target:[0],spec:[],class:2},
         ],mtg:{
-            rarity:1,list:13,color:[4],
+            rarity:0,list:13,color:[4],
             levels:[
                 {effect:[3,1],attack:6991,cost:[4,-1],target:[0],spec:[],class:2},
                 {effect:[5,1],attack:6991,cost:[4,-1],target:[0],spec:[],class:2},
@@ -30425,13 +30425,13 @@ types.card=[
             ],
         },
     },{
-        name:'Running\nRings',rarity:1,list:13,
+        name:'Running\nRings',rarity:0,list:13,
         levels:[
             {effect:[1],attack:11448,cost:1,target:[1,1,1],spec:[0],class:3},
             {effect:[1],attack:11448,cost:0,target:[1,1,1],spec:[0],class:3},
             {effect:[1],attack:11448,cost:0,target:[1,1,1],spec:[],class:3},
         ],mtg:{
-            rarity:1,list:13,color:[2],
+            rarity:0,list:13,color:[2],
             levels:[
                 {effect:[1],attack:11448,cost:[2,-1],target:[1,1,1],spec:[0],class:3},
                 {effect:[1],attack:11448,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
@@ -30747,13 +30747,13 @@ types.card=[
             ],
         },
     },{
-        name:'Predate',rarity:1,list:13,
+        name:'Predate',rarity:0,list:13,
         levels:[
             {effect:[15,2],attack:293,cost:2,target:[2,1,1],spec:[0],class:1},
             {effect:[20,3],attack:293,cost:2,target:[2,1,1],spec:[0],class:1},
             {effect:[24,4],attack:293,cost:2,target:[2,1,1],spec:[0],class:1},
         ],mtg:{
-            rarity:1,list:-1,color:[3],
+            rarity:0,list:-1,color:[3],
             levels:[
                 {effect:[18,2],attack:293,cost:[3,3,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[25,3],attack:293,cost:[3,3,-1],target:[2,1,1],spec:[0],class:1},
@@ -31780,6 +31780,34 @@ types.card=[
                 {effect:[16,4],attack:12416,cost:[5,-1],target:[0],spec:[],class:2},
                 {effect:[22,6],attack:12416,cost:[5,-1],target:[0],spec:[],class:2},
                 {effect:[25,8],attack:12416,cost:[5,-1],target:[0],spec:[2],class:2},
+            ],
+        },
+    },{
+        name:'Gatekeep',rarity:2,list:13,
+        levels:[
+            {effect:[2],attack:3205,cost:3,target:[0],spec:[1,64],class:11},
+            {effect:[3],attack:3205,cost:2,target:[0],spec:[1,64],class:11},
+            {effect:[4],attack:3205,cost:2,target:[0],spec:[1,2,64],class:11},
+        ],mtg:{
+            rarity:2,list:13,color:[2,5],
+            levels:[
+                {effect:[2],attack:3205,cost:[2,5,-1,-1,-1],target:[0],spec:[1,64],class:11},
+                {effect:[3],attack:3205,cost:[2,5,-1,-1],target:[0],spec:[1,64],class:11},
+                {effect:[4],attack:3205,cost:[2,5,-1],target:[0],spec:[1,64],class:11},
+            ],
+        },
+    },{
+        name:'Cloaking\nDevice',rarity:1,list:13,
+        levels:[
+            {effect:[],attack:7082,cost:1,target:[0],spec:[1,64],class:11},
+            {effect:[],attack:7082,cost:0,target:[0],spec:[1,64],class:11},
+            {effect:[],attack:7082,cost:0,target:[0],spec:[1,2,64],class:11},
+        ],mtg:{
+            rarity:1,list:13,color:[2,3],
+            levels:[
+                {effect:[],attack:7082,cost:[2,3],target:[0],spec:[1,64],class:11},
+                {effect:[],attack:7082,cost:[11],target:[0],spec:[1,64],class:11},
+                {effect:[],attack:7082,cost:[],target:[0],spec:[1,64],class:11},
             ],
         },
     },
@@ -42961,17 +42989,17 @@ types.card=[
             ],
         },
     },{
-        name:'Metacognition',rarity:1,list:18,
+        name:'Lapis\nEye',rarity:1,list:18,
         levels:[
-            {effect:[9,1],attack:12307,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[14,1],attack:12307,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[18,1],attack:12307,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[1,1],attack:10334,cost:1,target:[0],spec:[],class:11},
+            {effect:[2,1],attack:10334,cost:1,target:[0],spec:[],class:11},
+            {effect:[2,2],attack:10334,cost:1,target:[0],spec:[],class:11},
         ],mtg:{
-            rarity:1,list:18,color:[4],
+            rarity:1,list:-1,color:[2],
             levels:[
-                {effect:[14],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[21],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[26],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[2,1],attack:10334,cost:[2,2],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:10334,cost:[2,2],target:[0],spec:[],class:11},
+                {effect:[3,2],attack:10334,cost:[2,2],target:[0],spec:[],class:11},
             ],
         },
     },
@@ -49977,20 +50005,6 @@ types.card=[
             ],
         },
     },{
-        name:'Cloaking\nDevice',rarity:2,list:22,
-        levels:[
-            {effect:[],attack:7082,cost:1,target:[0],spec:[1,64],class:11},
-            {effect:[],attack:7082,cost:0,target:[0],spec:[1,64],class:11},
-            {effect:[],attack:7082,cost:0,target:[0],spec:[1,2,64],class:11},
-        ],mtg:{
-            rarity:2,list:22,color:[2,3],
-            levels:[
-                {effect:[],attack:7082,cost:[2,3],target:[0],spec:[1,64],class:11},
-                {effect:[],attack:7082,cost:[11],target:[0],spec:[1,64],class:11},
-                {effect:[],attack:7082,cost:[],target:[0],spec:[1,64],class:11},
-            ],
-        },
-    },{
         name:'Prod',rarity:0,list:22,
         levels:[
             {effect:[7],attack:6866,cost:0,target:[2,1,1],spec:[3],class:1},
@@ -51444,20 +51458,6 @@ types.card=[
                 {effect:[10,10],attack:8629,cost:[5,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[15,15],attack:8629,cost:[5,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[15,20],attack:8629,cost:[5,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Gatekeep',rarity:2,list:22,
-        levels:[
-            {effect:[2],attack:3205,cost:3,target:[0],spec:[1,64],class:11},
-            {effect:[3],attack:3205,cost:2,target:[0],spec:[1,64],class:11},
-            {effect:[4],attack:3205,cost:2,target:[0],spec:[1,2,64],class:11},
-        ],mtg:{
-            rarity:2,list:22,color:[2,5],
-            levels:[
-                {effect:[2],attack:3205,cost:[2,5,-1,-1,-1],target:[0],spec:[1,64],class:11},
-                {effect:[3],attack:3205,cost:[2,5,-1,-1],target:[0],spec:[1,64],class:11},
-                {effect:[4],attack:3205,cost:[2,5,-1],target:[0],spec:[1,64],class:11},
             ],
         },
     },{

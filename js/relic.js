@@ -986,7 +986,7 @@ class relic{
                 case 'Duplicate Card':
                     displaySymbol(this.layer,0,0,89,0,1.5,this.fade)
                 break
-                case 'Block Break Vulnerable':
+                case 'Block Break 2 Vulnerable':
                     displaySymbol(this.layer,-8,0,27,0,1.2,this.fade)
                     displaySymbol(this.layer,-8,0,18,0,0.8,this.fade)
                     displaySymbol(this.layer,8,0,26,0,0.8,this.fade)
@@ -4612,6 +4612,20 @@ class relic{
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(5)
                     this.layer.text('+50%',9,0)
+                break
+                case '40 Max HP':
+                    displaySymbol(this.layer,0,-6,10,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('40',0,12)
+                break
+                case 'Block Break Vulnerable':
+                    displaySymbol(this.layer,-7,0,27,0,1.2,this.fade)
+                    displaySymbol(this.layer,-7,0,18,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,26,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',10,0)
                 break
 
                 //mark p

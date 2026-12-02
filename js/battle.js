@@ -4146,14 +4146,14 @@ class battle{
                                 if(this.combatantManager.combatants[b].spec.includes(25)){
                                     reward.push({type:0,value:[50]})
                                 }
-                                if(this.combatantManager.combatants[b].spec.includes(26)){
-                                    reward.push({type:4,value:[10]})
-                                }
                                 if(this.combatantManager.combatants[b].spec.includes(27)){
                                     reward.push({type:5,value:[1]})
                                 }
                                 if(this.combatantManager.combatants[b].spec.includes(28)&&a==prefered){
                                     reward.push({type:13,value:[1]})
+                                }
+                                if(this.combatantManager.combatants[b].spec.includes(30)){
+                                    reward.push({type:4,value:[10]})
                                 }
                             }
                         }
@@ -4928,13 +4928,15 @@ class battle{
                     }
                 }*/
                 if(code==UP_ARROW&&game.diff<types.diff.length-1){
-                    if(inputs.lastKey[1]==`Shift`){
+                    //if(inputs.lastKey[1]==`Shift`){
+                    if(keyIsDown(SHIFT)){
                         game.diff=types.diff.length-1
                     }else{
                         game.diff++
                     }
                 }else if(code==DOWN_ARROW&&game.diff>0){
-                    if(inputs.lastKey[1]==`Shift`){
+                    //if(inputs.lastKey[1]==`Shift`){
+                    if(keyIsDown(SHIFT)){
                         game.diff=0
                     }else{
                         game.diff--
@@ -4953,13 +4955,15 @@ class battle{
             break
             case 'menu2':
                 for(let a=0,la=2;a<la;a++){
-                    if(code==LEFT_ARROW&&(a==0&&inputs.lastKey[1]!=`Shift`||a==1&&inputs.lastKey[1]==`Shift`)){
+                    //if(code==LEFT_ARROW&&(a==0&&inputs.lastKey[1]!=`Shift`||a==1&&inputs.lastKey[1]==`Shift`)){
+                    if(code==LEFT_ARROW&&(a==0&&!keyIsDown(SHIFT)||a==1&&keyIsDown(SHIFT))){
                         this.menu.combatant[a]=(this.menu.combatant[a]+constants.playerNumber-2)%constants.playerNumber+1
                         if(variants.mtg){
                             this.setupMtgManaChoice(a)
                         }
                     }
-                    if(code==RIGHT_ARROW&&(a==0&&inputs.lastKey[1]!=`Shift`||a==1&&inputs.lastKey[1]==`Shift`)){
+                    //if(code==RIGHT_ARROW&&(a==0&&inputs.lastKey[1]!=`Shift`||a==1&&inputs.lastKey[1]==`Shift`)){
+                    if(code==RIGHT_ARROW&&(a==0&&!keyIsDown(SHIFT)||a==1&&keyIsDown(SHIFT))){
                         this.menu.combatant[a]=this.menu.combatant[a]%constants.playerNumber+1
                         if(variants.mtg){
                             this.setupMtgManaChoice(a)
@@ -5006,13 +5010,15 @@ class battle{
                     }
                 }*/
                 if(code==UP_ARROW&&game.diff<types.diff.length-1){
-                    if(inputs.lastKey[1]==`Shift`){
+                    //if(inputs.lastKey[1]==`Shift`){
+                    if(keyIsDown(SHIFT)){
                         game.diff=types.diff.length-1
                     }else{
                         game.diff++
                     }
                 }else if(code==DOWN_ARROW&&game.diff>0){
-                    if(inputs.lastKey[1]==`Shift`){
+                    //if(inputs.lastKey[1]==`Shift`){
+                    if(keyIsDown(SHIFT)){
                         game.diff=0
                     }else{
                         game.diff--
