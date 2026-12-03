@@ -21396,6 +21396,16 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.rect(0,0,10,3)
             layer.rect(0,5,10,3)
         break
+        case 197:
+            layer.fill(90,95,100,fade)
+            regPoly(layer,0,0,6,24,10.8,0)
+            layer.stroke(180,fade)
+            layer.strokeWeight(1)
+            layer.noFill()
+            for(let b=0,lb=11;b<lb;b++){
+                layer.ellipse(-12+b*2.4,1.8+(b*1.5+b*b*0.3)%2.4,3.6,3.6)
+            }
+        break
         //mark g
     }
     layer.pop()
@@ -21594,4 +21604,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 194-Prismatic Bomb 2
 195-Diamond 2
 196-Event Pain
+197-Barbed Wire
 */

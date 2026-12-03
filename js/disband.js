@@ -6358,15 +6358,15 @@ types.disband=[
     },{
         name:'Attack\nShard S2',rarity:-1,list:-8,
         levels:[
-            {effect:[10,1],attack:8919,cost:1,target:[2,1,1],spec:[0,26],class:1},
-            {effect:[15,1],attack:8919,cost:1,target:[2,1,1],spec:[0,26],class:1},
-            {effect:[19,1],attack:8919,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[10,1],attack:12439,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[15,1],attack:12439,cost:1,target:[2,1,1],spec:[0,26],class:1},
+            {effect:[19,1],attack:12439,cost:1,target:[2,1,1],spec:[0,26],class:1},
         ],mtg:{
             rarity:-1,list:-8,color:[4],
             levels:[
-                {effect:[16,1],attack:8919,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
-                {effect:[24,1],attack:8919,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
-                {effect:[30,1],attack:8919,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[16,1],attack:12439,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[24,1],attack:12439,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
+                {effect:[30,1],attack:12439,cost:[4,-1],target:[2,1,1],spec:[0,26],class:1},
             ],
         },
     },{

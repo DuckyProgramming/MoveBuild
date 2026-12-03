@@ -3235,12 +3235,12 @@ function checkExists(start=-1,end=-1){
 		5752,//invalid light it up
 		5781,//invalid omnipotence
 		5868,//invalid halflife
-		5999,//macro beam, using a deprecated subcard
+		5999,6000,//macro beam, using a deprecated subcard
 		6032,//invalid seven hakus
 		6100,6333,//slash of future (now primed pulse)
 		6109,//invalid anaphel
 		6199,//invalid cleaver
-		6319,//wine and miracle, using a deprecated subcard
+		6319,6320,//wine and miracle, using a deprecated subcard
 		6399,//invalid circle of silence
 		6417,6477,6487,6542,6552,6553,6554,6556,6564,7084,
 		7085,12242,12243,12278,12279,12283,12284,12285,//draw to hand
@@ -3272,7 +3272,7 @@ function checkExists(start=-1,end=-1){
 
 		83,84,85,86,3595,7962,9974,10352,11671,11679,
 		11680,11681,11682,11975,12040,12041,12044,12049,
-		12050,12098,12433,//items
+		12050,12098,12440,//items
 	]
 	//771,1095,2338,3443,3450,3545,3546,4054,4055,4056,
 	//4057,4139,6649,8556,8678,//add "a" (rather than a number)

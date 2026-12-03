@@ -757,6 +757,9 @@ class itemManager{
                     this.battle.cardManagers[player].hand.addAbstract(findName('Step',types.card),0,this.battle.player[player],0,[1],[])
                 }
             break
+            case 126:
+                this.battle.cardManagers[player].hand.selfCall(6,[12440,[],11,[8,1,1]])
+            break
 
             //mark p
 

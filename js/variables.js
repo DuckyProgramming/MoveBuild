@@ -1714,7 +1714,7 @@ types={
         {name:'Decaf',internal:'Draw 3',id:25,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Draw 3 Cards'},
         {name:'Rusted Gear',internal:'1 Control',id:26,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Gain 1 Control'},
         //{name:'Spike Pads',internal:'Spike Tiles',id:27,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Place Spikes on\nAll Adjacent Tiles'},
-        {name:'Spike Pads',internal:'Spike Tiles',id:27,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Crate Spike Tiles\n3 Tiles Wide'},
+        {name:'Spike Pads',internal:'Spike Tiles',id:27,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Crate Spike Tiles\n3 Tiles Wide'},
         {name:'Metal Plating',internal:'10 Armor',id:28,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Gain 10 Armor'},
         {name:'Rigged Die',internal:'Redraw',id:29,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Redraw Your Hand'},
 
@@ -1824,6 +1824,7 @@ types={
         {name:'Melted Mortar',internal:'Double Block',id:123,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Add Block Equal to Your Block'},
         {name:'Confetti',internal:'1 Damage All 3 Times',id:124,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Deal [1D] to All Enemies 3 Times'},
         {name:'Starter Pack',internal:'Free Basic Cards',id:125,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Add 1 Strike, Defend,\nand Step to Hand\nThey Cost 0'},
+        {name:'Barbed Wire',internal:'Barbed Wire Tile',id:126,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Crate a Barbed Wire Tile'},
 
         {name:'Starflame Prototype',internal:'5 Strength/Burn',id:1001,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Gain 5 Strength,\nShuffle 5 Burns into Draw'},
         {name:'Cola',internal:'15 Heal/No Block',id:1002,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Heal 15 HP\nCan No Longer Gain Block'},

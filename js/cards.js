@@ -15249,13 +15249,13 @@ types.card=[
             ],
         },
     },{
-        name:'Tablet',rarity:1,list:6,
+        name:'Tablet',rarity:0,list:6,
         levels:[
             {effect:[[3],[3]],attack:[8,1719],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
             {effect:[[4],[4]],attack:[8,1719],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
             {effect:[[5],[5]],attack:[8,1719],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
         ],mtg:{
-            rarity:1,list:6,color:[2],
+            rarity:0,list:6,color:[2],
             levels:[
                 {effect:[[3],[3]],attack:[8,1719],cost:[2,2],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
                 {effect:[[4],[4]],attack:[8,1719],cost:[2,2],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
@@ -16033,20 +16033,6 @@ types.card=[
             ],
         },
     },{
-        name:'Drill',rarity:0,list:6,
-        levels:[
-            {effect:[12,1],attack:11223,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[17,1],attack:11223,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[20,1],attack:11223,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:0,list:6,color:[3],
-            levels:[
-                {effect:[18,1],attack:11223,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[26,1],attack:11223,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[32,1],attack:11223,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Install\nLinux',rarity:2,list:6,
         levels:[
             {effect:[18],attack:11468,cost:1,target:[29,1,1],spec:[2],class:11},
@@ -16215,17 +16201,31 @@ types.card=[
             ],
         },
     },{
-        name:'Jackhammer',rarity:0,list:6,
+        name:'Obstacles',rarity:1,list:6,
         levels:[
-            {effect:[9,1],attack:12417,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[14,1],attack:12417,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[18,1],attack:12417,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[],attack:12433,cost:1,target:[8,1,1],spec:[1],class:11},
+            {effect:[],attack:12433,cost:1,target:[8,1,1],spec:[],class:11},
+            {effect:[1],attack:12436,cost:1,target:[8,1,1],spec:[],class:11},
         ],mtg:{
-            rarity:0,list:6,color:[3],
+            rarity:1,list:6,color:[5],
             levels:[
-                {effect:[15,1],attack:12417,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[22,1],attack:12417,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[27,1],attack:12417,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[],attack:12433,cost:[5,5],target:[8,1,1],spec:[],class:11},
+                {effect:[],attack:12433,cost:[5,-1],target:[8,1,1],spec:[],class:11},
+                {effect:[],attack:12433,cost:[5],target:[8,1,1],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Trap',rarity:0,list:6,
+        levels:[
+            {effect:[],attack:12437,cost:0,target:[8,1,1],spec:[],class:11},
+            {effect:[],attack:12437,cost:0,target:[8,1,1],spec:[2],class:11},
+            {effect:[1],attack:12438,cost:0,target:[8,1,1],spec:[2],class:11},
+        ],mtg:{
+            rarity:0,list:6,color:[1],
+            levels:[
+                {effect:[],attack:12437,cost:[],target:[8,1,1],spec:[],class:11},
+                {effect:[],attack:12437,cost:[],target:[8,1,1],spec:[2],class:11},
+                {effect:[1],attack:12438,cost:[],target:[8,1,1],spec:[2],class:11},
             ],
         },
     },
@@ -31810,6 +31810,20 @@ types.card=[
                 {effect:[],attack:7082,cost:[],target:[0],spec:[1,64],class:11},
             ],
         },
+    },{
+        name:'Jackhammer',rarity:0,list:13,
+        levels:[
+            {effect:[9,1],attack:12417,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[14,1],attack:12417,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[18,1],attack:12417,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:0,list:13,color:[3],
+            levels:[
+                {effect:[15,1],attack:12417,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[22,1],attack:12417,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[27,1],attack:12417,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
     },
 
     //mark 13
@@ -47362,6 +47376,20 @@ types.card=[
                 {effect:[],attack:12330,cost:[1,1,3,3],target:[0],spec:[],class:4},
                 {effect:[],attack:12330,cost:[1,3,-1],target:[0],spec:[],class:4},
                 {effect:[],attack:12330,cost:[1,3],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Drill',rarity:0,list:20,
+        levels:[
+            {effect:[12,1],attack:11223,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[17,1],attack:11223,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[20,1],attack:11223,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:0,list:20,color:[3],
+            levels:[
+                {effect:[18,1],attack:11223,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[26,1],attack:11223,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[32,1],attack:11223,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },

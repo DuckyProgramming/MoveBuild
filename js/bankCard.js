@@ -9118,7 +9118,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 8805: string+=`Apply ${effect[0]} Shock\nIf Target Has Shock`; break
         case 8806: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nRemove Your Shock`; break
         case 8807: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nIf Something is Ahead,\nApply ${effect[1]} Shock`; break
-        case 8808: string+=`Remove Your Shock\nMove ${effect[0]} Tile${pl(effect[0])}`; break
+        case 8808: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nRemove Your Shock`; break
         case 8809: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf an Enemy With Freeze\nWas Hit, Repeat`; break
         case 8810: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nIncreases by ${effect[1]} When\nYou Lose Health`; break
         case 8811: string+=`Apply ${effect[0]} Poison\nto All Enemies\non Plant Tiles`; break
@@ -11043,7 +11043,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 10744: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nPer Unique Card\nClass in Hand +${effect[1]}`; break
         case 10745: string+=`Apply Indefinite Weak\nApply Indefinite Vulnerable`; break
         case 10746: string+=`Apply ${effect[0]} Shock\nin All Directions\nIf Targets Already\nHave Shock, Also\nDeal ${this.calculateEffect(effect[1],0)} Damage`; break
-        case 10747: string+=`Add Block Equal\nto Your Shock\nMove ${effect[0]} Tile${pl(effect[0])}`; break
+        case 10747: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nAdd Block Equal\nto Your Shock`; break
         case 10748: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDraw ${effect[1]} Claw${pl(effect[1])}`; break
         case 10749: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nRemove Your Shock`; break
         case 10750: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Played First,\nLose ${effect[1]} ${variants.mtg?`Random Mana`:`Energy`}`; break
@@ -12719,6 +12719,11 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12433: string+=`Create Spike Tiles\n3 Tiles Wide`; break
         case 12434: string+=`Gain Currency\nEqual to Your\nMissing Health`; break
         case 12435: string+=`Gain Currency\nEqual to Your\nMissing Health\nHeal ${this.calculateEffect(effect[0],4)} Health`; break
+        case 12436: string+=`Create Spike Tiles\n3 Tiles Wide\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12437: string+=`Create 1 Spike Tile`; break
+        case 12438: string+=`Create 1 Spike Tile\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12439: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nShuffle ${effect[1]} Strike But Exhaust${pl(effect[1])}\ninto Draw Pile`; break
+        case 12440: string+=`Create 1 Barbed Wire Tile`; break
 
         //mark p
         //mark q

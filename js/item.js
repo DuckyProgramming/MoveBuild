@@ -950,6 +950,9 @@ class item{
                     displaySymbol(this.layer,0,0,19,0,0.6,this.fade)
                     displaySymbol(this.layer,12,0,20,0,0.6,this.fade)
                 break
+                case 'Barbed Wire Tile':
+                    displaySymbol(this.layer,0,0,197,0,0.8,this.fade)
+                break
 
                 //mark b
 

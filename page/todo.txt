@@ -1,8 +1,10 @@
 CS 165 [CLEANING UP]
 CS 166 [ENDSIEG ULTIMATE]
 
-mutator - gain 1 strength, exhaust a random card in hand, add a copy of this card to hand
 terminal velocity but only triggers on an extra turn
+quickdraw - innate, exhaust, draw a gun and apply 1 vulnerable
+[spike anywhere]
+[when you gain weak, gain strength, and a counterpart to this]
 
 the darkest of matter
 

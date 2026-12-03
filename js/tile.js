@@ -539,7 +539,8 @@ class tile{
                 break
                 case 11:
                     this.layer.fill(100,60,20,this.fade*this.anim.part[a])
-                    this.layer.triangle(-16,0,16,0,0,-12)
+                    //this.layer.triangle(-16,0,16,0,0,-12)
+                    this.layer.triangle(-16,2,16,2,0,-10)
                 break
                 case 12:
                     this.layer.stroke(180,this.fade*this.anim.part[a])
@@ -570,7 +571,8 @@ class tile{
                 break
                 case 16:
                     this.layer.fill(240,this.fade*this.anim.part[a])
-                    regStar(this.layer,0,0,10,32,16,8,4,0)
+                    //regStar(this.layer,0,0,10,32,16,8,4,0)
+                    regStar(this.layer,0,0,10,30,15,8,4,0)
                 break
                 case 17:
                     this.layer.stroke(180,0,0,this.fade*this.anim.part[a])

@@ -353,7 +353,7 @@ class attack{
             case 12250: case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291:
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
-            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429:
+            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -460,7 +460,7 @@ class attack{
             case 11739: case 11740: case 11741: case 11742: case 11744: case 11751: case 11776: case 11790: case 11808: case 11809:
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
-            case 12229: case 12344: case 12350: case 12351: case 12433:
+            case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -9507,6 +9507,11 @@ class attack{
                         this.userCombatant.statusEffect('Knowledge',this.effect[1])
                         if(this.userCombatant.elemental){
                             this.userCombatant.addBlock(this.effect[2])
+                        }
+                    break
+                    case 12439:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.battle.dropDrawShuffle(this.player,findName('Strike But\nExhaust',types.card),0,0)
                         }
                     break
 
@@ -38345,19 +38350,18 @@ class attack{
                             this.userManager.hand.add(findName('Unbuild',types.card),0,0)
                         }
                     break
-                    case 10563: case 12433:
-                        let type10563=this.type==12433?1:19
-                        this.targetTile.addType(type10563)
+                    case 10563:
+                        this.targetTile.addType(19)
                         let offset10563=[transformDirection(0,this.relativeDirection-120),transformDirection(0,this.relativeDirection+120)]
                         let index10563=[
                             this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset10563[0][0],this.targetTile.tilePosition.y+offset10563[0][1]),
                             this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset10563[1][0],this.targetTile.tilePosition.y+offset10563[1][1])
                         ]
                         if(index10563[0]>=0){
-                            this.battle.tileManager.tiles[index10563[0]].addType(type10563)
+                            this.battle.tileManager.tiles[index10563[0]].addType(19)
                         }
                         if(index10563[1]>=0){
-                            this.battle.tileManager.tiles[index10563[1]].addType(type10563)
+                            this.battle.tileManager.tiles[index10563[1]].addType(19)
                         }
                     break
                     case 10585:
@@ -39098,6 +39102,45 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.userCombatant.addBlock(this.effect[1])
                         this.userCombatant.statusEffect('Radiation',this.effect[2])
+                    break
+                    case 12433:
+                        this.targetTile.addType(1)
+                        let offset12433=[transformDirection(0,this.relativeDirection-120),transformDirection(0,this.relativeDirection+120)]
+                        let index12433=[
+                            this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset12433[0][0],this.targetTile.tilePosition.y+offset12433[0][1]),
+                            this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset12433[1][0],this.targetTile.tilePosition.y+offset12433[1][1])
+                        ]
+                        if(index12433[0]>=0){
+                            this.battle.tileManager.tiles[index12433[0]].addType(1)
+                        }
+                        if(index12433[1]>=0){
+                            this.battle.tileManager.tiles[index12433[1]].addType(1)
+                        }
+                    break
+                    case 12436:
+                        this.targetTile.addType(1)
+                        let offset12436=[transformDirection(0,this.relativeDirection-120),transformDirection(0,this.relativeDirection+120)]
+                        let index12436=[
+                            this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset12436[0][0],this.targetTile.tilePosition.y+offset12436[0][1]),
+                            this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x+offset12436[1][0],this.targetTile.tilePosition.y+offset12436[1][1])
+                        ]
+                        if(index12436[0]>=0){
+                            this.battle.tileManager.tiles[index12436[0]].addType(1)
+                        }
+                        if(index12436[1]>=0){
+                            this.battle.tileManager.tiles[index12436[1]].addType(1)
+                        }
+                        this.userManager.draw(this.effect[0])
+                    break
+                    case 12437:
+                        this.targetTile.addType(1)
+                    break
+                    case 12438:
+                        this.targetTile.addType(1)
+                        this.userManager.draw(this.effect[0])
+                    break
+                    case 12440:
+                        this.targetTile.addType(12)
                     break
 
                 }
