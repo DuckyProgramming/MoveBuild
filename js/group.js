@@ -35,7 +35,7 @@ class group{
         this.costDownListing=[]
         this.finalPosition=0
         this.sendAmounts=[]
-        this.listKey=62
+        this.listKey=63
         this.listInput=[
             [0,4],
             [1,8],
@@ -93,6 +93,7 @@ class group{
             [59,68],
             [60,69],
             [61,70],
+            [62,71],
         ]
 
         this.reset()
@@ -5849,7 +5850,7 @@ class group{
                     this.anim[10],this.anim[11],this.anim[12],this.anim[14],this.anim[15],this.anim[16],this.anim[18],this.anim[19],this.anim[20],this.anim[21],
                     this.anim[22],this.anim[23],this.anim[25],this.anim[27],this.anim[28],max(this.anim[31],this.anim[34]),this.anim[32],this.anim[33],this.anim[26],max(this.anim[35],this.anim[36],this.anim[49]),
                     this.anim[37],this.anim[38],this.anim[39],max(this.anim[40],this.anim[53]),this.anim[41],this.anim[42],this.anim[45],this.anim[46],this.anim[47],this.anim[48],
-                    this.anim[50],this.anim[51],this.anim[52],this.anim[54],this.anim[55],this.anim[56],this.anim[57],this.anim[61],
+                    this.anim[50],this.anim[51],this.anim[52],this.anim[54],this.anim[55],this.anim[56],this.anim[57],this.anim[61],this.anim[62],
                 ]
                 for(let a=0,la=this.cards.length;a<la;a++){
                     if(this.cards[a].size<=1){
@@ -7392,6 +7393,15 @@ class group{
                 if(this.status[61]>0){
                     this.status[61]--
                 }
+            break
+            case 71:
+                for(let b=0,lb=this.status[62];b<lb;b++){
+                    if(this.cards[a].spec.includes(79)){
+                        this.cards[a].evolve++
+                        this.cards[a].callEvolveEffect()
+                    }
+                }
+                this.status[62]=0
             break
         }
     }

@@ -1759,6 +1759,10 @@ class card{
             case 12425:
                 userCombatant.statusEffect('Knowledge',this.effect[2])
             break
+            case 12469:
+                this.battle.cardManagers[this.player].draw(this.effect[0])
+                this.battle.cardManagers[this.player].hand.exhaust(this.effect[1])
+            break
         }
         if(userCombatant.getStatus('Rewind Cost Down')>0&&this.getCost(0)>0){
             this.costDown(0,[userCombatant.getStatus('Rewind Cost Down')])
@@ -3760,6 +3764,11 @@ class card{
                     this.exhaust=true
                 }
             break
+            case 12459:
+                if(userCombatant.turnStatus[7]>0){
+                    this.exhaust=true
+                }
+            break
         }
         if(this.spec.includes(88)){
             this.spec.splice(this.spec.indexOf(88),1)
@@ -4430,6 +4439,11 @@ class card{
                 break
                 case 12127:
                     this.costDown(2,[1])
+                break
+                case 12456:
+                    if(cardClass==2){
+                        this.deSize=true
+                    }
                 break
                 
             }
@@ -7859,6 +7873,7 @@ class card{
                         case 22: case 30: this.layer.stroke(240,this.fade*anim[a]); break
                         case 38: this.layer.stroke(25,225,175,this.fade*anim[a]); break
                         case 41: this.layer.stroke(255,175,255,this.fade*anim[a]); break
+                        case 48: this.layer.stroke(200,175,25,this.fade*anim[a]); break
                     }
                     this.layer.rect(0,0,this.width+2-stack*6,this.height+2-stack*6,max(0,5-stack*3))
                     switch(a){

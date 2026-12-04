@@ -353,7 +353,8 @@ class attack{
             case 12250: case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291:
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
-            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439:
+            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
+            case 12463: case 12466: case 12468:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -460,7 +461,8 @@ class attack{
             case 11739: case 11740: case 11741: case 11742: case 11744: case 11751: case 11776: case 11790: case 11808: case 11809:
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
-            case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440:
+            case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
+            case 12443: case 12444: case 12445: case 12446:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -3178,6 +3180,9 @@ class attack{
                         if(roll12318>=6){
                             this.targetCombatant.statusEffect('Stun',this.effect[1])
                         }
+                    break
+                    case 12449:
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.userCombatant.turnStatus[7]>0?2:1),this.user)
                     break
                     default:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -9514,6 +9519,18 @@ class attack{
                             this.battle.dropDrawShuffle(this.player,findName('Strike But\nExhaust',types.card),0,0)
                         }
                     break
+                    case 12459:
+                        if(this.userCombatant.turnStatus[7]>0){
+                            this.targetCombatant.statusEffect('Stun',this.effect[1])
+                        }
+                    break
+                    case 12466:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
+                        }
+                        this.targetCombatant.statusEffect('Take Damage',this.effect[0])
+                        this.userCombatant.statusEffect('Dark Matter Next Turn',this.effect[1])
+                    break
 
                 }
                 //mark 1s
@@ -10456,6 +10473,9 @@ class attack{
                             this.userManager.draw(this.effect[1])
                         }
                     break
+                    case 12450:
+                        this.userCombatant.addBlock(this.effect[0]*(this.userCombatant.turnStatus[7]>0?2:1))
+                    break
                     default:
                         this.userCombatant.addBlock(this.effect[0])
                     break
@@ -10475,7 +10495,7 @@ class attack{
                     case 50: case 6991: case 7725: case 9147:
                         this.userCombatant.statusEffect('Retain Block',this.effect[1])
                     break
-                    case 65:
+                    case 65: case 12456:
                         this.userCombatant.statusEffect('Cannot Add Block',this.effect[1])
                     break
                     case 95: case 2893:
@@ -17787,7 +17807,7 @@ class attack{
                         this.userCombatant.statusEffect('Temporary Damage Up',this.effect[0])
                     break
                     case 113: case 799: case 2306: case 2673: case 4032: case 7993: case 8509: case 9311: case 9312: case 9340:
-                    case 11383: case 11423:
+                    case 11383: case 11423: case 12451:
                         this.battle.addEnergy(this.effect[0],this.player)
                         this.userManager.draw(this.effect[1])
                     break
@@ -19726,16 +19746,16 @@ class attack{
                         this.battle.addSpecificEnergy(this.userManager.hand.numberAbstract(4,[[11]]),this.player,6)
                         this.userManager.draw(this.effect[0])
                     break
-                    case 4468: case 7994: case 11384:
+                    case 4468: case 7994: case 11384: case 12452:
                         this.battle.addSpecificEnergy(1,this.player,6)
                         this.userManager.draw(this.effect[0])
                     break
-                    case 4469: case 11385:
+                    case 4469: case 11385: case 12453:
                         this.battle.addSpecificEnergy(1,this.player,6)
                         this.battle.addSpecificEnergy(1,this.player,0)
                         this.userManager.draw(this.effect[0])
                     break
-                    case 4470: case 11386:
+                    case 4470: case 11386: case 12454:
                         this.battle.addSpecificEnergy(2,this.player,6)
                         this.userManager.draw(this.effect[0])
                     break
@@ -25133,6 +25153,15 @@ class attack{
                     case 12400: case 12401: case 12402:
                         this.battle.addEnergy(this.type-12398,this.player,6)
                     break
+                    case 12446:
+                        this.userCombatant.statusEffect('Weak Strength',this.effect[0])
+                    break
+                    case 12447:
+                        this.userCombatant.statusEffect('Vulnerable Dexterity',this.effect[0])
+                    break
+                    case 12461:
+                        this.userManager.hand.generalStatus(62,this.effect[0])
+                    break
 
                 }
                 //mark 4
@@ -25196,7 +25225,7 @@ class attack{
                     case 78:
                         this.userManager.randomEffect(2,5,[])
                     break
-                    case 93: case 9475:
+                    case 93: case 9475: case 12469:
                         this.battle.overlayManager.overlays[19][this.player].active=true
                         this.battle.overlayManager.overlays[19][this.player].activate()
                     break
@@ -32213,6 +32242,15 @@ class attack{
                         this.userCombatant.statusEffect('Knowledge',this.effect[2])
                         this.userCombatant.statusEffect('History',this.effect[3])
                     break
+                    case 12464:
+                        this.userCombatant.statusEffect('Extra Turn',1)
+                        this.userCombatant.statusEffect('Free Hand',1)
+                    break
+                    case 12470:
+                        if(this.userCombatant.interiorStatus[4]<=0){
+                            this.userCombatant.statusEffect('History',this.effect[0])
+                        }
+                    break
 
                 }
                 //mark 5
@@ -34259,6 +34297,10 @@ class attack{
                         this.userCombatant.statusEffect('History',this.effect[0])
                         this.userManager.draw(this.effect[1])
                         this.userManager.hand.rewindTop(this.effect[2])
+                    break
+                    case 12460:
+                        this.userCombatant.statusEffect('Radiation',this.effect[0])
+                        this.userCombatant.statusEffect('Block Next Turn',this.effect[1])
                     break
 
                 }
@@ -39142,6 +39184,44 @@ class attack{
                     case 12440:
                         this.targetTile.addType(12)
                     break
+                    case 12443:
+                        this.targetTile.addType(1)
+                        for(let a=0,la=5;a<la;a++){
+                            let index=this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x*(a+2)-this.userCombatant.tilePosition.x*(a+1),this.targetTile.tilePosition.y*(a+2)-this.userCombatant.tilePosition.y*(a+1))
+                            if(index>=0){
+                                this.battle.tileManager.tiles[index].addType(1)
+                            }
+                        }
+                    break
+                    case 12444:
+                        this.targetTile.addType(1)
+                        for(let a=0,la=5;a<la;a++){
+                            let index=this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x*(a+2)-this.userCombatant.tilePosition.x*(a+1),this.targetTile.tilePosition.y*(a+2)-this.userCombatant.tilePosition.y*(a+1))
+                            if(index>=0){
+                                this.battle.tileManager.tiles[index].addType(19)
+                            }
+                        }
+                        this.userManager.draw(this.effect[0])
+                    break
+                    case 12445:
+                        this.targetTile.addType(2)
+                        for(let a=0,la=5;a<la;a++){
+                            let index=this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x*(a+2)-this.userCombatant.tilePosition.x*(a+1),this.targetTile.tilePosition.y*(a+2)-this.userCombatant.tilePosition.y*(a+1))
+                            if(index>=0){
+                                this.battle.tileManager.tiles[index].addType(2)
+                            }
+                        }
+                    break
+                    case 12458:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        this.userCombatant.statusEffect('Radiation',this.effect[1]*this.userManager.hand.turnPlayed[11])
+                    break
+                    case 12468:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        if(this.userCombatant.getStatus('History')>0){
+                            this.userCombatant.statusEffect('History',this.effect[1])
+                        }
+                    break
 
                 }
                 //mark 8
@@ -39635,6 +39715,13 @@ class attack{
                     case 12089:
                         this.targetCombatant.statusEffect('Burn',this.effect[0])
                         this.battle.itemManager.process(this.player,[findName('Ammonium',types.item)],[findName('Hydrazine',types.item)])
+                    break
+                    case 12455:
+                        this.targetCombatant.statusEffect('No Damage Turn',this.effect[0])
+                    break
+                    case 12457:
+                        this.targetCombatant.statusEffect('No Damage Turn',this.effect[0])
+                        this.userManager.draw(this.effect[1])
                     break
 
                 }
@@ -43514,6 +43601,15 @@ class attack{
                     case 12435:
                         this.battle.addCurrency(floor(this.userCombatant.base.life-this.userCombatant.life),this.player)
                         this.userCombatant.heal(this.effect[0])
+                    break
+                    case 12448:
+                        this.targetCombatant.statusEffect('Vulnerable',this.effect[0])
+                        this.userManager.drawAbstract(this.effect[1],10,0,[25])
+                    break
+                    case 12462:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.battle.itemManager.addItem(findName('Shiny Coin',types.item),this.player)
+                        }
                     break
 
                 }
@@ -48212,6 +48308,18 @@ class attack{
                             this.userManager.hand.rewind(this.effect[2])
                         }
                     break
+                    case 12441:
+                        this.targetTile.addType(1)
+                    break
+                    case 12467:
+                        this.userCombatant.statusEffect('Intangible',this.effect[0])
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.randomEffect(2,13,[])
+                        }
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
+                        }
+                    break
 
                 }
                 //mark 12
@@ -48278,6 +48386,7 @@ class attack{
                         this.userCombatant.addBarrier(this.effect[0])
                     break
                     case 5520: case 6297: case 7694: case 7874: case 9203: case 9445: case 9491: case 11275: case 11323: case 11337:
+                    case 12465:
                         this.battle.combatantManager.areaAbstract(0,[this.effect[0]*this.energy,this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
                     break
                     case 5600:
@@ -48841,6 +48950,11 @@ class attack{
                     case 12324:
                         for(let a=0,la=this.effect[2];a<la;a++){
                             this.userManager.randomEffect(2,45,[0])
+                        }
+                    break
+                    case 12465:
+                        for(let a=0,la=this.effect[1]*this.energy;a<la;a++){
+                            this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
                         }
                     break
 
@@ -49776,6 +49890,12 @@ class attack{
                             case 11942:
                                 for(let a=0,la=this.effect[1];a<la;a++){
                                     this.userManager.hand.add(findName('Pristine',types.card),0,0)
+                                }
+                            break
+                            case 12442:
+                                let index12442=this.battle.tileManager.getTileIndex(this.targetCombatant.tilePosition.x,this.targetCombatant.tilePosition.y)
+                                if(index12442>=0){
+                                    this.battle.tileManager.tiles[index12442].addType(1)
                                 }
                             break
                         }

@@ -6212,6 +6212,9 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.line(-2.25,-3,2.25,3)
             layer.line(-2.25,-3,-3,-2.5)
             layer.line(2.25,3,3,2.5)
+            layer.noStroke()
+            layer.fill(100,fade)
+            layer.triangle(4.5,0,-2.25,-1.5,-2.25,1.5)
         break
         case 635:
             layer.fill(40,fade)
@@ -12523,6 +12526,41 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.ellipse(0,0,10)
             layer.line(0,0,0,-3.25)
             layer.line(0,0,2,2)
+        break
+        case 1125:
+            layer.fill(200,0,0,fade)
+            layer.triangle(0,6,-3,-3,3,-3)
+            layer.fill(255,50,50,fade)
+            layer.triangle(0,-6,-3,3,3,3)
+        break
+        case 1126:
+            layer.fill(0,150,255,fade)
+            layer.triangle(0,6,-3,-3,3,-3)
+            layer.fill(150,175,200,fade)
+            layer.triangle(0,-6,-3,3,3,3)
+        break
+        case 1127:
+            layer.fill(125,fade)
+            layer.stroke(100,fade)
+            layer.strokeWeight(1)
+            layer.rect(0,0,4.5,6,1)
+            layer.noStroke()
+            layer.fill(75,fade)
+            layer.rect(-5,0,2)
+            layer.fill(200,255,255,fade)
+            layer.quad(-3.2,0,0,-4,3.2,0,0,4)
+            layer.triangle(-0.6,-4.8,0.6,-4.8,0,-6)
+            layer.triangle(-0.6,4.8,0.6,4.8,0,6)
+        break
+        case 1128:
+            layer.fill(40,fade)
+            layer.ellipse(0,0,10)
+            layer.stroke(240,fade)
+            layer.strokeWeight(1)
+            layer.line(2.25,-3,-2.25,3)
+            layer.line(-2.25,-3,2.25,3)
+            layer.line(-2.25,-3,-3,-2.5)
+            layer.line(2.25,3,3,2.5)
         break
 
     }
@@ -21406,6 +21444,12 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
                 layer.ellipse(-12+b*2.4,1.8+(b*1.5+b*b*0.3)%2.4,3.6,3.6)
             }
         break
+        case 198:
+            layer.fill(255,50,50,fade)
+            layer.triangle(9,0,-4.5,-3,-4.5,3)
+            layer.fill(100,fade)
+            layer.triangle(4.5,0,-2.25,-1.5,-2.25,1.5)
+        break
         //mark g
     }
     layer.pop()
@@ -21605,4 +21649,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 195-Diamond 2
 196-Event Pain
 197-Barbed Wire
+198-Take Per Turn
 */

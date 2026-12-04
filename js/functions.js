@@ -2873,6 +2873,9 @@ function event(name){
     current.eventManagers.forEach(eventManager=>eventManager.setup())
     current.combatantManager.resetCombatants()
 }
+function rEvent(){
+	event(types.event[randin(current.eventManagers[0].listing.event)].name)
+}
 function status(name){
 	//return findList(name,current.combatantManager.combatants[0].status.name)
 	return findList(name,constants.status.name)
@@ -3272,7 +3275,7 @@ function checkExists(start=-1,end=-1){
 
 		83,84,85,86,3595,7962,9974,10352,11671,11679,
 		11680,11681,11682,11975,12040,12041,12044,12049,
-		12050,12098,12440,//items
+		12050,12098,12440,12463,//items
 	]
 	//771,1095,2338,3443,3450,3545,3546,4054,4055,4056,
 	//4057,4139,6649,8556,8678,//add "a" (rather than a number)

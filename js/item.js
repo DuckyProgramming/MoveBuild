@@ -953,6 +953,50 @@ class item{
                 case 'Barbed Wire Tile':
                     displaySymbol(this.layer,0,0,197,0,0.8,this.fade)
                 break
+                case 'Attack Redraw':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,14,0,1.5,this.fade)
+                break
+                case 'Defense Redraw':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,19,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,14,0,1.5,this.fade)
+                break
+                case 'Movement Redraw':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,13,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,14,0,1.5,this.fade)
+                break
+                case 'Skill Redraw':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,123,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,14,0,1.5,this.fade)
+                break
+                case 'Power Redraw':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,21,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,14,0,1.5,this.fade)
+                break
+                case 'Free Hand':
+                    displaySymbol(this.layer,0,0,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,-12,0,8,0,0.6,this.fade)
+                    displaySymbol(this.layer,12,0,8,0,0.6,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.8,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,1,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('0',0,0)
+                break
+                case '12 Damage Per Turn':
+                    displaySymbol(this.layer,-1,0,198,0,1.5,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('12',0,0)
+                break
 
                 //mark b
 

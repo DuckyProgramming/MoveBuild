@@ -9911,6 +9911,48 @@ types.invalid=[
                 {effect:[14],attack:1,cost:[],target:[2,1,1],spec:[1,2],class:1},
             ],
         },
+    },{
+        name:'Cube\nCosmos',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,6,6],attack:8352,cost:0,target:[1,1,1],spec:[],class:3},
+            {effect:[1,6,6,1],attack:5253,cost:0,target:[1,1,1],spec:[],class:3},
+            {effect:[1,6,6,2],attack:5253,cost:0,target:[1,1,1],spec:[],class:3},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[1,6,6,1],attack:5253,cost:[-1,-1],target:[1,1,1],spec:[],class:3},
+                {effect:[1,6,6,2],attack:5253,cost:[-1,-1],target:[1,1,1],spec:[],class:3},
+                {effect:[1,6,6,3],attack:5253,cost:[-1,-1],target:[1,1,1],spec:[],class:3},
+            ],
+        },
+    },{
+        name:'Time\nto Go',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:12375,cost:4,target:[0],spec:[1,2,64,79],class:11},
+            {effect:[1],attack:12375,cost:3,target:[0],spec:[1,2,64,79],class:11},
+            {effect:[1],attack:12375,cost:2,target:[0],spec:[1,2,64,79],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,4],
+            levels:[
+                {effect:[1],attack:12375,cost:[2,4,-1,-1,-1,-1],target:[0],spec:[1,64,79],class:11},
+                {effect:[1],attack:12375,cost:[2,4,-1,-1,-1],target:[0],spec:[1,64,79],class:11},
+                {effect:[1],attack:12375,cost:[2,4,-1,-1],target:[0],spec:[1,64,79],class:11},
+            ],
+        },
+    },{
+        name:'Aggravating\nArmor',rarity:-1,list:-8,
+        levels:[
+            {effect:[11,1],attack:3806,cost:1,target:[0],spec:[1],class:2},
+            {effect:[17,1],attack:3806,cost:1,target:[0],spec:[1],class:2},
+            {effect:[22,1],attack:3806,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,4],
+            levels:[
+                {effect:[20,1],attack:3806,cost:[1,4],target:[0],spec:[1],class:2},
+                {effect:[32,1],attack:3806,cost:[1,4],target:[0],spec:[1],class:2},
+                {effect:[40,1],attack:3806,cost:[9,-1],target:[0],spec:[1],class:2},
+            ],
+        },
     },
 
     //mark er

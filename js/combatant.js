@@ -112,7 +112,7 @@ constants.status={
         'Faith Draw','Moriya Talisman Temporary Strength','Rapid Invisible Per Turn','3+ Cost Vitality','Accurate Temporary Strength','Fatigue Scry Exhaust','Damage Cap Once','Damage Cap Once Per Turn','Process Draw','Process Block',
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
-        'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)',
+        'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -227,7 +227,7 @@ constants.status={
         0,0,0,0,0,0,2,0,0,0,//110
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
-        0,0,0,0,0,
+        0,0,0,0,0,0,0,2,
     ],
     /*
     0-none
@@ -351,13 +351,13 @@ constants.status={
         2,2,2,2,2,2,0,0,2,2,//110
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
-        2,2,2,2,2,
+        2,2,2,2,2,2,2,2,2,
     ]
     /*
     0-good
     1-bad
     2-nonclassified good
-    3-nonclassified bad,
+    3-nonclassified bad
     4-disband
     */
 }
@@ -493,8 +493,8 @@ class combatant{
         this.turnStatus=[0,0,0,0,0,0,0,0]
         //dodges,taken,life lost,heal,highrolls,lowrolls,accurate,extra turns
         this.resetTempStatus()
-        this.interiorStatus=[0,0,0,0]
-        //repeat extra turn 1,has done damage,total faith,total mantra
+        this.interiorStatus=[0,0,0,0,0]
+        //repeat extra turn 1,has done damage,total faith,total mantra,life lost
         for(let a=0;a<this.status.name.length;a++){
             this.status.main.push(0)
             this.status.next.push(0)
@@ -598,7 +598,7 @@ class combatant{
         this.constants()
         this.resetAnim()
         this.resetTempStatus()
-        this.interiorStatus=[0,0,0,0]
+        this.interiorStatus=[0,0,0,0,0]
         for(let a=0,la=this.status.main.length;a<la;a++){
             this.status.main[a]=0
             this.status.next[a]=0
@@ -1133,16 +1133,30 @@ class combatant{
                         this.subHealthBuff(2626/1945)
                         this.subAttackBuff([1,2,5],1.5)
                     }
-                    this.monologue={text:[
+                    this.monologue={angle:0,text:[
+                        'That... is a surprise,\nto be sure.',
                         'You really thought it\nwould be that easy?',
-                        'My entire life, I have\nserved the Management!',
-                        'I rose from a humble cadet\nto lead our fleets!',
-                        'I brought us to victory\nin the Sisters War!',
+                        'I have seen the other side.\nThere is nothing there.',
+                        'The last thing you want\nis for me to go back.',
+                        'I have lived\nfor 676 years...',
+                        `That's more time than you\ncould possibly imagine.`,
+                        'And for all of them, I have\nserved the Management!',
+                        'There is no more\nloyal man out there.',
+                        'I rose from a humble cadet\nto an Admiral!',
+                        'I earned my post leading\nour great fleets!',
+                        'I brought us victory\nin the Sisters War!',
                         'I besieged the heart of\nthe Grand Coalition!',
                         'I united the galaxy\nunder a single banner!',
-                        'I brought three centuries of\ndominance and prosperity!',
+                        'I freed the routes from\nthe tyranny of the pirates!',
+                        'I brought three centuries of\nhegemony and prosperity!',
+                        'I built the greatest navy\nthe world has ever seen!',
+                        'I reformed a nearly\ndegenerate political system!',
                         'I created a legacy that will\nlast ten thousand years!',
-                        'And I returned when the\nworld needed me most!',
+                        'I picked a worthy successor\nwhen I chose to step down!',
+                        'And I was beloved by\nthe populace the whole time!',
+                        'From the socialites of Origin\nto the miners of Rouxon!',
+                        'Now, I have returned when\nthe galaxy needs me most.',
+                        'A state of complete\nchaos everwhere...',
                         'And this is how I am\nrepaid by my subjects?',
                         'Not with a throne,\nbut with treachery?',
                         'There really is no\njustice in this world.',
@@ -6550,10 +6564,16 @@ class combatant{
                             if(this.id<this.battle.players&&this.battle.modded(254)){
                                 this.loseHealth(10)
                             }
+                            if(this.status.main[1125]>0){
+                                this.statusEffect('Strength',this.status.main[1125])
+                            }
                         break
                         case 'Vulnerable':
                             if(this.id<this.battle.players&&this.battle.modded(255)){
                                 this.loseHealth(10)
+                            }
+                            if(this.status.main[1126]>0){
+                                this.statusEffect('Dexterity',this.status.main[1126])
                             }
                         break
                         case 'Frail':
@@ -6956,6 +6976,7 @@ class combatant{
                 amount=this.status.main[1104]
             }
             this.turnStatus[2]+=amount
+            this.interiorStatus[4]+=amount
             this.life-=amount
             if(this.status.main[301]>0){
                 this.status.main[301]--
@@ -7420,6 +7441,8 @@ class combatant{
                     case 1112: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Sharp\nWord',types.card),0,constants.playerNumber+1)}} break
                     case 1113: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Shining\nMoon',types.card),0,constants.playerNumber+1)}} break
                     case 1116: if(this.id<this.battle.players){this.battle.overlayManager.overlays[7][this.id].active=true;this.battle.overlayManager.overlays[7][this.id].activate()} break
+                    case 1127: if(this.id<this.battle.players){this.battle.cardManagers[this.id].tempDraw.allFree=true} break
+                    case 1128: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Dark\nMatter',types.card),0,0)}} break
                 }
                 //mark tick
                 if(this.status.behavior[this.status.ticker[a]]==6
@@ -10015,6 +10038,14 @@ class combatant{
                 this.fades.skin.arms=0.15*(0.5+lsin(this.time*3)*0.5)
                 this.fades.mouth=0.5+lsin(this.time*3)*0.5
                 this.fades.eye=[0.5+lsin(this.time*3)*0.5,0.5+lsin(this.time*3)*0.5]
+            break
+            case 'Asshole':
+                let goal=this.position.y<180?1:this.position.y<220?0.5:0
+                if(this.monologue.angle>goal+0.025){
+                    this.monologue.angle-=0.05
+                }else if(this.monologue.angle<goal-0.025){
+                    this.monologue.angle+=0.05
+                }
             break
         }
     }

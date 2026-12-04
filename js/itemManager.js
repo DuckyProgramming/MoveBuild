@@ -389,9 +389,9 @@ class itemManager{
                 userCombatant.statusEffect('Armor',10*effectiveness)
             break
             case 29:
-                let amount=this.battle.cardManagers[player].hand.cards.length
+                let amount29=this.battle.cardManagers[player].hand.cards.length
                 this.battle.cardManagers[player].allEffect(2,2)
-                this.battle.cardManagers[player].draw(amount)
+                this.battle.cardManagers[player].draw(amount29)
             break
             case 30:
                 userCombatant.statusEffect('Regeneration',8*effectiveness)
@@ -759,6 +759,37 @@ class itemManager{
             break
             case 126:
                 this.battle.cardManagers[player].hand.selfCall(6,[12440,[],11,[8,1,1]])
+            break
+            case 127:
+                let amount127=this.battle.cardManagers[player].hand.cards.length
+                this.battle.cardManagers[player].allEffect(2,2)
+                this.battle.cardManagers[player].drawAbstract(amount127,0,0,[1])
+            break
+            case 128:
+                let amount128=this.battle.cardManagers[player].hand.cards.length
+                this.battle.cardManagers[player].allEffect(2,2)
+                this.battle.cardManagers[player].drawAbstract(amount128,0,0,[2])
+            break
+            case 129:
+                let amount129=this.battle.cardManagers[player].hand.cards.length
+                this.battle.cardManagers[player].allEffect(2,2)
+                this.battle.cardManagers[player].drawAbstract(amount129,0,0,[3])
+            break
+            case 130:
+                let amount130=this.battle.cardManagers[player].hand.cards.length
+                this.battle.cardManagers[player].allEffect(2,2)
+                this.battle.cardManagers[player].drawAbstract(amount130,0,0,[11])
+            break
+            case 131:
+                let amount131=this.battle.cardManagers[player].hand.cards.length
+                this.battle.cardManagers[player].allEffect(2,2)
+                this.battle.cardManagers[player].drawAbstract(amount131,0,0,[4])
+            break
+            case 132:
+                this.battle.cardManagers[player].allEffect(2,17)
+            break
+            case 133:
+                this.battle.cardManagers[player].hand.selfCall(6,[12463,[12*effectiveness],1,[2,1,3]])
             break
 
             //mark p

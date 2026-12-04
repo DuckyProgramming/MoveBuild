@@ -3822,7 +3822,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Shackle',rarity:-1,list:-8,
+        name:'Ramshackle',rarity:-1,list:-8,
         levels:[
             {effect:[6],attack:68,cost:0,target:[2,1,1],spec:[1],class:11},
             {effect:[8],attack:68,cost:0,target:[2,1,1],spec:[1],class:11},
@@ -15819,20 +15819,6 @@ types.disband=[
                 {effect:[12],attack:2181,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[18],attack:2181,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[22],attack:2181,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Side\nHook',rarity:-1,list:-8,
-        levels:[
-            {effect:[9,1,1],attack:268,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[14,1,1],attack:268,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[15,2,2],attack:268,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3],
-            levels:[
-                {effect:[14,1],attack:4256,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[21,1],attack:4256,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[24,2],attack:4257,cost:[3,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },{
@@ -44872,7 +44858,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Caltrops',rarity:-1,list:-8,
+        name:'Spikeballs',rarity:-1,list:-8,
         levels:[
             {effect:[2],attack:6738,cost:1,target:[0],spec:[],class:11},
             {effect:[3],attack:6738,cost:1,target:[0],spec:[],class:11},
@@ -68588,7 +68574,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Patience',rarity:-1,list:-8,
+        name:'Patient\nProcess',rarity:-1,list:-8,
         levels:[
             {effect:[1,1],attack:11383,cost:0,target:[0],spec:[],class:11},
             {effect:[1,2],attack:11383,cost:0,target:[0],spec:[],class:11},
@@ -68616,7 +68602,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Terminal\nVelocity',rarity:-1,list:-8,
+        name:'Ultimate\nVelocity',rarity:-1,list:-8,
         levels:[
             {effect:[7],attack:11395,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[11],attack:11395,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -68630,7 +68616,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Terminal\nPotential',rarity:-1,list:-8,
+        name:'Ultimate\nPotential',rarity:-1,list:-8,
         levels:[
             {effect:[11],attack:11396,cost:1,target:[0],spec:[],class:2},
             {effect:[16],attack:11396,cost:1,target:[0],spec:[],class:2},
@@ -69999,6 +69985,20 @@ types.disband=[
                 {effect:[14],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[21],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[26],attack:12308,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Cover and\nDuck',rarity:-1,list:-8,
+        levels:[
+            {effect:[14,1],attack:3650,cost:2,target:[0],spec:[1],class:2},
+            {effect:[24,1],attack:3650,cost:2,target:[0],spec:[1],class:2},
+            {effect:[32,1],attack:3650,cost:2,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,5],
+            levels:[
+                {effect:[20,1],attack:3650,cost:[2,5,-1],target:[0],spec:[1],class:2},
+                {effect:[32,1],attack:3650,cost:[2,5,-1],target:[0],spec:[1],class:2},
+                {effect:[40,1],attack:3650,cost:[2,5,-1],target:[0],spec:[1],class:2},
             ],
         },
     },

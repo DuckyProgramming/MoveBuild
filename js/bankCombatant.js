@@ -15882,16 +15882,32 @@ combatant.prototype.display=function(){
                     this.layer.line(lsin(this.anim.direction)*15+lcos(this.anim.direction)*5.5,-80,lsin(this.anim.direction)*15+lcos(this.anim.direction)*6.5,-80)
                     this.layer.line(lsin(this.anim.direction)*15+lcos(this.anim.direction)*6.5,-80,lsin(this.anim.direction)*15+lcos(this.anim.direction)*8,-80.5)
                 }
-                if(this.name=='Asshole'&&this.time<(this.monologue.text.length*2)*120){
+                //if(this.name=='Asshole'&&this.time<(this.monologue.text.length*2)*120){
+                if(this.name=='Asshole'&&this.time<(this.monologue.text.length*2)*180){
                     for(let a=0,la=this.monologue.text.length;a<la;a++){
-                        if(this.time>(a+1)*120&&this.time<(a+1.8)*120){
-                            let fade=this.fade*min((this.time-(a+1)*120)/30,((a+1.8)*120-this.time)/30)
+                        //if(this.time>(a+1)*120&&this.time<(a+1.8)*120){
+                        if(this.time>(a+1)*180&&this.time<(a+1.8)*180){
+                            let ls=lsin(this.monologue.angle*60)
+                            let lc=lcos(this.monologue.angle*60)
+                            //let fade=this.fade*min((this.time-(a+1)*120)/30,((a+1.8)*120-this.time)/30)
+                            let fade=this.fade*min((this.time-(a+1)*180)/30,((a+1.8)*180-this.time)/30)
                             this.layer.fill(240,240,240,fade)
-                            this.layer.rect(0,-160,200,60,20)
-                            this.layer.triangle(-5,-130,5,-130,0,-110)
+                            //this.layer.rect(0,-160,200,60,20)
+                            //this.layer.rect(80*ls,-84-80*lc,220,60,20)
+                            //this.layer.triangle(-5,-130,5,-130,0,-110)
+                            this.layer.rect(160*ls,-34-130*lc,220,60,20)
+                            this.layer.triangle(
+                                80*ls,-4-110*lc,
+                                100*ls-5,-4-130*lc,
+                                100*ls+5,-4-130*lc,
+                                /*50*ls-5*lc,-84-50*lc-5*ls,
+                                50*ls+5*lc,-84-50*lc+5*ls,*/
+                            )
                             this.layer.fill(0,0,0,fade)
                             this.layer.textSize(15)
-                            this.layer.text(this.monologue.text[a],0,-160)
+                            //this.layer.text(this.monologue.text[a],0,-160)
+                            //this.layer.text(this.monologue.text[a],80*ls,-84-80*lc)
+                            this.layer.text(this.monologue.text[a],160*ls,-34-130*lc)
                         }
                     }
                 }
