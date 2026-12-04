@@ -25,6 +25,7 @@ outClassCosts: view costs by character and class
 outClass: view classes by character
 outEncounter: view encounter listing
 outEncounterOld: deprecated version of the above
+outEvent: view event listing
 outItem: view item listing
 outItemCard: view number of cards that mention certain items
 outListing: view listing of cards
@@ -1863,7 +1864,7 @@ function arcMid3(layer,keypoints,side){
 	}
 }
 function specialCost(card){
-	return card.spec.includes(5)||card.spec.includes(11)||card.spec.includes(21)||card.spec.includes(35)||card.spec.includes(40)||card.spec.includes(41)||card.spec.includes(55)||card.spec.includes(58)||card.spec.includes(59)||card.spec.includes(67)
+	return card.spec.includes(5)||card.spec.includes(11)||card.spec.includes(21)||card.spec.includes(35)||card.spec.includes(40)||card.spec.includes(41)||card.spec.includes(55)||card.spec.includes(58)||card.spec.includes(59)||card.spec.includes(67)||card.spec.includes(92)
 }
 function legalTarget(type,lengthStart,lengthEnd,x,y){
 	switch(type){
@@ -4110,6 +4111,10 @@ Bosses:${current.nodeManager.listing.static[3][2].length}/2
 (${current.nodeManager.listing.name[3][2].join(',')})
 Total:${current.nodeManager.listing.static[3][1].length+current.nodeManager.listing.static[3][2].length}/6
 	`)
+}
+function outEvent(){
+	let manager=current.eventManagers==undefined?new eventManager(current.layer,current,0):current.eventManagers[0]
+	console.log(`Events: ${manager.listing.event.length}/${manager.listing.all.length}`)
 }
 function outItem(){
 	let manager=current.relicManager==undefined?new itemManager(current.layer,current):current.itemManager

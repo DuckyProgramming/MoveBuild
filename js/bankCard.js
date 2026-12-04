@@ -9683,8 +9683,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 9373: string+=`When You Overdose\non Caffeine,\nGain (E) (E)`; break
         case 9374: string+=`When You Overdose\non Caffeine,\nGain ${effect[0]} Strength`; break
         case 9375: string+=`Gain ${effect[0]} Strength\nIf You Have No Caffeine,\nLose ${effect[1]} Health`; break
-        case 9376: string+=`Gain ${effect[0]} Strength\nLose ${effect[1]} Health`; break
-        case 9377: string+=`Gain ${effect[0]} Dexterity\nLose ${effect[1]} Health`; break
+        case 9376: string+=`Gain ${effect[0]} Strength\nLose ${effect[1]} Health Next Turn`; break
+        case 9377: string+=`Gain ${effect[0]} Dexterity\nLose ${effect[1]} Health Next Turn`; break
         case 9378: string+=`Defenses and Skills\nCost ${effect[0]} Less\nUntil You Lose Health`; break
         case 9379: string+=`Every Turn, a Random\nAttack Costs ${effect[0]} Less`; break
         case 9380: string+=`Every Turn, a Random\nDefense Costs ${effect[0]} Less`; break
@@ -12760,6 +12760,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12474: string+=`Gain ${effect[0]} Intangible\nNow and Every\n3 Turns`; break
         case 12475: string+=`Add ${effect[0]} Miracle${pl(effect[0])}\nto Hand and\nGain ${effect[1]} Dexterity\nin 2 Turns`; break
         case 12476: string+=`Discover a Power\nIt Costs 0\nGain ${effect[0]} Faith\nLose ${effect[1]} Health`; break
+
+        case 12477: string+=`While in Your Deck,\nYour Card Rewards\nare Rarer`; break
 
         //mark p
         //mark q

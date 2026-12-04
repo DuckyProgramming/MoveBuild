@@ -27,45 +27,11 @@ doom blade - target loses 25 health, take damage equal to target's health
 
 rewrite every fucking event
 
-bring back the event with lucky charm but now it gives you rarer cards?
-[merge vampires and embrace pain]
-black lotus is an event card now and you can buy it as part of some event
-    isn't there a card collector event can't he just sell it
-library event - you can now steal a book, which gives you grimroire page as an item
-    [new grimoire page - now it says discover a rare card, it costs 0]
-    [new item - glass scultpure - pick a character and transform one of your cards into a card from that character]
-[merge dropped book with bookstore]
-[merge the 2 free item events]
-[merge the alley with back-alley deal and its rng which one you get]
-[merge hitman with the murderer - if you help the murderer he can pay you back by shooting the boss]
-the past
-    erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
-    search the past - get a relic from the first 2 stashes
-    study the past - you can lose max health to get managerial history
-    the future is better - make a card in your deck duplicate once
-[energized jade now includes the -1 boss energy as part of its effect]
-[if you pay your taxes (-1000) you remove a card]
-[goddess of poverty more like fairy of poverty, +1 option (poverty charm)]
-? replace 10 foot pole with a relic that lets you choose one of 2 events when you enter unknown
-[merge leyman brothers and financial products]
-[remove management fort]
-advanced orders - world 1, the operator asks if you want anything
-    order a card - choose any card from your character to get, but only in act 3
-    [same thing but for relics]
-[the collector - merge coin flip with trade offer]
-[refills is attached to the rebottler event now]
-[if you really run out of ideas, you can just make any event have an attached fight]
 [merge drinking contest with the bar fight event (if you try to leave you may get into a fight)]
 [merge duplication rock with duck mines, you buy a geode to dupe for a stupid high price]
     also aluminum mine, can get foil for free
-mixtures lose only 4 health now
-    steroids and ketosis are equal to mixtures
 [merge the monkey events - you can get a relic but fight monkey gangsters]
-[shoot punching bag] [shoot mausoleum]
-[donut (now donut shop) gives 3 relics now]
-[the trial]
 [shining light - lose 20 health for 2 upgrades that you can pick]
-[magic man - purify is more expensive now]
 [corruption - 400 for folly (or some other relic)]
 change to fight club - it now picks an enemy to fight from 3 options
     billy beatup
@@ -81,9 +47,6 @@ council of spirits can now give cracked urn
 [merge dead soldier with hvm garrison]
 antiquarian new option - beat him up, gain a random relic and leave
 same for item shop
-[upscaling prices are too small]
-[shoot the message]
-[remove cardboard box]
 [scrap ooze cost increases]
 [merge navigator's shed with smith's forge, also you can fight them now for geneva contravention]
 survival notes - when you can't add block, you can
@@ -94,16 +57,14 @@ ducktek disputes lets you pick the colorless cards [also shouldn't be until worl
 switch mystery machine options 2 and 3
 if you don't pay for late night barbecue she can come back in a later event to waste your time
 [the candidate - debate as an option, you tell him the admiral-manager is better, get a relic that puts dev cards in the pool (they aren't usually anymore)]
-shadow fairies let you make the card cost energy next turn
 furnace only appears world 1
 double split experiment - you can fight him now (remove phd from the regular enemy pool)
 duck hunt - you can now fight with hunterbob by your side
 merge terminate the tower and canyon
-you can kill bowlder duck now
+? you can kill bowler duck now
 merge gaming with target practice [aim training]
 merge broken bridge with the furnace [lose ? random cards as an option]
 merge sct fighters with isolated post
-merge negotiator and security job
 sick duck is an event combat now (contaminated duck)
 remove the randomness from netherworld party
 merge hotel room and broken elevator (something seems to be wrong with the elevator, enter the vents or sweep for bugs)
@@ -120,6 +81,17 @@ short sentence - meet the counterfeiter in jail or break out to not lose health
 steal from the ducksquad - get a badge that causes all future ducks to deal less damage to you
 more character details (age, hometown, occupation)
     quiz event on that to replace guess the damage (who is from x city?)
+the past
+    erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
+    search the past - get a relic from the first 2 stashes
+    study the past - you can lose max health to get managerial history
+    the future is better - make a card in your deck duplicate once
+[goddess of poverty more like fairy of poverty, +1 option (poverty charm)]
+advanced orders - world 1, the operator asks if you want anything
+    order a card - choose any card from your character to get, but only in act 3
+    [same thing but for relics]
+[the trial]
+[160 events!]
 
 event relics are marked as event now rather than unlisted (rarity -2)
 do this after all the events are finalized so we don't get listing issues
@@ -128,6 +100,8 @@ there's hella not the right number of relics rn
 crystalline pillow - when you heal at a rest site, a random card becomes shiny
 split frozen wisdom
 split enlightened duck
+a relic that lets you choose one of 2 events when you enter unknown
+[new item - glass scultpure - pick a character and transform one of your cards into a card from that character]
 
 fernando overalls ugly
 

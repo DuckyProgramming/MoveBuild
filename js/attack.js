@@ -22967,11 +22967,11 @@ class attack{
                     break
                     case 9376:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
-                        this.userCombatant.loseHealth(this.effect[1])
+                        this.userCombatant.statusEffect('Lose Health',this.effect[1])
                     break
                     case 9377:
                         this.userCombatant.statusEffect('Dexterity',this.effect[0])
-                        this.userCombatant.loseHealth(this.effect[1])
+                        this.userCombatant.statusEffect('Lose Health',this.effect[1])
                     break
                     case 9378:
                         this.userCombatant.statusEffect('Fragile Skill Cost Down',this.effect[0])
@@ -26554,7 +26554,8 @@ class attack{
                         let result2950=this.userManager.drawReturn(this.effect[0])
                         for(let a=0,la=result2950.length;a<la;a++){
                             if(variants.mtg){
-                                if(result2950[a].specialCost){
+                                //if(result2950[a].specialCost){
+                                if(specialCost(result2950[a])){
                                     this.battle.addSpecificEnergy(max(0,result2950[0].cost[0]),this.player,0)
                                 }else{
                                     for(let b=0,lb=result2950[a].cost.length;b<lb;b++){

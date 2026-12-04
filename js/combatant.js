@@ -9596,8 +9596,9 @@ class combatant{
                 if(this.spec.includes(18)){
                     let player=this.battle.turn.main>=0&&this.battle.turn.main<this.battle.players?this.battle.turn.main:floor(random(0,this.battle.players))
                     this.battle.overlayManager.overlays[25][player].active=true
-                    this.battle.overlayManager.overlays[25][player].activate([0,[
-                        {type:2,value:[]}]])
+                    /*this.battle.overlayManager.overlays[25][player].activate([0,[
+                        {type:2,value:[]}]])*/
+                    this.battle.overlayManager.overlays[25][player].activate([0,[{type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]}]])
                 }
                 if(this.name=='Prestige'&&this.base.life>(game.ascend>=31?10:20)){
                     this.doubleHalf()

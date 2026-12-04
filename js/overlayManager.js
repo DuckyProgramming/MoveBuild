@@ -208,6 +208,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[130])],//double attack or defense
                     [new overlay(this.layer,this.battle,0,2,[132])],//scry, exhaust top, no return
                     [new overlay(this.layer,this.battle,0,21,[1,0])],//pick a character for locked archive
+                    [new overlay(this.layer,this.battle,0,2,[133])],//make card delayed-costing, no return, 200
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

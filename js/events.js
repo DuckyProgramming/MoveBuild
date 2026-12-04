@@ -317,7 +317,7 @@ types.event=[
         name:'',id:0,list:-1,
         pages:[],
     },{
-        name:'Dropped Book',id:1,list:0,
+        name:'Dropped Book',id:1,list:-1,
         pages:[
             {
                 desc:
@@ -589,7 +589,7 @@ far away before they can get after you.`,
             },
         ],
     },{
-        name:'The Alley',id:10,list:0,
+        name:'The Alley',id:10,list:-1,
         pages:[
             {
                 desc:
@@ -632,7 +632,7 @@ You can feel power emanating from within, but nothing inside it feels new.`,
             },
         ],
     },{
-        name:'Cardboard Box',id:12,list:0,
+        name:'Cardboard Box',id:12,list:-1,
         pages:[
             {
                 desc:
@@ -722,7 +722,7 @@ and more money streams out.`,
             },
         ],
     },{
-        name:'Punching Bag',id:15,list:0,
+        name:'Punching Bag',id:15,list:-1,
         pages:[
             {
                 desc:
@@ -749,7 +749,7 @@ You finish up and leave the area.`,
             },
         ],
     },{
-        name:'Back-Alley Deal',id:16,list:0,
+        name:'Back-Alley Deal',id:16,list:-1,
         pages:[
             {
                 desc:
@@ -807,7 +807,7 @@ but you've gotten what you need.`,
             },
         ],
     },{
-        name:'Donut',id:18,list:0,
+        name:'Donut',id:18,list:-1,
         pages:[
             {
                 desc:
@@ -863,7 +863,7 @@ wondering what it might have been.`,
             },
         ],
     },{
-        name:'Magic Man',id:20,list:0,
+        name:'Magic Pan',id:20,list:-1,
         pages:[
             {
                 desc:
@@ -1158,7 +1158,7 @@ While he's distracted, you escape.`,
             },
         ],
     },{
-        name:'Mausoleum',id:29,list:0,
+        name:'Mausoleum',id:29,list:-1,
         pages:[
             {
                 desc:
@@ -1277,7 +1277,7 @@ You have shame.`,
             },
         ],
     },{
-        name:'Vampires',id:32,list:0,
+        name:'Old Vampires',id:32,list:-1,
         pages:[
             {
                 desc:
@@ -1736,7 +1736,7 @@ and explodes in your face.`,
             },
         ],
     },{
-        name:'Upscaling',id:45,list:0,
+        name:'Upscaling',id:45,list:-1,
         pages:[
             {
                 desc:
@@ -1803,7 +1803,7 @@ it quickly devours it and hands you a box.`,
             },
         ],
     },{
-        name:'Crossroads',id:47,list:0,
+        name:'Crossroads',id:47,list:-1,
         pages:[
             {
                 desc:
@@ -1826,7 +1826,7 @@ If the Management has four of these on every ship,
 they have no reason to even try to fight.
 That's probably enough firepower to destroy entire planets...`,
                 option:['Beautiful?'],
-                optionDesc:['Gain an Item'],
+                optionDesc:['Gain an Item - Starflame Prototype'],
                 link:[-1],
             },{
                 desc:
@@ -1940,7 +1940,7 @@ the parts are above regulated levels."
 and pulls out a bottle containing suspicious brown liquid.
 "Enjoy your drink!"`,
                 option:['Take it'],
-                optionDesc:['Gain an Item'],
+                optionDesc:['Gain an Item - Cola'],
                 link:[-1],
             },{
                 desc:`You leave them to do their business alone.`,
@@ -1979,7 +1979,7 @@ He thanks you for your time as you leave.`,
             },
         ],
     },{
-        name:'The Message',id:52,list:0,
+        name:'The Message',id:52,list:-1,
         pages:[
             {
                 desc:
@@ -2470,7 +2470,7 @@ take your opportunity to escape.`,
             },
         ],
     },{
-        name:'The Hitman',id:66,list:0,
+        name:'The Hitman',id:66,list:-1,
         pages:[
             {
                 desc:
@@ -2588,7 +2588,7 @@ made a counterweapon to their machines!"`,
             },
         ],
     },{
-        name:'Purify the Energy',id:70,list:0,
+        name:'Purify the Land',id:70,list:-1,
         pages:[
             {
                 desc:
@@ -2630,7 +2630,7 @@ on the wall with details about each upcoming stop.`,
             },
         ],
     },{
-        name:'Too Lucky',id:72,list:-1,
+        name:'Too Lucky',id:72,list:0,
         pages:[
             {
                 desc:
@@ -2678,7 +2678,7 @@ seems to have decreased somewhat.`,
             },
         ],
     },{
-        name:'The Trader',id:73,list:0,
+        name:'Top Trader',id:73,list:-1,
         pages:[
             {
                 desc:
@@ -2845,7 +2845,7 @@ proof of donation, and leave.`,
             },
         ],
     },{
-        name:'Shadow Fairies',id:78,list:0,
+        name:'Old Shadow Fairies',id:78,list:-1,
         pages:[
             {
                 desc:
@@ -2954,7 +2954,7 @@ Suddenly one of them notices you and pulls you over.
             },
         ],
     },{
-        name:'Embrace Pain',id:82,list:0,
+        name:'Embrace Pain',id:82,list:-1,
         pages:[
             {
                 desc:
@@ -3078,7 +3078,7 @@ you feel quite a lot weaker now.`,
             },
         ],
     },{
-        name:'The Murderer',id:87,list:0,
+        name:'Jeff the Killer',id:87,list:-1,
         pages:[
             {
                 desc:
@@ -3168,7 +3168,7 @@ doesn't look useful, but maybe there's more valuable items within.`,
             },
         ],
     },{
-        name:'Bookstore',id:90,list:0,
+        name:'Rental Bookstore',id:90,list:-1,
         pages:[
             {
                 desc:
@@ -3353,7 +3353,7 @@ Seeing him knocked out, you take what you find on him.`,
             },
         ],
     },{
-        name:'Coin Flip',id:98,list:0,
+        name:'Coin Flip',id:98,list:-1,
         pages:[
             {
                 desc:
@@ -3937,7 +3937,7 @@ forces unable to catch you in the terrain.`,
             },
         ],
     },{
-        name:'The Negotiator',id:117,list:0,
+        name:'The Negotiator',id:117,list:-1,
         pages:[
             {
                 desc:
@@ -4006,7 +4006,7 @@ The informant isn't confirmed to be real, after all.`,
             },
         ],
     },{
-        name:'Security Detail',id:120,list:0,
+        name:'Security Personnel',id:120,list:-1,
         pages:[
             {
                 desc:
@@ -4688,7 +4688,7 @@ for a good price," he offers.`,
             },
         ],
     },{
-        name:'Card Collector',id:140,list:0,
+        name:'Card Collector',id:140,list:-1,
         pages:[
             {
                 desc:
@@ -4909,7 +4909,7 @@ safely to the Management outpost.`,
             },
         ],
     },{
-        name:'Tax Collector',id:148,list:0,
+        name:'Tax Collector',id:148,list:-1,
         pages:[
             {
                 desc:
@@ -5070,7 +5070,7 @@ the way out, though, and it's been some time before you're free.`,
             },
         ],
     },{
-        name:'Rebottler',id:154,list:0,
+        name:'Rebottler',id:154,list:-1,
         pages:[
             {
                 desc:
@@ -6224,7 +6224,7 @@ something of value for you to learn.`,
             },
         ],
     },{
-        name:'Leyman Brothers',id:187,list:0,
+        name:'Broke Brothers',id:187,list:-1,
         pages:[
             {
                 desc:
@@ -6271,7 +6271,7 @@ You're completely screwed.`,
             },
         ],
     },{
-        name:'Management Fort',id:189,list:0,
+        name:'Management Fort',id:189,list:-1,
         pages:[
             {
                 desc:
@@ -6864,6 +6864,612 @@ Maybe the Admiral-Manager's rule won't be so bad.`,
                 link:[-1],
             },
         ],
+    },{
+        name:'Vampires',id:204,list:0,
+        pages:[
+            {
+                desc:
+`You notice a group of hooded figures on
+the street, performing an unknown ritual.
+As you approach, they turn to you in unison.
+The largest smiles and extends a hand toward you.
+"Join us, |0|, and feel the power."`,
+                option:['Accept','Just a Nibble','Refuse'],
+                optionDesc:['Lose 25% Max Health, Remove All Basic Attacks','Make a Card Health-Costing',''],
+                link:[1,2,3],
+            },{
+                desc:
+`He pulls you forward and sinks his teeth through your neck.
+You feel a dark force moving through your body from the bite.\n
+You wake up some time later, alone and hungry.`,
+                option:['You Must Feed'],
+                optionDesc:['Add 4 Bites to Deck'],
+                link:[-1],
+            },{
+                desc:
+`He takes just a small nibble from your wrist before backing
+away. You feel something or other spreading from the wound,
+but it doesn't make it far before dissipating.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1,1],
+            },{
+                desc:
+`You move back and prepare your weapon.
+The figure sighs and turns to leave.
+The group morphs into fog and disappear,
+leaving you alone once more.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Shadow Fairies',id:205,list:0,
+        pages:[
+            {
+                desc:
+`A group of dark fairies flutter around a lantern, making
+a variety of sounds that seem to beckon for you to go
+over and investigate. But they pay no attention to you.`,
+                option:['Join Them','Watch Them','Run'],
+                optionDesc:['Lose 20 Health, Remove All Basic Defenses','Make a Card Delayed-Costing',''],
+                link:[1,2],
+            },{
+                desc:
+`As you approach, the fairies disperse, before
+flying individually towards you and being absorbed.
+The darkness passes, light returning to the area around
+the lantern, but where did the darkness really go?`,
+                option:['The Darkness Continues'],
+                optionDesc:['Add 4 Shades to Deck'],
+                link:[-1],
+            },{
+                desc:
+`A little time passes as you calmly watch them rotate.
+Realizing you don't intend to make a move, one of them
+gets curious and, before you can escape, flies into you,
+disappearing suddenly.
+Confused by the ordeal, you run off.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'They ignore you as you turn to leave.',
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Collector of Rare Cards',id:206,list:0,
+        pages:[
+            {
+                desc:
+`A duck approaches you, several valuable-looking
+cards in his hand. He offers to trade.`,
+                option:['Trade a Card','Pay Him','Ask For His Best','Decline'],
+                optionDesc:['','Lose 150 Currency, Add a Rare Card','Lose 300 Currency, Add a Card - Black Lotus',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`He takes your card, and you take a look at his wares.
+You can take one card of your choice.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`He takes your money, and you take a look at his wares.
+You can take one card of your choice.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`He takes your massive sum of money gladly.
+In return, you get the card he's been treasuring for years.
+There's a bit of somberness in his voice as he hands it
+over, but you can tell he's also happy to have made a profit.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You don't want his cards.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Hidden Library',id:207,list:0,
+        pages:[
+            {
+                desc:
+`You find a large, but abandoned building.
+The label on the front marks it to be a library.
+Entering, you see rows upon rows of books,
+and many spots to read in.`,
+                option:['Read','Sleep'],
+                optionDesc:['',''],
+                link:[1,4],
+            },{
+                desc:
+`You quickly find the library's collection is
+much larger than you initially thought. The rows go on
+for about as far as you can see. You probably don't
+have enough time to read much, but there's lots
+of options, from history to the magical arts.`,
+                option:['Look For Books','Steel Something'],
+                optionDesc:['Add a Card','Gain an Item - Grimroire Page'],
+                link:[2,3],
+            },{
+                desc:
+`The book details a group of colonists who left Terra
+to preserve the culture destroyed in Americanization.
+RekTrek Inc.'s leadership personally met with the
+colonists' leader to negotiate the travel expenses.`,
+                option:['Interesting Story'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The magical collection of the library proves to
+be in pretty poor condition, many of the tomes
+having not been opened in what may be decades.
+Without the time to decipher the outdated text,
+you decide to tear a page out and keep it.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You decide that you need to recover,
+and that you don't have time for reading.
+You wake up feeling refreshed.`,
+                option:['Done'],
+                optionDesc:['Heal 25 Health'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Bookstore',id:208,list:0,
+        pages:[
+            {
+                desc:
+`You find a bookstore ahead of yourself, quaint and empty,
+except for a girl tending the shelves. As you enter, she asks
+you if you'd like to buy something. There are also a few
+books left in the corner that couldn't be in worse condition.
+"I'm throwing those out", she tells you.`,
+                option:['Buy a Book','Take From the Corner','Decline'],
+                optionDesc:['Lose 125 Currency','Lose 4 Health, Add a Card',''],
+                link:[1,2],
+            },{
+                desc:'Paying her, you look to find a book you like.',
+                option:['Take a Book','Take a Book','Take a Book'],
+                optionDesc:['Add a Relic - A Brief History of Time','Add a Relic - The Road to Reality','Add a Relic - Innumeracy'],
+                link:[-1,-1,-1],
+            },{
+                desc:
+`You take one of the books from the corner, free of charge.
+When you go outside and open it, however, it explodes in a
+cloud of dust directly into your face.
+Eventually, you recover and manage to read it.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You look over the books and choose not to buy.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you leave, she notices that you have another book
+already with you. "What book is that with you?" she calls out.
+"I know that one! I've always wanted it!"`,
+                option:['Trade','Decline'],
+                optionDesc:['Gain 500 Currency, Lose Relic',''],
+                link:[5,6],
+            },{
+                desc:'You trade in your old book, having no more need for it.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You decline the offer and keep your book.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Waste Land',id:209,list:-1,
+        pages:[
+            {
+                desc:
+`You encounter a waste land.
+There is nothing here.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Back Alley',id:210,list:0,
+        pages:[
+            {
+                desc:
+`You notice a strange man hiding in an alley.
+When he notices you, he runs off. He turns the corner,
+but you still have a chance to chase him down.`,
+                option:['Run After Him','Not Worth it'],
+                optionDesc:['',''],
+                link:[1,2],
+            },{
+                desc:`He leads you into an alley where his friends lie in wait.`,
+                option:['Fight Them'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },{
+                desc:
+`It's not worth going into back
+alleys just to stop a mystery man.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Once you arrive in the dark, he offers you a deal.
+In return for one of your card, he'll give you another.
+You see a card in his hand, but it's too dark to see what it is.
+He looks at you expectedly for your end of the offer.`,
+                option:['Hand Him a Card','Back Out'],
+                optionDesc:['Transform a Card',''],
+                link:[4,5],
+            },{
+                desc:`You give him a card and he gives you the pack.`,
+                option:['Good Deal'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You run off, ending the deal prematurely.
+He doesn't follow.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Murderer',id:211,list:0,
+        pages:[
+            {
+                desc:
+`You stumble upon a unique scene - an unknown man is travelling
+and talking on his phone, followed by another man with a gun.
+The second man creeps up behind the first and raises his weapon...`,
+                option:['Help the Victim','Call Out the Murderer','Run'],
+                optionDesc:['Lose 15 Health','',''],
+                link:[1,2,3],
+            },{
+                desc:
+`Battling the murderer in a brief fight, you save the victim
+from an untimely death. Filled with gratitude, he hands you something.`,
+                option:['Take it'],
+                optionDesc:['Gain a Relic - Call Button'],
+                link:[-1],
+            },{
+                desc:
+`You hear a gunshot and the victim falls to the ground.
+Realizing your presence, however, the murderer dips his head and
+faces you. "Alright, I get it, you caught me..." he says.
+"How much is your silence going to cost?`,
+                option:['Take Bribe','Offer Job'],
+                optionDesc:['Gain 120 Currency',`Reduce the Health of this World's Boss by 40%`],
+                link:[4,5],
+            },{
+                desc:'You get away and forget about what just happened.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'He hands you a stack of bills and disappears quickly.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You tell him the whereabouts of your current greatest enemy',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Purify the Energy',id:212,list:0,
+        pages:[
+            {
+                desc:
+`A spirit appears before you, looking you over.
+"Your way of utilizing energy is quite inefficient,
+I must say", she remarks. "Could you allow my powers
+of purification to assist you in controlling it?`,
+                option:['Accept','Decline'],
+                optionDesc:['Gain a Relic - Energized Jade',''],
+                link:[1,2],
+            },{
+                desc:'You feel your energy becoming channeled.',
+                option:['You are Energized'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'She snickers and dissipates into the night.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Overdue Taxes',id:213,list:0,
+        pages:[
+            {
+                desc:
+`The collectors have finally caught up to you.
+You find a stack of paperwork waiting, for your taxes.`,
+                option:['Pay Taxes','Evade Taxes','Declare Bankruptcy'],
+                optionDesc:['Lose 1000 Currency, Remove 3 Cards','Remove 3 Random Cards','Lose 50 Currency, Lose 5 Health'],
+                link:[1,2,3],
+            },{
+                desc:`You begrudgingly pay your taxes.`,
+                option:['Pay Up'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You manage to fake your way around paying.`,
+                option:[`Don't Pay Up`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You fake some bankruptcy papers.`,
+                option:['Pay Up'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Leyman Brothers',id:214,list:0,
+        pages:[
+            {
+                desc:
+`You walk into an unknown building. On the inside,
+the proprietor asks if you are here to invest.
+You tell him that you're a traveler,
+but he replies that his business are everywhere,
+so you'll be able to take money out anywhere.
+He tells you that his deals are always backed
+by "very credible" investment bankers, the
+so-called Leyman Brothers of "great renown".`,
+                option:['Invest','Rob Him','Decline'],
+                optionDesc:['Lose 100 Currency, Gain a Relic - Stocks','Add a Money Shower to Deck',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You hand over your money and he adds your information to a list.
+You hope this was the right decision.`,
+                option:['Worth it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You easily knock him out, but an alarm goes off a moment later.
+You quickly grab some of the nearby money before escaping.
+It seems like you'll be finding coins around you for a while.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`It's too risky to be putting your money into things right now.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Duck Supplier',id:215,list:0,
+        pages:[
+            {
+                desc:
+`Stopping for a break, you run into a duck carrying
+all sorts of items and potions. He reveals his allegiance with
+the rebellion, and offers to sell you something or just
+to refill your bags for free.`,
+                option:['Make a Purchase','Get a Refill','Rob Him'],
+                optionDesc:['Lose 40 Currency, Gain an Item Slot','Fill All Item Slots','Gain a Relic - Refills, Become Cursed - Lethargy'],
+                link:[1,2,3],
+            },{
+                desc:`You buy some extra storage space for a decent price.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`He dumps some items into your bag.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You easily take him out, but carrying
+all his stuff with you won't be easy.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Trader',id:216,list:0,
+        pages:[
+            {
+                desc:
+`You encounter a wealthy-looking man, dressed neatly in
+a fur coat and beret. He gives his name, which you barely
+register, and says he's on the lookout for cards.
+He offers to play a game for one of yours.`,
+                option:['Play Along','How About a Trade?','Leave'],
+                optionDesc:['Randomly Double or Nothing a Card','Receive Trade Offers',''],
+                link:[1,-2,2],
+            },{
+                desc:`He flips his coin...`,
+                option:['Find Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You turn away, and he packs up and leaves
+to find the next victim to scam.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Magic Man',id:217,list:0,
+        pages:[
+            {
+                desc:
+`A traveling merchant approaches
+you and offers his services.
+Supposedly, he specializes in healing,
+but he doesn't bother to explain how.`,
+                option:['Heal','Purify','Refuse'],
+                optionDesc:['Lose 30 Currency, Heal 15 Health','Lose 180 Currency, Remove a Card',''],
+                link:[1,2,3],
+            },{
+                desc:`A warm golden light envelops your body and dissipates.`,
+                option:['Healed'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`A cold blue flame envelops your body and dissipates.`,
+                option:['Purified'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You can't trust this man, so you refuse his services.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Happy Mart',id:218,list:0,
+        pages:[
+            {
+                desc:
+`You enter a seemingly cheery-looking shop that
+seems to relate to what your working on right now.
+The proprietor approaches from behind the counter and greets you.
+"Hello, |1|, what would you like?" he says politely.\n
+You're liking the place, when he looks over you again.
+"Actually, we don't serve people like you, not that it's illegal, of course..."
+He reconsiders the final time. "Fine, what service would you like?"
+You could take one of the services, but you would rather punch him.`,
+                option:['Adjustments','Featured Item','Punch Him'],
+                optionDesc:['Lose 80 Currency, Upgrade 2 Random Cards','Lose 120 Currency','Lose 1 Health'],
+                link:[1,2,3],
+            },{
+                desc:
+`He completes the service you asked for.
+"Okay, now get out."
+Should've punched him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You buy the featured relic begrudgingly.
+"Okay, now get out."
+Should've punched him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hit him so hard that your fist might even hurt a little.
+He recoils from the collision. You leave, feeling satisfied.`,
+                option:['Serves Him Right'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Donut Shop',id:219,list:0,
+        pages:[
+            {
+                desc:
+`You've grabbed the box containing the supplies
+you need, when you notice a donut shop nearby.
+When you enter, you realize that this is no ordinary
+donut shop. They don't take normal currency.
+Whatever's in the box, it can't be
+worth more than a donut, right?`,
+                option:['Buy a Donut','Keep the Box'],
+                optionDesc:['Gain 5 Max Health','Gain 3 Relics, Become Cursed - Regret'],
+                link:[1,2],
+            },{
+                desc:`You trade the box for a donut from the shop.`,
+                option:['Eat it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You resist the urge and open the box later.
+But you really wanted the donut...`,
+                option:['Take the Contents'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Security Detail',id:220,list:0,
+        pages:[
+            {
+                desc:
+`You're asked to provide some extra work protecting a local
+rebel negotiator as he travels to meet with some Management envoys.`,
+                option:['Go Ahead of Him','Stay Behind Him','Decline'],
+                optionDesc:['','',''],
+                link:[1,1,4],
+            },{
+                desc:`It's easy money, an uneventful day.`,
+                option:['Exit'],
+                optionDesc:['Gain 100 Currency'],
+                link:[-1],
+            },{
+                desc:
+`Some gangsters launch an ambush as the convoy passes by.
+In the lead, you take the brunt of the attack, and the
+negotiator gets out safely. You get paid, but are hurt.`,
+                option:['Ouch'],
+                optionDesc:['Gain 100 Currency, Lose 18 Health'],
+                link:[-1],
+            },{
+                desc:
+`Some gangsters launch an ambush as the convoy passes by.
+The negotiator is ahead of you and his vehicle is immobilized.
+You jump out to make sure he stays alive...`,
+                option:['Handle Them'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },{
+                desc:
+`You know the Management is probably planning something.
+Taking the job is just too risky.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
     },
     
     /*{
@@ -6890,4 +7496,4 @@ Maybe the Admiral-Manager's rule won't be so bad.`,
             },
         ],
     },*/
-]
+]   

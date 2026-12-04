@@ -934,6 +934,10 @@ class itemManager{
                 this.battle.addSpecificEnergy(effectiveness,player,6)
                 this.battle.cardManagers[player].draw(effectiveness)
             break
+            case 1030:
+                this.battle.overlayManager.overlays[10][player].active=true
+                this.battle.overlayManager.overlays[10][player].activate([0,[2,2],57,[0],[]])
+            break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness
         if(!types.item[type].temp){

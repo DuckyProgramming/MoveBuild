@@ -4628,6 +4628,16 @@ class relic{
                     this.layer.textSize(10)
                     this.layer.text('1',10,0)
                 break
+                case 'Energy Down/2 Cost Down Per Turn':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,-4,9,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,-4)
+                    this.layer.text('-1',-8,0)
+                break
 
                 //mark p
             }

@@ -2608,20 +2608,6 @@ types.card=[
             ],
         },
     },{
-        name:'Black\nLotus',rarity:2,list:0,
-        levels:[
-            {effect:[3],attack:41,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[3],attack:41,cost:0,target:[0],spec:[2],class:11},
-            {effect:[3],attack:41,cost:0,target:[0],spec:[2,3],class:11},
-        ],mtg:{
-            rarity:2,list:0,color:[0],
-            levels:[
-                {effect:[3],attack:4721,cost:[-1],target:[0],spec:[1,2],class:11},
-                {effect:[3],attack:4721,cost:[],target:[0],spec:[2],class:11},
-                {effect:[3],attack:4721,cost:[],target:[0],spec:[2,3],class:11},
-            ],
-        },
-    },{
         name:'Plasmic\nPower',rarity:2,list:0,
         levels:[
             {effect:[1,1],attack:5559,cost:0,target:[0],spec:[],class:11},
@@ -61561,34 +61547,6 @@ types.card=[
             ],
         },
     },{
-        name:'Steroids',rarity:1,list:-9,
-        levels:[
-            {effect:[2,2],attack:9376,cost:1,target:[0],spec:[],class:11},
-            {effect:[3,2],attack:9376,cost:1,target:[0],spec:[],class:11},
-            {effect:[4,2],attack:9376,cost:1,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:1,list:-1,color:[3,4],
-            levels:[
-                {effect:[3,2],attack:9376,cost:[14,-1],target:[0],spec:[],class:11},
-                {effect:[4,2],attack:9376,cost:[14,-1],target:[0],spec:[],class:11},
-                {effect:[5,2],attack:9376,cost:[14,-1],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
-        name:'Ketosis',rarity:1,list:-9,
-        levels:[
-            {effect:[2,2],attack:9377,cost:1,target:[0],spec:[],class:11},
-            {effect:[3,2],attack:9377,cost:1,target:[0],spec:[],class:11},
-            {effect:[4,2],attack:9377,cost:1,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:1,list:-1,color:[3,4],
-            levels:[
-                {effect:[3,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
-                {effect:[4,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
-                {effect:[5,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Smiley\nFace',rarity:1,list:-9,
         levels:[
             {effect:[3],attack:9490,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -66551,9 +66509,9 @@ types.card=[
     {
         name:'Mixture A',rarity:-8,list:0,
         levels:[
-            {effect:[2,4],attack:72,cost:0,target:[0],spec:[1],class:11},
-            {effect:[3,4],attack:72,cost:0,target:[0],spec:[1],class:11},
-            {effect:[4,4],attack:72,cost:0,target:[0],spec:[1],class:11},
+            {effect:[2,2],attack:72,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3,2],attack:72,cost:0,target:[0],spec:[1],class:11},
+            {effect:[4,2],attack:72,cost:0,target:[0],spec:[1],class:11},
         ],mtg:{
             rarity:-8,list:0,color:[0],
             levels:[
@@ -66565,9 +66523,9 @@ types.card=[
     },{
         name:'Mixture B',rarity:-8,list:0,
         levels:[
-            {effect:[2,4],attack:73,cost:0,target:[0],spec:[1],class:11},
-            {effect:[3,4],attack:73,cost:0,target:[0],spec:[1],class:11},
-            {effect:[4,4],attack:73,cost:0,target:[0],spec:[1],class:11},
+            {effect:[2,2],attack:73,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3,2],attack:73,cost:0,target:[0],spec:[1],class:11},
+            {effect:[4,2],attack:73,cost:0,target:[0],spec:[1],class:11},
         ],mtg:{
             rarity:-8,list:0,color:[0],
             levels:[
@@ -66579,9 +66537,9 @@ types.card=[
     },{
         name:'Mixture C',rarity:-8,list:0,
         levels:[
-            {effect:[3,1,4],attack:8559,cost:0,target:[0],spec:[1],class:11},
-            {effect:[4,1,4],attack:8559,cost:0,target:[0],spec:[1],class:11},
-            {effect:[5,1,4],attack:8559,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3,1,2],attack:8559,cost:0,target:[0],spec:[1],class:11},
+            {effect:[4,1,2],attack:8559,cost:0,target:[0],spec:[1],class:11},
+            {effect:[5,1,2],attack:8559,cost:0,target:[0],spec:[1],class:11},
         ],mtg:{
             rarity:-8,list:0,color:[0],
             levels:[
@@ -66882,6 +66840,20 @@ types.card=[
                 {effect:[22,25],attack:12313,cost:[-1,-1],target:[2,1,6],spec:[0,62],class:1},
                 {effect:[32,40],attack:12313,cost:[-1,-1],target:[2,1,6],spec:[0,62],class:1},
                 {effect:[40,50],attack:12313,cost:[-1,-1],target:[2,1,6],spec:[0,62],class:1},
+            ],
+        },
+    },{
+        name:'Black\nLotus',rarity:-8,list:0,
+        levels:[
+            {effect:[3],attack:41,cost:0,target:[0],spec:[2],class:11},
+            {effect:[3],attack:41,cost:0,target:[0],spec:[2,3],class:11},
+            {effect:[3],attack:41,cost:0,target:[0],spec:[2,3,62],class:11},
+        ],mtg:{
+            rarity:-8,list:0,color:[0],
+            levels:[
+                {effect:[3],attack:4721,cost:[],target:[0],spec:[2],class:11},
+                {effect:[3],attack:4721,cost:[],target:[0],spec:[2,3],class:11},
+                {effect:[3],attack:4721,cost:[],target:[0],spec:[2,3,62],class:11},
             ],
         },
     },
@@ -67813,6 +67785,22 @@ types.card=[
     },
 
     //mark p
+
+    {
+        name:`Lucky\nCharm`,rarity:-8,list:0,
+        levels:[
+            {effect:[],attack:12477,cost:0,target:[0],spec:[5],class:8},
+            {effect:[],attack:12477,cost:0,target:[0],spec:[5,62],class:8},
+            {effect:[],attack:12477,cost:0,target:[0],spec:[4,5,62],class:8},
+        ],mtg:{
+            rarity:-8,list:0,color:[0],
+            levels:[
+                {effect:[],attack:12477,cost:[],target:[0],spec:[5],class:8},
+                {effect:[],attack:12477,cost:[],target:[0],spec:[5,62],class:8},
+                {effect:[],attack:12477,cost:[],target:[0],spec:[4,5,62],class:8},
+            ],
+        },
+    },
 
     //mark q
 

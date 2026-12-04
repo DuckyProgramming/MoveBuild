@@ -535,8 +535,10 @@ class group{
         this.cards.splice(this.cards.length-1,1)
     }
     shuffleCosts(){
-        let costs=this.cards.filter(card=>!card.specialCost).map(card=>card.cost)
-        let possible=this.cards.filter(card=>!card.specialCost)
+        //let costs=this.cards.filter(card=>!card.specialCost).map(card=>card.cost)
+        let costs=this.cards.filter(card=>!specialCost(card)).map(card=>card.cost)
+        //let possible=this.cards.filter(card=>!card.specialCost)
+        let possible=this.cards.filter(card=>!specialCost(card))
         while(costs.length>0){
             let index=floor(random(0,possible.length))
             possible[index].setCost(2,[costs[0]])
@@ -4666,7 +4668,8 @@ class group{
         return !this.cards[index].drawMark&&(
             variant<0||
             (variant==0||variant==25)&&this.cards[index].class==args[0]||
-            variant==1&&this.cards[index].getCost(0)==args[0]&&!this.cards[index].specialCost||
+            //variant==1&&this.cards[index].getCost(0)==args[0]&&!this.cards[index].specialCost||
+            variant==1&&this.cards[index].getCost(0)==args[0]&&!specialCost(this.cards[index])||
             variant==2&&this.cards[index].attack==args[0]||
             variant==3&&this.cards[index].name==args[0]||
             variant==4&&this.cards[index].rarity==args[0]||
@@ -5561,7 +5564,8 @@ class group{
                 !(userCombatant.getStatus('Free Cables')>0&&card.name.includes('Cable')&&cardClass==1)&&
                 !(userCombatant.getStatus('Free Minerals')>0&&card.spec.includes(52))
             ){
-                let calculatoryCost=variants.mtg?(card.specialCost?effectiveCost[0]:effectiveCost.length):effectiveCost
+                //let calculatoryCost=variants.mtg?(card.specialCost?effectiveCost[0]:effectiveCost.length):effectiveCost
+                let calculatoryCost=variants.mtg?(specialCost(card)?effectiveCost[0]:effectiveCost.length):effectiveCost
                 if(!card.spec.includes(72)){
                     if(userCombatant.getStatus('Cycle Attack')>0){
                         if(cardClass==1){
@@ -5649,6 +5653,8 @@ class group{
                     userCombatant.status.main[findList('Twos',userCombatant.status.name)]-=calculatoryCost
                 }else if(calculatoryCost!=0&&spec.includes(58)){
                     userCombatant.loseHealth(calculatoryCost)
+                }else if(calculatoryCost!=0&&spec.includes(92)){
+                    userCombatant.statusEffect(variants.mtg?'Random Mana Next Turn':'Energy Next Turn',-calculatoryCost)
                 }else{
                     if(variants.mtg){
                         let effectiveCards=[]
@@ -6768,7 +6774,8 @@ class group{
             case 21:
                 if(this.cards[a].attack!=-3){
                     if(variants.mtg){
-                        if(this.cards[a].specialCost){
+                        //if(this.cards[a].specialCost){
+                        if(specialCost(this.cards[a])){
                             this.battle.addSpecificEnergy(max(0,this.cards[a].cost[0]),this.player,0)
                         }else{
                             for(let b=0,lb=this.cards[a].cost.length;b<lb;b++){
@@ -7369,7 +7376,8 @@ class group{
             break
             case 70:
                 if(variants.mtg){
-                    if(this.cards[a].specialCost){
+                    //if(this.cards[a].specialCost){
+                    if(specialCost(this.cards[a])){
                         this.battle.addSpecificEnergy(max(0,this.cards[a].cost[0]),this.player,0)
                     }else{
                         for(let b=0,lb=this.cards[a].cost.length;b<lb;b++){
@@ -7513,7 +7521,8 @@ class group{
                             }
                             if(!cancel){
                                 this.lastMouseOver=this.cards[a].id
-                                if(!this.cards[a].specialCost){
+                                //if(!this.cards[a].specialCost){
+                                if(!specialCost(this.cards[a])){
                                     let effectiveCost=this.cards[a].editCost(this.cards[a].cost,0)
                                     let effectiveCards=[]
                                     for(let b=0,lb=this.cards.length;b<lb;b++){
@@ -8828,7 +8837,8 @@ class group{
                                     if(this.cards[a].afford){
                                         if(variants.mtg&&this.lastMouseOver!=this.cards[a].id&&this.battle.attackManager.targetInfo[0]==0){
                                             this.lastMouseOver=this.cards[a].id
-                                            if(!this.cards[a].specialCost){
+                                            //if(!this.cards[a].specialCost){
+                                            if(!specialCost(this.cards[a])){
                                                 let effectiveCost=this.cards[a].editCost(this.cards[a].cost,0)
                                                 let effectiveCards=[]
                                                 for(let b=0,lb=this.cards.length;b<lb;b++){

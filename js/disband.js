@@ -23452,7 +23452,7 @@ types.disband=[
             ],
         },
     },{
-        name:`Lucky\nCharm`,rarity:-1,list:-8,
+        name:`Cursed\nCharm`,rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:-74,cost:0,target:[0],spec:[5],class:8},
             {effect:[2],attack:-74,cost:0,target:[0],spec:[5],class:8},
@@ -69775,6 +69775,34 @@ types.disband=[
                 {effect:[27,2,1],attack:12472,cost:[3,4,-1,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[43,3,1],attack:12472,cost:[3,4,-1,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[54,4,1],attack:12472,cost:[3,4,-1,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Steroids',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,2],attack:9376,cost:1,target:[0],spec:[],class:11},
+            {effect:[3,2],attack:9376,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,2],attack:9376,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[3,2],attack:9376,cost:[14,-1],target:[0],spec:[],class:11},
+                {effect:[4,2],attack:9376,cost:[14,-1],target:[0],spec:[],class:11},
+                {effect:[5,2],attack:9376,cost:[14,-1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Ketosis',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,2],attack:9377,cost:1,target:[0],spec:[],class:11},
+            {effect:[3,2],attack:9377,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,2],attack:9377,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[3,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
+                {effect:[4,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
+                {effect:[5,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
             ],
         },
     },

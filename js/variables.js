@@ -1394,7 +1394,7 @@ types={
         {name:'Purple Ribbon',internal:'Upgrade All Skills',id:311,rarity:1,list:0,mtg:0,world:[0,2],description:'Upgrade All Skills Added'},
         {name:'Skill Magazine',internal:'Upgrade Random Skills',id:312,rarity:0,list:0,mtg:0,world:[1,3],description:'When Taken, Upgrade\n2 Random Skills'},
         {name:'Bottled Amaranth',internal:'Innate Skill',id:313,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make a Skill Innate'},
-        {name:'Energized Jade',internal:'2 Cost Down Per Turn',id:314,rarity:-1,list:0,mtg:0,world:[0,3],description:'Each Turn, 2 Random\nCards Cost 1 Less'},
+        {name:'Ultimate Jade',internal:'2 Cost Down Per Turn',id:314,rarity:-1,list:0,mtg:0,world:[0,3],description:'Each Turn, 2 Random\nCards Cost 1 Less'},
         {name:'Proof of Donation',internal:'Normal Spectrals',id:315,rarity:-1,list:0,mtg:0,world:[0,3],description:'Spectral Cards Have a Chance to\nAppear in Normal Card Rewards'},
         {name:'Miracle Blessing',internal:'Shuffle Miracle',id:316,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add a Miracle to Hand When\nYou Shuffle Your Draw Pile'},
         {name:'Call Button',internal:'Click to Swap',id:317,rarity:-1,list:0,mtg:0,world:[0,3],description:'Click to Draw 1 Card and Discard a Card\n1 Use Per Encounter'},
@@ -1559,7 +1559,7 @@ types={
         {name:'Converging Stick',internal:'Status Damage Up',id:461,rarity:-1,list:0,mtg:0,world:[0,3],description:'When You Draw a Status Card,\nGain 3 Vigor'},
         {name:'Means and Motive',internal:'Starting Attack',id:462,rarity:-1,list:0,mtg:0,world:[0,1],description:'On Turn 1, Add a Random Attack to Hand\nIt Costs 0 Temporary and\nHas Exhaust and Ethereal'},
         {name:'Hubris',internal:'Death Temporary Strength',id:463,rarity:2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Strength'},
-        {name:'Refills',internal:'Empty Items',id:464,rarity:3,list:0,mtg:0,world:[0,2],description:'Gain an Item at the Start of Combat\nIf You Have No Items'},
+        {name:'Refills',internal:'Empty Items',id:464,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain an Item at the Start of Combat\nIf You Have No Items'},
         {name:'Vitrine',internal:'Store Card',id:465,rarity:3,list:0,mtg:0,world:[1,2],description:'When Taken, Remove a Card\nYou May Add it to\nHand Once Per Combat'},
         {name:'Press F',internal:'Energy/Power Limit',id:466,rarity:4,list:0,mtg:1,world:[0,3],description:`Gain 1 Base Energy,\nWhen You Play a Power,\nDiscard a Random Card`},
         {name:'Plated Vent',internal:'Power Block',id:467,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play a Power, Add 6 Block'},
@@ -1735,6 +1735,7 @@ types={
         {name:'Dissection Tools',internal:'Elite Money',id:621,rarity:1,list:0,mtg:0,world:[0,2],description:'Elites Give 50% More Currency'},
         {name:'Watermelon',internal:'40 Max HP',id:622,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 40 Max HP'},
         {name:'Tweezers',internal:'Block Break Vulnerable',id:623,rarity:0,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 1 Vulnerable`},
+        {name:'Energized Jade',internal:'Energy Down/2 Cost Down Per Turn',id:624,rarity:-1,list:0,mtg:0,world:[0,3],description:'Lose 1 Base Energy\nEach Turn, 2 Random\nCards Cost 1 Less'},
 
         //mark mtg mark r
     ],item:[
@@ -1815,7 +1816,7 @@ types={
         {name:'Golden Camera',internal:'Duplicate Item',id:66,rarity:1,list:0,menu:true,temp:false,mtg:0,description:'Duplicate a Random\nOther Owned Item'},
         {name:'Hummingbird Feather',internal:'Half Damage 2 Turns',id:67,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Take Half Damage For 2 Turns'},
         {name:'Surplus Voucher',internal:'Relic Voucher',id:68,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Gain a Relic and Destroys itself\nAfter a Completed Boss Combat\n(No Effect Otherwise)'},
-        {name:'Grimoire Page',internal:'Any Uncommon Card',id:69,rarity:-1,list:0,menu:true,temp:false,mtg:1,description:'Choose an Uncommon Card From Any\nCharacter to Add to Deck'},
+        {name:'Grim Page',internal:'Any Uncommon Card',id:69,rarity:-1,list:0,menu:true,temp:false,mtg:1,description:'Choose an Uncommon Card From Any\nCharacter to Add to Deck'},
 
         {name:'Pocket Oracle',internal:'Oracle',id:70,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Choose ANY Character or Colorless\nCard to Add to Hand'},
         {name:'Blinker Light',internal:'24 Damage/Limited Extra Turn',id:71,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Deal [24D], Take Another Turn\nAll Cards Cost 1 More on That Turn\nRange 1-6'},
@@ -1857,8 +1858,8 @@ types={
         {name:'Flag of Means',internal:'Draw 5 Uncommons',id:104,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Draw 5 Uncommon Cards'},
         {name:'Caffeine',internal:'5 Mana',id:105,rarity:0,list:0,menu:false,temp:false,mtg:2,description:'Gain (W) (B) (K) (G) (R)'},
         {name:'Contained Boundary',internal:'3 Mana/5 Cards/Lose 3 Health',id:106,rarity:1,list:0,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E), Draw 5 Cards,\nLose 3 Health'},
-        {name:'Jeweled Branch',internal:'5 Retained Mana',id:107,rarity:2,list:0,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E) (E) (E), Retain Unspent\nMana For the Next 5 Turns'},
-        {name:'Grimoire Page',internal:'Base Mana Swap',id:108,rarity:2,list:0,menu:true,temp:false,mtg:2,description:'Lose a Base Mana\nChoose a Random New Base Mana'},
+        {name:'Evil Branch',internal:'5 Retained Mana',id:107,rarity:-1,list:0,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E) (E) (E), Retain Unspent\nMana For the Next 5 Turns'},
+        {name:'Jeweled Branch',internal:'Base Mana Swap',id:108,rarity:2,list:0,menu:true,temp:false,mtg:2,description:'Lose a Base Mana\nChoose a Random New Base Mana'},
         {name:'Hypergrowth',internal:'Rainbow Base Mana',id:109,rarity:2,list:0,menu:false,temp:false,mtg:2,description:'Gain (E) Every Turn\nThis Combat'},
         
         {name:'Offense Tonic',internal:'2 Mana/Redraw Non-Attacks',id:110,rarity:-1,list:0,menu:false,temp:false,mtg:2,description:'Gain (R) (R),\nRedraw All Non-Attack Cards'},
@@ -1905,12 +1906,12 @@ types={
         {name:'Mundane Dust',internal:'Nothing',id:1011,rarity:-1,list:-1,menu:false,temp:true,mtg:0,description:'No Effect'},
         {name:'Cream Paper',internal:'Sanae Card',id:1012,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Choose a Sanae Card\nto Add to Deck'},
         {name:'Pink Paper',internal:'Sakura Card',id:1013,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Choose a Sakura Card\nto Add to Deck'},
-        {name:'Quality Coffee',internal:'3 Energy/Draw and Upgrade 3',id:1014,rarity:-1,list:-1,menu:false,temp:false,mtg:1,description:'Gain 3 Energy,\nDraw and Upgrade 3 Cards'},
-        {name:'Energy Drink',internal:'2 Mana',id:1015,rarity:-1,list:-1,menu:false,temp:true,mtg:2,description:'Gain (E) (E)\nTemporary'},
+        {name:'Quality Coffee',internal:'3 Energy/Draw and Upgrade 3',id:1014,rarity:-2,list:-1,menu:false,temp:false,mtg:1,description:'Gain 3 Energy,\nDraw and Upgrade 3 Cards'},
+        {name:'Energy Drink',internal:'2 Mana',id:1015,rarity:3,list:0,menu:false,temp:true,mtg:2,description:'Gain (E) (E)\nTemporary'},
         {name:'Quality Coffee',internal:'4 Mana/Draw and Upgrade 3',id:1016,rarity:-1,list:-1,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E) (E),\nDraw and Upgrade 3 Cards'},
         {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Energy, Draw 1',id:1017,rarity:-1,list:-1,menu:false,temp:true,mtg:1,description:'Deal [9D] to a Random Enemy,\nGain 1 Energy, Draw 1 Card'},
         {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Mana, Draw 1',id:1018,rarity:-1,list:-1,menu:false,temp:true,mtg:2,description:'Deal [9D] to a Random Enemy,\nGain (E), Draw 1 Card'},
-        {name:'Rice',internal:'5 Heal/1 Strength',id:1019,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Heal 5 HP\nGain 1 Strength'},
+        {name:'Rice',internal:'5 Heal/1 Strength',id:1019,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Heal 5 HP\nGain 1 Strength'},
 
         {name:'Quartz',internal:'6 Damage',id:1020,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Deal [6D]\nRange 1-3\nTemporary'},
         {name:'Carbon',internal:'9 Block',id:1021,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Add [9B] to Self or to an Enemy\nRange 1-3'},
@@ -1931,6 +1932,8 @@ types={
         {name:'Ammonium',internal:'1 Vulnerable',id:1024,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Apply 1 Vulnerable\nRange 1-3\nTemporary'},
         {name:'Graphene',internal:'1 Strength 2',id:1026,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Gain 1 Strength'},
         {name:'Hydrazine',internal:'10 Splash Damage',id:1025,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Deal [10S]\nRange 1-3\nTemporary'},*/
+
+        {name:'Grimroire Page',internal:'Rare Discover',id:1030,rarity:-2,list:-1,menu:true,temp:false,mtg:1,description:'Discover a Rare Card\nFrom Any Character\nIt Costs 0'},
 
         //mark i
     ],color:{

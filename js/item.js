@@ -1009,6 +1009,11 @@ class item{
                     displaySymbol(this.layer,0,8,6,0,0.8,this.fade)
                     displaySymbol(this.layer,0,-8,7,0,0.8,this.fade)
                 break
+                case 'Rare Discover':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,-5,114,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,5,85,0,0.6,this.fade)
+                break
 
                 //mark b
 
@@ -1222,6 +1227,12 @@ class item{
             this.layer.text(this.descriptionProcess(),100+pos*50,245)
             this.layer.textSize(10)
             switch(this.rarity){
+                case -2:
+                    this.layer.text('Event',100+pos*50,290)
+                break
+                case -1:
+                    this.layer.text('Unlisted',100+pos*50,290)
+                break
                 case 0:
                     this.layer.text('Common',100+pos*50,290)
                 break

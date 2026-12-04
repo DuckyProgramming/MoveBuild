@@ -116,7 +116,8 @@ class card{
                     this.target=this.target==undefined?copyArray(types.card[this.type].mtg.levels[this.level].target):copyArray(this.target)
                     this.class=cardClass||types.card[this.type].mtg.levels[this.level].class
                 }
-                this.specialCost=this.spec.includes(11)||this.spec.includes(21)||this.spec.includes(40)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)
+                //this.specialCost=this.spec.includes(11)||this.spec.includes(21)||this.spec.includes(40)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)
+                this.specialCost=this.spec.includes(5)||this.spec.includes(11)||this.spec.includes(35)||this.spec.includes(40)||this.spec.includes(41)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)||this.spec.includes(92)
                 this.cost=cost
                 if(cost==undefined&&this.type<types.card.length&&this.type>=0){
                     if(types.card[this.type].levels[0].spec.includes(53)){
@@ -149,7 +150,7 @@ class card{
                     this.target=this.target==undefined?copyArray(types.card[this.type].levels[this.level].target):copyArray(this.target)
                     this.class=cardClass||types.card[this.type].levels[this.level].class
                 }
-                this.specialCost=this.spec.includes(5)||this.spec.includes(11)||this.spec.includes(35)||this.spec.includes(40)||this.spec.includes(41)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)
+                this.specialCost=this.spec.includes(5)||this.spec.includes(11)||this.spec.includes(35)||this.spec.includes(40)||this.spec.includes(41)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)||this.spec.includes(92)
                 this.cost=cost
                 if(cost==undefined&&this.type<types.card.length&&this.type>=0){
                     if(types.card[this.type].levels[0].spec.includes(53)){
@@ -843,7 +844,7 @@ class card{
         }
     }
     updateSpecialCost(){
-        this.specialCost=this.spec.includes(11)||this.spec.includes(21)||this.spec.includes(35)||this.spec.includes(40)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)
+        this.specialCost=this.spec.includes(11)||this.spec.includes(21)||this.spec.includes(35)||this.spec.includes(40)||this.spec.includes(55)||this.spec.includes(58)||this.spec.includes(59)||this.spec.includes(67)||this.spec.includes(92)
         if(this.specialCost){
             if(typeof this.cost!='number'){
                 this.cost=[this.cost.length]
@@ -7403,6 +7404,60 @@ class card{
                     this.layer.ellipse(0,0,variants.mtg?4.8:6)
                     regStar(this.layer,0,0,6,variants.mtg?2.4:3,variants.mtg?2.4:3,variants.mtg?4:5,variants.mtg?4:5,30)
                     this.layer.translate(variants.mtg?-this.width/2+8:this.width/2-10,variants.mtg?this.height/2-7.5:this.height/2-12-(devglow?3:0))
+                }else if(spec.includes(92)){
+                    //delayed-costing
+                    this.layer.translate(variants.mtg?this.width/2-8:-this.width/2+10,variants.mtg?-this.height/2+7.5:-this.height/2+(devglow?15:12))
+                    this.layer.fill(70,this.fade)
+                    this.layer.stroke(50,this.fade)
+                    this.layer.strokeWeight(variants.mtg?1.6:2)
+                    if(variants.mtg){
+                        hexagon(this.layer,
+                            0,0,
+                            -3.2*constants.sqrt2,3.2*constants.sqrt2,
+                            -1.6*constants.sqrt2,4.8*constants.sqrt2,
+                            0,3.2*constants.sqrt2,
+                            1.6*constants.sqrt2,4.8*constants.sqrt2,
+                            3.2*constants.sqrt2,3.2*constants.sqrt2
+                        )
+                        this.layer.arc(0,0,12.8,12.8,-225,45)
+                        this.layer.noStroke()
+                        this.layer.quad(
+                            -2.8*constants.sqrt2,2.8*constants.sqrt2,
+                            -1.6*constants.sqrt2,4*constants.sqrt2,
+                            2.8*constants.sqrt2,-0.4*constants.sqrt2,
+                            1.2*constants.sqrt2,-1.6*constants.sqrt2,
+                        )
+                        this.layer.quad(
+                            2.8*constants.sqrt2,2.8*constants.sqrt2,
+                            1.6*constants.sqrt2,4*constants.sqrt2,
+                            -2.8*constants.sqrt2,-0.4*constants.sqrt2,
+                            -1.2*constants.sqrt2,-1.6*constants.sqrt2,
+                        )
+                    }else{
+                        hexagon(this.layer,
+                            0,0,
+                            -4*constants.sqrt2,4*constants.sqrt2,
+                            -2*constants.sqrt2,6*constants.sqrt2,
+                            0,4*constants.sqrt2,
+                            2*constants.sqrt2,6*constants.sqrt2,
+                            4*constants.sqrt2,4*constants.sqrt2
+                        )
+                        this.layer.arc(0,0,16,16,-225,45)
+                        this.layer.noStroke()
+                        this.layer.quad(
+                            -3.5*constants.sqrt2,3.5*constants.sqrt2,
+                            -2*constants.sqrt2,5*constants.sqrt2,
+                            3.5*constants.sqrt2,-0.5*constants.sqrt2,
+                            1.5*constants.sqrt2,-2*constants.sqrt2,
+                        )
+                        this.layer.quad(
+                            3.5*constants.sqrt2,3.5*constants.sqrt2,
+                            2*constants.sqrt2,5*constants.sqrt2,
+                            -3.5*constants.sqrt2,-0.5*constants.sqrt2,
+                            -1.5*constants.sqrt2,-2*constants.sqrt2,
+                        )
+                    }
+                    this.layer.translate(variants.mtg?-this.width/2+8:this.width/2-10,variants.mtg?this.height/2-7.5:this.height/2-(devglow?15:12))
                 }else if(!spec.includes(5)&&!spec.includes(41)){
                     if(variants.mtg){
                         let finalCost=this.editCost(cost,1)
@@ -8105,7 +8160,8 @@ class card{
             userCombatant.getStatus('Free Step Time')>0&&this.getBasic(3)||
             this.spec.includes(55)||
             this.spec.includes(58)||
-            this.spec.includes(60)
+            this.spec.includes(60)||
+            this.spec.includes(92)
     }
     update(sizeCap=1,diff='nonhand',fattened=false){
         this.time++

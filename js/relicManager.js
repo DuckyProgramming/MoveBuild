@@ -356,8 +356,12 @@ class relicManager{
             //this.addRelic(possible[index],player)
             res=possible[index]
         }
-        this.battle.overlayManager.overlays[0][player].active=true
-        this.battle.overlayManager.overlays[0][player].activate([0,[{type:2,value:[res]}]])
+        if(this.battle.overlayManager.overlays[0][player].active){
+            this.battle.overlayManager.overlays[0][player].activate([1,[{type:2,value:[res]}]])
+        }else{
+            this.battle.overlayManager.overlays[0][player].active=true
+            this.battle.overlayManager.overlays[0][player].activate([0,[{type:2,value:[res]}]])
+        }
     }
     addRandomRelicMult(player,mult){
         let possible=[0,0,0,1,1,2]
@@ -973,6 +977,9 @@ class relicManager{
             case 622:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(40)
             break
+            case 624:
+                this.battle.loseEnergyBase(player)
+            break
 
             //mark a
         }
@@ -1461,6 +1468,9 @@ class relicManager{
             break
             case 622:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(40)
+            break
+            case 624:
+                this.battle.addEnergyBase(player)
             break
 
         }
@@ -2627,6 +2637,11 @@ class relicManager{
                     this.detail[558][args[1]][0]=0
                     this.detail[558][args[1]][1]=0
                     this.detail[558][args[1]][2]=0
+                }
+                if(this.active[624][args[1]+1]>0){
+                    for(let a=0,la=2*this.active[624][args[1]+1];a<la;a++){
+                        this.battle.cardManagers[args[1]].randomEffect(2,1,[1])
+                    }
                 }
                 if(this.battle.modded(143)){
                     this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)

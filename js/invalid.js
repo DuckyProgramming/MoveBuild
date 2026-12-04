@@ -10289,6 +10289,62 @@ types.invalid=[
                 {effect:[1,3],attack:3135,cost:[2,4,-1],target:[0],spec:[],class:9},
             ],
         },
+    },{
+        name:'Dark\nLotus',rarity:-1,list:-8,
+        levels:[
+            {effect:[3],attack:41,cost:0,target:[0],spec:[1,2],class:11},
+            {effect:[3],attack:41,cost:0,target:[0],spec:[2],class:11},
+            {effect:[3],attack:41,cost:0,target:[0],spec:[2,3],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[3],attack:4721,cost:[-1],target:[0],spec:[1,2],class:11},
+                {effect:[3],attack:4721,cost:[],target:[0],spec:[2],class:11},
+                {effect:[3],attack:4721,cost:[],target:[0],spec:[2,3],class:11},
+            ],
+        },
+    },{
+        name:'Chemical A',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,4],attack:72,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3,4],attack:72,cost:0,target:[0],spec:[1],class:11},
+            {effect:[4,4],attack:72,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[2,3],attack:72,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[3,3],attack:72,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[4,3],attack:72,cost:[-1],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Chemical B',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,4],attack:73,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3,4],attack:73,cost:0,target:[0],spec:[1],class:11},
+            {effect:[4,4],attack:73,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[2,3],attack:73,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[3,3],attack:73,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[4,3],attack:73,cost:[-1],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Chemical C',rarity:-1,list:-8,
+        levels:[
+            {effect:[3,1,4],attack:8559,cost:0,target:[0],spec:[1],class:11},
+            {effect:[4,1,4],attack:8559,cost:0,target:[0],spec:[1],class:11},
+            {effect:[5,1,4],attack:8559,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[3,1,3],attack:8559,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[4,1,3],attack:8559,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[5,1,3],attack:8559,cost:[-1],target:[0],spec:[1],class:11},
+            ],
+        },
     },
 
     //mark er
