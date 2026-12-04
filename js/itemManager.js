@@ -791,6 +791,12 @@ class itemManager{
             case 133:
                 this.battle.cardManagers[player].hand.selfCall(6,[12463,[12*effectiveness],1,[2,1,3]])
             break
+            case 134:
+                userCombatant.heal(10*effectiveness)
+            break
+            case 135:
+                this.battle.nodeManager.freeMove[1]++
+            break
 
             //mark p
 

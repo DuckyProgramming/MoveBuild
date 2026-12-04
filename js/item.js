@@ -997,6 +997,18 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('12',0,0)
                 break
+                case 'Heal 10':
+                    displaySymbol(this.layer,0,0,2,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('10',0,0)
+                break
+                case 'Free Move':
+                    displaySymbol(this.layer,8,0,4,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,8,6,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,-8,7,0,0.8,this.fade)
+                break
 
                 //mark b
 

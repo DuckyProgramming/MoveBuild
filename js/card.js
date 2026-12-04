@@ -3454,7 +3454,7 @@ class card{
                 this.effect[0]=max(this.effect[0]-this.effect[1],0)
             break
             case 108: case 1635: case 2419: case 4455: case 5166: case 5606: case 5654: case 6078: case 9644: case 9645:
-            case 9894: case 10108: case 10169: case 10619:
+            case 9894: case 10108: case 10169: case 10619: case 12473:
                 this.costDown(2,[1])
             break
             case 118: case 619: case 1479: case 1480: case 1697: case 1740: case 1746: case 1788: case 2283: case 2471:

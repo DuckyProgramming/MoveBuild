@@ -112,7 +112,8 @@ constants.status={
         'Faith Draw','Moriya Talisman Temporary Strength','Rapid Invisible Per Turn','3+ Cost Vitality','Accurate Temporary Strength','Fatigue Scry Exhaust','Damage Cap Once','Damage Cap Once Per Turn','Process Draw','Process Block',
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
-        'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn',
+        'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
+        'Intangible Cycle 3 2','Intangible Cycle 3 3',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -227,7 +228,8 @@ constants.status={
         0,0,0,0,0,0,2,0,0,0,//110
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
-        0,0,0,0,0,0,0,2,
+        0,0,0,0,0,0,0,1,2,2,//113
+        2,2,
     ],
     /*
     0-none
@@ -351,7 +353,8 @@ constants.status={
         2,2,2,2,2,2,0,0,2,2,//110
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
-        2,2,2,2,2,2,2,2,2,
+        2,2,2,2,2,2,2,2,2,2,//113
+        2,2,
     ]
     /*
     0-good
@@ -7443,6 +7446,9 @@ class combatant{
                     case 1116: if(this.id<this.battle.players){this.battle.overlayManager.overlays[7][this.id].active=true;this.battle.overlayManager.overlays[7][this.id].activate()} break
                     case 1127: if(this.id<this.battle.players){this.battle.cardManagers[this.id].tempDraw.allFree=true} break
                     case 1128: if(this.id<this.battle.players){for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.battle.cardManagers[this.id].hand.add(findName('Dark\nMatter',types.card),0,0)}} break
+                    case 1129: this.statusEffect('Intangible',this.status.main[this.status.ticker[a]]);this.status.next[findList('Intangible Cycle 3 3',this.status.name)]+=this.status.main[this.status.ticker[a]]; break
+                    case 1130: this.miniStatus('Intangible Cycle 3 1',this.status.main[this.status.ticker[a]]); break
+                    case 1131: this.miniStatus('Intangible Cycle 3 2',this.status.main[this.status.ticker[a]]); break
                 }
                 //mark tick
                 if(this.status.behavior[this.status.ticker[a]]==6

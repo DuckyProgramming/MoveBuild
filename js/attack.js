@@ -354,7 +354,7 @@ class attack{
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
-            case 12463: case 12466: case 12468:
+            case 12463: case 12466: case 12468: case 12472:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -9531,6 +9531,10 @@ class attack{
                         this.targetCombatant.statusEffect('Take Damage',this.effect[0])
                         this.userCombatant.statusEffect('Dark Matter Next Turn',this.effect[1])
                     break
+                    case 12472:
+                        this.targetCombatant.statusEffect('Bleed',this.effect[1])
+                        this.userCombatant.metal+=this.effect[2]
+                    break
 
                 }
                 //mark 1s
@@ -13175,7 +13179,7 @@ class attack{
                         this.userCombatant.statusEffect('Block in 2 Turns',this.effect[2])
                     break
                     case 8631:
-                        this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                        this.battle.addEnergy(this.effect[1])
                         this.userCombatant.statusEffect('Temporary Draw',this.effect[2])
                     break
                     case 8632:
@@ -32251,6 +32255,20 @@ class attack{
                             this.userCombatant.statusEffect('History',this.effect[0])
                         }
                     break
+                    case 12471:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.battle.dropDraw(this.player,findName('Primed\nPulse',types.card),this.level,0)
+                        }
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.battle.dropDraw(this.player,findName('Trough',types.card),this.level,constants.playerNumber+1)
+                        }
+                    break
+                    case 12476:
+                        this.battle.overlayManager.overlays[10][this.player].active=true
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[0],[[1,4]]])
+                        this.userCombatant.gainFaith(this.effect[0])
+                        this.userCombatant.loseHealth(this.effect[1])
+                    break
 
                 }
                 //mark 5
@@ -43611,6 +43629,11 @@ class attack{
                             this.battle.itemManager.addItem(findName('Shiny Coin',types.item),this.player)
                         }
                     break
+                    case 12473:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.add(findName('Dual\nDiscus',types.card),this.level,0)
+                        }
+                    break
 
                 }
                 //mark 11
@@ -48319,6 +48342,10 @@ class attack{
                         for(let a=0,la=this.effect[2];a<la;a++){
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
                         }
+                    break
+                    case 12475:
+                        this.userCombatant.statusEffect('Miracle in 2 Turns',this.effect[0])
+                        this.userCombatant.statusEffect('Dexterity in 2 Turns',this.effect[1])
                     break
 
                 }

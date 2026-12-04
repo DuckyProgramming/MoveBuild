@@ -3189,6 +3189,7 @@ function checkExists(start=-1,end=-1){
 		870,871,//invalid frenzy
 		897,1007,1153,1424,1535,1773,1910,1926,
 		916,//invalid overcharge
+		927,4145,6957,8564,//scrap metal (deprecated subcard)
 		1087,//credit card, using a deprecated subcard
 		1098,//invalid ii - the priestess
 		1123,//invalid nothings
@@ -3201,11 +3202,15 @@ function checkExists(start=-1,end=-1){
 		1461,//invalid overconfidence
 		1623,//first fist, using a deprecated subcard
 		1606,//diabetic, using a deprecated subcard
+		1685,1737,//peak (deprecated subcard)
 		1691,1692,1693,1694,//theme
 		1701,//invalid sneeze
+		1726,1925,3599,//broken shiv (deprecated subcard)
+		1727,3034,4205,9264,//deluxe shiv (deprecated subcard)
 		1739,2053,//invalid password
 		1809,//invalid glue measure
 		1812,//invalid tickly nose
+		1846,//development time, using a deprecated subcard
 		1914,//invalid tin snips
 		1972,//invalid dice cannon
 		1991,2017,//invalid overthrow, underthrow
@@ -3221,6 +3226,7 @@ function checkExists(start=-1,end=-1){
 		2826,4579,//invalid total internal reflection
 		3018,//invalid lily of the valley
 		3080,//star, showering starlight proxy
+		3135,//minor contributor, using a deprecated subcard
 		3146,//invalid forward front
 		3154,//invalid blueshift
 		3250,//spare strike, using a deprecated subcard
@@ -3249,6 +3255,7 @@ function checkExists(start=-1,end=-1){
 		7085,12242,12243,12278,12279,12283,12284,12285,//draw to hand
 		6899,12238,//invalid lunar veil
 		7048,//invalid disparition
+		7120,7121,//write disc, using a deprecated subcard
 		7169,//invalid revive the saint
 		7196,7197,7198,7199,7200,7201,7672,11937,12006,12100,
 		12111,12113,12114,//x = evolve

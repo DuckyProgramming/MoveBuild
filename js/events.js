@@ -363,7 +363,8 @@ but there's still enough to grab something before you leave.`,
 but you get out without major injuries. You get the materials out
 of the box and they turn out to be potentially valuable.`,
                 option:['Collect the Money'],
-                optionDesc:['Gain 300 Currency, Take 20 Damage'],
+                //optionDesc:['Gain 300 Currency, Take 20 Damage'],
+                optionDesc:['Gain 300 Currency, Lose 20 Health'],
                 link:[-1],
             },{
                 desc:`You manage to make it out, and the kit is exactly what it looks like.`,
@@ -495,7 +496,8 @@ while you enjoy some well-earned rest.`,
             },{
                 desc:`He manages to get in a quick strike.`,
                 option:['Fight Back'],
-                optionDesc:['Take 6 Damage, Start Fight'],
+                //optionDesc:['Take 6 Damage, Start Fight'],
+                optionDesc:['Lose 6 Health, Start Fight'],
                 link:[-2],
             },
         ],
@@ -2718,7 +2720,7 @@ before its battery runs out.`,
                 link:[-1],
             },{
                 desc:
-`As you press the green Button, the machine lights up,
+`As you press the yellow button, the machine lights up,
 beeping loud noises, and you follow its instructions,
 for the few minutes before its battery runs out.`,
                 option:['Done'],
@@ -4757,8 +4759,8 @@ You make your escape, but without the time to bring things with you.`,
 `Some interesting news comes in: there's a gang war
 going on in the city. One of the highest-ranking
 lieutenants in the gang has contacted the rebels,
-and he wants out - and is willing to hand over access
-to some of the gangster weapons arsenals.
+as he wants out - and is willing to hand over access
+to some of the gangsters' weapons arsenals.
 If you successfully kill the other gangsters,
 he'll give it up. You're promised some quick cash
 if you take go in to make the deal go smoothly.`,

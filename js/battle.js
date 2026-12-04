@@ -86,7 +86,7 @@ class battle{
         reader.battle=this
         reader.readAsText(file)
         reader.onload=function(){
-            this.battle.load(reader.result);
+            this.load(reader.result);
         }
     }
     loadCol(){
@@ -4076,7 +4076,7 @@ class battle{
                                 }
                                 if(!variants.business){
                                     if((floor(random(0,game.diff>=8?4:3))==0||this.relicManager.hasRelic(83,a))&&!this.modded(49)&&!this.relicManager.hasRelic(138,a)){
-                                        reward.push({type:3,value:[]})
+                                        reward.push({type:3,value:[this.itemManager.makeRandom()]})
                                     }
                                     /*if(floor(random(0,6+this.nodeManager.world*3))==0){
                                         reward.push({type:5,value:[1]})
@@ -4091,10 +4091,10 @@ class battle{
                                 if(!variants.business){
                                     if(!this.modded(48)&&!this.relicManager.hasRelic(289,a)){
                                         this.relicManager.activate(15,[a,1,reward,this.turn.total])
-                                        reward.push({type:2,value:[]})
+                                        reward.push({type:2,value:[this.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                                     }
                                     if((floor(random(0,game.diff>=8?4:3))==0||this.relicManager.hasRelic(83,a))&&!this.modded(49)&&!this.relicManager.hasRelic(138,a)){
-                                        reward.push({type:3,value:[]})
+                                        reward.push({type:3,value:[this.itemManager.makeRandom()]})
                                     }
                                     /*if(floor(random(0,6))==0){
                                         reward.push({type:5,value:[1]})
@@ -4116,7 +4116,7 @@ class battle{
                                     }
                                     if(variants.relicspam){
                                         for(let a=0,la=5;a<la;a++){
-                                            reward.push({type:2,value:[]})
+                                            reward.push({type:2,value:[this.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                                         }
                                     }
                                 }

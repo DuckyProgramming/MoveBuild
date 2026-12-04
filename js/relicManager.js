@@ -160,8 +160,12 @@ class relicManager{
                     this.displayRelics.push(new relic(this.layer,this.battle,1-this.battle.players,this.layer.width/2,this.layer.height/2+10-la*50+a*100,findName('Menger Square',types.relic),2))
                 }else{
                     let index=floor(random(0,relics[rarity].length))
-                    this.displayRelics.push(new relic(this.layer,this.battle,1-this.battle.players,this.layer.width/2,this.layer.height/2+10-la*50+a*100,relics[rarity][index],2))
+                    let pick=relics[rarity][index]
+                    this.displayRelics.push(new relic(this.layer,this.battle,1-this.battle.players,this.layer.width/2,this.layer.height/2+10-la*50+a*100,pick,2))
                     relics[rarity].splice(index,1)
+                    if(this.listing.relic[rarity].includes(pick)){
+                        this.listing.relic[rarity].splice(this.listing.relic[rarity].indexOf(pick),1)
+                    }
                 }
             }
         }
@@ -342,13 +346,18 @@ class relicManager{
     addRandomRelic(player){
         let possible=[0,0,0,1,1,2]
         let rarity=possible[floor(random(0,possible.length))]
+        let res
         if(this.listing.relic[rarity]==0){
-            this.addRelic(findName('Menger Square',types.relic),player)
+            //this.addRelic(findName('Menger Square',types.relic),player)
+            res=findName('Menger Square',types.relic)
         }else{
             let possible=this.listing.relic[rarity].filter(relic=>(types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld))
             let index=floor(random(0,possible.length))
-            this.addRelic(possible[index],player)
+            //this.addRelic(possible[index],player)
+            res=possible[index]
         }
+        this.battle.overlayManager.overlays[0][player].active=true
+        this.battle.overlayManager.overlays[0][player].activate([0,[{type:2,value:[res]}]])
     }
     addRandomRelicMult(player,mult){
         let possible=[0,0,0,1,1,2]
@@ -394,8 +403,12 @@ class relicManager{
         for(let a=0,la=rarity.length;a<la;a++){
             if(relics[rarity[a]].length>0){
                 let index=floor(random(0,relics[rarity[a]].length))
-                list.push(relics[rarity[a]][index])
+                let pick=relics[rarity[a]][index]
+                list.push(pick)
                 relics[rarity[a]].splice(index,1)
+                if(this.listing.relic[rarity[a]].includes(pick)){
+                    this.listing.relic[rarity[a]].splice(this.listing.relic[rarity[a]].indexOf(pick),1)
+                }
             }else{
                 list.push(findName('Menger Square',types.relic))
             }
@@ -560,6 +573,9 @@ class relicManager{
             break
             case 160:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(50)
+            break
+            case 166:
+                this.battle.eventManagers[player].listing.event.push(findName('Great Recession',types.event))
             break
             case 168:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(1)
@@ -1101,6 +1117,11 @@ class relicManager{
             break
             case 160:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(50)
+            break
+            case 166:
+                if(this.battle.eventManagers[player].listing.event.includes(findName('Great Recession',types.event))){
+                    this.battle.eventManagers[player].listing.event.splice(this.battle.eventManagers[player].listing.event.indexOf(findName('Great Recession',types.event)),1)
+                }
             break
             case 168:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(1)
@@ -2109,7 +2130,8 @@ class relicManager{
                         }
                         if(this.active[22][args[1]+1]>0){
                             for(let a=0,la=this.active[22][args[1]+1];a<la;a++){
-                                this.battle.cardManagers[args[1]].hand.add(findName('Selective\nRedraw',types.card),0,0)
+                                //this.battle.cardManagers[args[1]].hand.add(findName('Selective\nRedraw',types.card),0,0)
+                                this.battle.cardManagers[args[1]].hand.add(findName('Prepared',types.card),0,0)
                             }
                         }
                         if(this.active[38][args[1]+1]>0&&this.detail[38][args[1]]==1){

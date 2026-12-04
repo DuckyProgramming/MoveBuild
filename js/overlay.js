@@ -148,29 +148,38 @@ class overlay{
                     this.rewards=[]
                 }
                 for(let a=0,la=args[1].length;a<la;a++){
-                    this.rewards.push({type:args[1][a].type,value:args[1][a].value,fade:0,position:this.rewards.length*50,usable:true})
+                    let reward={type:args[1][a].type,value:args[1][a].value,fade:0,position:this.rewards.length*50,usable:true}
+                    this.rewards.push(reward)
                     if(args[1][a].key!=undefined){
-                        switch(this.rewards[this.rewards.length-1].type){
+                        switch(reward.type){
                             case 2:
-                                this.rewards[this.rewards.length-1].relic=new relic(this.layer,this.battle,0,0,0,args[1][a].key,0.8)
+                                reward.relic=new relic(this.layer,this.battle,0,0,0,args[1][a].key,0.8)
                             break
                             case 3:
-                                this.rewards[this.rewards.length-1].item=new item(this.layer,this.battle,0,0,0,0,0,args[1][a].key,0.8)
-                                this.rewards[this.rewards.length-1].item.nonCalc=true
+                                reward.item=new item(this.layer,this.battle,0,0,0,0,0,args[1][a].key,0.8)
+                                reward.item.nonCalc=true
                             break
                         }
                     }else{
-                        switch(this.rewards[this.rewards.length-1].type){
+                        switch(reward.type){
                             case 2:
-                                let list=this.battle.relicManager.listing.relic[[0,0,0,1,1,2][floor(random(0,6))]]
+                                //let rarity=[0,0,0,1,1,2][floor(random(0,6))]
+                                /*let list=this.battle.relicManager.listing.relic[rarity]
                                 let subList=list.filter(relic=>(types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld))
-                                let index=floor(random(0,subList.length))
-                                this.rewards[this.rewards.length-1].relic=new relic(this.layer,this.battle,0,0,0,subList[index],0.8)
-                                list.splice(list.indexOf(subList[index]),1)
+                                if(subList.length==0){
+                                    reward.relic=new relic(this.layer,this.battle,0,0,0,findName('Menger Square',types.relic),0.8)
+                                }else{
+                                    let index=floor(random(0,subList.length))
+                                    reward.relic=new relic(this.layer,this.battle,0,0,0,subList[index],0.8)
+                                    list.splice(list.indexOf(subList[index]),1)
+                                }*/
+                                //reward.relic=new relic(this.layer,this.battle,0,0,0,this.battle.relicManager.makeRelicSelection([rarity]),0.8)
+                                reward.relic=new relic(this.layer,this.battle,0,0,0,reward.value[0],0.8)
                             break
                             case 3:
-                                this.rewards[this.rewards.length-1].item=new item(this.layer,this.battle,0,0,0,0,0,this.battle.itemManager.makeRandom(),0.8)
-                                this.rewards[this.rewards.length-1].item.nonCalc=true
+                                //reward.item=new item(this.layer,this.battle,0,0,0,0,0,this.battle.itemManager.makeRandom(),0.8)
+                                reward.item=new item(this.layer,this.battle,0,0,0,0,0,reward.value[0],0.8)
+                                reward.item.nonCalc=true
                             break
                         }
                     }

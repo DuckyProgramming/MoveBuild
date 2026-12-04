@@ -286,6 +286,11 @@ class overlayManager{
             this.overlays[a].forEach(overlay=>overlay.active=false)
         }
     }
+    closeAllForce(){
+        for(let a=0,la=this.overlays.length;a<la;a++){
+            this.overlays[a].forEach(overlay=>{overlay.active=false;overlay.fade=0})
+        }
+    }
     closeElse(indices){
         for(let a=0,la=this.overlays.length;a<la;a++){
             if(!indices.includes(a)){

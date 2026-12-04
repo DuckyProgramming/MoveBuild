@@ -12562,6 +12562,45 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.line(-2.25,-3,-3,-2.5)
             layer.line(2.25,3,3,2.5)
         break
+        case 1129:
+            layer.fill(50,150,100,fade)
+            layer.ellipse(0,0,8)
+            layer.rotate(-45)
+            for(let a=0,la=3;a<la;a++){
+                layer.triangle(-2,3,2,3,0,8)
+                layer.rotate(45)
+            }
+            layer.rotate(-90)
+            layer.triangle(-4.5,-2,-7,0,-4.5,2)
+            layer.triangle(4.5,-2,7,0,4.5,2)
+        break
+        case 1130:
+            layer.fill(50,150,100,fade)
+            layer.ellipse(0,0,8)
+            layer.rotate(-45)
+            for(let a=0,la=3;a<la;a++){
+                layer.triangle(-2,3,2,3,0,8)
+                layer.rotate(45)
+            }
+            layer.rotate(-90)
+            layer.rect(0,-5,8,1)
+            layer.triangle(-4.5,-2,-7,0,-4.5,2)
+            layer.triangle(4.5,-2,7,0,4.5,2)
+        break
+        case 1131:
+            layer.fill(50,150,100,fade)
+            layer.ellipse(0,0,8)
+            layer.rotate(-45)
+            for(let a=0,la=3;a<la;a++){
+                layer.triangle(-2,3,2,3,0,8)
+                layer.rotate(45)
+            }
+            layer.rotate(-90)
+            layer.rect(0,-5,8,1)
+            layer.rect(0,-6.5,8,1)
+            layer.triangle(-4.5,-2,-7,0,-4.5,2)
+            layer.triangle(4.5,-2,7,0,4.5,2)
+        break
 
     }
     //mark s

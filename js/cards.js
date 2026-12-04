@@ -2440,20 +2440,6 @@ types.card=[
             ],
         },
     },{
-        name:'Falling\nMoon Rabbit',rarity:2,list:0,
-        levels:[
-            {effect:[1,2],attack:3194,cost:3,target:[0],spec:[1],class:11},
-            {effect:[1,2],attack:3194,cost:2,target:[0],spec:[1],class:11},
-            {effect:[1,3],attack:3194,cost:2,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:2,list:0,color:[0],
-            levels:[
-                {effect:[1,2],attack:3194,cost:[-1,-1,-1,-1,-1],target:[0],spec:[1],class:11},
-                {effect:[1,2],attack:3194,cost:[-1,-1,-1,-1],target:[0],spec:[1],class:11},
-                {effect:[1,3],attack:3194,cost:[-1,-1,-1,-1],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
         name:'Izanagi\nObject',rarity:2,list:0,
         levels:[
             {effect:[2],attack:3202,cost:0,target:[0],spec:[1],class:11},
@@ -2815,6 +2801,20 @@ types.card=[
                 {effect:[3,3],attack:11670,cost:[],target:[0],spec:[],class:11},
                 {effect:[5,5],attack:11670,cost:[],target:[0],spec:[],class:11},
                 {effect:[7,7],attack:11670,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Artificial\nWonders',rarity:2,list:0,
+        levels:[
+            {effect:[1],attack:12474,cost:4,target:[0],spec:[1],class:11},
+            {effect:[1],attack:12474,cost:3,target:[0],spec:[1],class:11},
+            {effect:[1],attack:12474,cost:2,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:2,list:0,color:[0],
+            levels:[
+                {effect:[1],attack:12474,cost:[-1,-1,-1,-1,-1,-1],target:[0],spec:[1],class:11},
+                {effect:[1],attack:12474,cost:[-1,-1,-1,-1,-1],target:[0],spec:[1],class:11},
+                {effect:[1],attack:12474,cost:[-1,-1,-1,-1],target:[0],spec:[1],class:11},
             ],
         },
     },
@@ -36257,20 +36257,6 @@ types.card=[
             ],
         },
     },{
-        name:'Relax',rarity:0,list:15,
-        levels:[
-            {effect:[20,2,2],attack:8631,cost:3,target:[0],spec:[],class:2},
-            {effect:[24,3,3],attack:8631,cost:3,target:[0],spec:[],class:2},
-            {effect:[36,3,3],attack:8631,cost:3,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:0,list:-1,color:[4,5],
-            levels:[
-                {effect:[20,2],attack:8632,cost:[4,5,-1,-1],target:[0],spec:[],class:2},
-                {effect:[24,3],attack:8633,cost:[4,5,-1,-1],target:[0],spec:[],class:2},
-                {effect:[30,3],attack:8634,cost:[4,5,-1,-1],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
         name:`Dawn's\nPromise`,rarity:2,list:15,
         levels:[
             {effect:[1],attack:11954,cost:3,target:[0],spec:[],class:4},
@@ -36639,20 +36625,6 @@ types.card=[
             ],
         },
     },{
-        name:'Thaumaturgy',rarity:0,list:16,
-        levels:[
-            {effect:[1],attack:3039,cost:0,target:[0],spec:[],class:11},
-            {effect:[2],attack:3039,cost:1,target:[0],spec:[],class:11},
-            {effect:[3],attack:3039,cost:2,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:0,list:16,color:[2],
-            levels:[
-                {effect:[1],attack:3039,cost:[2],target:[0],spec:[],class:11},
-                {effect:[1],attack:3039,cost:[],target:[0],spec:[],class:11},
-                {effect:[2],attack:3039,cost:[2],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Shrine\nFestival',rarity:1,list:16,
         levels:[
             {effect:[2],attack:3130,cost:1,target:[0],spec:[],class:4},
@@ -36804,20 +36776,6 @@ types.card=[
                 {effect:[2,26],attack:6268,cost:[2,-1],target:[0],spec:[4],class:11},
                 {effect:[3,36],attack:6268,cost:[2,-1],target:[0],spec:[4],class:11},
                 {effect:[4,42],attack:6268,cost:[2,-1],target:[0],spec:[4],class:11},
-            ],
-        },
-    },{
-        name:'Summoner\nPractice',rarity:0,list:16,
-        levels:[
-            {effect:[1,1],attack:6311,cost:2,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:6311,cost:1,target:[0],spec:[],class:11},
-            {effect:[1,2],attack:6311,cost:1,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:0,list:16,color:[1,4],
-            levels:[
-                {effect:[1,1],attack:6311,cost:[1,4,-1],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:6311,cost:[9,-1],target:[0],spec:[],class:11},
-                {effect:[1,2],attack:6311,cost:[9,-1],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -37756,20 +37714,6 @@ types.card=[
                 {effect:[22,1,44],attack:2983,cost:[12,12,-1],target:[5],spec:[0],class:1},
                 {effect:[32,1,64],attack:2983,cost:[12,12,-1],target:[5],spec:[0],class:1},
                 {effect:[40,1,80],attack:2983,cost:[12,12,-1],target:[5],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Native\nGod',rarity:1,list:16,
-        levels:[
-            {effect:[2],attack:11174,cost:1,target:[0],spec:[1],class:11},
-            {effect:[2],attack:11174,cost:1,target:[0],spec:[1],class:11},
-            {effect:[2],attack:11174,cost:1,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:1,list:16,color:[3,4],
-            levels:[
-                {effect:[1],attack:11174,cost:[3,4],target:[0],spec:[1,2],class:11},
-                {effect:[1],attack:11174,cost:[3,4],target:[0],spec:[1,2],class:11},
-                {effect:[1],attack:11174,cost:[3,4],target:[0],spec:[1,2],class:11},
             ],
         },
     },{
@@ -38722,6 +38666,34 @@ types.card=[
                 {effect:[],attack:6224,cost:[2,2],target:[0],spec:[3],class:4},
                 {effect:[],attack:6224,cost:[2],target:[0],spec:[3],class:4},
                 {effect:[],attack:6224,cost:[],target:[0],spec:[3],class:4},
+            ],
+        },
+    },{
+        name:'Thaumaturgy',rarity:0,list:16,
+        levels:[
+            {effect:[1,1],attack:12475,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,2],attack:12475,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,3],attack:12475,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:0,list:16,color:[1,4],
+            levels:[
+                {effect:[1,2],attack:12475,cost:[1,4,-1],target:[0],spec:[],class:11},
+                {effect:[1,2],attack:12475,cost:[9,-1],target:[0],spec:[],class:11},
+                {effect:[1,3],attack:12475,cost:[9,-1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Native\nGod',rarity:1,list:16,
+        levels:[
+            {effect:[1,2],attack:12476,cost:1,target:[0],spec:[1],class:11},
+            {effect:[2,2],attack:12476,cost:1,target:[0],spec:[1],class:11},
+            {effect:[3,2],attack:12476,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:1,list:16,color:[3,4],
+            levels:[
+                {effect:[1,1],attack:12476,cost:[3,4],target:[0],spec:[1,2],class:11},
+                {effect:[2,1],attack:12476,cost:[3,4],target:[0],spec:[1,2],class:11},
+                {effect:[3,1],attack:12476,cost:[3,4],target:[0],spec:[1,2],class:11},
             ],
         },
     },
@@ -47733,20 +47705,6 @@ types.card=[
             ],
         },
     },{
-        name:'Balanced\nDiscuses',rarity:0,list:21,
-        levels:[
-            {effect:[2],attack:2894,cost:3,target:[0],spec:[],class:11},
-            {effect:[2],attack:2894,cost:3,target:[0],spec:[],class:11},
-            {effect:[2],attack:2894,cost:3,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:0,list:21,color:[1,3],
-            levels:[
-                {effect:[2],attack:2894,cost:[1,3,-1],target:[0],spec:[],class:11},
-                {effect:[2],attack:2894,cost:[1,3,-1],target:[0],spec:[],class:11},
-                {effect:[2],attack:2894,cost:[1,3,-1],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Discus\nChain',rarity:0,list:21,
         levels:[
             {effect:[1,1],attack:2940,cost:1,target:[1,1,1],spec:[0],class:3},
@@ -49942,6 +49900,20 @@ types.card=[
                 {effect:[22,3],attack:12365,cost:[9,9,-1],target:[5],spec:[0],class:1},
                 {effect:[32,3],attack:12365,cost:[9,9,-1],target:[5],spec:[0],class:1},
                 {effect:[40,3],attack:12365,cost:[9,9,-1],target:[5],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Balanced\nDiscuses',rarity:0,list:21,
+        levels:[
+            {effect:[2],attack:12473,cost:2,target:[0],spec:[],class:11},
+            {effect:[2],attack:12473,cost:2,target:[0],spec:[],class:11},
+            {effect:[2],attack:12473,cost:2,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:0,list:21,color:[1,3],
+            levels:[
+                {effect:[2],attack:12473,cost:[8,-1],target:[0],spec:[],class:11},
+                {effect:[2],attack:12473,cost:[8,-1],target:[0],spec:[],class:11},
+                {effect:[2],attack:12473,cost:[8,-1],target:[0],spec:[],class:11},
             ],
         },
     },

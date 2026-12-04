@@ -1,16 +1,16 @@
 card.prototype.description=function(attack,effect,spec,target){
     let string=''
-    if(spec.includes(5)){
-        string+='Unplayable\n'
-    }
-    if(spec.includes(7)){
-        string+='Unremovable\n'
-    }
     if(spec.includes(3)){
         string+='Innate\n'
     }
     if(spec.includes(47)){
         string+='Anti-Innate\n'
+    }
+    if(spec.includes(5)){
+        string+='Unplayable\n'
+    }
+    if(spec.includes(7)){
+        string+='Unremovable\n'
     }
     if(spec.includes(9)){
         string+='Stapled\n'
@@ -8943,7 +8943,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 8628: string+=`Every Turn,\nA Random Card in Hand\nGains Quickdraw`; break
         case 8629: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDeal ${this.calculateEffect(effect[1],0)} Damage\nFor Each Adjacent Enemy`; break
         case 8630: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nEvolve:\nAdd ${this.calculateEffect(effect[1],1)} Block\nGain ${effect[2]} Temporary\nStrength`; break
-        case 8631: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain ${effect[1]} Energy\nNext Turn\nDraw ${effect[2]} More Card${pl(effect[2])}\nNext Turn`; break
+        case 8631: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain ${effect[1]} Energy\nDraw ${effect[2]} More Card${pl(effect[2])}\nNext Turn`; break
         case 8632: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain (G) (R) (N) Next Turn\nDraw ${effect[1]} More Card${pl(effect[1])}\nNext Turn`; break
         case 8633: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain (E) (G) (R) (N) Next Turn\nDraw ${effect[1]} More Card${pl(effect[1])}\nNext Turn`; break
         case 8634: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain (E) (E) (E) (E) Next Turn\nDraw ${effect[1]} More Card${pl(effect[1])}\nNext Turn`; break
@@ -12754,6 +12754,12 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12468: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} History\nIf You Already\nHave History`; break
         case 12469: string+=`Put a Card in Exhaust\nPile in Your Hand\nRewound:\nDraw ${effect[0]} Card${pl(effect[0])}\nExhaust ${effect[1]} Card${pl(effect[1])}`; break
         case 12470: string+=`Gain ${effect[0]} History if\nYou Have Not Lost\nHealth This Combat`; break
+        case 12471: string+=`Shuffle ${effect[0]} Primed Pulse${pl(effect[0])}\nand ${effect[1]} Trough${pl(effect[1])}\nof Equivalent Level\nInto Draw`; break
+        case 12472: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Bleed\nGain ${effect[2]} Metal`; break
+        case 12473: string+=`Add ${effect[0]} Dual Discus${effect[0]!=1?`es`:``}\nof Equivalent Level\nto Hand\nCosts 1 Less`; break
+        case 12474: string+=`Gain ${effect[0]} Intangible\nNow and Every\n3 Turns`; break
+        case 12475: string+=`Add ${effect[0]} Miracle${pl(effect[0])}\nto Hand and\nGain ${effect[1]} Dexterity\nin 2 Turns`; break
+        case 12476: string+=`Discover a Power\nIt Costs 0\nGain ${effect[0]} Faith\nLose ${effect[1]} Health`; break
 
         //mark p
         //mark q

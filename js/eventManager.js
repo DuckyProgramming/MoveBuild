@@ -587,7 +587,9 @@ It's time to finish this.`
                             this.battle.overlayManager.overlays[5][this.player].active=true
                             this.battle.overlayManager.overlays[5][this.player].activate()
                         }else if(this.page==2&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Upgrade Random Turn',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Upgrade Random Turn',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Upgrade Random Turn',types.relic)]}]])
                             this.battle.cardManagers[this.player].deck.add(findName('Pain',types.card),0,constants.playerNumber+2)
                         }
                     break
@@ -756,7 +758,9 @@ It's time to finish this.`
                         }else if(this.page==4&&a==0){
                             this.harm(userCombatant,36)
                         }else if(this.page==5&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Duplicate Random Turn',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Duplicate Random Turn',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Duplicate Random Turn',types.relic)]}]])
                         }
                     break
                     case 28:
@@ -830,6 +834,8 @@ It's time to finish this.`
                             userCombatant.gainMaxHP(25)
                         }else if(this.page==1&&a==0){
                             this.battle.relicManager.addRelic(findInternal('No Heal',types.relic),this.player)
+                            /*this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('No Heal',types.relic)]}]])*/
                         }else if(this.page==2&&a==0){
                             this.battle.cardManagers[this.player].deck.add(findName('Normality',types.card),0,constants.playerNumber+2)
                             this.battle.cardManagers[this.player].deck.add(findName('Normality',types.card),0,constants.playerNumber+2)
@@ -963,7 +969,9 @@ It's time to finish this.`
                     case 46:
                         if(this.page==0&&a==0){
                             this.battle.relicManager.loseRandomRelic(this.player)
-                            this.battle.relicManager.addRelic(findInternal('Rarer Rewards',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Rarer Rewards',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Rarer Rewards',types.relic)]}]])
                         }
                     break
                     case 47:
@@ -987,7 +995,9 @@ It's time to finish this.`
                     break
                     case 49:
                         if(this.page==0&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('More Currency',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('More Currency',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('More Currency',types.relic)]}]])
                         }else if(this.page==3&&a==0){
                             this.harm(userCombatant,30)
                         }else if(this.page==4&&a==0){
@@ -1005,7 +1015,9 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             this.battle.loseCurrency(100,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Currency Per Node',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Currency Per Node',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Currency Per Node',types.relic)]}]])
                         }
                     break
                     case 52:
@@ -1037,7 +1049,9 @@ It's time to finish this.`
                     case 54:
                         if(this.page==1&&a==0){
                             //this.battle.relicManager.addRelic(findInternal('Random Fatigue Cost Decrease',types.relic),this.player)
-                            this.battle.relicManager.addRelic(findInternal('Always Move',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Always Move',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Always Move',types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.addCurrency(55,this.player)
                         }
@@ -1185,7 +1199,9 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             this.battle.loseEnergyBase(this.player)
                         }else if(this.page==1&&a==0&&!variants.mtg){
-                            this.battle.relicManager.addRelic(findInternal('2 Cost Down Per Turn',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('2 Cost Down Per Turn',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('2 Cost Down Per Turn',types.relic)]}]])
                         }
                     break
                     case 71:
@@ -1260,7 +1276,9 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             this.battle.loseCurrency(50,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Normal Spectrals',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Normal Spectrals',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Normal Spectrals',types.relic)]}]])
                         }
                     break
                     case 78:
@@ -1318,7 +1336,9 @@ It's time to finish this.`
                         }else if(this.page==0&&a==1){
                             this.battle.loseCurrency(25,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Shuffle Miracle',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Shuffle Miracle',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Shuffle Miracle',types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.overlayManager.overlays[5][this.player].active=true
                             this.battle.overlayManager.overlays[5][this.player].activate()
@@ -1350,7 +1370,9 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             this.harm(userCombatant,15)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Click to Swap',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Click to Swap',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Click to Swap',types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.addCurrency(120,this.player)
                         }
@@ -1383,11 +1405,17 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             this.battle.loseCurrency(125,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Turn 10 Turn',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Turn 10 Turn',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Turn 10 Turn',types.relic)]}]])
                         }else if(this.page==1&&a==1){
-                            this.battle.relicManager.addRelic(findInternal('Turn 5 Buffer',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Turn 5 Buffer',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Turn 5 Buffer',types.relic)]}]])
                         }else if(this.page==1&&a==2){
-                            this.battle.relicManager.addRelic(findInternal('Turn 10 Remove Fatigue',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Turn 10 Remove Fatigue',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Turn 10 Remove Fatigue',types.relic)]}]])
                         }
                     break
                     case 91:
@@ -1404,14 +1432,18 @@ It's time to finish this.`
                             this.battle.cardManagers[this.player].deck.removeAbstract(6,[[6]])
                         }else if(this.page==0&&a==1){
                             this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
-                            this.battle.relicManager.addRelic(findInternal('Curse Strength',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Curse Strength',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Curse Strength',types.relic)]}]])
                         }
                     break
                     case 93:
                         if(this.page==0&&a==0){
                             this.battle.loseCurrency(60,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Random Value',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Random Value',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Random Value',types.relic)]}]])
                         }
                     break
                     case 94:
@@ -1527,7 +1559,9 @@ It's time to finish this.`
                     break
                     case 109:
                         if(this.page==0&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Glitched Cards',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Glitched Cards',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Glitched Cards',types.relic)]}]])
                             if(floor(random(0,4))!=0){
                                 tempPage=1
                             }
@@ -1549,7 +1583,9 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             this.harm(userCombatant,27)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Click to Block',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Click to Block',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Click to Block',types.relic)]}]])
                         }
                     break
                     case 112:
@@ -1612,11 +1648,15 @@ It's time to finish this.`
                     break
                     case 118:
                         if(this.page==0&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Rest Max HP',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Rest Max HP',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Rest Max HP',types.relic)]}]])
                             transition.scene='battle'
                             this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (1)`,types.encounter)])
                         }else if(this.page==0&&a==1){
-                            this.battle.relicManager.addRelic(findInternal('Shop Max HP',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Shop Max HP',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Shop Max HP',types.relic)]}]])
                             transition.scene='battle'
                             this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (2)`,types.encounter)])
                         }
@@ -1642,13 +1682,17 @@ It's time to finish this.`
                             this.battle.cardManagers[this.player].deck.randomEffect(55)
                             this.battle.addCurrency(300,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal(`Low Health Permanent Strength`,types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal(`Low Health Permanent Strength`,types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`Low Health Permanent Strength`,types.relic)]}]])
                         }
                     break
                     case 122:
                         if(this.page==0&&a==0){
                             this.battle.loseCurrency(50,this.player)
-                            this.battle.relicManager.addRelic(findInternal(`Basic Heal`,types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal(`Basic Heal`,types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`Basic Heal`,types.relic)]}]])
                         }else if(this.page==0&&a==1){
                             this.battle.loseCurrency(50,this.player)
                             userCombatant.heal(userCombatant.base.life)
@@ -1722,7 +1766,9 @@ It's time to finish this.`
                     break
                     case 125:
                         if(this.page==0&a==0){
-                            this.battle.relicManager.addRelic(findInternal(`6 Card 3 Damage All`,types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal(`6 Card 3 Damage All`,types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`6 Card 3 Damage All`,types.relic)]}]])
                         }else if(this.page==0&a==1){
                             this.battle.overlayManager.overlays[3][this.player].active=true
                             this.battle.overlayManager.overlays[3][this.player].activate([0,2,0])
@@ -1783,7 +1829,9 @@ It's time to finish this.`
                         }else if(this.page==4&&a==0){
                             this.harm(userCombatant,18)
                         }else if(this.page==5&&a==0){
-                            this.battle.relicManager.addRelic(findInternal(variants.mtg?'Click For Mana':'Click For Energy',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal(variants.mtg?'Click For Mana':'Click For Energy',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(variants.mtg?'Click For Mana':'Click For Energy',types.relic)]}]])
                         }
                     break
                     case 131:
@@ -1834,9 +1882,13 @@ It's time to finish this.`
                         if(this.page==0&&a==0){
                             tempPage=floor(random(0,4))
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('First Enemy Mortal',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('First Enemy Mortal',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`First Enemy Mortal`,types.relic)]}]])
                         }else if(this.page==2&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('First Enemy Remove Block',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('First Enemy Remove Block',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`First Enemy Remove Block`,types.relic)]}]])
                         }else if(this.page==3&&a==0){
                             this.battle.cardManagers[this.player].deck.add(findName('Temptation of\nthe Next World',types.card),0,0)
                         }else if(this.page==4&&a==0){
@@ -2076,7 +2128,9 @@ It's time to finish this.`
                         }else if(this.page==2&&a==1){
                             this.harmMax(userCombatant,1)
                         }else if(this.page==3&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('3 Turn Temporary Strength',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('3 Turn Temporary Strength',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`3 Turn Temporary Strength`,types.relic)]}]])
                         }
                     break
                     case 163:
@@ -2180,7 +2234,9 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     break
                     case 173:
                         if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Turn 3 Free Card',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Turn 3 Free Card',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`Turn 3 Free Card`,types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.addCurrency(200,this.player)
                             userCombatant.heal(10)
@@ -2327,7 +2383,9 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     break
                     case 185:
                         if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Innate Card',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Innate Card',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`Innate Card`,types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.combatantManager.finalBossSwitch+=250
                         }else if(this.page==3&&a==0){
@@ -2348,8 +2406,10 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         if(this.page==0&&a==0){
                             this.battle.loseCurrency(100,this.player)
                         }else if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Currency Per Node',types.relic),this.player)
-                            this.listing.event.push(findName('Great Recession',types.event))
+                            //this.battle.relicManager.addRelic(findInternal('Currency Per Node',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`Currency Per Node`,types.relic)]}]])
+                            //this.listing.event.push(findName('Great Recession',types.event))
                         }
                     break
                     case 188:
@@ -2566,7 +2626,9 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     break
                     case 197:
                         if(this.page==0&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('World 3 Heal',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('World 3 Heal',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('World 3 Heal',types.relic)]}]])
                         }else if(this.page==0&&a==1){
                             userCombatant.heal(userCombatant.base.life)
                             this.battle.cardManagers[this.player].deck.add(findName('Overweight',types.card),0,constants.playerNumber+2)
@@ -2574,11 +2636,17 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     break
                     case 198:
                         if(this.page==1&&a==0){
-                            this.battle.relicManager.addRelic(findInternal('Double Add',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Double Add',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Double Add',types.relic)]}]])
                         }else if(this.page==1&&a==1){
-                            this.battle.relicManager.addRelic(findInternal('Card Service Duplicate',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('Card Service Duplicate',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Card Service Duplicate',types.relic)]}]])
                         }else if(this.page==1&&a==2){
-                            this.battle.relicManager.addRelic(findInternal('First Duplicate',types.relic),this.player)
+                            //this.battle.relicManager.addRelic(findInternal('First Duplicate',types.relic),this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('First Duplicate',types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.harm(userCombatant,10)
                         }

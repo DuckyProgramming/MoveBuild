@@ -1230,7 +1230,8 @@ class relic{
                 break
                 case 'Upgrade Random Turn':
                     displaySymbol(this.layer,0,-4,8,0,1,this.fade)
-                    displaySymbol(this.layer,0,-4,7,0,0.8,this.fade)
+                    //displaySymbol(this.layer,0,-4,7,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,-4,7,0,0.6,this.fade)
                     displaySymbol(this.layer,0,12,4,0,0.8,this.fade)
                 break
                 case 'Duplicate Random Turn':
@@ -4769,6 +4770,9 @@ class relic{
             this.layer.text(this.description,100+pos*50,245)
             this.layer.textSize(10)
             switch(this.rarity){
+                case -2:
+                    this.layer.text('Event',100+pos*50,290)
+                break
                 case -1:
                     this.layer.text('Unlisted',100+pos*50,290)
                 break
