@@ -66,7 +66,7 @@ class node{
                     this.combat=findName(['Duck','-h Big Duck','General Duckion'][this.type],types.encounter)
                 }else{
                     this.reality=this.type
-                    index=floor(random(0,this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.type].length))
+                    index=this.battle.nodeManager.world==3?this.battle.nodeManager.finalBoss:floor(random(0,this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.type].length))
                     this.combat=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.type][index]
                     this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.type].splice(index,1)
                 }

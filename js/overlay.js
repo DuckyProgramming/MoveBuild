@@ -225,8 +225,8 @@ class overlay{
                         this.activated=0
                     break
                     case 4: case 5: case 6: case 7: case 13: case 14: case 15: case 16: case 62: case 66:
-                    case 67: case 81: case 82: case 87: case 90: case 92: case 93: case 98: case 119: case 121:
-                    case 124:
+                    case 67: case 68: case 69: case 81: case 82: case 87: case 90: case 92: case 93: case 98:
+                    case 119: case 121: case 124:
                         this.activated=0
                     break
                     case 20: case 60: case 80: case 96: case 105: case 123: case 125:
@@ -5251,6 +5251,8 @@ class overlay{
                                             }else{
                                                 base.spec.push(4)
                                                 base.additionalSpec.push(4)
+                                                this.activated++
+                                                complete=this.activated>=this.args[1]
                                             }
                                         break
                                         case 69:
@@ -5259,6 +5261,8 @@ class overlay{
                                             }else{
                                                 base.spec.push(1)
                                                 base.additionalSpec.push(1)
+                                                this.activated++
+                                                complete=this.activated>=this.args[1]
                                             }
                                         break
                                         case 70:
@@ -6999,6 +7003,8 @@ class overlay{
                                             }else{
                                                 base.spec.push(4)
                                                 base.additionalSpec.push(4)
+                                                this.activated++
+                                                complete=this.activated>=this.args[1]
                                             }
                                         break
                                         case 69:
@@ -7007,6 +7013,8 @@ class overlay{
                                             }else{
                                                 base.spec.push(1)
                                                 base.additionalSpec.push(1)
+                                                this.activated++
+                                                complete=this.activated>=this.args[1]
                                             }
                                         break
                                         case 70:

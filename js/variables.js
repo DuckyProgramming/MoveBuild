@@ -185,7 +185,7 @@ types={
         {name:'Bee',life:4,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:528,effect:[1]}],description:`3 Pixels`},
         {name:'Beekeeper',life:76,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:155,effect:[2,'Bee']},{type:156,effect:[6]}],description:`Actually just tried touching a beehive`},
         {name:'Pixie',life:11,behavior:1,spec:[1],move:{type:3,speed:1},attack:[{type:1,effect:[4]}],description:`Sibiea reference?`},
-        {name:'PhD',life:58,behavior:1,spec:[0],move:{type:1,speed:1},attack:[{type:158,effect:[4,1]},{type:159,effect:[1]},{type:160,effect:[8]}],description:`Still can't find a job`},
+        {name:'PhD',life:58,behavior:1,spec:[0],move:{type:1,speed:1},attack:[{type:158,effect:[6,1]},{type:159,effect:[1]},{type:160,effect:[8]}],description:`Still can't find a job`},
         {name:'Glimmerrer',life:28,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:87,effect:[4]},{type:161,effect:[5]},{type:162,effect:[7]}],description:`Oh shiny`},
         {name:'Host Drone',life:8,behavior:0,spec:[],move:{type:2,speed:1},attack:[{type:165,effect:[5]}],description:`Random walk`},
         {name:'Host',life:32,behavior:12,spec:[],move:{type:2,speed:1},attack:[{type:1,effect:[8]},{type:155,effect:[1,'Host Drone']}],description:`Voluntary`},
@@ -1148,7 +1148,7 @@ types={
         {name:'Hexachoron',internal:'Per Enemy Block',id:88,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 1 Block Per Enemy\nat the Start of Your Turn'},
         {name:'Hummingbird Wing',internal:'2 Turn Half Damage',id:89,rarity:2,list:0,mtg:0,world:[0,3],description:'Take Half Damage in\nthe First 2 Turns'},
 
-        {name:'Cracked Urn',internal:'8 Turn Intangible',id:90,rarity:2,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
+        {name:'Cracked Urn',internal:'8 Turn Intangible',id:90,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
         {name:'Swear Jar',internal:'No Shop Currency',id:91,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency Every Node\nUntil Your Enter a Shop'},
         {name:'Meatball Ticket',internal:'Shop Heal',id:92,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 10 HP When\nYou Enter a Shop'},
         {name:'Top Hat',internal:'Shop Energy',id:93,rarity:0,list:0,mtg:1,world:[0,2],description:'Gain 3 Energy After\nEntering a Shop'},
@@ -1736,6 +1736,17 @@ types={
         {name:'Watermelon',internal:'40 Max HP',id:622,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 40 Max HP'},
         {name:'Tweezers',internal:'Block Break Vulnerable',id:623,rarity:0,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 1 Vulnerable`},
         {name:'Energized Jade',internal:'Energy Down/2 Cost Down Per Turn',id:624,rarity:-1,list:0,mtg:0,world:[0,3],description:'Lose 1 Base Energy\nEach Turn, 2 Random\nCards Cost 1 Less'},
+        {name:'Sad Flower',internal:'9 Turn Energy',id:625,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 9th Turn'},
+        {name:'Sad Flower',internal:'9 Turn Mana',id:626,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (N) (N) Every 9th Turn'},
+        {name:'Mutagens',internal:'Starting Temporary Strength',id:627,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Temporary Strength on Turn 1'},
+        {name:'Healthy Vial',internal:'Weak Quick Heal',id:628,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 1 HP at\nthe End of Combat'},
+        {name:'Breadcrumbs',internal:'Weak Extra Draw',id:629,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 1 More Card\non Turn 1'},
+
+        {name:'PVC Pipe',internal:'Weak Starting Block',id:630,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 4 Block\non Turn 1'},
+        {name:'Apple Core',internal:'3 Max HP',id:631,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken,\nGain 3 Max HP'},
+        {name:'Balsa',internal:'Weak Base Block',id:632,rarity:-1,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith No Block, Add 3 Block'},
+        {name:'Survival Diary',internal:'Always Move and Block',id:633,rarity:-1,list:0,mtg:0,world:[0,3],description:`When You Can't Move,\nYou Can\mWhen You Can't Add Block,\nYou Can`},
+        {name:'Cracked Urn',internal:'6 Turn Intangible',id:634,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 6 Turns,\nGain 1 Intangible'},
 
         //mark mtg mark r
     ],item:[
@@ -1934,6 +1945,7 @@ types={
         {name:'Hydrazine',internal:'10 Splash Damage',id:1025,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Deal [10S]\nRange 1-3\nTemporary'},*/
 
         {name:'Grimroire Page',internal:'Rare Discover',id:1030,rarity:-2,list:-1,menu:true,temp:false,mtg:1,description:'Discover a Rare Card\nFrom Any Character\nIt Costs 0'},
+        {name:'Duck Pills',internal:'Pain Discard Pull',id:1031,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Put a Card in Discard\nPile in Your Hand\nLose 4 Health'},
 
         //mark i
     ],color:{
@@ -5602,7 +5614,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Trapezius 5'],class:3,world:0,
+            level:['Trapezius 5'],class:0,world:-1,
             name:'Sick Duck',
             player:{position:[[{x:3,y:2}],[{x:3,y:1},{x:1,y:2}]]},
             enemy:[
@@ -6456,7 +6468,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Outsliced 5'],class:0,world:1,
+            level:['Outsliced 5'],class:0,world:-1,
             name:'PhD',
             player:{position:[[{x:2,y:2}],[{x:1,y:1},{x:2,y:3}]]},
             enemy:[

@@ -66549,20 +66549,6 @@ types.card=[
             ],
         },
     },{
-        name:'Apparition',rarity:-8,list:0,
-        levels:[
-            {effect:[1],attack:76,cost:1,target:[0],spec:[1,4],class:11},
-            {effect:[1],attack:76,cost:1,target:[0],spec:[1],class:11},
-            {effect:[1],attack:76,cost:1,target:[0],spec:[1,2],class:11},
-        ],mtg:{
-            rarity:-8,list:0,color:[3],
-            levels:[
-                {effect:[1],attack:76,cost:[3],target:[0],spec:[1,4],class:11},
-                {effect:[1],attack:76,cost:[3],target:[0],spec:[1],class:11},
-                {effect:[1],attack:76,cost:[3],target:[0],spec:[1,2],class:11},
-            ],
-        },
-    },{
         name:'Money\nShower',rarity:-8,list:0,
         levels:[
             {effect:[],attack:3144,cost:2,target:[0],spec:[1],class:11},
@@ -66854,6 +66840,34 @@ types.card=[
                 {effect:[3],attack:4721,cost:[],target:[0],spec:[2],class:11},
                 {effect:[3],attack:4721,cost:[],target:[0],spec:[2,3],class:11},
                 {effect:[3],attack:4721,cost:[],target:[0],spec:[2,3,62],class:11},
+            ],
+        },
+    },{
+        name:`Lucky\nCharm`,rarity:-8,list:0,
+        levels:[
+            {effect:[1],attack:12477,cost:0,target:[0],spec:[4,5],class:8},
+            {effect:[1],attack:12478,cost:0,target:[0],spec:[4,5],class:8},
+            {effect:[1],attack:12479,cost:0,target:[0],spec:[4,5],class:8},
+        ],mtg:{
+            rarity:-8,list:0,color:[0],
+            levels:[
+                {effect:[1],attack:12477,cost:[],target:[0],spec:[4,5],class:8},
+                {effect:[1],attack:12478,cost:[],target:[0],spec:[4,5],class:8},
+                {effect:[1],attack:12479,cost:[],target:[0],spec:[4,5],class:8},
+            ],
+        },
+    },{
+        name:'Apparition',rarity:-8,list:0,
+        levels:[
+            {effect:[1,1],attack:12480,cost:1,target:[0],spec:[1],class:11},
+            {effect:[1,1],attack:12480,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,1],attack:12480,cost:0,target:[0],spec:[1,2],class:11},
+        ],mtg:{
+            rarity:-8,list:0,color:[3],
+            levels:[
+                {effect:[1,1],attack:12480,cost:[3],target:[0],spec:[1],class:11},
+                {effect:[1,1],attack:12480,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,1],attack:12480,cost:[],target:[0],spec:[1,2],class:11},
             ],
         },
     },
@@ -67785,22 +67799,6 @@ types.card=[
     },
 
     //mark p
-
-    {
-        name:`Lucky\nCharm`,rarity:-8,list:0,
-        levels:[
-            {effect:[],attack:12477,cost:0,target:[0],spec:[5],class:8},
-            {effect:[],attack:12477,cost:0,target:[0],spec:[5,62],class:8},
-            {effect:[],attack:12477,cost:0,target:[0],spec:[4,5,62],class:8},
-        ],mtg:{
-            rarity:-8,list:0,color:[0],
-            levels:[
-                {effect:[],attack:12477,cost:[],target:[0],spec:[5],class:8},
-                {effect:[],attack:12477,cost:[],target:[0],spec:[5,62],class:8},
-                {effect:[],attack:12477,cost:[],target:[0],spec:[4,5,62],class:8},
-            ],
-        },
-    },
 
     //mark q
 

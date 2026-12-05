@@ -938,6 +938,11 @@ class itemManager{
                 this.battle.overlayManager.overlays[10][player].active=true
                 this.battle.overlayManager.overlays[10][player].activate([0,[2,2],57,[0],[]])
             break
+            case 1031:
+                this.battle.overlayManager.overlays[7][player].active=true
+                this.battle.overlayManager.overlays[7][player].activate()
+                userCombatant.loseHealth(4*effectiveness)
+            break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness
         if(!types.item[type].temp){

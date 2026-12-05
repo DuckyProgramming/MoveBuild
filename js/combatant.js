@@ -5195,7 +5195,7 @@ class combatant{
         }
     }
     addBlock(value,spec=0){
-        if(value>0&&this.status.main[16]<=0&&!(this.battle.modded(67)&&floor(random(0,5))==0)){
+        if(value>0&&(this.status.main[16]<=0||this.id>=0&&this.id<this.battle.players&&this.battle.relicManager.hasRelic(633,this.id))&&!(this.battle.modded(67)&&floor(random(0,5))==0)){
             let block=value
             let totalDex=0
             if(this.status.main[168]>0){

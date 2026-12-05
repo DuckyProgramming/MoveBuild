@@ -32270,6 +32270,10 @@ class attack{
                         this.userCombatant.gainFaith(this.effect[0])
                         this.userCombatant.loseHealth(this.effect[1])
                     break
+                    case 12480:
+                        this.userCombatant.statusEffect('Intangible',this.effect[0])
+                        this.userCombatant.statusEffect('Weak',this.effect[1])
+                    break
 
                 }
                 //mark 5

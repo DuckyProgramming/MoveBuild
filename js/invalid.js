@@ -10345,6 +10345,20 @@ types.invalid=[
                 {effect:[5,1,3],attack:8559,cost:[-1],target:[0],spec:[1],class:11},
             ],
         },
+    },{
+        name:'Apparatus',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:76,cost:1,target:[0],spec:[1,4],class:11},
+            {effect:[1],attack:76,cost:1,target:[0],spec:[1],class:11},
+            {effect:[1],attack:76,cost:1,target:[0],spec:[1,2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[1],attack:76,cost:[3],target:[0],spec:[1,4],class:11},
+                {effect:[1],attack:76,cost:[3],target:[0],spec:[1],class:11},
+                {effect:[1],attack:76,cost:[3],target:[0],spec:[1,2],class:11},
+            ],
+        },
     },
 
     //mark er

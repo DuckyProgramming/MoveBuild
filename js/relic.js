@@ -4638,6 +4638,91 @@ class relic{
                     this.layer.text('2',8,-4)
                     this.layer.text('-1',-8,0)
                 break
+                case '9 Turn Energy':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('9',7,1)
+                break
+                case '9 Turn Mana':
+                    displayMtgManaSymbol(this.layer,-8,0,0,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('9',7,1)
+                break
+                case 'Starting Temporary Strength':
+                    displaySymbol(this.layer,-8,0,41,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Weak Quick Heal':
+                    displaySymbol(this.layer,-10,0,2,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-4,3,0,0.4,this.fade)
+                    displaySymbol(this.layer,7,9,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-10,0)
+                break
+                case 'Weak Extra Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Weak Starting Block':
+                    displaySymbol(this.layer,-8,0,27,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case '3 Max HP':
+                    displaySymbol(this.layer,0,-6,10,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,12)
+                break
+                case 'Weak Base Block':
+                    displaySymbol(this.layer,-8,-2,27,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,-2,16,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,-2,27,0,0.8,this.fade)
+                    displaySymbol(this.layer,1,12,4,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',10,-2)
+                break
+                case 'Always Move and Block':
+                    displaySymbol(this.layer,0,0,172,0,2,this.fade)
+                    displaySymbol(this.layer,0,1,199,0,2,this.fade)
+                    displaySymbol(this.layer,0,0,16,0,1,this.fade)
+                break
+                case '6 Turn Intangible':
+                    displaySymbol(this.layer,-8,-2,48,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('6',7,1)
+                break
 
                 //mark p
             }
@@ -4728,7 +4813,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${10-detail}/10`,0,-16)
                     break
-                    case '6 Turn Turn': case '6 Turn Control':
+                    case '6 Turn Turn': case '6 Turn Control': case '6 Turn Intangible':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6+1}/6`,0,-16)
@@ -4762,6 +4847,11 @@ class relic{
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${active-detail[0]}/${active}`,0,-16)
+                    break
+                    case '9 Turn Energy': case '9 Turn Mana':
+                        this.layer.fill(0,this.fade)
+                        this.layer.textSize(6)
+                        this.layer.text(`${detail%9+1}/9`,0,-16)
                     break
                 }
             }

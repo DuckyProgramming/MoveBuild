@@ -17,6 +17,8 @@ class nodeManager{
         this.mimic=floor(random(0,3))
         //this.mimic=floor(random(1,3))
         this.endless=0
+        this.finalBoss=0
+        this.forceX=-1
         
         this.unknownPossibilities=[]
         this.read=[]
@@ -83,6 +85,7 @@ class nodeManager{
             /*this.listing.encounter[3][2]=[findName('-h Rewriter',types.encounter)]
             this.listing.static[3][2]=[findName('-h Rewriter',types.encounter)]*/
         }
+        this.finalBoss=floor(random(0,this.listing.static[3][2].length))
     }
     nextWorld(){
         this.tilePosition={x:0,y:-1}
@@ -540,14 +543,16 @@ class nodeManager{
     update(){
         for(let a=0,la=this.nodes.length;a<la;a++){
             this.nodes[a].update(
-                !(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
+                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                this.forceX==-1&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
                     this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
                     this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(1).includes(a)||
                     this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y&&this.nodes[a].tilePosition.y<=this.tilePosition.y+2||
                     this.tilePosition.y>=0&&this.freeMove[1]>0&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
                     this.tilePosition.y>0&&(this.nodes[a].getConnections(1).includes(this.getNodeIndex(this.tilePosition.x,this.tilePosition.y))&&this.battle.relicManager.hasRelic(336,-1))
                 ),
-                !(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
+                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                this.forceX==-1&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
                     this.tilePosition.y==-1&&this.nodes[a].tilePosition.y<=(this.battle.relicManager.hasRelic(479,-1)?1:0)||
                     this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(this.battle.relicManager.hasRelic(479,-1)?2:1).includes(a)||
                     this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y-(this.battle.relicManager.hasRelic(479,-1)?1:0)&&this.nodes[a].tilePosition.y<=(this.tilePosition.y+this.battle.relicManager.hasRelic(479,-1)?3:2)||
@@ -561,11 +566,14 @@ class nodeManager{
     onClick(){
         for(let a=0,la=this.nodes.length;a<la;a++){
             if(dist(inputs.rel.x,inputs.rel.y,this.nodes[a].position.x,this.nodes[a].position.y)<25&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
-                this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
-                this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(1).includes(a)||
-                this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y&&this.nodes[a].tilePosition.y<=this.tilePosition.y+2||
-                this.tilePosition.y>=0&&this.freeMove[1]>0&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
-                this.tilePosition.y>0&&(this.nodes[a].getConnections(1).includes(this.getNodeIndex(this.tilePosition.x,this.tilePosition.y))&&this.battle.relicManager.hasRelic(336,-1))
+                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                this.forceX==-1&&(
+                    this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
+                    this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(1).includes(a)||
+                    this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y&&this.nodes[a].tilePosition.y<=this.tilePosition.y+2||
+                    this.tilePosition.y>=0&&this.freeMove[1]>0&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                    this.tilePosition.y>0&&(this.nodes[a].getConnections(1).includes(this.getNodeIndex(this.tilePosition.x,this.tilePosition.y))&&this.battle.relicManager.hasRelic(336,-1))
+                )
             )){
                 this.total++
                 if(this.nodes[a].tilePosition.y<this.tilePosition.y){
@@ -593,6 +601,7 @@ class nodeManager{
                             this.freeMove[a]--
                         }
                     }
+                    this.forceX=-1
                     if(!this.nodes[a].complete){
                         this.nodes[a].complete=true
                         this.read.push(this.nodes[a])
@@ -611,9 +620,12 @@ class nodeManager{
     onKey(key,code){
         for(let a=0,la=this.nodes.length;a<la;a++){
             if((int(key)+9)%10==this.nodes[a].tilePosition.x&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
-                this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
-                this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].connections.includes(a)||
-                this.tilePosition.y>=0&&(this.freeMove[0]>0||this.freeMove[1]>0)&&this.nodes[a].tilePosition.y==this.tilePosition.y+1
+                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                this.forceX==-1&&(
+                    this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
+                    this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].connections.includes(a)||
+                    this.tilePosition.y>=0&&(this.freeMove[0]>0||this.freeMove[1]>0)&&this.nodes[a].tilePosition.y==this.tilePosition.y+1
+                )
             )){
                 this.total++
                 if(this.nodes[a].tilePosition.y<this.tilePosition.y){
@@ -641,6 +653,7 @@ class nodeManager{
                             this.freeMove[a]--
                         }
                     }
+                    this.forceX=-1
                     if(!this.nodes[a].complete){
                         this.nodes[a].complete=true
                         this.read.push(this.nodes[a])

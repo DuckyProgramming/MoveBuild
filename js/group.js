@@ -3339,7 +3339,7 @@ class group{
                         &&!(effect==51&&this.cards[b].spec.includes(57))
                         &&!(effect==52&&(!this.removable(a)||this.cards[b].class!=args[0]&&args[0]!=0))
                         &&!(effect==53&&(this.cards[b].spec.includes(48)||this.cards[b].attack==80))
-                        &&!(effect==54&&(this.cards[b].level>=2||!this.cards[b].basic))
+                        &&!((effect==54||effect==93)&&(this.cards[b].level>=2||!this.cards[b].basic))
                         &&!(effect==55&&(!this.removable(a)||!this.cards[b].colorless()))
                         &&!(effect==57&&(this.cards[b].class==args[0]&&args[0]!=0||this.cards[b].spec.includes(55)))
                         &&!(effect==58&&this.cards[b].class!=args[0]&&args[0]!=0)
@@ -3805,6 +3805,9 @@ class group{
                             }
                         }
                         this.send(args[0],index,index+1,4)
+                    break
+                    case 93:
+                        this.cards[index].costDown(3,[1])
                     break
                     //mark random
                 }
@@ -4610,6 +4613,15 @@ class group{
                 this.battle.cardManagers[this.player].hand.exhaust(card.effect[0])
                 this.sendAmounts[sendId]+=card.effect[1]
             break
+            case 12477:
+                this.drawEffects.push([9,[card.effect[0],-1,12,[1]]])
+            break
+            case 12478:
+                this.drawEffects.push([9,[card.effect[0],-1,12,[3]]])
+            break
+            case 12479:
+                this.drawEffects.push([9,[card.effect[0],-1,12,[4]]])
+            break
 
         }
         card.drawMark=false
@@ -4620,6 +4632,7 @@ class group{
         if(this.drawEffects.length>0){
             let drawCount=0
             let classDrawCount=[0,0,0,0,0,0,0,0,0,0,0,0]
+            let abstractDraw=[]
             for(let a=0,la=this.drawEffects.length;a<la;a++){
                 switch(this.drawEffects[a][0]){
                     case 0:
@@ -4651,6 +4664,9 @@ class group{
                     case 8:
                         this.battle.cardManagers[this.player].randomEffect(2,1,[this.drawEffects[a][1]])
                     break
+                    case 9:
+                        abstractDraw.push(this.drawEffects[a][1])
+                    break
                 }
             }
             this.drawEffects=[]
@@ -4661,6 +4677,9 @@ class group{
                 if(classDrawCount[a]>0){
                     this.battle.cardManagers[this.player].drawAbstract(classDrawCount[a],0,0,[a])
                 }
+            }
+            for(let a=0,la=abstractDraw.length;a<la;a++){
+                this.battle.cardManagers[this.player].drawAbstract(...abstractDraw[a])
             }
         }
     }

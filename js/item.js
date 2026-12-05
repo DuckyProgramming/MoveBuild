@@ -1014,6 +1014,15 @@ class item{
                     displaySymbol(this.layer,0,-5,114,0,0.8,this.fade)
                     displaySymbol(this.layer,0,5,85,0,0.6,this.fade)
                 break
+                case 'Pain Discard Pull':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,125,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,2,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('-4',8,0)
+                break
 
                 //mark b
 

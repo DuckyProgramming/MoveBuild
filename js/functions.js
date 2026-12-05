@@ -824,6 +824,9 @@ function calculateEffect(effect,user,type,player,relicManager,variant,args){
 			if(user.status.main[9]>0&&user.status.main[779]<=0){
 				block*=user.battle.modded(217)&&user.id<user.battle.players?0:0.75
 			}
+			if(user.status.main[16]>0&&!relicManager.hasRelic(633,player)){
+				block=0
+			}
 			if(user.status.main[65]>0){
 				block*=2
 			}

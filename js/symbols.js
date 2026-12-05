@@ -21489,6 +21489,11 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.fill(100,fade)
             layer.triangle(4.5,0,-2.25,-1.5,-2.25,1.5)
         break
+        case 199:
+            layer.fill(150,175,200,fade)
+			layer.triangle(-3,-3,2,-3,2,-6)
+			layer.arc(2,-3,10,16,90,180)
+        break
         //mark g
     }
     layer.pop()
@@ -21689,4 +21694,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 196-Event Pain
 197-Barbed Wire
 198-Take Per Turn
+199-Cannot Add Block
 */

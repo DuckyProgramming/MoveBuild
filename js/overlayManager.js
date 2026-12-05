@@ -99,8 +99,8 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[65])],//erratic edition, no return
                     [new overlay(this.layer,this.battle,0,2,[66,0])],//transform basic card, no return
                     [new overlay(this.layer,this.battle,0,2,[67,1,0])],//remove non-basic card, no return,90
-                    [new overlay(this.layer,this.battle,0,2,[68])],//make card ethereal, no return
-                    [new overlay(this.layer,this.battle,0,2,[69])],//make card exhaust, no return
+                    [new overlay(this.layer,this.battle,0,2,[68,1])],//make card ethereal, no return
+                    [new overlay(this.layer,this.battle,0,2,[69,1])],//make card exhaust, no return
                     [new overlay(this.layer,this.battle,0,2,[70])],//make card health-costing, no return
                     [new overlay(this.layer,this.battle,0,2,[71])],//return removed to deck
                     [new overlay(this.layer,this.battle,0,8,[1,0,0])],//new card to hand, all common card
@@ -209,6 +209,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[132])],//scry, exhaust top, no return
                     [new overlay(this.layer,this.battle,0,21,[1,0])],//pick a character for locked archive
                     [new overlay(this.layer,this.battle,0,2,[133])],//make card delayed-costing, no return, 200
+                    [new overlay(this.layer,this.battle,0,2,[68,0])],//make number cards ethereal, no return
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

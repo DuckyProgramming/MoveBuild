@@ -12760,8 +12760,10 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12474: string+=`Gain ${effect[0]} Intangible\nNow and Every\n3 Turns`; break
         case 12475: string+=`Add ${effect[0]} Miracle${pl(effect[0])}\nto Hand and\nGain ${effect[1]} Dexterity\nin 2 Turns`; break
         case 12476: string+=`Discover a Power\nIt Costs 0\nGain ${effect[0]} Faith\nLose ${effect[1]} Health`; break
-
-        case 12477: string+=`While in Your Deck,\nYour Card Rewards\nare Rarer`; break
+        case 12477: string+=`When Drawn,\nDraw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Become`:`It Becomes`} Shiny`; break
+        case 12478: string+=`When Drawn,\nDraw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Become`:`It Becomes`} Holographic`; break
+        case 12479: string+=`When Drawn,\nDraw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Become`:`It Becomes`} Polychrome`; break
+        case 12480: string+=`Gain ${effect[0]} Intangible\nGain ${effect[1]} Weak`; break
 
         //mark p
         //mark q
