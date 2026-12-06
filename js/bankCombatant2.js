@@ -4868,6 +4868,21 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.badge=true
                     this.trigger.display.visor=true
                 break
+                case 'Hunterbob':
+                    this.color={skin:{head:[240,220,180],body:[60,75,30],legs:[80,100,40],arms:[80,100,40]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.coat=[100,125,50]
+                    this.color.hat=[35,35,35]
+                    this.color.moustache=[80,90,100]
+                    this.color.tie=[240,240,240]
+                    this.fades.coat=1
+                    this.fades.hat=1
+                    this.fades.moustache=1
+                    this.fades.tie=1
+                    this.trigger.display.coat=true
+                    this.trigger.display.hat=true
+                    this.trigger.display.moustache=true
+                    this.trigger.display.tie=true
+                break
                 default:
                     this.color={skin:{head:[240,220,180],body:[95,95,95],legs:[90,90,90],arms:[100,100,100]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
                 break

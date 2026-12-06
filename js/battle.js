@@ -1167,7 +1167,7 @@ class battle{
                     case 'Rewriter': case '-h Rewriter':
                         this.cardManagers[this.turn.main].hand.add(findName('Rewrite',types.card),0,0)
                     break
-                    case 'Duck Hunt':
+                    case 'Duck Hunt': case 'Duck Hunt Reverse':
                         for(let a=0,la=3;a<la;a++){
                             this.dropDrawShuffle(this.turn.main,findName('Hunting\nRifle',types.card),0,0)
                         }
@@ -4036,13 +4036,16 @@ class battle{
                             }else if(floor(random(0,2))==0||!this.modded(50)){
                                 switch(this.encounter.class){
                                     case 0: case 3: case 4:
-                                        reward.push({type:1,value:[random(0,1)<this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0,2.25)):floor(random(0,1.5)),0]})
-                                        for(let b=0,lb=this.relicManager.active[260][a+1];b<lb;b++){
-                                            reward.push({type:1,value:[random(0,1)<this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0,2.25)):floor(random(0,1.5)),0]})
+                                        //reward.push({type:1,value:[random(0,1)<this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0,2.25)):floor(random(0,1.5)),0]})
+                                        for(let b=0,lb=this.relicManager.active[260][a+1]+1;b<lb;b++){
+                                            //reward.push({type:1,value:[random(0,1)<this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0,2.25)):floor(random(0,1.5)),0]})
+                                            reward.push({type:1,value:[random(0,1)<this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0,2)):floor(random(0,1.5)),0]})
                                         }
                                     break
                                     case 1:
-                                        reward.push({type:1,value:[random(0,1)<(this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)+0.5)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0.5,2.5)):floor(random(0,2)),0]})
+                                        //reward.push({type:1,value:[random(0,1)<(this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)+0.5)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0.5,2.5)):floor(random(0,2)),0]})
+                                        reward.push({type:1,value:[random(0,1)<(this.nodeManager.world*(game.ascend>=12&&game.diff>=9?0.125:0.25)+0.5)?1:0,this.relicManager.hasRelic(164,a)?floor(random(0,2.5)):floor(random(0,2)),0]})
+
                                     break
                                     case 2:
                                         if(!over){

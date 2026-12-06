@@ -1458,6 +1458,7 @@ function intentDescription(attack,user,info){
 			case 543: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Miracle${pl(attack.effect[1])} to Your Hand\nRange 1-2`
 			case 544: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Smite${pl(attack.effect[1])} to Your Hand\nRange 1-2`
 			case 545: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Safet${attack.effect[1]!=1?`ies`:`y`} to Your Hand\nRange 1-2`
+			case 547: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`}-${info?calculateIntent(attack.effect[1],user,14):`?`}*Range Damage\nAdd ${info?attack.effect[2]:'?'} ${info?attack.effect[3].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[2])}\nRange 1-6\nNo Movement`
 
 			//mark desc
 			/*
@@ -1583,8 +1584,9 @@ function multiplyString(base,multiply){
 }
 function relicSellValue(rarity){
 	switch(rarity){
-		case -2: return -1
-		case -1: return 60
+		case -3: return -1
+		case -2: return 40
+		case -1: return 20
 		case 0: return 80
 		case 1: return 120
 		case 2: return 200
@@ -4424,7 +4426,9 @@ Uncommon: ${manager.listing.relic[1].length}/${manager.listing.all[1].length}
 Rare: ${manager.listing.relic[2].length}/${manager.listing.all[2].length}
 Shop: ${manager.listing.relic[3].length}/${manager.listing.all[3].length}
 Boss: ${manager.listing.relic[4].length}/${manager.listing.all[4].length}
-Total: ${manager.listing.relic.reduce((a,c)=>a+c.length,0)}/${manager.listing.all.reduce((a,c)=>a+c.length,0)}`)
+Total: ${manager.listing.relic.reduce((a,c)=>a+c.length,0)}/${manager.listing.all.reduce((a,c)=>a+c.length,0)}
+
+Event: ${types.relic.filter(relic=>relic.rarity==-2||relic.rarity==-3).length}`)
 }
 function outSpec(level=0){
 	let totals=[]

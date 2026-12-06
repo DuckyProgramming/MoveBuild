@@ -297,6 +297,7 @@ types={
         {name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:543,effect:[14,1]},{type:544,effect:[12,1]},{type:545,effect:[16,1]}],description:`Why do enemies award you now?`},
         {name:'Duck Miner',life:18,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:542,effect:[12,1]}],description:`Is this even legal?`},
         {name:'Screen Door Duck',life:20,behavior:0,spec:[9],move:{type:0,speed:1},attack:[{type:3,effect:[4]}],description:`Robbed a suburban home`},
+        {name:'Hunterbob',life:100,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:303,effect:[22,2]}],description:`8 years of shooting ducks`},
         //mark enemy
 
         {name:'Prisoner Informant',life:28,behavior:1,spec:[22],move:{type:0,speed:1},attack:[{type:96,effect:[5]},{type:97,effect:[5]},{type:4,effect:[10]}],description:`Whose side is he on?`},
@@ -1056,6 +1057,7 @@ types={
         {name:'2 Tile Strike / Smite',class:1},
         {name:'2 Tile Strike / Safety',class:1},
         {name:'Titanite Toss',class:1},
+        {name:'Statusing Shotgun',class:1},
 
         //mark attack
     ],relic:[
@@ -1063,7 +1065,7 @@ types={
         {name:'Leftovers',internal:'Quick Heal',id:1,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 2 HP at\nthe End of Combat'},
         {name:'Drumstick',internal:'Extra Draw',id:2,rarity:0,list:0,mtg:0,world:[0,3],description:'Draw 2 More Cards\non Turn 1'},
         {name:'Lantern',internal:'First Turn Energy',id:3,rarity:0,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\non Turn 1'},
-        {name:'Silver Ring',internal:'5 Turn Energy',id:4,rarity:0,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 5th Turn'},
+        {name:'Silver Rng',internal:'5 Turn Energy',id:4,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 5th Turn'},
         {name:'Tomato',internal:'6 Max HP',id:5,rarity:0,list:0,mtg:0,world:[0,3],description:'When Taken,\nGain 6 Max HP'},
         {name:'Red Marble',internal:'Starting Strength',id:6,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength\non Turn 1'},
         {name:'Blue Marble',internal:'Starting Dexterity',id:7,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Dexterity\non Turn 1'},
@@ -1078,7 +1080,7 @@ types={
         {name:'Yellow Ribbon',internal:'Upgrade All Powers',id:15,rarity:1,list:0,mtg:0,world:[0,2],description:'Upgrade All Powers Added'},
         {name:'Orange',internal:'10 Max HP',id:16,rarity:1,list:0,mtg:0,world:[0,3],description:'When Taken,\nGain 10 Max HP'},
         {name:'Sickle',internal:'Death Boost',id:17,rarity:2,list:0,mtg:1,world:[0,3],description:'When an Enemy Dies,\nGain 1 Energy and Draw 1 Card'},
-        {name:'Morbius Strip',internal:'15 Card Draw',id:18,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 15 Cards Played,\nDraw 1 Card'},
+        {name:'Mobius Strip',internal:'15 Card Draw',id:18,rarity:0,list:0,mtg:0,world:[0,3],description:'Every 15 Cards Played,\nDraw 1 Card'},
         {name:'Dubious Steak',internal:'Emergency Heal',id:19,rarity:2,list:0,mtg:0,world:[0,2],description:'At the End of Combat, If Your\nHP is Below 50%, Heal 12 HP'},
 
         {name:'Magic Consuming Duck',internal:'Power Cost Reduce',id:20,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Play a Power,\na Random Card Costs 1 Less'},
@@ -1100,7 +1102,7 @@ types={
         {name:'Movement Magazine',internal:'Upgrade Random Movement',id:34,rarity:3,list:0,mtg:0,world:[0,3],description:'When Taken, Upgrade\n2 Random Movements'},
         {name:'Power Magazine',internal:'Upgrade Random Powers',id:35,rarity:3,list:0,mtg:0,world:[2,3],description:'When Taken, Upgrade\n2 Random Powers'},
         {name:'Metal Pipe',internal:'Starting Block',id:36,rarity:0,list:0,mtg:0,world:[0,3],description:'Add 10 Block\non Turn 1'},
-        {name:'Soda Bottle',internal:'No Attack Energy',id:37,rarity:1,list:0,mtg:1,world:[0,3],description:'When You Do Not Attack,\nGain 1 Energy Next Turn'},
+        {name:'Soda Bottle',internal:'No Attack Energy',id:37,rarity:0,list:0,mtg:1,world:[0,3],description:'When You Do Not Attack,\nGain 1 Energy Next Turn'},
         {name:'Regal Pillow',internal:'Rest Energy',id:38,rarity:0,list:0,mtg:1,world:[0,2],description:'Gain 3 Energy\nAfter Resting'},
         {name:'Red Card',internal:'Damage Taken Draw',id:39,rarity:0,list:0,mtg:0,world:[0,3],description:'Draw 3 Cards the First\nTime You Take Damage Each Combat'},
 
@@ -1159,12 +1161,12 @@ types={
         {name:'Hexachoron',internal:'Per Enemy Block',id:88,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 1 Block Per Enemy\nat the Start of Your Turn'},
         {name:'Hummingbird Wing',internal:'2 Turn Half Damage',id:89,rarity:2,list:0,mtg:0,world:[0,3],description:'Take Half Damage in\nthe First 2 Turns'},
 
-        {name:'Cracked Urn',internal:'8 Turn Intangible',id:90,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
+        {name:'Cracked Urn',internal:'8 Turn Intangible',id:90,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
         {name:'Swear Jar',internal:'No Shop Currency',id:91,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency Every Node\nUntil Your Enter a Shop'},
         {name:'Meatball Ticket',internal:'Shop Heal',id:92,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 10 HP When\nYou Enter a Shop'},
         {name:'Top Hat',internal:'Shop Energy',id:93,rarity:0,list:0,mtg:1,world:[0,2],description:'Gain 3 Energy After\nEntering a Shop'},
-        {name:'Coal Ball',internal:'Death Strength',id:94,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Strength'},
-        {name:'Snowball',internal:'Death Dexterity',id:95,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Dexterity'},
+        {name:'Coal Ball',internal:'Death Strength',id:94,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Strength'},
+        {name:'Snowball',internal:'Death Dexterity',id:95,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Dexterity'},
         {name:'Tax Paperwork',internal:'Weak Elites',id:96,rarity:0,list:0,mtg:0,world:[0,2],description:'Enemies in Elite\nCombats Lose 20% HP'},
         {name:'Card Service Voucher',internal:'Card Service Discount',id:97,rarity:3,list:0,mtg:0,world:[0,1],description:'Card Service\nCosts 50% Less'},
         {name:'Four Leaf Clover',internal:'Visible Unknown',id:98,rarity:1,list:0,mtg:0,world:[0,2],description:'You Can See\nInside Unknown Nodes'},
@@ -1237,12 +1239,12 @@ types={
         {name:'Pentaxon',internal:'Random',id:159,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken, Gain a Rare Item,\n300 Currency, 10 Max HP, a Rare Card,\nand Upgrade a Random Card'},
 
         {name:'Wintermelon',internal:'50 Max HP',id:160,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 50 Max HP'},
-        {name:'Bent Pliers',internal:'Upgrade Random Turn',id:161,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every Turn, Upgrade a Random\nCard in Your Hand'},
+        {name:'Bent Pliers',internal:'Upgrade Random Turn',id:161,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every Turn, Upgrade a Random\nCard in Your Hand'},
         {name:'Audric Codex',internal:'Duplicate Random Turn',id:162,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every Turn, Duplicate a Random\nCard in Your Hand'},
-        {name:'Mark of Infinition',internal:'No Heal',id:163,rarity:-2,list:0,mtg:0,world:[0,3],description:'You Can No Longer Heal'},
+        {name:'Mark of Infinition',internal:'No Heal',id:163,rarity:-3,list:0,mtg:0,world:[0,3],description:'You Can No Longer Heal'},
         {name:'Mandelbox',internal:'Rarer Rewards',id:164,rarity:-1,list:0,mtg:0,world:[0,3],description:'Card Rewards Are Rarer'},
-        {name:'Gold Bar',internal:'More Currency',id:165,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 25% More Currency'},
-        {name:'Stocks',internal:'Currency Per Node',id:166,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 10 Currency Every Node'},
+        {name:'Gold Bar',internal:'More Currency',id:165,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 25% More Currency'},
+        {name:'Stocks',internal:'Currency Per Node',id:166,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 10 Currency Every Node'},
         {name:'Survival Papers',internal:'Random Fatigue Cost Decrease',id:167,rarity:-1,list:0,mtg:0,world:[0,3],description:'25% of Fatigue is Cheaper'},
         {name:'Menger Square',internal:'No Effect',id:168,rarity:-1,list:0,mtg:0,world:[0,3],description:'Ran Out of Relics to Spawn'},
         {name:'Placeholder Relic',internal:'Placeholder',id:169,rarity:-1,list:0,mtg:0,world:[0,3],description:'${description()}'},
@@ -1252,11 +1254,11 @@ types={
         {name:'Cheap Disguise',internal:'Offcolor Card',id:172,rarity:1,list:0,mtg:1,world:[0,2],description:'You Get a Card Option From Another Color'},
         {name:'Card Box',internal:'Take All Cards',id:173,rarity:-1,list:0,mtg:0,world:[0,2],description:'You Get The Option to Take All Cards'},
         {name:'Calendar',internal:'Turn 7 Bomb',id:174,rarity:3,list:0,mtg:0,world:[0,3],description:'On Turn 7,\nDeal 52 Damage to All Enemies'},
-        {name:'Crack Shot',internal:'Range Damage',id:175,rarity:0,list:0,mtg:0,world:[0,3],description:'Deal 3 More Damage\nat Range 2+'},
+        {name:'Crack Shot',internal:'Range Damage',id:175,rarity:-1,list:0,mtg:0,world:[0,3],description:'Deal 3 More Damage\nat Range 2+'},
         {name:'Frozen Wisdom',internal:'Boss Remove',id:176,rarity:-1,list:0,mtg:0,world:[0,1],description:'Remove a Card After Every Boss'},
         {name:'Smith Business Card',internal:'Boss Deluxe Upgrade',id:177,rarity:2,list:0,mtg:0,world:[0,1],description:'Deluxe Upgrade a Card\nAfter Every Boss'},
         {name:'Purple Sunflower',internal:'Discard Over Draw Energy',id:178,rarity:2,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy Per Turn When Discard Pile\nHas More Cards Than Draw Pile'},
-        {name:'Ataraxia',internal:'Extra Energy Temporary Strength',id:179,rarity:1,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto Temporary Strength'},
+        {name:'Violet Flower',internal:'Extra Energy Temporary Strength',id:179,rarity:-1,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto Temporary Strength'},
 
         {name:'Glow Up',internal:'More Editions',id:180,rarity:4,list:0,mtg:1,world:[0,2],description:'Cards are 4x More\nLikely to Have Editions'},
         {name:'Shiny Pack',internal:'3 Random Shinies',id:181,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 3\nRandom Cards Shiny'},
@@ -1406,24 +1408,24 @@ types={
         {name:'Skill Magazine',internal:'Upgrade Random Skills',id:312,rarity:0,list:0,mtg:0,world:[1,3],description:'When Taken, Upgrade\n2 Random Skills'},
         {name:'Bottled Amaranth',internal:'Innate Skill',id:313,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make a Skill Innate'},
         {name:'Ultimate Jade',internal:'2 Cost Down Per Turn',id:314,rarity:-1,list:0,mtg:0,world:[0,3],description:'Each Turn, 2 Random\nCards Cost 1 Less'},
-        {name:'Proof of Donation',internal:'Normal Spectrals',id:315,rarity:-1,list:0,mtg:0,world:[0,3],description:'Spectral Cards Have a Chance to\nAppear in Normal Card Rewards'},
-        {name:'Miracle Blessing',internal:'Shuffle Miracle',id:316,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add a Miracle to Hand When\nYou Shuffle Your Draw Pile'},
-        {name:'Call Button',internal:'Click to Swap',id:317,rarity:-1,list:0,mtg:0,world:[0,3],description:'Click to Draw 1 Card and Discard a Card\n1 Use Per Encounter'},
-        {name:'A Brief History of Time',internal:'Turn 10 Turn',id:318,rarity:-1,list:0,mtg:0,world:[0,3],description:'On Turn 10, Take Another Turn'},
-        {name:'The Road to Reality',internal:'Turn 5 Buffer',id:319,rarity:-1,list:0,mtg:0,world:[0,3],description:'On Turn 5, Gain 1 Buffer'},
+        {name:'Proof of Donation',internal:'Normal Spectrals',id:315,rarity:-2,list:0,mtg:0,world:[0,3],description:'Spectral Cards Have a Chance to\nAppear in Normal Card Rewards'},
+        {name:'Miracle Blessing',internal:'Shuffle Miracle',id:316,rarity:-2,list:0,mtg:0,world:[0,3],description:'Add a Miracle to Hand When\nYou Shuffle Your Draw Pile'},
+        {name:'Call Button',internal:'Click to Swap',id:317,rarity:-2,list:0,mtg:0,world:[0,3],description:'Click to Draw 1 Card and Discard a Card\n1 Use Per Encounter'},
+        {name:'A Brief History of Time',internal:'Turn 10 Turn',id:318,rarity:-2,list:0,mtg:0,world:[0,3],description:'On Turn 10, Take Another Turn'},
+        {name:'The Road to Reality',internal:'Turn 5 Buffer',id:319,rarity:-2,list:0,mtg:0,world:[0,3],description:'On Turn 5, Gain 1 Buffer'},
 
-        {name:'Hina Charm',internal:'Curse Strength',id:320,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength Per Curse\non Turn 1'},
-        {name:'Barbcoin',internal:'Random Value',id:321,rarity:-1,list:0,mtg:0,world:[0,3],description:'The Sell Value of This\nRelic is Dynamic'},
-        {name:'Gaming Console',internal:'Glitched Cards',id:322,rarity:-1,list:0,mtg:0,world:[0,3],description:'Glitched Cards Can Appear'},
-        {name:'SCT Parts',internal:'Click to Block',id:323,rarity:-1,list:0,mtg:0,world:[0,3],description:'Click to Add 15 Block\n1 Use Per Encounter'},
-        {name:'Managerial History',internal:'Click For Energy',id:324,rarity:-1,list:0,mtg:1,world:[0,3],description:'Click to Gain 2 Energy\n1 Use Per Encounter'},
-        {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:325,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Rest Site'},
-        {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:326,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Shop'},
-        {name:'Bottled Firefly',internal:'6 Card 3 Damage All',id:327,rarity:-1,list:0,mtg:0,world:[0,3],description:'Deal 3 Damage to All Enemies\nAfter Playing 6 Cards,\nTriggers Once Per Turn'},
-        {name:'Death Butterflies',internal:'First Enemy Mortal',id:328,rarity:-1,list:0,mtg:0,world:[0,3],description:'The First Enemy\nYou Attack Each Combat\nGains 3 Mortal'},
-        {name:'Ghostblade',internal:'First Enemy Remove Block',id:329,rarity:-1,list:0,mtg:0,world:[0,3],description:'The First Enemy With Block\nYou Attack Each Combat\nLoses All Block'},
+        {name:'Hina Charm',internal:'Curse Strength',id:320,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength Per Curse\non Turn 1'},
+        {name:'Barbcoin',internal:'Random Value',id:321,rarity:-2,list:0,mtg:0,world:[0,3],description:'The Sell Value of This\nRelic is Dynamic'},
+        {name:'Gaming Console',internal:'Glitched Cards',id:322,rarity:-2,list:0,mtg:0,world:[0,3],description:'Glitched Cards Can Appear'},
+        {name:'SCT Parts',internal:'Click to Block',id:323,rarity:-2,list:0,mtg:0,world:[0,3],description:'Click to Add 15 Block\n1 Use Per Encounter'},
+        {name:'Managerial History',internal:'Click For Energy',id:324,rarity:-2,list:0,mtg:1,world:[0,3],description:'Click to Gain 2 Energy\n1 Use Per Encounter'},
+        {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:325,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Rest Site'},
+        {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:326,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Shop'},
+        {name:'Bottled Firefly',internal:'6 Card 3 Damage All',id:327,rarity:-2,list:0,mtg:0,world:[0,3],description:'Deal 3 Damage to All Enemies\nAfter Playing 6 Cards,\nTriggers Once Per Turn'},
+        {name:'Death Butterflies',internal:'First Enemy Mortal',id:328,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Enemy\nYou Attack Each Combat\nGains 3 Mortal'},
+        {name:'Ghostblade',internal:'First Enemy Remove Block',id:329,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Enemy With Block\nYou Attack Each Combat\nLoses All Block'},
 
-        {name:'Asagian Charm',internal:'Low Health Permanent Strength',id:330,rarity:-1,list:0,mtg:0,world:[0,3],description:'When You Start Your Turn Below 5 Health,\nGain 1 Strength Permanently\nDestroys Self Afterward'},
+        {name:'Asagian Charm',internal:'Low Health Permanent Strength',id:330,rarity:-2,list:0,mtg:0,world:[0,3],description:'When You Start Your Turn Below 5 Health,\nGain 1 Strength Permanently\nDestroys Self Afterward'},
         {name:'Rice Grains',internal:'Basic Heal',id:331,rarity:-1,list:0,mtg:0,world:[0,3],description:'Heal 1 Health When You\nPlay a Strike or Defend'},
         {name:'Kinetic Converter',internal:'Low Play Energy',id:332,rarity:2,list:0,mtg:1,world:[0,3],description:'When You Play Less Than 4 Cards,\nGain 1 Energy Next Turn'},
         {name:'Double Decker',internal:'Booster Pack Upgrade',id:333,rarity:3,list:0,mtg:0,world:[0,2],description:'Cards in Booster Packs are\nMore Likely to be Upgraded'},
@@ -1457,7 +1459,7 @@ types={
         {name:'Malicious Flame',internal:'Power Draw',id:359,rarity:2,list:0,mtg:0,world:[0,3],description:'When a Power is Played,\nDraw 1 Card'},
 
         {name:'Lantern',internal:'First Turn Mana',id:360,rarity:0,list:0,mtg:2,world:[0,3],description:'Gain (K) (K) on\nTurn 1'},
-        {name:'Silver Ring',internal:'5 Turn Mana',id:361,rarity:0,list:0,mtg:2,world:[0,3],description:'Gain (G) (G) Every 5th Turn'},
+        {name:'Silver Rng',internal:'5 Turn Mana',id:361,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (G) (G) Every 5th Turn'},
         {name:'Sickle',internal:'Death Boost (M)',id:362,rarity:2,list:0,mtg:2,world:[0,3],description:'When an Enemy Dies,\nGain (R) (R) and Draw 1 Card'},
         {name:'Glass Sphere',internal:'Retain Mana',id:363,rarity:1,list:0,mtg:2,world:[0,3],description:'1 Random Mana Can be\nRetained Between Turns'},
         {name:'Soda Bottle',internal:'No Attack Mana',id:364,rarity:1,list:0,mtg:2,world:[0,3],description:'When You Do Not Attack,\nGain (B) (B) Next Turn'},
@@ -1469,7 +1471,7 @@ types={
         
         {name:'Top Hat',internal:'Shop Mana',id:370,rarity:0,list:0,mtg:2,world:[0,2],description:'Gain (W) (B) (K) (G) (R) After\nEntering a Shop'},
         {name:'Purple Sunflower',internal:'Discard Over Draw Mana',id:371,rarity:2,list:0,mtg:2,world:[0,3],description:'Gain (G) Each Turn When Discard Pile\nHas More Cards Than Draw Pile'},
-        {name:'Ataraxia',internal:'Extra Mana Temporary Strength',id:372,rarity:1,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto Temporary Strength'},
+        {name:'Ataraxia',internal:'Extra Mana Temporary Strength',id:372,rarity:2,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto Temporary Strength'},
         {name:'Rough Gem',internal:'Extra Mana Block',id:373,rarity:1,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto 2 Block Per Mana'},
         {name:'The Duo',internal:'Same Card Mana',id:374,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (N) When You Play\n2 of the Same Card in a Row\nThat Costs 1 or More Mana'},
         {name:'The Order',internal:'Ascending Cost Mana',id:375,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (N) When You Play\n3 Cards With Ascending Cost'},
@@ -1542,7 +1544,7 @@ types={
         {name:'Ivory Beads',internal:'White Mana/Block Up',id:436,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (W) to Base Mana,\nIncrease All Block Added by 2',manaColor:1},
         {name:'Ice Crystal Wing',internal:'Blue Mana/Proxy Teleport',id:437,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (B) to Base Mana,\nAdd a 0 Cost Ethereal Teleport on Turn 1',manaColor:2},
         {name:'Unholy Water',internal:'Black Mana/Occult',id:438,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (K) to Base Mana,\nAdd 2 Occults on Turn 1',manaColor:3},
-        {name:'Toned Physique',internal:'Green Mana/3 Turn Strength',id:439,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (G) to Base Mana,\nGain 1 Strength Every 5 Turns',manaColor:4},
+        {name:'Toned Physique',internal:'Green Mana/3 Turn Strength',id:439,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (G) to Base Mana,\nGain 1 Strength Every 3 Turns',manaColor:4},
 
         {name:'Containment Shell',internal:'Red Mana/Red Spent Temporary Strength',id:440,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (R) to Base Mana,\nGain 2 Temporary Strength\nWhen You Spend (R) on an Attack',manaColor:5},
         {name:'Optic Spectra',internal:'Rainbow Mana/Mana Dump',id:441,rarity:4,list:0,mtg:-1,world:[0,3],description:'Add (E) to Base Mana,\nGain (W) (B) (K) (G) (R) Every 12 Turns',manaColor:6},
@@ -1569,17 +1571,17 @@ types={
         {name:'Test 271',internal:'Energy/Damage Down/Block Down',id:460,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nReduce All Damage Dealt by 1\nReduce All Block Added by 1'},
         {name:'Converging Stick',internal:'Status Damage Up',id:461,rarity:-1,list:0,mtg:0,world:[0,3],description:'When You Draw a Status Card,\nGain 3 Vigor'},
         {name:'Means and Motive',internal:'Starting Attack',id:462,rarity:-1,list:0,mtg:0,world:[0,1],description:'On Turn 1, Add a Random Attack to Hand\nIt Costs 0 Temporary and\nHas Exhaust and Ethereal'},
-        {name:'Hubris',internal:'Death Temporary Strength',id:463,rarity:2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Strength'},
-        {name:'Refills',internal:'Empty Items',id:464,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain an Item at the Start of Combat\nIf You Have No Items'},
+        {name:'Hubris',internal:'Death Temporary Strength',id:463,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Strength'},
+        {name:'Refills',internal:'Empty Items',id:464,rarity:-2,list:0,mtg:0,world:[0,2],description:'Gain an Item at the Start of Combat\nIf You Have No Items'},
         {name:'Vitrine',internal:'Store Card',id:465,rarity:3,list:0,mtg:0,world:[1,2],description:'When Taken, Remove a Card\nYou May Add it to\nHand Once Per Combat'},
         {name:'Press F',internal:'Energy/Power Limit',id:466,rarity:4,list:0,mtg:1,world:[0,3],description:`Gain 1 Base Energy,\nWhen You Play a Power,\nDiscard a Random Card`},
         {name:'Plated Vent',internal:'Power Block',id:467,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play a Power, Add 6 Block'},
         {name:'Backslash',internal:'Any Common or Uncommon Relic',id:468,rarity:2,list:0,mtg:0,world:[0,3],description:'When Taken, Choose and Gain\nAny Common or Uncommon Relic'},
         {name:'Straw Shield',internal:'Bonus Block',id:469,rarity:-1,list:0,mtg:0,world:[0,3],description:'If You End Your Turn With Block,\nAdd 2 Block'},
 
-        {name:'Nuclear Waste',internal:'3 Turn Temporary Strength',id:470,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 3 Temporary Strength'},
+        {name:'Nuclear Waste',internal:'3 Turn Temporary Strength',id:470,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 3 Temporary Strength'},
         {name:'Greed Pentachoron',internal:'No Fatigue',id:471,rarity:-1,list:0,mtg:1,world:[0,3],description:'Never Get Fatigued Again'},
-        {name:'HVM Orders',internal:'Turn 3 Free Card',id:472,rarity:-1,list:0,mtg:0,world:[0,3],description:'The First Card You\nPlay on Turn 3 is Free'},
+        {name:'HVM Orders',internal:'Turn 3 Free Card',id:472,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Card You\nPlay on Turn 3 is Free'},
         {name:'Prescription Bottle',internal:'6 Turn Control',id:473,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Control Every 6 Turns'},
         {name:'Duck Sunglasses',internal:'Elite Block',id:474,rarity:0,list:0,mtg:0,world:[0,1],description:'During Elite Combats,\nGain 4 Block Per Turn'},
         {name:'Critical Cube',internal:'25 Damage Weak',id:475,rarity:0,list:0,mtg:0,world:[0,3],description:'Apply 1 Weak When You\nDeal 25 or More Damage'},
@@ -1594,12 +1596,12 @@ types={
         {name:'Dumpling',internal:'Stash Heal',id:483,rarity:0,list:0,mtg:0,world:[0,2],description:'When You Enter a Stash,\nHeal 20 Health'},
         {name:'Opaque Marble',internal:'Same Card Triplicate',id:484,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Play 2 of\nthe Same Card in a Row,\nAdd an Ethereal Third Copy to Hand\n1 Use Per Turn'},
         {name:'Walkie Talkie',internal:'Emergency Draw',id:485,rarity:2,list:0,mtg:0,world:[0,3],description:'Add an Emergency Draw\non Turn 1'},
-        {name:'Dulled Axe',internal:'Bypass Defense',id:486,rarity:1,list:0,mtg:0,world:[0,2],description:'Remove All Enemy Buffer, Dodge,\nand Damage Reduction\nWhen You Hit Them'},
+        {name:'Dulled Axe',internal:'Bypass Defense',id:486,rarity:2,list:0,mtg:0,world:[0,2],description:'Remove All Enemy Buffer, Dodge,\nand Damage Reduction\nWhen You Hit an Enemy'},
         {name:'Common Ribbon',internal:'Upgrade All Commons',id:487,rarity:1,list:0,mtg:0,world:[0,2],description:'Upgrade All Common Cards Added'},
         {name:'Uncommon Ribbon',internal:'Upgrade All Uncommons',id:488,rarity:1,list:0,mtg:0,world:[0,2],description:'Upgrade All Uncommon Cards Added'},
         {name:'Rare Ribbon',internal:'Upgrade All Rares',id:489,rarity:1,list:0,mtg:0,world:[0,2],description:'Upgrade All Rare Cards Added'},
 
-        {name:'Taraxis',internal:'Extra Energy Temporary Dexterity',id:490,rarity:1,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto Temporary Dexterity'},
+        {name:'Cyan Flower',internal:'Extra Energy Temporary Dexterity',id:490,rarity:-1,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto Temporary Dexterity'},
         {name:'White Ribbon',internal:'Upgrade All Offcolor',id:491,rarity:3,list:0,mtg:0,world:[0,2],description:'Upgrade All Offcolor Cards Added'},
         {name:'Geneva Contravention',internal:'Ally Replacement',id:492,rarity:2,list:0,mtg:0,world:[0,2],description:'When You Kill a Random Ally,\nGain its "On Survival" Effect'},
         {name:'Death Note',internal:'Named Kill',id:493,rarity:3,list:0,mtg:0,world:[0,2],description:'When Taken, Name an Enemy\nWhen it Appears, it Loses 500 Health'},
@@ -1626,7 +1628,7 @@ types={
         {name:'Draft Card',internal:'Draw Up/Draft 10',id:512,rarity:-1,list:0,mtg:1,world:[0,2],description:'Draw 1 More Card Per Turn\nWhen Taken, Receive 10 Card Rewards'},
         {name:'Capstone',internal:'Leftmost Energy',id:513,rarity:4,list:0,mtg:1,world:[0,3],description:'Each Turn, Gain 1 Energy if\nYou Play the Leftmost Card First'},
         {name:'Flow Limiter',internal:'Energy/Kill Limit',id:514,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nOnly 1 Enemy Can Die Per Turn'},
-        {name:'Taraxis',internal:'Extra Mana Temporary Dexterity',id:515,rarity:1,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto Temporary Dexterity'},
+        {name:'Taraxis',internal:'Extra Mana Temporary Dexterity',id:515,rarity:2,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto Temporary Dexterity'},
         {name:'Dry Tomato',internal:'Double or Half',id:516,rarity:5,list:0,mtg:0,world:[0,3],description:'When Taken, Randomly Double\nor Halve Your Currency'},
         {name:'Half Cent',internal:'Odd Turn Vigor',id:517,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 4 Vigor\non Odd Turns'},
         {name:'Tri-Bagel',internal:'Enemy Block Life Loss',id:518,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Gains Block,\nIt Loses 3 Health'},
@@ -1658,7 +1660,7 @@ types={
         {name:'Bag of Marbles',internal:'Turn 1 Vulnerable',id:541,rarity:0,list:0,mtg:0,world:[0,3],description:'All Enemies Gain 1 Vulnerable\non Turn 1'},
         {name:'Bag of Chips',internal:'Turn 1 Frail',id:542,rarity:0,list:0,mtg:0,world:[0,3],description:'All Enemies Gain 1 Frail\non Turn 1'},
         {name:'Mini Popper',internal:'Turn 1 Health Loss',id:543,rarity:0,list:0,mtg:0,world:[0,3],description:'All Enemies Lose 5 Health\non Turn 1'},
-        {name:'Melon Slice',internal:'5 Exhaust Draw',id:544,rarity:0,list:0,mtg:0,world:[0,3],description:'When 5 Cards Are Exhausted,\nDraw a Card'},
+        {name:'Melon Slice',internal:'5 Exhaust Draw',id:544,rarity:-1,list:0,mtg:0,world:[0,3],description:'When 5 Cards Are Exhausted,\nDraw a Card'},
         {name:'Dagger of Hisou',internal:'3 Attack Splash',id:545,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Attacks Played,\nDeal 5 Splash Damage'},
         {name:'Spinner of Hisou',internal:'3 Defense Splash',id:546,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Defenses Played,\nDeal 5 Splash Damage'},
         {name:'Hard Candy',internal:'Power Add Reward',id:547,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Add a Power to Deck,\nGain a Card Reward'},
@@ -1685,18 +1687,18 @@ types={
         {name:'Reality Charm',internal:'Defending Attack',id:566,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play a Defense,\nGain 1 Temporary Strength'},
         {name:'Tiny Fortress',internal:'Defense Temporary Dexterity',id:567,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play a Defense,\nGain 1 Temporary Dexterity'},
         {name:'Detention Chair',internal:'Fatigue Vigor',id:568,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 2 Vigor When\nYou Play a Fatigue'},
-        {name:'Mobius Strip',internal:'20 Card Draw',id:569,rarity:0,list:0,mtg:0,world:[0,3],description:'Every 20 Cards Played,\nDraw 1 Card'},
+        {name:'Morbius Strip',internal:'20 Card Draw',id:569,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 20 Cards Played,\nDraw 1 Card'},
 
         {name:'Merchant Business Card',internal:'Shop Replace',id:570,rarity:3,list:0,mtg:0,world:[0,2],description:'When You Buy a Card, Relic or Pack From\nthe Shop, Another Replaces it'},
         {name:'Ball and Chain',internal:'Unpushable',id:571,rarity:3,list:0,mtg:0,world:[0,3],description:'You Can Never be Pushed'},
         {name:'Opportunity',internal:'Starting Discover Attack',id:572,rarity:1,list:0,mtg:0,world:[0,1],description:'On Turn 1, Discover an Attack, It Costs 0'},
-        {name:'Tang Tang',internal:'Double Add',id:573,rarity:-1,list:0,mtg:0,world:[0,3],description:'Duplicate All Cards Added'},
+        {name:'Tang Tang',internal:'Double Add',id:573,rarity:-2,list:0,mtg:0,world:[0,3],description:'Duplicate All Cards Added'},
         {name:'Spare Mail',internal:'2 Starting Block',id:574,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 2 Block\non Turn 1'},
         {name:'High Fidelity Headphones',internal:'Discover Editions',id:575,rarity:3,list:0,mtg:0,world:[0,3],description:'When You Discover,\nAt Least One Card Will Have an Edition'},
-        {name:'Gold Bridge Model',internal:'Death Temporary Dexterity',id:576,rarity:2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Dexterity'},
+        {name:'Gold Bridge Model',internal:'Death Temporary Dexterity',id:576,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Dexterity'},
         {name:'Bayeux Tapestry',internal:'First Power Free',id:577,rarity:2,list:0,mtg:0,world:[0,3],description:'The First Power\nEach Combat is Free'},
         {name:'Totem of Strength',internal:'Starting Strength All',id:578,rarity:3,list:0,mtg:0,world:[0,3],description:'You Gain 2 Strength and All Enemies\nGain 1 Strength on Turn 1'},
-        {name:'WD 40',internal:'Innate Draw',id:579,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play an Innate Card,\nDraw 1 Card'},
+        {name:'WD-40',internal:'Innate Draw',id:579,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play an Innate Card,\nDraw 1 Card'},
 
         {name:'Dampening Sphere',internal:'No Retain Block',id:580,rarity:3,list:0,mtg:0,world:[0,3],description:'Enemies Can Never Retain Block'},
         {name:'Festival Pole',internal:'Rest Transform',id:581,rarity:2,list:0,mtg:0,world:[0,2],description:'Can Transform Cards\nWhen Resting'},
@@ -1707,11 +1709,11 @@ types={
         {name:'Amber Butterfly',internal:'Sell Duplicate',id:586,rarity:2,list:0,mtg:0,world:[0,1],description:'When Sold, Duplicate\nthe Last Card in Deck'},
         {name:'Oil Can',internal:'Upgrade Initiative',id:587,rarity:0,list:0,mtg:0,world:[0,3],description:'Initiatives are Upgraded'},
         {name:'Canned Sardines',internal:'Skill Temporary Dexterity',id:588,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Play a Skill,\nGain 1 Temporary Dexterity'},
-        {name:'Innumeracy',internal:'Turn 10 Remove Fatigue',id:589,rarity:-1,list:0,mtg:0,world:[0,3],description:'On Turn 10, Remove 10 Fatigues'},
+        {name:'Innumeracy',internal:'Turn 10 Remove Fatigue',id:589,rarity:-2,list:0,mtg:0,world:[0,3],description:'On Turn 10, Remove 10 Fatigues'},
 
-        {name:'Pancake',internal:'Card Service Duplicate',id:590,rarity:-1,list:0,mtg:0,world:[0,3],description:'Card Service at the Shop\nCan Duplicate a Card Instead'},
-        {name:'Alex',internal:'First Duplicate',id:591,rarity:-1,list:0,mtg:0,world:[0,3],description:'Duplicate the First Card\nPlayed Each Combat'},
-        {name:'Cheese House',internal:'World 3 Heal',id:592,rarity:-1,list:0,mtg:0,world:[0,3],description:'In World 3, Heal 6 HP at\nthe End of Combat'},
+        {name:'Pancake',internal:'Card Service Duplicate',id:590,rarity:-2,list:0,mtg:0,world:[0,3],description:'Card Service at the Shop\nCan Duplicate a Card Instead'},
+        {name:'Alex',internal:'First Duplicate',id:591,rarity:-2,list:0,mtg:0,world:[0,3],description:'Duplicate the First Card\nPlayed Each Combat'},
+        {name:'Cheese House',internal:'World 3 Heal',id:592,rarity:-2,list:0,mtg:0,world:[0,3],description:'In World 3, Heal 6 HP at\nthe End of Combat'},
         {name:'Magic Leech',internal:'Item Heal',id:593,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Item is Used,\nHeal 5 Health'},
         {name:'Stringent Amulet',internal:'Item Draw',id:594,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Item is Used,\nDraw 2 Cards'},
         {name:'Bat Wing',internal:'Item Strength',id:595,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Item is Used,\nGain 1 Strength'},
@@ -1720,7 +1722,7 @@ types={
         {name:'Centrosome',internal:'Duochrome',id:598,rarity:4,list:0,mtg:1,world:[2,3],description:'When Taken, Make a Card Polychrome\nand Duplicate it'},
         {name:'Reptile Trinket',internal:'Item Temporary Strength',id:599,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Item is Used,\nGain 3 Temporary Strength'},
 
-        {name:'Bloodstained Bowler Hat',internal:'Bowler',id:600,rarity:-1,list:0,mtg:0,world:[0,3],description:`Don't Forget Him`},
+        {name:'Bloodstained Bowler Hat',internal:'Bowler',id:600,rarity:-2,list:0,mtg:0,world:[0,3],description:`Don't Forget Him`},
         {name:'Swan Beak',internal:'Item Energy',id:601,rarity:-1,list:0,mtg:1,world:[0,3],description:'When an Item is Used,\nGain 1 Energy'},
         {name:'Swan Beak',internal:'Item Mana',id:602,rarity:-1,list:0,mtg:2,world:[0,3],description:'When an Item is Used,\nGain (E) (E)'},
         {name:'Muffin Mix',internal:'Max HP Rest Heal',id:603,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Heal at a Rest Site,\nGain 4 Max HP'},
@@ -1746,19 +1748,42 @@ types={
         {name:'Dissection Tools',internal:'Elite Money',id:621,rarity:1,list:0,mtg:0,world:[0,2],description:'Elites Give 50% More Currency'},
         {name:'Watermelon',internal:'40 Max HP',id:622,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 40 Max HP'},
         {name:'Tweezers',internal:'Block Break Vulnerable',id:623,rarity:0,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 1 Vulnerable`},
-        {name:'Energized Jade',internal:'Energy Down/2 Cost Down Per Turn',id:624,rarity:-1,list:0,mtg:0,world:[0,3],description:'Lose 1 Base Energy\nEach Turn, 2 Random\nCards Cost 1 Less'},
-        {name:'Sad Flower',internal:'9 Turn Energy',id:625,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 9th Turn'},
-        {name:'Sad Flower',internal:'9 Turn Mana',id:626,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (N) (N) Every 9th Turn'},
+        {name:'Energized Jade',internal:'Energy Down/2 Cost Down Per Turn',id:624,rarity:-2,list:0,mtg:0,world:[0,3],description:'Lose 1 Base Energy\nEach Turn, 2 Random\nCards Cost 1 Less'},
+        {name:'Sad Flower',internal:'9 Turn Energy',id:625,rarity:-2,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 9th Turn'},
+        {name:'Sad Flower',internal:'9 Turn Mana',id:626,rarity:-2,list:0,mtg:2,world:[0,3],description:'Gain (N) (N) Every 9th Turn'},
         {name:'Mutagens',internal:'Starting Temporary Strength',id:627,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Temporary Strength on Turn 1'},
-        {name:'Healthy Vial',internal:'Weak Quick Heal',id:628,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 1 HP at\nthe End of Combat'},
-        {name:'Breadcrumbs',internal:'Weak Extra Draw',id:629,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 1 More Card\non Turn 1'},
+        {name:'Healthy Vial',internal:'Weak Quick Heal',id:628,rarity:-2,list:0,mtg:0,world:[0,2],description:'Heal 1 HP at\nthe End of Combat'},
+        {name:'Breadcrumbs',internal:'Weak Extra Draw',id:629,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 1 More Card\non Turn 1'},
 
-        {name:'PVC Pipe',internal:'Weak Starting Block',id:630,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 4 Block\non Turn 1'},
-        {name:'Apple Core',internal:'3 Max HP',id:631,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken,\nGain 3 Max HP'},
-        {name:'Balsa',internal:'Weak Base Block',id:632,rarity:-1,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith No Block, Add 3 Block'},
-        {name:'Survival Diary',internal:'Always Move and Block',id:633,rarity:-1,list:0,mtg:0,world:[0,3],description:`When You Can't Move,\nYou Can\mWhen You Can't Add Block,\nYou Can`},
-        {name:'Cracked Urn',internal:'6 Turn Intangible',id:634,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 6 Turns,\nGain 1 Intangible'},
-        {name:'Debate Medal',internal:'Normal Dev Cards',id:635,rarity:-1,list:0,mtg:0,world:[0,3],description:'Developer Cards Have a Chance to\nAppear in Normal Card Rewards'},
+        {name:'PVC Pipe',internal:'Weak Starting Block',id:630,rarity:-2,list:0,mtg:0,world:[0,3],description:'Add 4 Block\non Turn 1'},
+        {name:'Apple Core',internal:'3 Max HP',id:631,rarity:-2,list:0,mtg:0,world:[0,3],description:'When Taken,\nGain 3 Max HP'},
+        {name:'Balsa',internal:'Weak Base Block',id:632,rarity:-2,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith No Block, Add 3 Block'},
+        {name:'Survival Diary',internal:'Always Move and Block',id:633,rarity:-2,list:0,mtg:0,world:[0,3],description:`When You Can't Move,\nYou Can\mWhen You Can't Add Block,\nYou Can`},
+        {name:'Cracked Urn',internal:'6 Turn Intangible',id:634,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 6 Turns,\nGain 1 Intangible'},
+        {name:'Debate Medal',internal:'Normal Dev Cards',id:635,rarity:-2,list:0,mtg:0,world:[0,3],description:'Developer Cards Have a Chance to\nAppear in Normal Card Rewards'},
+        {name:'642 MCY Commemorative\nStamp No. 9',internal:'Innate Block',id:636,rarity:-2,list:0,mtg:0,world:[0,3],description:'When You Play an Innate Card,\nAdd 1 Block'},
+        {name:'Stone Flakes',internal:'Weak First Attack',id:637,rarity:-2,list:0,mtg:0,world:[0,3],description:'First Attack Deals\n4 More Damage'},
+        {name:'Paper Pillow',internal:'Weak Rest Energy',id:638,rarity:-2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy\nAfter Resting'},
+        {name:'Paper Pillow',internal:'Weak Rest Mana',id:639,rarity:-2,list:0,mtg:2,world:[0,2],description:'Gain (N) (N) (N)\nAfter Resting'},
+
+        {name:'Solo Thorn',internal:'Weak Always Counter',id:640,rarity:-2,list:0,mtg:0,world:[0,3],description:'Counter 1 All\nAt All Times'},
+        {name:'Box Cutter',internal:'Weak Block Damage',id:641,rarity:-2,list:0,mtg:0,world:[0,3],description:'Deal 2 More Damage\nto Enemies With Block'},
+        {name:'Stack of Pennies',internal:'Weak Shop Currency',id:642,rarity:-2,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency\nWhen You Enter a Shop'},
+        {name:'Juice Box',internal:'Weak Turn 1 Health Loss',id:643,rarity:-2,list:0,mtg:0,world:[0,3],description:'All Enemies Lose 2 Health\non Turn 1'},
+        {name:'Softened Brick',internal:'Weak Death Block',id:644,rarity:-2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 3 Block'},
+        {name:'Silver Ring',internal:'6 Turn Energy',id:645,rarity:0,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 6th Turn'},
+        {name:'Silver Ring',internal:'6 Turn Mana',id:646,rarity:0,list:0,mtg:2,world:[0,3],description:'Gain (G) (G) Every 6th Turn'},
+        {name:'Mobius Function',internal:'10 Card Draw',id:647,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 10 Cards Played,\nDraw 1 Card'},
+        {name:'Trihexaflexagon',internal:'30 Card Draw',id:648,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 30 Cards Played,\nDraw 1 Card'},
+        {name:'Pumpkin Slice',internal:'6 Exhaust Draw',id:649,rarity:0,list:0,mtg:0,world:[0,3],description:'When 6 Cards Are Exhausted,\nDraw a Card'},
+
+        {name:'Plastic Ball',internal:'Weak Death Temporary Strength',id:650,rarity:-2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Temporary Strength'},
+        {name:'Pickleball',internal:'Weak Death Temporary Dexterity',id:651,rarity:-2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Temporary Dexterity'},
+        {name:'Ataraxia',internal:'Better Extra Energy Temporary Strength',id:652,rarity:2,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto 2 Temporary Strength'},
+        {name:'Taraxis',internal:'Better Extra Energy Temporary Dexterity',id:653,rarity:2,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto 2 Temporary Dexterity'},
+        {name:'Tin Pan',internal:'6 Turn Draw',id:654,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 1 Card\nEvery 6 Turns'},
+        {name:'Slim Hat',internal:'Weak Shop Energy',id:655,rarity:-2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy After\nEntering a Shop'},
+        {name:'Slim Hat',internal:'Weak Shop Mana',id:656,rarity:-2,list:0,mtg:2,world:[0,2],description:'Gain (N) (N) (N) After\nEntering a Shop'},
 
         //mark mtg mark r
     ],item:[
@@ -2902,6 +2927,15 @@ types={
                 [{type:[]},{type:[]},{type:[]},{type:[]},{type:[]}],
                 [{type:-1},{type:[]},{type:[]},{type:[]},{type:[]}],
                 [{type:-1},{type:-1},{type:[]},{type:[]},{type:-1}],
+            ],
+        },{
+            name:'Incornered 5',
+            map:[
+                [{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[]},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[]},{type:[]}],
+                [{type:-1},{type:[]},{type:[]},{type:[]},{type:-1}],
+                [{type:-1},{type:-1},{type:[]},{type:-1},{type:-1}],
             ],
         },{
             name:'Bicornered 4',
@@ -4414,6 +4448,371 @@ types={
                 {position:{x:2,y:2},name:'Duck'},
             ],reinforce:[
             ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Dihole 5'],class:0,world:-1,
+            name:'Duck Hunt Reverse',
+            player:{position:[[{x:4,y:4}],[{x:4,y:3},{x:3,y:4}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Hunterbob'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+                {position:{x:2,y:0},name:'Duck'},
+                {position:{x:0,y:2},name:'Duck'},
+                {position:{x:2,y:2},name:'Duck'},
+                {position:{x:2,y:4},name:'Duck'},
+                {position:{x:4,y:2},name:'Duck'},
+            ],
+        },{
+            level:['Incornered 5'],class:0,world:-1,
+            name:'Ducksquad',
+            player:{position:[[{x:3,y:3}],[{x:4,y:3},{x:3,y:4}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Ducksquad'},
+                {position:{x:0,y:1},name:'Ducksquad'},
+                {position:{x:1,y:0},name:'Ducksquad'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Menessa',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Menessa'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Meri',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Meri'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Dukelis',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Dukelis'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Decratite',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Decratite'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Fernando',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Fernando'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Sagume',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Sagume'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Randy',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Randy'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Ducopo',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Ducopo'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Merlin',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Merlin'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Shinmyoumaru',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Shinmyoumaru'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Sanae',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Sanae'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Daiyousei',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Daiyousei'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Vincent',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Vincent'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Prehextorica',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Prehextorica'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - DD-610',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'DD-610'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Shiru',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Shiru'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Chip',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Chip'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Edgar',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Edgar'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Airi',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Airi'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Setsuna',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Setsuna'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Donakho',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Donakho'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Azis',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Azis'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Certes',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Certes'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Sakura',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Sakura'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - Lira',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Lira'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
+            ],ally:[
+            ],
+        },{
+            level:['Traitor 5'],class:0,world:-1,
+            name:'Traitor - George',
+            player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'George'},
+                {position:{x:1,y:3},name:'Management Officer'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Soldier',turn:2},
+                {position:{x:5,y:2},name:'Management Soldier',turn:4},
             ],ally:[
             ],
         },{
@@ -9256,7 +9655,7 @@ When they are hit, their armor decreases by 1.`,
         {name:'General Zaroff',desc:'Replace Fatigue With Hazard'},
         {name:'Duck Miner',desc:'You Cannot Add Less Than 5 Block'},
         {name:'Screen Door Duck',desc:'You Cannot Gain Armor or Metallicize'},
-        //{name:'',desc:'You Cannot Gain Strength'},//280
+        {name:'Hunterbob',desc:'You Cannot Gain Strength'},//280
         //{name:'',desc:'You Cannot Gain Dexterity'},
         //these are totally fine mods but unfortunately i ran out of names
 

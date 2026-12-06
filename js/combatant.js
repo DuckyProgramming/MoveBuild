@@ -1833,8 +1833,11 @@ class combatant{
                             case 'HVM Corporal':
                                 this.statusEffect('Metallicize',6)
                             break
+                            case 'Hunterbob':
+                                this.subAttackTypeSwitch([[1,303,547,[2,'Hurt']]])
+                            break
 
-                            //mark 31
+                            //mark 24/31
                         }
                     }
                     if(game.ascend>=32||game.diff>=25){
@@ -2454,7 +2457,7 @@ class combatant{
             case 425: case 427: case 428: case 436: case 439: case 443: case 445: case 448: case 454: case 455:
             case 459: case 463: case 471: case 475: case 477: case 479: case 480: case 481: case 482: case 483:
             case 484: case 486: case 493: case 499: case 503: case 506: case 512: case 513: case 522: case 524:
-            case 525: case 526: case 527: case 529: case 530:
+            case 525: case 526: case 527: case 529: case 530: case 547:
                 return [
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2),
@@ -3308,7 +3311,7 @@ class combatant{
                         case 428: case 436: case 439: case 443: case 445: case 448: case 454: case 455: case 459: case 463:
                         case 477: case 479: case 480: case 481: case 482: case 483: case 484: case 486: case 493: case 499:
                         case 503: case 506: case 512: case 513: case 522: case 524: case 525: case 526: case 527: case 529:
-                        case 530:
+                        case 530: case 547:
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(
                                     this.battle.combatantManager.combatants[a].tilePosition.x==this.targetTile[b].tilePosition.x&&
@@ -3574,6 +3577,7 @@ class combatant{
                     case 428: case 436: case 439: case 443: case 445: case 448: case 454: case 455: case 459: case 463:
                     case 477: case 479: case 480: case 481: case 482: case 483: case 484: case 486: case 493: case 499:
                     case 503: case 506: case 513: case 522: case 524: case 525: case 526: case 527: case 529: case 530:
+                    case 547:
                         for(let b=0,lb=this.targetTile.length;b<lb;b++){
                             if(this.targetTile[b].tilePosition.x>=0){
                                 if(b>=1&&(this.targetTile[0].tilePosition.x<0||this.targetTile[0].occupied>0)){
@@ -3992,6 +3996,9 @@ class combatant{
                 }
                 if(this.block>0&&this.battle.relicManager.hasRelic(69,userCombatant.id)){
                     damage+=4*this.battle.relicManager.active[69][userCombatant.id+1]
+                }
+                if(this.block>0&&this.battle.relicManager.hasRelic(641,userCombatant.id)){
+                    damage+=2*this.battle.relicManager.active[641][userCombatant.id+1]
                 }
                 if(distTargetCombatant(0,this,userCombatant)>=2&&this.battle.relicManager.hasRelic(175,userCombatant.id)){
                     damage+=3*this.battle.relicManager.active[175][userCombatant.id+1]
@@ -7855,8 +7862,8 @@ class combatant{
                         this.animSet.loop=0
                         this.animSet.flip=floor(random(0,2))
                     break
-                    case 1: case 2: case 3: case 4: case 5: case 6: case 7: case 9: case 10: case 15:
-                    case 19:
+                    case 1: case 2: case 3: case 4: case 5: case 6: case 7: case 8: case 9: case 10:
+                    case 15: case 19:
                         this.animSet.loop=0
                     break
                 }
@@ -8496,6 +8503,10 @@ class combatant{
                         for(let g=0;g<2;g++){
                             this.spin.arms[g].top+=rate*180
                         }
+                    break
+                    case 8:
+                        this.animSet.loop+=rate
+                        this.offset.position.y=lsin(this.animSet.loop*180)*-10
                     break
                     case 9:
                         this.animSet.loop+=rate

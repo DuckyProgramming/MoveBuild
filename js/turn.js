@@ -194,7 +194,7 @@ class turn{
                                 case 436: case 439: case 443: case 445: case 448: case 454: case 455: case 459: case 463: case 475:
                                 case 477: case 479: case 480: case 481: case 482: case 483: case 484: case 486: case 493: case 499:
                                 case 503: case 506: case 512: case 513: case 522: case 524: case 525: case 526: case 527: case 529:
-                                case 530:
+                                case 530: case 547:
                                     this.target=[
                                         [this.userCombatant.tilePosition.x+transformBase[0],this.userCombatant.tilePosition.y+transformBase[1]],
                                         [this.userCombatant.tilePosition.x+transformBase[0]*2,this.userCombatant.tilePosition.y+transformBase[1]*2],
@@ -784,7 +784,7 @@ class turn{
                                         case 425: case 427: case 428: case 436: case 439: case 443: case 445: case 448: case 454: case 455:
                                         case 459: case 463: case 475: case 477: case 479: case 480: case 481: case 482: case 483: case 484:
                                         case 486: case 493: case 499: case 503: case 506: case 512: case 513: case 522: case 524: case 525:
-                                        case 526: case 527: case 529: case 530:
+                                        case 526: case 527: case 529: case 530: case 547:
                                             if(
                                                 (a>=1&&this.targetTile[0]<0)||
                                                 (a>=2&&this.targetTile[1]<0)||

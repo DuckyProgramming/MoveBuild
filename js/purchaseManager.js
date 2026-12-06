@@ -506,6 +506,80 @@ class purchaseManager{
                     }
                 }
             break
+            case 5:
+                this.purchases=[]
+                group=[
+                    variants.mtg?'9 Turn Mana':'9 Turn Energy',
+                    'Weak Quick Heal',
+                    'Weak Extra Draw',
+                    'Weak Starting Block',
+                    '3 Max HP',
+                    'Weak Base Block',
+                    'Weak First Attack',
+                    variants.mtg?'Weak Rest Mana':'Weak Rest Energy',
+                    'Weak Always Counter',
+                    'Weak Block Damage',
+                    'Weak Shop Currency',
+                    'Weak Turn 1 Health Loss',
+                    'Weak Death Block',
+                    '10 Card Draw',
+                    'Weak Death Temporary Strength',
+                    'Weak Death Temporary Dexterity',
+                    '6 Turn Draw',
+                    variants.mtg?'Weak Shop Mana':'Weak Shop Energy',
+                ]
+                if(this.battle.players==1){
+                    /*for(let a=0,la=group.length;a<la;a++){
+                        let index=floor(random(0,group.length))
+                        let price=round(random(48,96))
+                        this.purchases.push(new purchase(this.layer,this.battle,0,200+(a%6)*100,200+floor(a/6)*100,3,
+                            [this.battle.relicManager.hasRelic(85,-1)&&a==index?0:price*(this.battle.relicManager.hasRelic(345,0)?2:1)],
+                            [findInternal(group[index],types.relic)],
+                            23
+                        ))
+                        group.splice(index,1)
+                    }*/
+                    for(let a=0,la=8;a<la;a++){
+                        let index=floor(random(0,group.length))
+                        let price=round(random(48,96))
+                        let free=floor(random(0,8))
+                        this.purchases.push(new purchase(this.layer,this.battle,0,300+(a%4)*100,250+floor(a/4)*100,3,
+                            [this.battle.relicManager.hasRelic(85,-1)&&a==free?0:price*(this.battle.relicManager.hasRelic(345,0)?2:1)],
+                            [findInternal(group[index],types.relic)],
+                            23
+                        ))
+                        group.splice(index,1)
+                    }
+                }else{
+                    /*for(let a=0,la=group.length;a<la;a++){
+                        let index=floor(random(0,group.length))
+                        let price=round(random(48,96))
+                        this.purchases.push(new purchase(this.layer,this.battle,-1,200+(a%6)*100,200+floor(a/6)*100,3,
+                            [
+                                this.battle.relicManager.hasRelic(85,0)&&a==index?0:price*(this.battle.relicManager.hasRelic(345,0)?2:1),
+                                this.battle.relicManager.hasRelic(85,1)&&a==index?0:price*(this.battle.relicManager.hasRelic(345,1)?2:1)
+                            ],
+                            [findInternal(group[index],types.relic)],
+                            23
+                        ))
+                        group.splice(index,1)
+                    }*/
+                    for(let a=0,la=8;a<la;a++){
+                        let index=floor(random(0,group.length))
+                        let price=round(random(48,96))
+                        let free=floor(random(0,8))
+                        this.purchases.push(new purchase(this.layer,this.battle,-1,300+(a%4)*100,250+floor(a/4)*100,3,
+                            [
+                                this.battle.relicManager.hasRelic(85,0)&&a==free?0:price*(this.battle.relicManager.hasRelic(345,0)?2:1),
+                                this.battle.relicManager.hasRelic(85,1)&&a==free?0:price*(this.battle.relicManager.hasRelic(345,1)?2:1)
+                            ],
+                            [findInternal(group[index],types.relic)],
+                            23
+                        ))
+                        group.splice(index,1)
+                    }
+                }
+            break
         }
         if(this.battle.modded(226)){
             this.purchases=this.purchases.filter(purchase=>purchase.tag<9||purchase.tag>13)
@@ -676,6 +750,7 @@ class purchaseManager{
         14-18 relic
         19 trade offer
         20-22 item
+        23 troll relic
         */
     }
     editSelf(player,tag,type){

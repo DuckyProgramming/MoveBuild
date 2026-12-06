@@ -10,7 +10,7 @@ function setup(){
         game.dev=true
         game.tooltip=false
 
-            game.diff=26
+            //game.diff=26
             //game.ascend=33
 
             /*stage.scene='tier'
@@ -95,7 +95,7 @@ function setup(){
 
             /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(620+a,0)
+                quickRelic(657+a,0)
             }*/
             //current.overlayManager.closeAll()
 

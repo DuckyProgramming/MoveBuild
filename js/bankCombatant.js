@@ -17152,7 +17152,7 @@ combatant.prototype.display=function(){
                     this.layer.fill(...this.flashColor(this.color.tie[1]),this.fade*this.fades.tie)
                     this.layer.quad(lsin(this.anim.direction)*6-lcos(this.anim.direction)*1.5,-60,lsin(this.anim.direction)*3,-70,lsin(this.anim.direction)*6+lcos(this.anim.direction)*1.5,-60,lsin(this.anim.direction)*9,-50)
                 }
-                if(this.name=='L'&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
+                if((this.name=='L'||this.name=='Hunterbob')&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
                     this.layer.fill(...this.flashColor(this.color.tie),this.fade*this.fades.tie)
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*3-lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*3+lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*9,-50)
@@ -17294,7 +17294,7 @@ combatant.prototype.display=function(){
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*3-lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*3+lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*9,-50)
                 }
-                if((this.name=='Trenchcoat'||this.name=='Trenchcoat Gunner'||this.name=='Corrupt Detective'||this.name=='PhD'||this.name=='Junkie'||this.name=='L'||this.name=='Archivist'||this.name=='Rebel Negotiator'||this.name=='Psychologist'||this.name==='Caporegime')&&this.trigger.display.coat){
+                if((this.name=='Trenchcoat'||this.name=='Trenchcoat Gunner'||this.name=='Corrupt Detective'||this.name=='PhD'||this.name=='Junkie'||this.name=='L'||this.name=='Archivist'||this.name=='Rebel Negotiator'||this.name=='Psychologist'||this.name==='Caporegime'||this.name=='Hunterbob')&&this.trigger.display.coat){
                     this.layer.fill(...this.flashColor(this.color.coat),this.fade*this.fades.coat)
                     this.layer.noStroke()
                     if(lcos(this.anim.direction)<0.5){
@@ -18235,8 +18235,19 @@ combatant.prototype.display=function(){
                 if(this.name=='Junkie'&&this.trigger.display.hat){
                     this.layer.fill(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
                     this.layer.noStroke()
+                    //this.layer.rect(0,-91,30,12,3)
                     this.layer.rect(0,-91,30,12,3)
+                    this.layer.rect(0,-88,30,6)
                     this.layer.rect(lsin(this.anim.direction+180)*15,-87,24,4)
+                }
+                if(this.name=='Hunterbob'&&this.trigger.display.hat){
+                    this.layer.fill(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
+                    this.layer.noStroke()
+                    //this.layer.rect(0,-91,30,12,3)
+                    this.layer.rect(0,-91,30,12,3)
+                    this.layer.rect(0,-88,30,6)
+                    this.layer.rect(lsin(this.anim.direction+180)*15,-86.5,30,3)
+                    this.layer.rect(lsin(this.anim.direction+180)*15+constrain(lsin(this.anim.direction+180),-0.5,0.5)*24,-87,6,4)
                 }
                 if((this.name=='Councilman'||this.name=='Lunar Servant'||this.name=='Ascended Soul')&&this.trigger.display.halo){
                     this.layer.noFill()
@@ -18283,6 +18294,12 @@ combatant.prototype.display=function(){
                             this.layer.triangle(lsin(this.anim.direction-90+a*180)*15-lcos(this.anim.direction-90+a*180)*8,-81,lsin(this.anim.direction-90+a*180)*15+lcos(this.anim.direction-90+a*180)*8,-81,lsin(this.anim.direction-90+a*180)*15,-75)
                         }
                     }
+                }
+                if(this.name=='Hunterbob'&&this.trigger.display.moustache&&lcos(this.anim.direction)>0){
+                    this.layer.stroke(...this.flashColor(this.color.moustache),this.fade*this.fades.moustache)
+                    this.layer.strokeWeight(1.5)
+                    this.layer.line(14*lsin(this.anim.direction),-74,14*lsin(this.anim.direction)-4*lcos(this.anim.direction),-73.5)
+                    this.layer.line(14*lsin(this.anim.direction),-74,14*lsin(this.anim.direction)+4*lcos(this.anim.direction),-73.5)
                 }
                 if(this.name=='Lunar Servant'&&this.trigger.display.stars){
                     this.layer.noStroke()

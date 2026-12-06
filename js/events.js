@@ -537,7 +537,7 @@ but your arm continues to hurt.`,
             },
         ],
     },{
-        name:'Monkey Master',id:8,list:0,
+        name:'Monkey Master',id:8,list:-1,
         pages:[
             {
                 desc:
@@ -614,7 +614,7 @@ alleys just to stop a mystery man.`,
             },
         ],
     },{
-        name:'Duplication Rock',id:11,list:0,
+        name:'Duplication Rock',id:11,list:-1,
         pages:[
             {
                 desc:
@@ -1659,7 +1659,7 @@ help itself from using underhanded tactics.`,
 The owner, tinkering with something in the back, turns to face you.
 "Come on in and buy something,
 I've got plenty of products here!"`,
-                option:['Buy something','Get Out'],
+                option:['Buy Something','Get Out'],
                 optionDesc:['',''],
                 link:[-2,1],
             },{
@@ -1777,7 +1777,7 @@ He recoils from the collision. You leave, feeling satisfied.`,
             },
         ],
     },{
-        name:'Mystery Gift',id:46,list:-1,
+        name:'Mystery Demand',id:46,list:-1,
         pages:[
             {
                 desc:
@@ -1869,7 +1869,7 @@ but at least you didn't get beat up.`,
             },
         ],
     },{
-        name:'Gold Bar',id:49,list:0,
+        name:'Gold Temple',id:49,list:-1,
         pages:[
             {
                 desc:
@@ -2144,7 +2144,7 @@ dashing between cars to get off the bridge.`,
             },
         ],
     },{
-        name:'Outmonkeyed',id:56,list:0,
+        name:'Outmonkeyed',id:56,list:-1,
         pages:[
             {
                 desc:
@@ -2972,7 +2972,7 @@ just a little farther. It'll hurt, but it might be worth a shot.`,
             },
         ],
     },{
-        name:'Aluminum Mine',id:83,list:0,
+        name:'Aluminum Mine',id:83,list:-1,
         pages:[
             {
                 desc:
@@ -3286,7 +3286,7 @@ This time, though, the service will be paid...`,
             },
         ],
     },{
-        name:'Duck Hunt',id:95,list:0,
+        name:'Duck Hunters',id:95,list:-1,
         pages:[
             {
                 desc:
@@ -4496,7 +4496,7 @@ but his shop is looking a little shady.`,
             },
         ],
     },{
-        name:'The Traitor',id:134,list:0,
+        name:'Rebel Traitor',id:134,list:-1,
         pages:[
             {
                 desc:
@@ -4665,7 +4665,7 @@ Maybe you could use it for something.`,
             },
         ],
     },{
-        name:'Relic Collector',id:139,list:0,
+        name:'Relic Collector',id:139,list:-1,
         pages:[
             {
                 desc:
@@ -4719,7 +4719,7 @@ You can take one card of your choice.`,
             },
         ],
     },{
-        name:'Hotel Room',id:141,list:0,
+        name:'Hotel Door',id:141,list:-1,
         pages:[
             {
                 desc:
@@ -4799,7 +4799,7 @@ You're not risking yourself for some random guy.`,
             },
         ],
     },{
-        name:'Broken Elevator',id:144,list:0,
+        name:'Broken Elevator',id:144,list:-1,
         pages:[
             {
                 desc:
@@ -4876,7 +4876,7 @@ You're grateful to not have to deal with a prison sentence.`,
             },
         ],
     },{
-        name:'Sharks',id:147,list:0,
+        name:'The Sharks',id:147,list:-1,
         pages:[
             {
                 desc:
@@ -6576,7 +6576,7 @@ But the cards may not be the ones you want...`,
             },
         ],
     },{
-        name:'Ducksquad',id:195,list:0,
+        name:'Duck Meeting',id:195,list:-1,
         pages:[
             {
                 desc:
@@ -7863,7 +7863,7 @@ There's space for one large book in the center, but it's gone.`,
 `You grab every book you can and
 leave the house with the materials.`,
                 option:['Keep Them'],
-                optionDesc:['Gain a Relic - Survival Notes'],
+                optionDesc:['Gain a Relic - Survival Diary'],
                 link:[-1],
             },{
                 desc:
@@ -8673,6 +8673,416 @@ before they leave as a group down the road.`,
             },{
                 desc:'They head back to the road, slowly moving.',
                 option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Hotel Room',id:252,list:0,
+        pages:[
+            {
+                desc:
+`On your way to a mission, you decide to stay at one of
+Konai's best hotels. The Operator has promised you access,
+and sure enough, you get a keycard free of charge.
+As you wait in the elevator to the top floor, however,
+you feel a little unsettled, as if something is watching you.`,
+                option:['Check the Vents','Sweep for Bugs',`Don't Worry About it`],
+                optionDesc:['Start Fight','Lose 50 Currency',''],
+                link:[-2,1,2],
+            },{
+                desc:
+`You spend several hours taking apart every object in the room.
+Eventually you find the bug.`,
+                option:['Destroy the Bug'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're not worried about potential threats in the room.
+You just want to have some time to relax.`,
+                option:['Sleep'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`A few hours later, you hear a banging noise against your door,
+with loud footsteps up the stairs. With no time to lose, you
+open the window and climb down the side of the building.
+You make it out safely, but lose many of your belongings.`,
+                option:['Escape'],
+                optionDesc:['Lose 200 Currency'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Traitor',id:253,list:0,
+        pages:[
+            {
+                desc:
+`The Operator approaches you with bad news:
+according to his sources, $c is
+looking to switch sides and is planning to meet
+with Management officers. He offers a good`,
+                option:['Take the Mission','Investigate','Decline'],
+                optionDesc:['Gain 200 Currency, Start Fight','Lose 100 Currency, Add 3 $c Cards',''],
+                link:[-2,1,2],
+            },{
+                desc:
+`It sounds like a Management plot to get you to turn
+against your allies. You aren't too trusting of the
+information you have and want to take a closer look.
+Ultimately, you decide not to go after them.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`It sounds like a Management plot to get you to turn
+against your allies. Better let him investigate it
+further before you make any premature decisions.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Ducksquad',id:254,list:0,
+        pages:[
+            {
+                desc:
+`Several ducks are hiding in the forest talking.
+When they see you, one of them makes a motion inviting you over.
+They say they're forming a local resistance force.
+One offers to induct you into the group.`,
+                option:['Join the Ducksquad','Disperse Them','Run'],
+                optionDesc:['Add Call Ducksquad to Deck','Start Fight',''],
+                link:[1,-2,2],
+            },{
+                desc:`You learn the way they communicate.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You find his proposition pointless.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Lost Temple',id:255,list:0,
+        pages:[
+            {
+                desc:
+`In the center of an ancient temple,
+you discover that the treasures within are undisturbed.
+At the end, you discover two pedestals. On the closer one
+lies a gold bar, while the farther one has a book.`,
+                option:['Take the Bar','Read the Book',`Escape`],
+                optionDesc:['Gain a Relic - Gold Bar','Gain a Relic - Managerial History',''],
+                link:[2,6,1],
+            },{
+                desc:`You won't fall for such an obvious trap.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you grab the bar, a trapdoor opens in the roof,
+causing a giant stone ball to fall in front of you.
+You realize the ground is slightly slanted
+as the ball begins rolling toward you.`,
+                option:['Get Hit','Duck','Run'],
+                optionDesc:['Lose 30 Health','Lose 5 Max Health','Become Cursed - Injury'],
+                link:[3,4,5],
+            },{
+                desc:
+`The full force of the rolling ball nearly flattens you,
+but you're able to bring it to a stop.`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`The ball rolls over you and ends up at the end of the hall.`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You get out of the way, but your foot appears broken...`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The book is flipped to a random page. It's about an
+abandoned Management project, known as Project Duality.`,
+                option:['Read'],
+                optionDesc:[''],
+                link:[7],
+            },{
+                desc:
+`Project Duality was engineered as a counterpart to Project Godhood.
+While Project Godhood was about unlocking the source of life, Project
+Duality was about creating a device that could shift cosmic objects.
+This had already been accomplished using massive attachable engine
+rings, but the goal of Project Duality was to move objects from
+a distance such that it could move stars or even black holes.`,
+                option:['Read'],
+                optionDesc:[''],
+                link:[8],
+            },{
+                desc:
+`Project Duality went off to a bad start, with engineering faults
+and incompetent leadership delaying the beginning of construction.
+Three Directors were removed from the Project as delays mounted,
+and costs were far overbudget. Ultimately, only the timely intervention
+of the Admiral-Manager himself could save the plan, but even he
+thought it wasn't worth the expenditures.`,
+                option:['Read'],
+                optionDesc:[''],
+                link:[9],
+            },{
+                desc:
+`The ultimate device, named the Diploid, was completed after
+6 years of construction, and used to rearrange stellar objects
+to the Management's desires, but only for a few decades before
+it was infiltrated by rebel operatives. The fatal weakness of
+the Diploid was its weak manpower commitment, resulting in a
+frail defense that collapsed quickly, with the rebels managing
+to enter the control rooms and disable the device entirely.
+It was never repaired. The Admiral-Manager fired those involved
+and advised his successors never to repeat their mistakes.`,
+                option:['Take'],
+                optionDesc:[''],
+                link:[10],
+            },{
+                desc:
+`As you keep the book, a trapdoor opens in the roof,
+causing a giant stone ball to fall in front of you.
+You realize the ground is slightly slanted
+as the ball begins rolling toward you.`,
+                option:['Get Hit','Duck','Run'],
+                optionDesc:['Lose 30 Health','Lose 5 Max Health','Become Cursed - Injury'],
+                link:[3,4,5],
+            },
+        ],
+    },{
+        name:'Diamond in the Rough',id:256,list:0,
+        pages:[
+            {
+                desc:
+`You find an aluminum mine nearby and go to investigate.
+Sneaking past security, you find that mining really isn't
+that interesting of a task. Still, you could steal some of
+their materials, at least as much as you can carry.`,
+                option:['Take Some Aluminum','Search For a Geode',`Leave`],
+                optionDesc:['Make a Card Foil','Lose 6 Max Health, Duplicate a Card',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You grab some aluminum and return to the elevator.
+Back at the surface, you walk out without anyone noticing.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You find yourself disappointed by aluminum. Surely you
+can find something more valuable than that, right?
+Your search eventually results in success, though staying
+in the underground air for so long definitely wasn't healthy.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You've got places to be.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Monkey Surprise',id:257,list:0,
+        pages:[
+            {
+                desc:
+`You're walking through a clearing in the forest
+when you hear some rustling in the leaves
+Turning around, you're too slow to stop the monkeys
+from grabbing you as more and more appear.`,
+                option:['Fight the Monkeys','Follow Them','Throw Something Valuable'],
+                optionDesc:['Start Fight','',''],
+                link:[-2,1,4],
+            },{
+                desc:
+`You follow the monkeys to their hideout.
+There, a couple better-dressed ones confront you.
+"We'd like your protection payment," the first one says.`,
+                option:['How Much?','Attack Him'],
+                optionDesc:['','Gain 100 Currency, Start Fight'],
+                link:[2,-2],
+            },{
+                desc:`"100 bits", he answers.`,
+                option:['Pay Up','Attack Him'],
+                optionDesc:['Lose 100 Currency','Gain 100 Currency, Start Fight'],
+                link:[3,-2],
+            },{
+                desc:
+`You hand over the money.
+"Pleasure doing business", he says and scurries away.
+The rest follow, leaving you alone once again.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`The monkeys run after the object you threw.`,
+                option:['Exit'],
+                optionDesc:['Lose a Random Relic'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Duck Hunt',id:258,list:0,
+        pages:[
+            {
+                desc:
+`A group of hunters carrying rifles emerge out of a forest.
+Noticing you, one introduces himself as Hunterbob and asks if
+you'd like to go with them on the hunting trip - they've
+spotted a bunch of ducks at the nearby lake.`,
+                option:['Join Them','Join the Ducks Instead','Decline'],
+                optionDesc:['Start Fight','Start Fight',''],
+                link:[-2,-2,1],
+            },{
+                desc:'You let them leave without you.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Sharks',id:259,list:0,
+        pages:[
+            {
+                desc:
+`You're aboard a boat, on your way to scout out a
+Management outpost on an island, but the boat
+is suddenly surrounded by number of sharks.`,
+                option:['Accelerate','Jump Out and Swim','Punch a Shark'],
+                optionDesc:['Remove a Random Skill','',''],
+                link:[4,1,2],
+            },{
+                desc:`You manage to swim faster than them and escape.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Your display of dominance doesn't impress the sharks.
+You escape, but barely.`,
+                option:['Ouch'],
+                optionDesc:['Lose 11 Health'],
+                link:[-1],
+            },{
+                desc:
+`You punch a shark, and it... explodes?
+The rest scatter, and you bring the boat
+safely to the Management outpost.`,
+                option:['Leave'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:
+`Managing to outrun the sharks despite their attacks
+on the boat, you dock at the island and find the outpost.
+Your heart is pounding, but you are otherwise unscathed.`,
+                option:['Leave'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Trinket Collector',id:260,list:0,
+        pages:[
+            {
+                desc:
+`A collector of rare relics approaches you.
+"I can take possession of something you don't need,
+for a good price," he offers. "Other than that,
+I don't have anything to sell, except for this extremely
+rare relic preserved over several centuries...`,
+                option:['Sell','Sell','Buy','Decline'],
+                optionDesc:['','','Lose 400 Currency',''],
+                link:[1,1,3,2],
+            },{
+                desc:`You give him the item and he pays you well.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You want to keep your relics.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You give him a fortune and he hands you a little box.
+A small square lies inside, encased in thick glass.`,
+                option:['Leave'],
+                optionDesc:['Gain a Relic - 642 MCY Commemorative Stamp No. 9'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Quality Relics',id:261,list:0,
+        pages:[
+            {
+                desc:
+`A man approaches you, carrying an overflowing backpack.
+"I've got some relics for you," he tells you.
+"They're some of the best relics the world has ever seen."`,
+                option:['Buy Something','Slap Him','Run'],
+                optionDesc:['','Lose 6 Health, Gain a Relic',''],
+                link:[-2,1,2],
+            },{
+                desc:
+`You knock him to the ground in a single blow.
+Something falls out of his backpack. You grab it and run.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're unsettled by his strange behavior,
+and decide to leave before anything happens.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Mystery Gift',id:262,list:0,
+        pages:[
+            {
+                desc:
+`As you pass by a dumpster,
+you notice a strange creature eating something inside.
+When it notices you, it drops its food and runs towards you,
+trying to grab one of your relics.`,
+                option:['Give it the Relic','Toss Something','Run'],
+                optionDesc:['Lose Relic - $r, Gain a Relic - Mandelbox','Lose a Random Relic, Gain a Relic - Mandelbox',''],
+                link:[1,1,2],
+            },{
+                desc:
+`When it sees you hand it a relic,
+it quickly devours it and hands you a box.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`It tries to catch up, but you're way too fast.`,
+                option:['Exit'],
                 optionDesc:[''],
                 link:[-1],
             },

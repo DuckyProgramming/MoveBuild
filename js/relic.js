@@ -43,7 +43,8 @@ class relic{
         this.value=relicSellValue(this.rarity)
     }
     unsellable(){
-        return variants.mtg&&this.rarity==4||this.rarity==-2
+        //return variants.mtg&&this.rarity==4||this.rarity==-2
+        return variants.mtg&&this.rarity==4||this.rarity==-3
     }
     display(total,active=0,position=this.position,value=false,detail=-1){
         if(this.fade>0){
@@ -4730,6 +4731,174 @@ class relic{
                     displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
                     displaySymbol(this.layer,9,12,200,0,0.6,this.fade)
                 break
+                case 'Innate Block':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,27,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,58,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',8,0)
+                break
+                case 'Weak First Attack':
+                    displaySymbol(this.layer,-8,0,29,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Weak Rest Energy':
+                    displaySymbol(this.layer,0,-6,9,0,1,this.fade)
+                    displaySymbol(this.layer,0,10,32,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,-6)
+                break
+                case 'Weak Rest Mana':
+                    displayMtgManaSymbol(this.layer,0,-6,0,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,0,10,32,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,-6)
+                break
+                case 'Weak Always Counter':
+                    displaySymbol(this.layer,0,0,38,0,1.5,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',0,0)
+                break
+                case 'Weak Block Damage':
+                    displaySymbol(this.layer,0,0,27,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',0,0)
+                break
+                case 'Weak Shop Currency':
+                    displaySymbol(this.layer,6,0,28,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('$',-10,0)
+                    this.layer.textSize(10)
+                    this.layer.text('20',6,0)
+                break
+                case 'Weak Turn 1 Health Loss':
+                    displaySymbol(this.layer,-8,0,2,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('-2',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Weak Death Block':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',9,0)
+                break
+                case '6 Turn Energy':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('6',7,1)
+                break
+                case '6 Turn Mana':
+                    displayMtgManaSymbol(this.layer,-8,0,4,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('6',7,1)
+                break
+                case '10 Card Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('10',-8,0)
+                break
+                case '30 Card Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('30',-8,0)
+                break
+                case '6 Exhaust Draw':
+                    displaySymbol(this.layer,-8,0,54,0,1,this.fade)
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                break
+                case 'Weak Death Temporary Strength':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,0,41,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',9,0)
+                break
+                case 'Weak Death Temporary Dexterity':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,0,42,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',9,0)
+                break
+                case 'Better Extra Energy Temporary Strength':
+                    displaySymbol(this.layer,-9,-4,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,-3,41,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,8,4,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,-3)
+                break
+                case 'Better Extra Energy Temporary Dexterity':
+                    displaySymbol(this.layer,-9,-4,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,-3,42,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,8,4,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,-3)
+                break
+                case '6 Turn Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('6',7,1)
+                break
+                case 'Weak Shop Energy':
+                    displaySymbol(this.layer,6,0,9,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('$',-8,0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',6,0)
+                break
+                case 'Weak Shop Mana':
+                    displayMtgManaSymbol(this.layer,0,-8,0,0,0.8,this.fade,-1,[])
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('$',0,10)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,-8)
+                break
 
                 //mark p
             }
@@ -4820,7 +4989,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${10-detail}/10`,0,-16)
                     break
-                    case '6 Turn Turn': case '6 Turn Control': case '6 Turn Intangible':
+                    case '6 Turn Turn': case '6 Turn Control': case '6 Turn Intangible': case '6 Turn Energy': case '6 Turn Mana': case '6 Turn Draw':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6+1}/6`,0,-16)
@@ -4840,7 +5009,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%12+1}/12`,0,-16)
                     break
-                    case '6 Defense Mana':
+                    case '6 Defense Mana': case '6 Exhaust Draw':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6}/6`,0,-16)
@@ -4860,6 +5029,16 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%9+1}/9`,0,-16)
                     break
+                    case '10 Card Draw':
+                        this.layer.fill(0,this.fade)
+                        this.layer.textSize(6)
+                        this.layer.text(`${detail%10}/10`,0,-16)
+                    break
+                    case '30 Card Draw':
+                        this.layer.fill(0,this.fade)
+                        this.layer.textSize(6)
+                        this.layer.text(`${detail%30}/30`,0,-16)
+                    break
                 }
             }
             this.layer.pop()
@@ -4877,7 +5056,7 @@ class relic{
             this.layer.text(this.description,100+pos*50,245)
             this.layer.textSize(10)
             switch(this.rarity){
-                case -2:
+                case -3: case -2:
                     this.layer.text('Event',100+pos*50,290)
                 break
                 case -1:

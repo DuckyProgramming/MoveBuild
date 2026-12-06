@@ -17,7 +17,7 @@ avert calamity - get a miracle, remove fatigues
 perfect stratagem - damage in all directions, first time played: discover a [?] card
 
 wind above mount hiei - discover a card, return on invocation
-among flowers - if you have unspent energy on your turn, add a miracle
+among flowers - if you have unspent energy on your turn, add a miracles
 chaotic time - take an extra turn, on that turn, you can only play the first card in your hand
 when frying pan is exhausted, shuffle a copy into draw pile
 (new?) frantic fall - dodge, temporary strength, lose 1 energy next turn
@@ -26,39 +26,23 @@ when frying pan is exhausted, shuffle a copy into draw pile
 doom blade - target loses 25 health, take damage equal to target's health
 spilt tectonics?
 
-rewrite every fucking event
-
-merge hotel room and broken elevator (something seems to be wrong with the elevator, enter the vents or sweep for bugs)
-traitor - the operator thinks someone might be on the other side
-    [fight]
-    investigate - get a card reward from the traitor's pool
-duck hunt - idk
-sharks - idk
-relic collector - idk
-[battle the ducksquad]
 more character details (age, hometown, occupation)
     quiz event on that to replace guess the damage (who is from x city?)
 a card quiz that's better than guess the damage (using card names as choices)
 the past
     erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
     search the past - get a relic from the first 2 stashes
-    study the past - you can lose max health to get managerial history
     the future is better - make a card in your deck duplicate once
-[goddess of poverty more like fairy of poverty, +1 option (poverty charm)]
 advanced orders - world 1, the operator asks if you want anything
     order a card - choose any card from your character to get, but only in act 3
     [same thing but for relics]
-[diamond in the rough - duplication rock / aluminum mine]
-[merge the monkey events - you can get a relic but fight monkey gangsters]
-phony shop - he sells a worse version of a bunch of relics
-    i've made some of these but there could be more
+three-card monte - a cursed card reward but the cards are a rare, a colorless, and a curse
+[wongo's?]
 [the trial]
+[any more sts2 events]
 [160 events!]
 
-event relics are marked as event now rather than unlisted (rarity -2)
-do this after all the events are finalized so we don't get listing issues
-
-there's hella not the right number of relics rn
+there's hella not the right number of relics rn (-8?)
 crystalline pillow - when you heal at a rest site, a random card becomes shiny
 split frozen wisdom
 split enlightened duck

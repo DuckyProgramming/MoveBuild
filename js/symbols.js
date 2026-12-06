@@ -19566,6 +19566,15 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.stroke(0,195,0,fade)
             layer.point(0,0)
         break
+        case 547:
+            layer.fill(0,255,100,fade)
+            layer.ellipse(0,0,8)
+            layer.fill(255,50,50,fade)
+            layer.rect(-1.5,0,6,6)
+            layer.arc(1.5,0,9,6,-90,90)
+            layer.triangle(0,-3.5,-3,-3.5,-3,-6.5)
+            layer.triangle(0,3.5,-3,3.5,-3,6.5)
+        break
 
     }
     //mark i
@@ -19637,7 +19646,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             case 478: case 479: case 480: case 481: case 482: case 483: case 484: case 487: case 490: case 493:
             case 496: case 498: case 500: case 502: case 503: case 506: case 511: case 513: case 514: case 516:
             case 517: case 521: case 522: case 523: case 524: case 525: case 526: case 527: case 530: case 531:
-            case 533: case 541:
+            case 533: case 541: case 547:
                 layer.text(`${effect[0]}|${effect[1]}`,0,0)
             break
             case 21:
