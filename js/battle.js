@@ -86,7 +86,7 @@ class battle{
         reader.battle=this
         reader.readAsText(file)
         reader.onload=function(){
-            this.load(reader.result);
+            this.battle.load(reader.result);
         }
     }
     loadCol(){

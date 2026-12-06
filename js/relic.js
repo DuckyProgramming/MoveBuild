@@ -2351,10 +2351,13 @@ class relic{
                     this.layer.text('-1',-8,0)
                 break
                 case 'Normal Spectrals':
-                    displaySymbol(this.layer,-11,0,8,0,0.8,this.fade)
+                    //displaySymbol(this.layer,0,0,113,0,2,this.fade)
+                    /*displaySymbol(this.layer,-11,0,8,0,0.8,this.fade)
                     displaySymbol(this.layer,0,0,8,0,0.8,this.fade)
                     displaySymbol(this.layer,11,0,8,0,0.8,this.fade)
-                    displaySymbol(this.layer,-11,0,113,0,0.6,this.fade)
+                    displaySymbol(this.layer,-11,0,113,0,0.6,this.fade)*/
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,113,0,1.5,this.fade)
                 break
                 case 'Shuffle Miracle':
                     displaySymbol(this.layer,-8,0,15,0,1,this.fade)
@@ -4722,6 +4725,10 @@ class relic{
                     this.layer.text('1',-8,0)
                     this.layer.textSize(15)
                     this.layer.text('6',7,1)
+                break
+                case 'Normal Dev Cards':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,9,12,200,0,0.6,this.fade)
                 break
 
                 //mark p

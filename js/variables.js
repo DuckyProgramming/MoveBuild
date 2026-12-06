@@ -214,7 +214,6 @@ types={
         {name:'Lead Brick',life:35,behavior:1,spec:[],move:{type:0,speed:0},attack:[{type:272,effect:[8]},{type:273,effect:[4]}],description:`Somehow floats`},
         {name:'Regen Balloon',life:39,behavior:0,spec:[],move:{type:1,speed:1},attack:[{type:290,effect:[8,3]}],description:`Honestly I can't explain this one`},
         {name:'Precision',life:8,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:274,effect:[4,1]},{type:38,effect:[6]}],description:`It works the first time at least`},
-        {name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:275,effect:[14]},{type:276,effect:[12]},{type:277,effect:[16]}],description:`Why do enemies award you now?`},
         {name:'Legacy',life:113,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:502,effect:[14,2]},{type:503,effect:[17,2]},{type:405,effect:[24,2]}],description:`Just you wait...`},
         {name:'Anomaly',life:93,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:281,effect:[5,1]},{type:2,effect:[6]},{type:282,effect:[6,8]}],description:`Actually kinda fragile`},
         {name:'Recollection',life:194,behavior:1,spec:[0],move:{type:1,speed:2},attack:[{type:283,effect:[22]},{type:526,effect:[18,1]},{type:527,effect:[26,1]}],description:`The sinusoids`},
@@ -293,7 +292,11 @@ types={
         {name:'Volt King',life:162,behavior:6,spec:[0],move:{type:0,speed:2},attack:[{type:497,effect:[6]},{type:59,effect:[10]},{type:45,effect:[6]},{type:53,effect:[10,1,'Electrocuted']},{type:5,effect:[1,'Electrocuted']}],description:`One with nothing`},
         {name:'Big Bush Thing',life:36,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:28,effect:[10]},{type:110,effect:[5,5]},{type:111,effect:[4]}],description:`Preparing his child for greatness`},
         {name:'Fat Duck',life:40,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[3]},{type:109,effect:[5]}],description:`Hamburger`},
-
+        {name:'HVM Corporal',life:134,behavior:0,spec:[0],move:{type:1,speed:1},attack:[{type:49,effect:[15]},{type:541,effect:[13,2]}],description:`Never implicated`},
+        {name:'General Zaroff',life:87,behavior:0,spec:[0],move:{type:2,speed:2},attack:[{type:81,effect:[10,1,'Hemorrhage']},{type:81,effect:[10,1,'Convulsive']},{type:81,effect:[10,1,'Hazard']}],description:`Loves his games`},
+        {name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:543,effect:[14,1]},{type:544,effect:[12,1]},{type:545,effect:[16,1]}],description:`Why do enemies award you now?`},
+        {name:'Duck Miner',life:18,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:542,effect:[12,1]}],description:`Is this even legal?`},
+        {name:'Screen Door Duck',life:20,behavior:0,spec:[9],move:{type:0,speed:1},attack:[{type:3,effect:[4]}],description:`Robbed a suburban home`},
         //mark enemy
 
         {name:'Prisoner Informant',life:28,behavior:1,spec:[22],move:{type:0,speed:1},attack:[{type:96,effect:[5]},{type:97,effect:[5]},{type:4,effect:[10]}],description:`Whose side is he on?`},
@@ -405,7 +408,9 @@ types={
         //{name:'Carbonado Robot',life:145,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:30,effect:[16,4]},{type:257,effect:[6,1]},{type:258,effect:[6,6]}],description:`Very shiny robot`},
         //{name:'Big Slimoid',life:54,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[18]},{type:32,effect:[9,1,'Glued']},{type:33,effect:[2]}],description:`Recursion`},
         //{name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]},{type:539,effect:[4,'Fear']}],description:`One hundred years of solitude`},
-        
+        //{name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:275,effect:[14]},{type:276,effect:[12]},{type:277,effect:[16]}],description:`Why do enemies award you now?`},
+        //{name:'Duck Miner',life:18,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:542,effect:[10,1]},{type:546,effect:[10]}],description:`Is this even legal?`},
+
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
         {name:'Wall',life:50,behavior:0,spec:[],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Kinda... does nothing`},
@@ -1045,6 +1050,12 @@ types={
         {name:'2 Tile 3 Spread Triple Strike / Weak / Vulnerable',class:1},
         {name:'Force Status',class:4},
         {name:'Force Status / Mortal',class:4},//540
+        {name:'Triple Spread Gun / Frail',class:1},
+        {name:'Giving Titanite Toss',class:1},
+        {name:'2 Tile Strike / Miracle',class:1},
+        {name:'2 Tile Strike / Smite',class:1},
+        {name:'2 Tile Strike / Safety',class:1},
+        {name:'Titanite Toss',class:1},
 
         //mark attack
     ],relic:[
@@ -1747,6 +1758,7 @@ types={
         {name:'Balsa',internal:'Weak Base Block',id:632,rarity:-1,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith No Block, Add 3 Block'},
         {name:'Survival Diary',internal:'Always Move and Block',id:633,rarity:-1,list:0,mtg:0,world:[0,3],description:`When You Can't Move,\nYou Can\mWhen You Can't Add Block,\nYou Can`},
         {name:'Cracked Urn',internal:'6 Turn Intangible',id:634,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 6 Turns,\nGain 1 Intangible'},
+        {name:'Debate Medal',internal:'Normal Dev Cards',id:635,rarity:-1,list:0,mtg:0,world:[0,3],description:'Developer Cards Have a Chance to\nAppear in Normal Card Rewards'},
 
         //mark mtg mark r
     ],item:[
@@ -2662,6 +2674,13 @@ types={
                 [{type:[]},{type:[]},{type:[]},{type:[]}],
             ],
         },{
+            name:'Broken Trapezoid 5',
+            map:[
+                [{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[]},{type:[]}],
+                [{type:-1},{type:[]},{type:[]},{type:[]},{type:[]}],
+            ],
+        },{
             name:'Fat Trapezoid 5',
             map:[
                 [{type:-1},{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
@@ -3224,6 +3243,15 @@ types={
                 [{type:-1},{type:-1},{type:-1},{type:-1},{type:[]},{type:[]}],
             ],
         },{
+            name:'Factory2E 7',
+            map:[
+                [{type:-1},{type:[]},{type:[]},{type:-1},{type:-1},{type:-1}],
+                [{type:-1},{type:[]},{type:[]},{type:-1},{type:-1},{type:-1}],
+                [{type:-1},{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
+                [{type:-1},{type:-1},{type:[]},{type:[]},{type:[]},{type:-1}],
+                [{type:-1},{type:-1},{type:[]},{type:[]},{type:[]},{type:[]}],
+            ],
+        },{
             name:'Factory2D 7',
             map:[
                 [{type:[]},{type:[]},{type:-1},{type:-1}],
@@ -3300,6 +3328,26 @@ types={
                 [{type:-1},{type:[]},{type:[]},{type:[]},{type:[]},{type:[]}],
                 [{type:-1},{type:-1},{type:-1},{type:[]},{type:[]},{type:-1}],
                 [{type:-1},{type:-1},{type:-1},{type:-1},{type:-1},{type:-1}],
+            ],
+        },{
+            name:'Long 4',
+            map:[
+                [{type:[]},{type:[]},{type:-1},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[]},{type:-1}],
+                [{type:-1},{type:[]},{type:[]},{type:[]},{type:[]}],
+                [{type:-1},{type:-1},{type:[]},{type:[]},{type:[]}],
+                [{type:-1},{type:-1},{type:-1},{type:[]},{type:[]}],
+            ],
+        },{
+            name:'Spiked Long 4',
+            map:[
+                [{type:[1]},{type:[1]},{type:-1},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[1]},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[1]},{type:-1}],
+                [{type:-1},{type:[]},{type:[]},{type:[]},{type:[1]}],
+                [{type:-1},{type:-1},{type:[]},{type:[]},{type:[]}],
+                [{type:-1},{type:-1},{type:-1},{type:[]},{type:[]}],
             ],
         },{
             name:'Long 5',
@@ -4369,6 +4417,49 @@ types={
             ],ally:[
             ],
         },{
+            level:['Factory2E 7'],class:0,world:-1,
+            name:'HVM Corporal',
+            player:{position:[[{x:3,y:4}],[{x:3,y:4},{x:4,y:4}]]},
+            enemy:[
+                {position:{x:2,y:0},name:'HVM Corporal'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Spiked Long 4'],class:0,world:-1,
+            name:'General Zaroff',
+            player:{position:[[{x:3,y:5}],[{x:2,y:4},{x:4,y:5}]]},
+            enemy:[
+                {position:{x:1,y:2},name:'General Zaroff'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Broken Trapezoid 5'],class:0,world:-1,
+            name:'Duck Miner',
+            player:{position:[[{x:3,y:2}],[{x:3,y:2},{x:4,y:1}]]},
+            enemy:[
+                {position:{x:1,y:2},name:'Duck Miner'},
+                {position:{x:1,y:0},name:'Duck Miner'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Trapezius 5'],class:3,world:0,
+            name:'Screen Door Duck',
+            player:{position:[[{x:3,y:2}],[{x:3,y:1},{x:1,y:2}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Screen Door Duck'},
+                {position:{x:1,y:0},name:'Duck'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:0},name:'Duck',turn:3},
+            ],ally:[
+            ],
+        },{
             level:['Basic 5'],class:2,world:-1,
             name:'Asshole',
             player:{position:[[{x:3,y:3}],[{x:2,y:3},{x:3,y:2}]]},
@@ -5379,6 +5470,33 @@ types={
             ],
         },{
             level:['Closed Hole 3'],class:0,world:-1,
+            name:'Easy Walker Driver Informant',
+            player:{position:[[{x:2,y:1}],[{x:2,y:1},{x:3,y:3}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Management Shotgunner'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Management Shotgunner',turn:5},
+            ],ally:[
+            ],
+        },{
+            level:['Central Spikes 5'],class:0,world:-1,
+            name:'Easy Gangster Machinegunner Informant',
+            player:{position:[[{x:4,y:5}],[{x:3,y:5},{x:5,y:5}]]},
+            enemy:[
+                {position:{x:0,y:1},name:'Gangster'},
+                {position:{x:0,y:2},name:'Gangster'},
+                {position:{x:0,y:3},name:'Gangster'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Gangster Gunner',turn:5},
+                {position:{x:2,y:1},name:'Gangster Gunner',turn:5},
+                {position:{x:0,y:3},name:'Gangster',turn:9},
+                {position:{x:4,y:3},name:'Gangster',turn:9},
+            ],ally:[
+            ],
+        },{
+            level:['Closed Hole 3'],class:0,world:-1,
             name:'Walker Driver Informant',
             player:{position:[[{x:2,y:1}],[{x:2,y:1},{x:3,y:3}]]},
             enemy:[
@@ -5646,6 +5764,22 @@ types={
                 {position:{x:3,y:1},name:'Prisoner'},
                 {position:{x:4,y:3},name:'Prisoner'},
                 {position:{x:4,y:2},name:'Prisoner Informant'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:1},name:'Prisoner',turn:3},
+                {position:{x:1,y:3},name:'Prisoner',turn:3},
+                {position:{x:2,y:0},name:'Prisoner',turn:6},
+                {position:{x:4,y:4},name:'Prisoner',turn:6},
+                {position:{x:2,y:2},name:'Prisoner',turn:8},
+            ],ally:[
+            ],
+        },{
+            level:['Uncrushed Hole 5'],class:0,world:-1,
+            name:`Easy Prison Informant`,
+            player:{position:[[{x:2,y:2}],[{x:1,y:1},{x:2,y:3}]]},
+            enemy:[
+                {position:{x:3,y:1},name:'Prisoner'},
+                {position:{x:4,y:3},name:'Prisoner'},
             ],reinforce:[
             ],assaultReinforce:[
                 {position:{x:0,y:1},name:'Prisoner',turn:3},
@@ -6407,7 +6541,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Dump 5'],class:4,world:1,
+            level:['Dump 5'],class:0,world:1,
             name:'Junkie',
             player:{position:[[{x:3,y:3}],[{x:4,y:3},{x:3,y:4}]]},
             enemy:[
@@ -7899,7 +8033,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 3'],class:0,world:-1,
+            level:['Basic 3'],class:4,world:1,
             name:'Slaver',
             player:{position:[[{x:0,y:0}],[{x:1,y:0},{x:0,y:1}]]},
             enemy:[
@@ -9031,7 +9165,7 @@ When they are hit, their armor decreases by 1.`,
         {name:'Embodimental Element',desc:'Card Names and Descriptions are All Lowercase'},
         {name:'Kugelblitz Particle',desc:'Lose 2 Health When You Retain a Card'},
         {name:'Pure Swordsman',desc:'Elites Appear as Bosses, But Are Buffed'},
-        {name:'Sick Duck',desc:'All Enemies Start Battle With 1 Control'},
+        {name:'Sick Duck',desc:'Gain 2 Frail When an Enemy Dies'},
         {name:'Spirit of Wealth',desc:'Gain 25 Currency Per Enemy Killed, But Gain No End-of-Battle Currency'},//190
         {name:'Puffball',desc:'Enemies Have a 50% Chance to Start Battle With 1 Reflect'},
         {name:'Pistol Biker',desc:'All Effectless Melee Enemy Attacks Get Guns Instead'},
@@ -9117,6 +9251,14 @@ When they are hit, their armor decreases by 1.`,
         {name:'Ducksquad',desc:'All Ducks Gain 10 Regeneration'},
         {name:'Void Duck',desc:'Get Void Every 10 Turns'},
         {name:'Big Bush Thing',desc:'Enemies Heal 2 Health When They Gain Block'},
+        {name:'Fat Duck',desc:'Get Fatigued When an Enemy Dies'},
+        {name:'HVM Corporal',desc:'All Enemies Start Battle With 1 Control'},
+        {name:'General Zaroff',desc:'Replace Fatigue With Hazard'},
+        {name:'Duck Miner',desc:'You Cannot Add Less Than 5 Block'},
+        {name:'Screen Door Duck',desc:'You Cannot Gain Armor or Metallicize'},
+        //{name:'',desc:'You Cannot Gain Strength'},//280
+        //{name:'',desc:'You Cannot Gain Dexterity'},
+        //these are totally fine mods but unfortunately i ran out of names
 
         //mark mod
     ],deckmode:[

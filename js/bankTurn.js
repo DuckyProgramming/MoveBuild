@@ -13,6 +13,7 @@ turn.prototype.update=function(){
                 case 385: case 386: case 389: case 390: case 397: case 398: case 402: case 412: case 419: case 420:
                 case 424: case 426: case 433: case 434: case 435: case 448: case 454: case 455: case 459: case 463:
                 case 465: case 475: case 477: case 489: case 493: case 495: case 503: case 505: case 506: case 512:
+                case 543: case 544: case 545:
                     if(this.type==205&&this.timer==1){
                         this.userCombatant.goal.anim.direction=this.relativeDirection
                     }
@@ -526,7 +527,7 @@ turn.prototype.update=function(){
                         this.remove=true
                     }
                 break
-                case 49: case 164:
+                case 49: case 164: case 541:
                     if(this.timer==1){
                         this.procedure[0]=distTargetCombatant(0,this.userCombatant,this.targetCombatant)>=0?0:
                             distTargetCombatant(0,{tilePosition:{x:this.userCombatant.tilePosition.x+transformDirection(0,this.userCombatant.goal.anim.direction-60)[0],y:this.userCombatant.tilePosition.y+transformDirection(0,this.userCombatant.goal.anim.direction-60)[1]}},this.targetCombatant)==1?1:
@@ -550,10 +551,15 @@ turn.prototype.update=function(){
                             this.battle.particleManager.particles.push(new particle(this.battle.layer,this.userCombatant.position.x+this.userCombatant.graphics.arms[0].bottom.x,this.userCombatant.position.y+this.userCombatant.graphics.arms[0].bottom.y,6,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+30),this.distance/30-2]))
                         }else if(this.timer==5*this.targetDistance+15){
                             this.targetCombatant.takeDamage(this.effect[0],this.user)
-                            if(this.type==164){
-                                for(let a=0,la=this.effect[1];a<la;a++){
-                                    this.battle.drop(this.targetCombatant.id,findName(this.effect[2],types.card),0,constants.playerNumber+1)
-                                }
+                            switch(this.type){
+                                case 164:
+                                    for(let a=0,la=this.effect[1];a<la;a++){
+                                        this.battle.drop(this.targetCombatant.id,findName(this.effect[2],types.card),0,constants.playerNumber+1)
+                                    }
+                                break
+                                case 541:
+                                    this.targetCombatant.statusEffect('Frail Next Turn',this.effect[1])
+                                break
                             }
                         }else if(this.timer>=max(30,5*this.targetDistance+25)){
                             this.remove=true
@@ -599,10 +605,15 @@ turn.prototype.update=function(){
                             this.battle.particleManager.particles.push(new particle(this.battle.layer,this.userCombatant.position.x+this.userCombatant.graphics.arms[0].bottom.x,this.userCombatant.position.y+this.userCombatant.graphics.arms[0].bottom.y,6,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+30),this.distance/30-2]))
                         }else if(this.timer==5*this.targetDistance+30){
                             this.targetCombatant.takeDamage(this.effect[0],this.user)
-                            if(this.type==164){
-                                for(let a=0,la=this.effect[1];a<la;a++){
-                                    this.battle.drop(this.targetCombatant.id,findName(this.effect[2],types.card),0,constants.playerNumber+1)
-                                }
+                            switch(this.type){
+                                case 164:
+                                    for(let a=0,la=this.effect[1];a<la;a++){
+                                        this.battle.drop(this.targetCombatant.id,findName(this.effect[2],types.card),0,constants.playerNumber+1)
+                                    }
+                                break
+                                case 541:
+                                    this.targetCombatant.statusEffect('Frail Next Turn',this.effect[1])
+                                break
                             }
                         }else if(this.timer>=max(45,5*this.targetDistance+40)){
                             this.remove=true
@@ -4522,6 +4533,34 @@ turn.prototype.update=function(){
                             303,[8]))
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                     }else if(this.timer>=70){
+                        this.remove=true
+                    }
+                break
+                case 542: case 546:
+                    if(this.timer==1){
+                        this.userCombatant.startAnimation(15)
+                    }
+                    if(this.timer<=30){
+                        this.userCombatant.runAnimation(1/15,15)
+                    }
+                    if(this.timer==15){
+                        this.battle.particleManager.particles.push(new particle(
+                            this.battle.layer,
+                            this.userCombatant.position.x+this.userCombatant.graphics.arms[0].middle.x,
+                            this.userCombatant.position.y+this.userCombatant.graphics.arms[0].middle.y,
+                            295,
+                            [atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y),7.5*this.targetDistance-2])
+                        )
+                    }else if(this.timer==15*this.targetDistance+15){
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        switch(this.type){
+                            case 542:
+                                for(let a=0,la=this.effect[1];a<la;a++){
+                                    this.battle.dropHand(this.targetCombatant.id,findName('Titanite',types.card),0,0)
+                                }
+                            break
+                        }
+                    }else if(this.timer>=30*this.targetDistance+15){
                         this.remove=true
                     }
                 break

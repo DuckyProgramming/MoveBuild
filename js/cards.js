@@ -66801,20 +66801,6 @@ types.card=[
             ],
         },
     },{
-        name:'Titanite',rarity:-8,list:0,
-        levels:[
-            {effect:[12,12,5],attack:11675,cost:1,target:[2,1,3],spec:[0,1],class:1},
-            {effect:[18,18,10],attack:11675,cost:1,target:[2,1,3],spec:[0,1],class:1},
-            {effect:[24,24,10],attack:11675,cost:1,target:[2,1,3],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:-8,list:0,color:[4],
-            levels:[
-                {effect:[18,18,5],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
-                {effect:[27,27,10],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
-                {effect:[36,36,10],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
-            ],
-        },
-    },{
         name:'Hunting\nRifle',rarity:-8,list:0,
         levels:[
             {effect:[14,25],attack:12313,cost:1,target:[2,1,6],spec:[0,62],class:1},
@@ -66868,6 +66854,20 @@ types.card=[
                 {effect:[1,1],attack:12480,cost:[3],target:[0],spec:[1],class:11},
                 {effect:[1,1],attack:12480,cost:[],target:[0],spec:[1],class:11},
                 {effect:[1,1],attack:12480,cost:[],target:[0],spec:[1,2],class:11},
+            ],
+        },
+    },{
+        name:'Titanite',rarity:-8,list:0,
+        levels:[
+            {effect:[12,12,5],attack:12481,cost:1,target:[2,1,3],spec:[0],class:1},
+            {effect:[18,18,10],attack:12481,cost:1,target:[2,1,3],spec:[0],class:1},
+            {effect:[24,24,10],attack:12481,cost:1,target:[2,1,3],spec:[0],class:1},
+        ],mtg:{
+            rarity:-8,list:0,color:[4],
+            levels:[
+                {effect:[18,18,5],attack:12481,cost:[4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[27,27,10],attack:12481,cost:[4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[36,36,10],attack:12481,cost:[4,-1],target:[2,1,3],spec:[0],class:1},
             ],
         },
     },

@@ -990,7 +990,8 @@ function intentDescription(attack,user,info){
 			case 68: return `Leave Battle`
 			case 69: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage 2 Times\n3 Tiles Wide\nRange 1-1`
 			case 70: return `Heal ${info?calculateIntent(attack.effect[0],user,4):`?`} Health\nFor Core`
-			case 71: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nRange 1-3`
+			case 71: case 546:
+				return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nRange 1-3`
 			case 72: return `Add ${info?calculateIntent(attack.effect[0],user,1):`?`} Block\nGain ${info?attack.effect[1]:`?`} Strength`
 			case 73: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:'?'} ${info?attack.effect[2].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[1])}\nRange 1-3`
 			case 74: return `Add ${info?attack.effect[0]:'?'} ${info?attack.effect[1].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[0])}\nUpgrade All ${info?attack.effect[1].replace(/(\r\n|\n|\r)/gm,' '):'?'}s`
@@ -1452,6 +1453,11 @@ function intentDescription(attack,user,info){
 			case 538: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage 3 Times\nApply ${info?attack.effect[1]:`?`} Weak\nApply ${info?attack.effect[2]:`?`} Vulnerable\n3 Tiles Wide\nRange 1-2`
 			case 539: return `Add ${info?attack.effect[0]:'?'} ${info?attack.effect[1].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[0])}`
 			case 540: return `Add ${info?attack.effect[0]:'?'} ${info?attack.effect[1].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[0])}\nApply ${info?attack.effect[2]:`?`} Mortal\nto All Players`
+			case 541: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nApply ${info?attack.effect[1]:`?`} Frail\n3 Tiles Wide\nRange 1-6\nNo Movement`
+			case 542: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Titanite${pl(attack.effect[1])} to Your Hand\nRange 1-3`
+			case 543: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Miracle${pl(attack.effect[1])} to Your Hand\nRange 1-2`
+			case 544: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Smite${pl(attack.effect[1])} to Your Hand\nRange 1-2`
+			case 545: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Safet${attack.effect[1]!=1?`ies`:`y`} to Your Hand\nRange 1-2`
 
 			//mark desc
 			/*
@@ -2873,7 +2879,8 @@ function event(name){
 	stage.scene='event'
 	graphics.staticBackground.clear()
 	setupBackground(5,graphics.staticBackground)
-    current.eventManagers.forEach(eventManager=>eventManager.event=findName(name,types.event))
+    //current.eventManagers.forEach(eventManager=>eventManager.event=findName(name,types.event))
+	current.eventManagers.forEach(eventManager=>eventManager.event=findNameApprox(name,types.event))
     current.eventManagers.forEach(eventManager=>eventManager.setup())
     current.combatantManager.resetCombatants()
 }

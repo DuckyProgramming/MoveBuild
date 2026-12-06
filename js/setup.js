@@ -10,7 +10,7 @@ function setup(){
         game.dev=true
         game.tooltip=false
 
-            //game.diff=26
+            game.diff=26
             //game.ascend=33
 
             /*stage.scene='tier'
@@ -90,7 +90,7 @@ function setup(){
 
             /*variants.mod=true
             for(let a=0,la=1;a<la;a++){
-                current.modManager.addMod(275+a)
+                current.modManager.addMod(280+a)
             }*/
 
             /*for(let a=0,la=1;a<la;a++){

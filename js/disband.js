@@ -69805,6 +69805,20 @@ types.disband=[
                 {effect:[5,2],attack:9377,cost:[14,-1],target:[0],spec:[],class:11},
             ],
         },
+    },{
+        name:'Titanium',rarity:-1,list:-8,
+        levels:[
+            {effect:[12,12,5],attack:11675,cost:1,target:[2,1,3],spec:[0,1],class:1},
+            {effect:[18,18,10],attack:11675,cost:1,target:[2,1,3],spec:[0,1],class:1},
+            {effect:[24,24,10],attack:11675,cost:1,target:[2,1,3],spec:[0,1],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[18,18,5],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
+                {effect:[27,27,10],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
+                {effect:[36,36,10],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
+            ],
+        },
     },
 
     //mark di

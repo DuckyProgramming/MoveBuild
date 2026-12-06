@@ -1,7 +1,6 @@
 CS 166 [ENDSIEG ULTIMATE]
 
 12-shift daiyousei
-
 [screw powers build?]
 
 sovereign serpent - block, damage in all directions equal to faith gained this combat
@@ -22,36 +21,24 @@ among flowers - if you have unspent energy on your turn, add a miracle
 chaotic time - take an extra turn, on that turn, you can only play the first card in your hand
 when frying pan is exhausted, shuffle a copy into draw pile
 (new?) frantic fall - dodge, temporary strength, lose 1 energy next turn
+
 [latte makes a defense free (unless some coffee card already does this)]
 doom blade - target loses 25 health, take damage equal to target's health
+spilt tectonics?
 
 rewrite every fucking event
 
-if you don't pay for late night barbecue she can come back in a later event to waste your time
-[the candidate - debate as an option, you tell him the admiral-manager is better, get a relic that puts dev cards in the pool (they aren't usually anymore)]
-[merge dead soldier with hvm garrison]
-merge sct fighters with isolated post
-remove the randomness from netherworld party
 merge hotel room and broken elevator (something seems to be wrong with the elevator, enter the vents or sweep for bugs)
-merge isolated post with sharks (the post is now an island base)
 traitor - the operator thinks someone might be on the other side
     [fight]
     investigate - get a card reward from the traitor's pool
-duck hunt - you can now fight with hunterbob by your side
-[dangerous game - general zaroff battle]
-relic collector also enjoys gaming now (merged)
-[all 3 informant events - you can ignore the informant and take an easier fight instead]
-[merge navigator's shed with smith's forge, also you can fight them now for geneva contravention]
-steal from the ducksquad - get a badge that causes all future ducks to deal less damage to you
-antiquarian new option - beat him up, gain a random relic and leave
-same for item shop
+duck hunt - idk
+sharks - idk
+relic collector - idk
+[battle the ducksquad]
 more character details (age, hometown, occupation)
     quiz event on that to replace guess the damage (who is from x city?)
 a card quiz that's better than guess the damage (using card names as choices)
-change to fight club - it now picks an enemy to fight from 3 options
-    billy beatup
-    1 is the slaver (his event dies)
-    1 new fight
 the past
     erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
     search the past - get a relic from the first 2 stashes
@@ -61,8 +48,7 @@ the past
 advanced orders - world 1, the operator asks if you want anything
     order a card - choose any card from your character to get, but only in act 3
     [same thing but for relics]
-[merge duplication rock with duck mines, you buy a geode to dupe for a stupid high price]
-    also aluminum mine, can get foil for free
+[diamond in the rough - duplication rock / aluminum mine]
 [merge the monkey events - you can get a relic but fight monkey gangsters]
 phony shop - he sells a worse version of a bunch of relics
     i've made some of these but there could be more
@@ -79,9 +65,6 @@ split enlightened duck
 a relic that lets you choose one of 2 events when you enter unknown
 [new item - glass scultpure - pick a character and transform one of your cards into a card from that character]
 managerial statue - 20 or more money => add 20
-
-replacement combats
-[conehead duck]
 
 fernando overalls ugly
 

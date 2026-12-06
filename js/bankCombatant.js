@@ -10717,7 +10717,7 @@ combatant.prototype.display=function(){
                 }
             break
             //mark e
-            case 'Drunk Boss': case 'Enforcer': case 'Bomber Boy': case 'Chief Engineering Officer': case 'Gangmaster': case 'Paramilitary': case 'Nerfmaster': case 'Big Bounce':
+            case 'Drunk Boss': case 'Enforcer': case 'Bomber Boy': case 'Chief Engineering Officer': case 'Gangmaster': case 'Paramilitary': case 'Nerfmaster': case 'Big Bounce': case 'General Zaroff':
                 for(let g=0;g<2;g++){
                     if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].top+this.anim.direction)<=-0.3){
                         this.layer.stroke(...this.flashColor(this.color.skin.arms),this.fade*this.fades.skin.arms)
@@ -10729,7 +10729,11 @@ combatant.prototype.display=function(){
                 if(this.trigger.display.skin.body){
                     this.layer.noStroke()
                     this.layer.fill(...this.flashColor(this.color.skin.body),this.fade*this.fades.skin.body)
-                    this.layer.ellipse(0,-52.5,20,48)
+                    if(this.name=='General Zaroff'){
+                        this.layer.ellipse(0,-54.5,20,44)
+                    }else{
+                        this.layer.ellipse(0,-52.5,20,48)
+                    }
                     if(this.name=='Chief Engineering Officer'){
                         this.layer.fill(this.flashColor(this.color.skin.upperBody)[0],this.flashColor(this.color.skin.upperBody)[1],this.flashColor(this.color.skin.upperBody)[2],this.fade*this.fades.skin.body)
                         this.layer.arc(0,-52,20,49,-180,0)
@@ -10808,6 +10812,15 @@ combatant.prototype.display=function(){
                     this.layer.noStroke()
                     this.layer.arc(lsin(this.anim.direction+45)*9,-58,6*lcos(this.anim.direction+45),6,-180,0)
                 }
+                if(this.name=='General Zaroff'&&this.trigger.display.pocket){
+                    this.layer.noStroke()
+                    this.layer.fill(this.flashColor(this.color.pocket)[0],this.flashColor(this.color.pocket)[1],this.flashColor(this.color.pocket)[2],this.fade*this.fades.pocket)
+                    for(let a=0,la=2;a<la;a++){
+                        if(lcos(this.anim.direction-36+a*72)>0){
+                            this.layer.rect(lsin(this.anim.direction-36+a*72)*9,-59,lcos(this.anim.direction-36+a*72)*4,4)
+                        }
+                    }
+                }
                 for(let g=0;g<2;g++){
                     if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].top+this.anim.direction)<0.4&&lcos(this.spin.arms[g].top+this.anim.direction)>-0.3){
                         this.layer.stroke(...this.flashColor(this.color.skin.arms),this.fade*this.fades.skin.arms)
@@ -10827,11 +10840,18 @@ combatant.prototype.display=function(){
                     }
                 }
                 if((this.name=='Chief Engineering Officer'||this.name=='Gangmaster')&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
-                    this.layer.fill(this.flashColor(this.color.tie[0])[0],this.flashColor(this.color.tie[0])[1],this.flashColor(this.color.tie[0])[2],this.fade*this.fades.tie)
+                    //this.layer.fill(this.flashColor(this.color.tie[0])[0],this.flashColor(this.color.tie[0])[1],this.flashColor(this.color.tie[0])[2],this.fade*this.fades.tie)
+                    this.layer.fill(...this.flashColor(this.color.tie[0]),this.fade*this.fades.tie)
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*3.5-lcos(this.anim.direction)*3.5,-76,lsin(this.anim.direction)*3.5+lcos(this.anim.direction)*3.5,-76,lsin(this.anim.direction)*10.5,-56)
-                    this.layer.fill(this.flashColor(this.color.tie[1])[0],this.flashColor(this.color.tie[1])[1],this.flashColor(this.color.tie[1])[2],this.fade*this.fades.tie)
+                    //this.layer.fill(this.flashColor(this.color.tie[1])[0],this.flashColor(this.color.tie[1])[1],this.flashColor(this.color.tie[1])[2],this.fade*this.fades.tie)
+                    this.layer.fill(...this.flashColor(this.color.tie[1]),this.fade*this.fades.tie)
                     this.layer.quad(lsin(this.anim.direction)*7-lcos(this.anim.direction)*1.75,-66,lsin(this.anim.direction)*3.5,-76,lsin(this.anim.direction)*7+lcos(this.anim.direction)*1.75,-66,lsin(this.anim.direction)*10.5,-55)
+                }
+                if(this.name=='General Zaroff'&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
+                    this.layer.fill(...this.flashColor(this.color.tie),this.fade*this.fades.tie)
+                    this.layer.noStroke()
+                    this.layer.triangle(lsin(this.anim.direction)*3.5-lcos(this.anim.direction)*3.5,-76,lsin(this.anim.direction)*3.5+lcos(this.anim.direction)*3.5,-76,lsin(this.anim.direction)*9.5,-64)
                 }
                 if(this.name=='Chief Engineering Officer'&&this.trigger.display.coat){
                     this.layer.fill(...this.flashColor(this.color.coat),this.fade*this.fades.coat)
@@ -10860,9 +10880,15 @@ combatant.prototype.display=function(){
                     this.minorDisplayGeneral(1,0)
                 }
                 if(this.name=='Gangmaster'&&this.trigger.display.beard&&lcos(this.anim.direction)>0){
-                    this.layer.fill(this.flashColor(this.color.beard)[0],this.flashColor(this.color.beard)[1],this.flashColor(this.color.beard)[2],this.fade*this.fades.beard)
+                    //this.layer.fill(this.flashColor(this.color.beard)[0],this.flashColor(this.color.beard)[1],this.flashColor(this.color.beard)[2],this.fade*this.fades.beard)
+                    this.layer.fill(...this.flashColor(this.color.beard),this.fade*this.fades.beard)
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*11-lcos(this.anim.direction)*6,-80,lsin(this.anim.direction)*11+lcos(this.anim.direction)*6,-80,lsin(this.anim.direction)*10,-64)
+                }
+                if(this.name=='General Zaroff'&&this.trigger.display.beard&&lcos(this.anim.direction)>0){
+                    this.layer.fill(...this.flashColor(this.color.beard),this.fade*this.fades.beard)
+                    this.layer.noStroke()
+                    this.layer.triangle(lsin(this.anim.direction)*10-lcos(this.anim.direction)*2,-78,lsin(this.anim.direction)*10+lcos(this.anim.direction)*2,-78,lsin(this.anim.direction)*10,-70)
                 }
                 for(let g=0;g<2;g++){
                     if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].top+this.anim.direction)>=0.6){
@@ -10923,6 +10949,12 @@ combatant.prototype.display=function(){
                     this.layer.line(-16,-100,16,-100)
                     this.layer.quad(-11,-100,11,-100,8,-110,-8,-105)
                     this.layer.quad(-11,-100,11,-100,8,-105,-8,-110)
+                }
+                if(this.name=='General Zaroff'&&this.trigger.display.moustache&&lcos(this.anim.direction)>0){
+                    this.layer.stroke(...this.flashColor(this.color.moustache),this.fade*this.fades.moustache)
+                    this.layer.strokeWeight(1.5)
+                    this.layer.line(14*lsin(this.anim.direction)-2*lcos(this.anim.direction),-83,14*lsin(this.anim.direction)-4*lcos(this.anim.direction),-82.5)
+                    this.layer.line(14*lsin(this.anim.direction)+2*lcos(this.anim.direction),-83,14*lsin(this.anim.direction)+4*lcos(this.anim.direction),-82.5)
                 }
             break
             case 'Pointy': case 'Little Guy': case 'Rich Kid': case 'Speedrunner': case 'Ollie':
@@ -11061,7 +11093,8 @@ combatant.prototype.display=function(){
                     this.layer.quad(-11,-80,11,-80,8,-86,-8,-88)
                 }
                 if(this.name=='Ollie'&&this.trigger.display.moustache&&lcos(this.anim.direction)>0){
-                    this.layer.stroke(this.color.moustache[0],this.color.moustache[1],this.color.moustache[2],this.fade*this.fades.moustache)
+                    //this.layer.stroke(this.color.moustache[0],this.color.moustache[1],this.color.moustache[2],this.fade*this.fades.moustache)
+                    this.layer.stroke(...this.flashColor(this.color.moustache),this.fade*this.fades.moustache)
                     this.layer.strokeWeight(2)
                     this.layer.line(15*lsin(this.anim.direction),-66.5,15*lsin(this.anim.direction)-3*lcos(this.anim.direction),-64.5)
                     this.layer.line(15*lsin(this.anim.direction),-66.5,15*lsin(this.anim.direction)+3*lcos(this.anim.direction),-64.5)
@@ -11153,7 +11186,39 @@ combatant.prototype.display=function(){
                 }
             break
             case 'Duck': case 'Fungal Duck': case 'Duckforce': case 'Blue Duck': case 'Fat Duck': case 'Void Duck':  case 'Golden Duck': case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff':
-            case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'Ducksquad':
+            case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'Ducksquad': case 'Duck Miner': case 'Screen Door Duck':
+                if(this.name=='Screen Door Duck'&&this.trigger.display.shield&&lcos(this.anim.direction)<0){
+                    this.layer.noFill()
+                    this.layer.stroke(...this.flashColor(this.color.shield),this.fade*this.fades.shield)
+                    this.layer.strokeWeight(1)
+                    this.layer.push()
+                    this.layer.translate((this.graphics.arms[0].middle.x+this.graphics.arms[1].middle.x)/2+lsin(this.anim.direction)*6,(this.graphics.arms[0].middle.y+this.graphics.arms[1].middle.y)/2-4)
+                    this.layer.rect(0,0,32*lcos(this.anim.direction),44,3)
+                    this.layer.line(8*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),-14)
+                    this.layer.line(2*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),-8)
+                    this.layer.line(-4*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),-2)
+                    this.layer.line(-10*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),4)
+                    this.layer.line(-15*lcos(this.anim.direction),-21,16*lcos(this.anim.direction),10)
+                    this.layer.line(-16*lcos(this.anim.direction),-16,16*lcos(this.anim.direction),16)
+                    this.layer.line(-16*lcos(this.anim.direction),-10,15*lcos(this.anim.direction),21)
+                    this.layer.line(-16*lcos(this.anim.direction),-4,10*lcos(this.anim.direction),22)
+                    this.layer.line(-16*lcos(this.anim.direction),2,4*lcos(this.anim.direction),22)
+                    this.layer.line(-16*lcos(this.anim.direction),8,-2*lcos(this.anim.direction),22)
+                    this.layer.line(-16*lcos(this.anim.direction),14,-8*lcos(this.anim.direction),22)
+                    
+                    this.layer.line(-8*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),-14)
+                    this.layer.line(-2*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),-8)
+                    this.layer.line(4*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),-2)
+                    this.layer.line(10*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),4)
+                    this.layer.line(15*lcos(this.anim.direction),-21,-16*lcos(this.anim.direction),10)
+                    this.layer.line(16*lcos(this.anim.direction),-16,-16*lcos(this.anim.direction),16)
+                    this.layer.line(16*lcos(this.anim.direction),-10,-15*lcos(this.anim.direction),21)
+                    this.layer.line(16*lcos(this.anim.direction),-4,-10*lcos(this.anim.direction),22)
+                    this.layer.line(16*lcos(this.anim.direction),2,-4*lcos(this.anim.direction),22)
+                    this.layer.line(16*lcos(this.anim.direction),8,2*lcos(this.anim.direction),22)
+                    this.layer.line(16*lcos(this.anim.direction),14,8*lcos(this.anim.direction),22)
+                    this.layer.pop()
+                }
                 if(this.name=='Void Duck'&&this.trigger.display.outline){
                     this.layer.noStroke()
                     this.layer.fill(this.flashColor(this.color.outline)[0],this.flashColor(this.color.outline)[1],this.flashColor(this.color.outline)[2],this.fade*this.fades.outline)
@@ -11171,10 +11236,18 @@ combatant.prototype.display=function(){
                     this.layer.ellipse(0,-38,29)
                 }
                 for(let g=0;g<2;g++){
-                    if(this.trigger.display.skin.arms&&lcos(this.anim.direction+this.spin.arms[g].top)<=0){
-                        this.layer.fill(...this.flashColor(upColor(this.color.skin.arms,lcos(this.spin.arms[g].top+this.anim.direction)*20,[1,1,1])),this.fade*this.fades.skin.arms)
-                        this.layer.noStroke()
-                        this.layer.ellipse(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,12)
+                    if(this.name=='Screen Door Duck'){
+                        if(this.trigger.display.skin.arms&&lcos(this.anim.direction+this.spin.arms[g].top/2)<=0){
+                            this.layer.fill(...this.flashColor(upColor(this.color.skin.arms,lcos(this.spin.arms[g].top/2+this.anim.direction)*20,[1,1,1])),this.fade*this.fades.skin.arms)
+                            this.layer.noStroke()
+                            this.layer.ellipse(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,12)
+                        }
+                    }else{
+                        if(this.trigger.display.skin.arms&&lcos(this.anim.direction+this.spin.arms[g].top)<=0){
+                            this.layer.fill(...this.flashColor(upColor(this.color.skin.arms,lcos(this.spin.arms[g].top+this.anim.direction)*20,[1,1,1])),this.fade*this.fades.skin.arms)
+                            this.layer.noStroke()
+                            this.layer.ellipse(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,12)
+                        }
                     }
                 }
                 for(let g=0;g<2;g++){
@@ -11248,10 +11321,18 @@ combatant.prototype.display=function(){
                     this.layer.arc(0,-38,21,21,-165,-105)
                 }
                 for(let g=0;g<2;g++){
-                    if(this.trigger.display.skin.arms&&lcos(this.anim.direction+this.spin.arms[g].top)>0){
-                        this.layer.fill(...this.flashColor(upColor(this.color.skin.arms,lcos(this.spin.arms[g].top+this.anim.direction)*20,[1,1,1])),this.fade*this.fades.skin.arms)
-                        this.layer.noStroke()
-                        this.layer.ellipse(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,12,12)
+                    if(this.name=='Screen Door Duck'){
+                        if(this.trigger.display.skin.arms&&lcos(this.anim.direction+this.spin.arms[g].top/2)>0){
+                            this.layer.fill(...this.flashColor(upColor(this.color.skin.arms,lcos(this.spin.arms[g].top/2+this.anim.direction)*20,[1,1,1])),this.fade*this.fades.skin.arms)
+                            this.layer.noStroke()
+                            this.layer.ellipse(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,12,12)
+                        }
+                    }else{
+                        if(this.trigger.display.skin.arms&&lcos(this.anim.direction+this.spin.arms[g].top)>0){
+                            this.layer.fill(...this.flashColor(upColor(this.color.skin.arms,lcos(this.spin.arms[g].top+this.anim.direction)*20,[1,1,1])),this.fade*this.fades.skin.arms)
+                            this.layer.noStroke()
+                            this.layer.ellipse(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,12,12)
+                        }
                     }
                     if(this.trigger.display.eye[g]){
                         if(this.name=='Sick Duck'){
@@ -11311,28 +11392,35 @@ combatant.prototype.display=function(){
                         }
                     }
                 }
-                if(this.name=='Duckforce'&this.trigger.display.helmet){
-                    this.layer.fill(this.color.helmet[0],this.color.helmet[1],this.color.helmet[2],this.fade*this.fades.helmet)
+                if(this.name=='Duckforce'&&this.trigger.display.helmet){
+                    //this.layer.fill(this.color.helmet[0],this.color.helmet[1],this.color.helmet[2],this.fade*this.fades.helmet)
+                    this.layer.fill(...this.flashColor(this.color.helmet),this.fade*this.fades.helmet)
                     this.layer.noStroke()
                     this.layer.arc(0,-39,30,30,-180-lsin(this.anim.direction)*30,-lsin(this.anim.direction)*30)
                 }
                 if(this.name=='Bowler Duck'&&this.trigger.display.hat){
-                    this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
-                    this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
+                    /*this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
+                    this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)*/
+                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.helmet)
+                    this.layer.stroke(...this.flashColor(this.color.hat[1]),this.fade*this.fades.helmet)
                     this.layer.strokeWeight(2)
                     this.layer.line(-15,-45,15,-45)
                     this.layer.quad(-11,-45,11,-45,8,-51,-8,-51)
                 }
                 if(this.name=='Ducky Donka'&&this.trigger.display.hat){
-                    this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
-                    this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
+                    /*this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
+                    this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)*/
+                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.helmet)
+                    this.layer.stroke(...this.flashColor(this.color.hat[1]),this.fade*this.fades.helmet)
                     this.layer.strokeWeight(3)
                     this.layer.line(-13,-50,13,-50)
                     this.layer.quad(-7,-50,7,-50,7,-60,-7,-60)
                 }
                 if(this.name=='Ducky McDuff'&&this.trigger.display.hat){
-                    this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
-                    this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
+                    /*this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
+                    this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)*/
+                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.helmet)
+                    this.layer.stroke(...this.flashColor(this.color.hat[1]),this.fade*this.fades.helmet)
                     this.layer.strokeWeight(3)
                     this.layer.line(-14,-48,14,-48)
                     this.layer.quad(-10,-48,10,-48,8.5,-57,-8.5,-57)
@@ -11362,12 +11450,56 @@ combatant.prototype.display=function(){
                     this.layer.quad(-9,-48,9,-48,6,-54,-6,-54)
                 }
                 if(this.name=='Ducksquad'&this.trigger.display.helmet){
-                    this.layer.fill(this.color.helmet[0],this.color.helmet[1],this.color.helmet[2],this.fade*this.fades.helmet)
+                    //this.layer.fill(this.color.helmet[0],this.color.helmet[1],this.color.helmet[2],this.fade*this.fades.helmet)
+                    this.layer.fill(...this.flashColor(this.color.helmet),this.fade*this.fades.helmet)
                     this.layer.noStroke()
                     this.layer.push()
                     this.layer.translate(0,-39)
                     this.layer.rotate(lsin(this.anim.direction)*30,)
                     this.layer.quad(-10,-9,10,-9,7,-16,-7,-16)
+                    this.layer.pop()
+                }
+                if(this.name=='Duck Miner'&&this.trigger.display.helmet){
+                    this.layer.fill(...this.flashColor(this.color.helmet[0]),this.fade*this.fades.helmet)
+                    this.layer.noStroke()
+                    this.layer.arc(0,-39,30,30,-180-lsin(this.anim.direction)*30,-lsin(this.anim.direction)*30)
+                    if(lcos(this.anim.direction)>0){
+                        this.layer.fill(...this.flashColor(this.color.helmet[1]),this.fade*this.fades.helmet)
+                        this.layer.ellipse(14*lsin(this.anim.direction),-44,6*lcos(this.anim.direction),6)
+                        this.layer.fill(...this.flashColor(this.color.helmet[2]),this.fade*this.fades.helmet)
+                        this.layer.ellipse(14*lsin(this.anim.direction),-44,4*lcos(this.anim.direction),4)
+                    }
+                }
+                if(this.name=='Screen Door Duck'&&this.trigger.display.shield&&lcos(this.anim.direction)>=0){
+                    this.layer.noFill()
+                    this.layer.stroke(...this.flashColor(this.color.shield),this.fade*this.fades.shield)
+                    this.layer.strokeWeight(1)
+                    this.layer.push()
+                    this.layer.translate((this.graphics.arms[0].middle.x+this.graphics.arms[1].middle.x)/2+lsin(this.anim.direction)*6,(this.graphics.arms[0].middle.y+this.graphics.arms[1].middle.y)/2-4)
+                    this.layer.rect(0,0,32*lcos(this.anim.direction),44,3)
+                    this.layer.line(8*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),-14)
+                    this.layer.line(2*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),-8)
+                    this.layer.line(-4*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),-2)
+                    this.layer.line(-10*lcos(this.anim.direction),-22,16*lcos(this.anim.direction),4)
+                    this.layer.line(-15*lcos(this.anim.direction),-21,16*lcos(this.anim.direction),10)
+                    this.layer.line(-16*lcos(this.anim.direction),-16,16*lcos(this.anim.direction),16)
+                    this.layer.line(-16*lcos(this.anim.direction),-10,15*lcos(this.anim.direction),21)
+                    this.layer.line(-16*lcos(this.anim.direction),-4,10*lcos(this.anim.direction),22)
+                    this.layer.line(-16*lcos(this.anim.direction),2,4*lcos(this.anim.direction),22)
+                    this.layer.line(-16*lcos(this.anim.direction),8,-2*lcos(this.anim.direction),22)
+                    this.layer.line(-16*lcos(this.anim.direction),14,-8*lcos(this.anim.direction),22)
+                    
+                    this.layer.line(-8*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),-14)
+                    this.layer.line(-2*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),-8)
+                    this.layer.line(4*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),-2)
+                    this.layer.line(10*lcos(this.anim.direction),-22,-16*lcos(this.anim.direction),4)
+                    this.layer.line(15*lcos(this.anim.direction),-21,-16*lcos(this.anim.direction),10)
+                    this.layer.line(16*lcos(this.anim.direction),-16,-16*lcos(this.anim.direction),16)
+                    this.layer.line(16*lcos(this.anim.direction),-10,-15*lcos(this.anim.direction),21)
+                    this.layer.line(16*lcos(this.anim.direction),-4,-10*lcos(this.anim.direction),22)
+                    this.layer.line(16*lcos(this.anim.direction),2,-4*lcos(this.anim.direction),22)
+                    this.layer.line(16*lcos(this.anim.direction),8,2*lcos(this.anim.direction),22)
+                    this.layer.line(16*lcos(this.anim.direction),14,8*lcos(this.anim.direction),22)
                     this.layer.pop()
                 }
             break
@@ -16028,9 +16160,11 @@ combatant.prototype.display=function(){
                     }
                 }
                 if(this.name=='Riot Police'&&this.trigger.display.shield&&lcos(this.anim.direction)<0){
-                    this.layer.fill(this.flashColor(this.color.shield[0])[0],this.flashColor(this.color.shield[0])[1],this.flashColor(this.color.shield[0])[2],this.fade*this.fades.shield)
+                    //this.layer.fill(this.flashColor(this.color.shield[0])[0],this.flashColor(this.color.shield[0])[1],this.flashColor(this.color.shield[0])[2],this.fade*this.fades.shield)
+                    this.layer.fill(...this.flashColor(this.color.shield[0]),this.fade*this.fades.shield)
                     this.layer.noStroke()
-                    this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+sin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2,2-32*lcos(this.anim.direction),48,3)
+                    //this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+sin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2,2-32*lcos(this.anim.direction),48,3)
+                    this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+lsin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2,2-32*lcos(this.anim.direction),48,3)
                 }
                 if(this.name=='Jet'&&this.trigger.display.pack&&lcos(this.anim.direction+180)<0){
                     this.layer.fill(this.color.pack[0],this.color.pack[1],this.color.pack[2],this.fade*this.fades.pack)
@@ -16866,7 +17000,7 @@ combatant.prototype.display=function(){
                         }
                     }
                 }
-                if(this.name=='HVM Contractor'&&this.trigger.display.belt){
+                if((this.name=='HVM Contractor'||this.name=='HVM Corporal')&&this.trigger.display.belt){
                     this.layer.noStroke()
                     this.layer.fill(...this.flashColor(this.color.belt[0]),this.fade*this.fades.belt)
                     this.layer.rect(0,-48,13,5)
@@ -16914,11 +17048,23 @@ combatant.prototype.display=function(){
                     }
                 }
                 if(this.name=='MMIS Agent'&&this.trigger.display.badge&&lcos(this.anim.direction+60)>0){
-                    this.layer.fill(this.color.badge[0][0],this.color.badge[0][1],this.color.badge[0][2])
+                    this.layer.fill(this.color.badge[0][0],this.color.badge[0][1],this.color.badge[0][2],this.fade*this.fades.badge)
                     this.layer.noStroke()
                     this.layer.ellipse(lsin(this.anim.direction+60)*7,-54,lcos(this.anim.direction+48)*6,6)
-                    this.layer.fill(this.color.badge[1][0],this.color.badge[1][1],this.color.badge[1][2])
+                    this.layer.fill(this.color.badge[1][0],this.color.badge[1][1],this.color.badge[1][2],this.fade*this.fades.badge)
                     this.layer.quad(lsin(this.anim.direction+60)*7-lcos(this.anim.direction+60),-54,lsin(this.anim.direction+60)*7,-57,lsin(this.anim.direction+60)*7+lcos(this.anim.direction+60),-54,lsin(this.anim.direction+60)*7,-51)
+                }
+                if(this.name=='HVM Corporal'&&this.trigger.display.badge&&lcos(this.anim.direction+60)>0){
+                    this.layer.fill(this.color.badge[0][0],this.color.badge[0][1],this.color.badge[0][2],this.fade*this.fades.badge)
+                    this.layer.noStroke()
+                    this.layer.ellipse(lsin(this.anim.direction+60)*7,-56,lcos(this.anim.direction+48)*4,4)
+                    this.layer.fill(this.color.badge[1][0],this.color.badge[1][1],this.color.badge[1][2],this.fade*this.fades.badge)
+                    this.layer.quad(lsin(this.anim.direction+60)*7-lcos(this.anim.direction+60),-56,lsin(this.anim.direction+60)*7,-58,lsin(this.anim.direction+60)*7+lcos(this.anim.direction+60),-56,lsin(this.anim.direction+60)*7,-54)
+                }
+                if(this.name=='HVM Corporal'&&this.trigger.display.visor&&lcos(this.anim.direction)<=0){
+                    this.layer.noStroke()
+                    this.layer.fill(...this.color.visor,this.fade*this.fades.visor/2)
+                    this.layer.rect(lsin(this.anim.direction)*18,-82,18*lcos(this.anim.direction),6)
                 }
                 for(let g=0;g<2;g++){
                     if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].top+this.anim.direction)<0.4&&lcos(this.spin.arms[g].top+this.anim.direction)>-0.3){
@@ -18031,21 +18177,41 @@ combatant.prototype.display=function(){
                     this.layer.triangle(lsin(this.anim.direction+180)*13-2,-26,lsin(this.anim.direction+180)*13+2,-26,lsin(this.anim.direction+180)*13,-22+lsin(this.time*5))
                 }
                 if(this.name=='Corrupt Detective'&&this.trigger.display.hat){
-                    this.layer.fill(this.flashColor(this.color.hat[0])[0],this.flashColor(this.color.hat[0])[1],this.flashColor(this.color.hat[0])[2],this.fade*this.fades.hat)
-                    this.layer.stroke(this.flashColor(this.color.hat[0])[0],this.flashColor(this.color.hat[0])[1],this.flashColor(this.color.hat[0])[2],this.fade*this.fades.hat)
+                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.hat)
+                    this.layer.stroke(...this.flashColor(this.color.hat[0]),this.fade*this.fades.hat)
                     this.layer.strokeWeight(4)
                     this.layer.line(-16,-90,16,-90)
                     this.layer.quad(-12,-90,12,-90,8,-98,-8,-98)
-                    this.layer.fill(this.flashColor(this.color.hat[0])[1],this.flashColor(this.color.hat[1])[1],this.flashColor(this.color.hat[1])[2],this.fade*this.fades.hat)
+                    //this.layer.fill(this.flashColor(this.color.hat[0])[1],this.flashColor(this.color.hat[1])[1],this.flashColor(this.color.hat[1])[2],this.fade*this.fades.hat)
+                    this.layer.fill(...this.flashColor(this.color.hat[1]),this.fade*this.fades.hat)
                     this.layer.noStroke()
                     this.layer.quad(-13,-92,13,-92,11,-96,-11,-96)
                 }
-                if(this.name=='Riot Police'&&this.trigger.display.shield&&lcos(this.anim.direction)>=0){
-                    this.layer.fill(this.flashColor(this.color.shield[0])[0],this.flashColor(this.color.shield[0])[1],this.flashColor(this.color.shield[0])[2],this.fade*this.fades.shield)
+                if(this.name=='HVM Corporal'&&this.trigger.display.hat){
+                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.hat)
+                    this.layer.stroke(...this.flashColor(this.color.hat[0]),this.fade*this.fades.hat)
+                    this.layer.strokeWeight(4)
+                    this.layer.line(-16,-87,16,-87)
+                    this.layer.quad(-13,-87,13,-87,9,-95,-9,-95)
+                    this.layer.fill(...this.flashColor(this.color.hat[1]),this.fade*this.fades.hat)
                     this.layer.noStroke()
-                    this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+sin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2,2+34*lcos(this.anim.direction),48,3)
-                    this.layer.fill(this.flashColor(this.color.shield[1])[0],this.flashColor(this.color.shield[1])[1],this.flashColor(this.color.shield[1])[2],this.fade*this.fades.shield)
-                    this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+sin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2-15,1+23*lcos(this.anim.direction),6,3)
+                    this.layer.quad(-14,-89,14,-89,12,-93,-12,-93)
+                }
+                if(this.name=='HVM Corporal'&&this.trigger.display.visor&&lcos(this.anim.direction)>0){
+                    this.layer.noStroke()
+                    this.layer.fill(...this.color.visor,this.fade*this.fades.visor/2)
+                    this.layer.rect(lsin(this.anim.direction)*18,-82,18*lcos(this.anim.direction),6)
+                }
+                if(this.name=='Riot Police'&&this.trigger.display.shield&&lcos(this.anim.direction)>=0){
+                    //this.layer.fill(this.flashColor(this.color.shield[0])[0],this.flashColor(this.color.shield[0])[1],this.flashColor(this.color.shield[0])[2],this.fade*this.fades.shield)
+                    this.layer.fill(...this.flashColor(this.color.shield[0]),this.fade*this.fades.shield)
+                    this.layer.noStroke()
+                    //this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+sin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2,2+34*lcos(this.anim.direction),48,3)
+                    this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+lsin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2,2+34*lcos(this.anim.direction),48,3)
+                    //this.layer.fill(this.flashColor(this.color.shield[1])[0],this.flashColor(this.color.shield[1])[1],this.flashColor(this.color.shield[1])[2],this.fade*this.fades.shield)
+                    this.layer.fill(...this.flashColor(this.color.shield[1]),this.fade*this.fades.shield)
+                    //this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+sin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2-15,1+23*lcos(this.anim.direction),6,3)
+                    this.layer.rect((this.graphics.arms[0].bottom.x+this.graphics.arms[1].bottom.x)/2+lsin(this.anim.direction)*3,(this.graphics.arms[0].bottom.y+this.graphics.arms[1].bottom.y)/2-15,1+23*lcos(this.anim.direction),6,3)
                 }
                 if(this.name=='Reichswehr'&&this.trigger.display.helmet){
                     this.layer.noStroke()

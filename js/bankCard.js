@@ -12764,6 +12764,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12478: string+=`When Drawn,\nDraw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Become`:`It Becomes`} Holographic`; break
         case 12479: string+=`When Drawn,\nDraw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Become`:`It Becomes`} Polychrome`; break
         case 12480: string+=`Gain ${effect[0]} Intangible\nGain ${effect[1]} Weak`; break
+        case 12481: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n4th Card in Hand:\nAdd ${this.calculateEffect(effect[1],1)} Block\nGain ${effect[2]} Currency\nand Exhaust`; break
 
         //mark p
         //mark q

@@ -397,7 +397,8 @@ class overlay{
                             for(let a=0,la=this.options;a<la;a++){
                                 if(list[effectiveRarity].length>0){
                                     let index=0
-                                    if(this.args[0]==0&&floor(random(0,3000))==0){
+                                    //if(this.args[0]==0&&floor(random(0,3000))==0){
+                                    if(this.args[0]==0&&this.battle.relicManager.hasRelic(635,this.player)&&floor(random(0,30))<this.battle.relicManager.active[635][this.player+1]){
                                         index=floor(random(0,list2.length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
                                             list2[index],0,constants.playerNumber+5,-1))

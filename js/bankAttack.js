@@ -16932,9 +16932,20 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 11675:
+        case 11675: case 12481:
             if(this.timer==1){
                 this.userCombatant.startAnimation(15)
+                switch(this.type){
+                    case 12481:
+                        if(this.relPos[0]==3){
+                            for(let a=0,la=this.userManager.hand.cards.length;a<la;a++){
+                                if(this.userManager.hand.cards[a].id==this.id){
+                                    this.userManager.hand.cards[a].exhaust=true
+                                }
+                            }
+                        }
+                    break
+                }
             }
             if(this.timer<=30){
                 this.userCombatant.runAnimation(1/15,15)

@@ -792,9 +792,6 @@ class combatant{
             if(this.battle.modded(179)){
                 this.statusEffect('Counter Block Combat',2)
             }
-            if(this.battle.modded(189)){
-                this.statusEffect('Control',1)
-            }
             if(this.battle.modded(190)){
                 this.statusEffect('Currency',25)
             }
@@ -842,6 +839,9 @@ class combatant{
             }
             if(this.battle.modded(245)){
                 this.statusEffect('Skill Play Vigor',1)
+            }
+            if(this.battle.modded(276)){
+                this.statusEffect('Control',1)
             }
         }
         if(this.name.includes('Duck')){
@@ -1116,6 +1116,9 @@ class combatant{
             break
             case 'Vengeful Speed':
                 this.statusEffect('Fragile Stun',1)
+            break
+            case 'Duck Miner':
+                this.addBlock(diffUnfair?15:10)
             break
         }
         //mark b
@@ -1818,6 +1821,18 @@ class combatant{
                             case 'Fat Duck':
                                 this.statusEffect('Regeneration',5)
                             break
+                            case 'Screen Door Duck':
+                                this.subAttackTypeSwitch([[0,3,98,[]]])
+                            break
+                            case 'Duck Miner':
+                                this.behavior=3
+                            break
+                            case 'General Zaroff':
+                                this.move.type=1
+                            break
+                            case 'HVM Corporal':
+                                this.statusEffect('Metallicize',6)
+                            break
 
                             //mark 31
                         }
@@ -2259,6 +2274,7 @@ class combatant{
             break
             case 'Duck': case 'Fungal Duck': case 'Duckforce': case 'Big Duck': case 'Agent Duck': case 'General Duckion': case 'Blue Duck': case 'Management Autoduck': case 'Fat Duck': case 'Void Duck':
             case 'Golden Duck': case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff': case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'The Looker': case 'Ducksquad': case 'Crow':
+            case 'Duck Miner':
                 for(let g=0;g<2;g++){
                     this.parts.legs[g].middle.x=this.parts.legs[g].top.x+lsin(this.anim.legs[g].top)*this.anim.legs[g].length.top
                     this.parts.legs[g].middle.y=this.parts.legs[g].top.y+lcos(this.anim.legs[g].top)*this.anim.legs[g].length.top
@@ -2298,6 +2314,25 @@ class combatant{
                     this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction),
                     this.graphics.arms[g].top.y=this.parts.arms[g].top.y
                     this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction),
+                    this.graphics.arms[g].middle.y=this.parts.arms[g].middle.y
+                }
+            break
+            case 'Screen Door Duck':
+                for(let g=0;g<2;g++){
+                    this.parts.legs[g].middle.x=this.parts.legs[g].top.x+lsin(this.anim.legs[g].top)*this.anim.legs[g].length.top
+                    this.parts.legs[g].middle.y=this.parts.legs[g].top.y+lcos(this.anim.legs[g].top)*this.anim.legs[g].length.top
+
+                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].top.y=this.parts.legs[g].top.y
+                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].middle.y=this.parts.legs[g].middle.y
+
+                    this.parts.arms[g].middle.x=this.parts.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top
+                    this.parts.arms[g].middle.y=this.parts.arms[g].top.y+lcos(this.anim.arms[g].top)*this.anim.arms[g].length.top
+
+                    this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top/2+this.anim.direction),
+                    this.graphics.arms[g].top.y=this.parts.arms[g].top.y
+                    this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top/2+this.anim.direction),
                     this.graphics.arms[g].middle.y=this.parts.arms[g].middle.y
                 }
             break
@@ -2379,14 +2414,14 @@ class combatant{
             case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276: case 277:
             case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 342: case 343: case 354:
             case 374: case 375: case 382: case 383: case 386: case 394: case 403: case 429: case 430: case 433:
-            case 435: case 488: case 495: case 508: case 511: case 519:
+            case 435: case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545:
                 return [
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2)
                 ]
             case 71: case 73: case 79: case 99: case 143: case 172: case 175: case 312: case 319: case 322:
             case 339: case 348: case 367: case 385: case 389: case 390: case 397: case 447: case 453: case 465:
-            case 505: case 510: case 515: case 531: case 532: case 535: case 536:
+            case 505: case 510: case 515: case 531: case 532: case 535: case 536: case 542: case 546:
                 return [
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2),
@@ -2449,7 +2484,7 @@ class combatant{
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformDirection(0,this.goal.anim.direction+60)[0],this.tilePosition.y+transformDirection(0,this.goal.anim.direction+60)[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformDirection(0,this.goal.anim.direction+60)[0]*2,this.tilePosition.y+transformDirection(0,this.goal.anim.direction+60)[1]*2)
                 ]
-            case 49: case 164: case 185: case 406: case 444:
+            case 49: case 164: case 185: case 406: case 444: case 541:
                 return [
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2),
@@ -3200,7 +3235,7 @@ class combatant{
                         case 224: case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276:
                         case 277: case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 342: case 343:
                         case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 433: case 435: case 475:
-                        case 488: case 495: case 508: case 511: case 519:
+                        case 488: case 495: case 508: case 511: case 519: case 543: case 545: case 545:
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(
                                     this.battle.combatantManager.combatants[a].tilePosition.x==this.targetTile[b].tilePosition.x&&
@@ -3214,7 +3249,7 @@ class combatant{
                         break
                         case 71: case 73: case 79: case 99: case 143: case 172: case 312: case 319: case 322: case 339:
                         case 348: case 367: case 385: case 389: case 390: case 397: case 447: case 453: case 465: case 505:
-                        case 510: case 515: case 535: case 536:
+                        case 510: case 515: case 535: case 536: case 542: case 546:
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(
                                     this.battle.combatantManager.combatants[a].tilePosition.x==this.targetTile[b].tilePosition.x&&
@@ -3289,7 +3324,7 @@ class combatant{
                                 }
                             }
                         break
-                        case 49: case 164: case 205: case 219: case 286: case 406: case 444:
+                        case 49: case 164: case 205: case 219: case 286: case 406: case 444: case 541:
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(
                                     this.battle.combatantManager.combatants[a].tilePosition.x==this.targetTile[b].tilePosition.x&&
@@ -3436,7 +3471,7 @@ class combatant{
                     case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276: case 277:
                     case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 335: case 342: case 343:
                     case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 433: case 435: case 475:
-                    case 488: case 495: case 508: case 511: case 512: case 519:
+                    case 488: case 495: case 508: case 511: case 512: case 519: case 543: case 544: case 545:
                         for(let b=0,lb=this.targetTile.length;b<lb;b++){
                             if(this.targetTile[b].tilePosition.x>=0){
                                 if(b>=1&&(this.targetTile[0].tilePosition.x<0||this.targetTile[0].occupied>0)){
@@ -3467,7 +3502,7 @@ class combatant{
                     break
                     case 71: case 73: case 79: case 99: case 143: case 172: case 312: case 339: case 348: case 367:
                     case 385: case 389: case 390: case 397: case 447: case 453: case 465: case 505: case 515: case 535:
-                    case 536:
+                    case 536: case 542: case 546:
                         for(let b=0,lb=this.targetTile.length;b<lb;b++){
                             if(this.targetTile[b].tilePosition.x>=0){
                                 if(b>=1&&(this.targetTile[0].tilePosition.x<0||this.targetTile[0].occupied>0)){
@@ -3567,7 +3602,7 @@ class combatant{
                             }
                         }
                     break
-                    case 49: case 164: case 185: case 205: case 219: case 286: case 406: case 444:
+                    case 49: case 164: case 185: case 205: case 219: case 286: case 406: case 444: case 541:
                         for(let b=0,lb=this.targetTile.length;b<lb;b++){
                             let set=floor(b/6)*6
                             if(this.targetTile[b].tilePosition.x>=0){
@@ -5195,7 +5230,12 @@ class combatant{
         }
     }
     addBlock(value,spec=0){
-        if(value>0&&(this.status.main[16]<=0||this.id>=0&&this.id<this.battle.players&&this.battle.relicManager.hasRelic(633,this.id))&&!(this.battle.modded(67)&&floor(random(0,5))==0)){
+        if(
+            value>0&&
+            (this.status.main[16]<=0||this.id>=0&&this.id<this.battle.players&&this.battle.relicManager.hasRelic(633,this.id))&&
+            !(this.battle.modded(67)&&floor(random(0,5))==0)&&
+            !(this.battle.modded(278)&&value<5)
+        ){
             let block=value
             let totalDex=0
             if(this.status.main[168]>0){
@@ -6467,7 +6507,10 @@ class combatant{
                 (this.battle.relicManager.hasRelic(25,this.id)||this.battle.relicManager.hasRelic(398,this.id))&&name=='Vulnerable'||
                 this.battle.modded(243)&&this.team==0&&name=='Weak'||
                 this.battle.modded(247)&&this.team==0&&name=='Vulnerable'||
-                this.battle.modded(248)&&this.team==0&&name=='Frail'
+                this.battle.modded(248)&&this.team==0&&name=='Frail'||
+                this.battle.modded(279)&&this.team>0&&(name=='Armor'||name=='Metallicize')||
+                this.battle.modded(280)&&this.team>0&&name=='Strength'||
+                this.battle.modded(281)&&this.team>0&&name=='Dexterity'
             )&&effectiveValue!=0
         ){
             let status=findList(name,this.status.name)
@@ -7801,7 +7844,7 @@ class combatant{
                 }
             break
             case 'Duck': case 'Fungal Duck': case 'Duckforce': case 'Big Duck': case 'Agent Duck': case 'General Duckion': case 'Blue Duck': case 'Management Autoduck': case 'Fat Duck': case 'Void Duck':
-            case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff': case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'The Looker': case 'Ducksquad':
+            case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff': case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'The Looker': case 'Ducksquad': case 'Duck Miner': case 'Screen Door Duck':
             
             case 'Slime': case 'Big Slime': case 'Spike Slime': case 'Big Spike Slime': case 'Slimoid': case 'Big Slimoid': case 'Rainbow Slime': case 'Big Rainbow Slime':
             
@@ -7812,7 +7855,8 @@ class combatant{
                         this.animSet.loop=0
                         this.animSet.flip=floor(random(0,2))
                     break
-                    case 1: case 2: case 3: case 4: case 5: case 6: case 7: case 9: case 10: case 19:
+                    case 1: case 2: case 3: case 4: case 5: case 6: case 7: case 9: case 10: case 15:
+                    case 19:
                         this.animSet.loop=0
                     break
                 }
@@ -8397,7 +8441,8 @@ class combatant{
                 }
             break
             case 'Duck': case 'Fungal Duck': case 'Duckforce': case 'Big Duck': case 'Agent Duck': case 'General Duckion': case 'Blue Duck': case 'Management Autoduck': case 'Fat Duck': case 'Void Duck':
-            case 'Golden Duck': case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff': case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'The Looker': case 'Ducksquad':
+            case 'Golden Duck': case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff': case 'Sick Duck': case 'Zombie Duck': case 'Pistol Duck': case 'The Looker': case 'Ducksquad': case 'Duck Miner':
+            case 'Screen Door Duck':
                 switch(type){
                     case 0:
                         this.animSet.loop+=rate
@@ -8419,13 +8464,20 @@ class combatant{
                     case 2:
                         this.animSet.loop+=rate
                         for(let g=0;g<2;g++){
-                            this.spin.arms[g].top=(-90+abs(lsin(this.animSet.loop*540)*75))*(g*2-1)
-                            this.anim.arms[g].top=54+abs(lsin(this.animSet.loop*540))*30
+                            /*this.spin.arms[g].top=(-90+abs(lsin(this.animSet.loop*540)*75))*(g*2-1)
+                            this.anim.arms[g].top=54+abs(lsin(this.animSet.loop*540))*30*/
+                            this.spin.arms[g].top=(-90+abs(lsin(this.animSet.loop*180)*75))*(g*2-1)
+                            this.anim.arms[g].top=54+abs(lsin(this.animSet.loop*180))*30
                         }
                     break
                     case 3:
+                        /*this.animSet.loop+=rate
+                        this.offset.position.y=lsin(this.animSet.loop*180)*-10*/
                         this.animSet.loop+=rate
-                        this.offset.position.y=lsin(this.animSet.loop*180)*-10
+                        for(let g=0;g<2;g++){
+                            this.spin.arms[g].top=(-90+abs(lsin(this.animSet.loop*90)*30))*(g*2-1)
+                            this.anim.arms[g].top=54+abs(lsin(this.animSet.loop*90))*15
+                        }
                     break
                     case 4:
                         this.animSet.loop+=rate
@@ -8448,6 +8500,11 @@ class combatant{
                     case 9:
                         this.animSet.loop+=rate
                         this.offset.position.y=lsin(this.animSet.loop*180)*-20
+                    break
+                    case 15:
+                        this.animSet.loop+=rate
+                        this.anim.arms[0].top=54+lsin(this.animSet.loop*90)*12
+                        this.spin.arms[0].top=90-lsin(this.animSet.loop*90)*54
                     break
                     case 10: case 19:
                         this.animSet.loop+=rate
@@ -9591,6 +9648,16 @@ class combatant{
                 if(this.battle.modded(107)){
                     for(let a=0,la=this.battle.players;a<la;a++){
                         this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect(['Burn','Freeze'][floor(random(0,2))],1)
+                    }
+                }
+                if(this.battle.modded(189)){
+                    for(let a=0,la=this.battle.players;a<la;a++){
+                        this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Frail',2)
+                    }
+                }
+                if(this.battle.modded(275)){
+                    for(let a=0,la=this.battle.players;a<la;a++){
+                        this.battle.cardManagers[a].fatigue()
                     }
                 }
                 if(this.spec.includes(18)){

@@ -150,7 +150,7 @@ class turn{
                                 case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276: case 277:
                                 case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 332: case 342: case 343:
                                 case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 403: case 429: case 430:
-                                case 433: case 435: case 488: case 495: case 508: case 511: case 519:
+                                case 433: case 435: case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545:
                                     this.target=[
                                         [this.userCombatant.tilePosition.x+transformBase[0],this.userCombatant.tilePosition.y+transformBase[1]],
                                         [this.userCombatant.tilePosition.x+transformBase[0]*2,this.userCombatant.tilePosition.y+transformBase[1]*2]
@@ -158,7 +158,7 @@ class turn{
                                 break
                                 case 71: case 73: case 79: case 99: case 143: case 172: case 175: case 312: case 319: case 322:
                                 case 339: case 348: case 367: case 385: case 389: case 390: case 397: case 447: case 453: case 465:
-                                case 505: case 510: case 515: case 531: case 532: case 535: case 536:
+                                case 505: case 510: case 515: case 531: case 532: case 535: case 536: case 542: case 546:
                                     this.target=[
                                         [this.userCombatant.tilePosition.x+transformBase[0],this.userCombatant.tilePosition.y+transformBase[1]],
                                         [this.userCombatant.tilePosition.x+transformBase[0]*2,this.userCombatant.tilePosition.y+transformBase[1]*2],
@@ -230,7 +230,7 @@ class turn{
                                 case 43: case 46: case 450: case 533: case 534:
                                     this.targetIndex=[this.battle.combatantManager.getPlayerCombatantIndex(this.userCombatant.target)]
                                 break
-                                case 49: case 164: case 185: case 406: case 444:
+                                case 49: case 164: case 185: case 406: case 444: case 541:
                                     this.target=[
                                         [this.userCombatant.tilePosition.x+transformBase[0],this.userCombatant.tilePosition.y+transformBase[1]],
                                         [this.userCombatant.tilePosition.x+transformBase[0]*2,this.userCombatant.tilePosition.y+transformBase[1]*2],
@@ -749,14 +749,14 @@ class turn{
                                         case 272: case 273: case 275: case 276: case 277: case 297: case 298: case 299: case 310: case 317:
                                         case 325: case 329: case 342: case 343: case 354: case 374: case 375: case 378: case 382: case 383:
                                         case 386: case 394: case 429: case 430: case 433: case 435: case 488: case 495: case 508: case 511:
-                                        case 519:
+                                        case 519: case 543: case 544: case 545:
                                             if(a==1&&this.targetTile[0]<0){
                                                 fail=true
                                             }
                                         break
                                         case 71: case 73: case 79: case 172: case 312: case 322: case 339: case 348: case 367: case 99:
                                         case 385: case 389: case 390: case 397: case 447: case 453: case 465: case 505: case 515: case 535:
-                                        case 536:
+                                        case 536: case 542: case 546:
                                             if(
                                                 (a>=1&&this.targetTile[0]<0)||
                                                 (a>=2&&this.targetTile[1]<0)
@@ -796,7 +796,7 @@ class turn{
                                             }
                                         break
                                         case 49: case 131: case 164: case 185: case 195: case 205: case 219: case 286: case 384: case 406:
-                                        case 444:
+                                        case 444: case 541:
                                             if(
                                                 /*(a%6>=1&&this.targetTile[floor(b/6)*6]<0)||
                                                 (a%6>=2&&this.targetTile[floor(b/6)*6+1]<0)||
@@ -835,7 +835,7 @@ class turn{
                                             }
                                         }else if(
                                             this.type==49||this.type==131||this.type==164||this.type==185||this.type==195||this.type==205||this.type==218||this.type==219||this.type==286||this.type==384||
-                                            this.type==406||this.type==444
+                                            this.type==406||this.type==444||this.type==541
                                         ){
                                             if(this.targetCombatant==-1){
                                                 this.targetCombatant=[]
@@ -843,7 +843,7 @@ class turn{
                                             this.targetCombatant.push(this.battle.combatantManager.combatants[this.targetIndex[a]])
                                             switch(this.type){
                                                 case 49: case 131: case 164: case 185: case 195: case 205: case 219: case 286: case 384: case 406:
-                                                case 444:
+                                                case 444: case 541:
                                                     //a=floor(a/6)*6+6
                                                     a=floor(a/6)*6+5
                                                 break
@@ -869,7 +869,7 @@ class turn{
                                 if(
                                     (
                                         this.type==49||this.type==131||this.type==164||this.type==185||this.type==195||this.type==205||this.type==218||this.type==219||this.type==286||this.type==384||
-                                        this.type==406||this.type==444
+                                        this.type==406||this.type==444||this.type==541
                                     )&&this.targetCombatant!=-1&&this.targetCombatant.length>0
                                 ){
                                     let hit=false
@@ -1154,7 +1154,8 @@ class turn{
                                 }
                                 this.movable=[]
                                 for(let a=0,la=this.possible.length;a<la;a++){
-                                    if(distTarget(0,this.battle.tileManager.tiles[this.possible[a]].tilePosition.x-this.target.x,this.battle.tileManager.tiles[this.possible[a]].tilePosition.y-this.target.y)>0){
+                                    //if(distTarget(0,this.battle.tileManager.tiles[this.possible[a]].tilePosition.x-this.target.x,this.battle.tileManager.tiles[this.possible[a]].tilePosition.y-this.target.y)>0){
+                                    if(distTarget(0,this.battle.tileManager.tiles[this.possible[a]].tilePosition.x-this.target.tilePosition.x,this.battle.tileManager.tiles[this.possible[a]].tilePosition.y-this.target.tilePosition.y)>0){
                                         this.movable.push(this.possible[a])
                                     }
                                 }
@@ -1917,6 +1918,21 @@ class turn{
                             for(let a=0,la=total;a<la;a++){
                                 this.battle.itemManager.addItem(findName('Carbon',types.item),this.targetCombatant.id)
                             }
+                        }
+                    break
+                    case 543:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.battle.dropHand(this.targetCombatant.id,findName('Miracle',types.card),0,0)
+                        }
+                    break
+                    case 544:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.battle.dropHand(this.targetCombatant.id,findName('Smite',types.card),0,0)
+                        }
+                    break
+                    case 545:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.battle.dropHand(this.targetCombatant.id,findName('Safety',types.card),0,0)
                         }
                     break
 

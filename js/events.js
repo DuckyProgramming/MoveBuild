@@ -1134,7 +1134,7 @@ You take it with you on your travels.`,
             },
         ],
     },{
-        name:'Slaver',id:28,list:0,
+        name:'Slaver',id:28,list:-1,
         pages:[
             {
                 desc:
@@ -1571,7 +1571,7 @@ appears from behind the tree and attacks you.`,
             },
         ],
     },{
-        name:'Dangerous Game',id:41,list:0,
+        name:'Risky Game',id:41,list:-1,
         pages:[
             {
                 desc:
@@ -1611,7 +1611,7 @@ The hunters are gone by the time you wake up.`,
             },
         ],
     },{
-        name:'Dead Soldier',id:42,list:0,
+        name:'Dead Soldier',id:42,list:-1,
         pages:[
             {
                 desc:
@@ -2497,7 +2497,7 @@ before he puts his gun back in his coat and runs off.`,
             },
         ],
     },{
-        name:`Navigator's Shed`,id:67,list:0,
+        name:`Navigator's Shed`,id:67,list:-1,
         pages:[
             {
                 desc:
@@ -2817,7 +2817,7 @@ toward the local Management offices.`,
             },
         ],
     },{
-        name:'The Candidate',id:77,list:0,
+        name:'Border Barrier',id:77,list:-1,
         pages:[
             {
                 desc:
@@ -3379,7 +3379,7 @@ to find the next victim to scam.`,
             },
         ],
     },{
-        name:'Duck Mines',id:99,list:0,
+        name:'Duck Miners',id:99,list:-1,
         pages:[
             {
                 desc:
@@ -3758,7 +3758,7 @@ You prefer to remain out of the public eye.`,
             },
         ],
     },{
-        name:'SCT Fighters',id:111,list:0,
+        name:'SCT Fighters',id:111,list:-1,
         pages:[
             {
                 desc:
@@ -3812,7 +3812,7 @@ Maybe it's worth checking out what it has in stock?`,
             },
         ],
     },{
-        name:`Smith's Forge`,id:113,list:0,
+        name:`Smith's Forge`,id:113,list:-1,
         pages:[
             {
                 desc:
@@ -3980,7 +3980,7 @@ a dispute as the one the ducks are having.`,
             },
         ],
     },{
-        name:'Prison Informant',id:119,list:0,
+        name:'Prison Traitor',id:119,list:-1,
         pages:[
             {
                 desc:
@@ -4542,7 +4542,7 @@ and is interested in testing his techniques on one of yours.`,
             },
         ],
     },{
-        name:'Netherworld Party',id:136,list:0,
+        name:'Netherworld Party',id:136,list:-1,
         pages:[
             {
                 desc:
@@ -4752,7 +4752,7 @@ You make your escape, but without the time to bring things with you.`,
             },
         ],
     },{
-        name:'Gangster Informant',id:142,list:0,
+        name:'Gangster Traitor',id:142,list:-1,
         pages:[
             {
                 desc:
@@ -4777,7 +4777,7 @@ he can do it himself.`,
             },
         ],
     },{
-        name:'Management Informant',id:143,list:0,
+        name:'Management Traitor',id:143,list:-1,
         pages:[
             {
                 desc:
@@ -5643,7 +5643,7 @@ Eventually you'll get to eating them.`,
             },
         ],
     },{
-        name:'HVM Garrison',id:173,list:0,
+        name:'HVM Troops',id:173,list:-1,
         pages:[
             {
                 desc:
@@ -6013,7 +6013,7 @@ She's not the most reliable ally to have, that's for sure.`,
             },
         ],
     },{
-        name:'Isolated Post',id:182,list:0,
+        name:'Isolated Base',id:182,list:0,
         pages:[
             {
                 desc:
@@ -6262,7 +6262,7 @@ You hope this was the right decision.`,
 You're completely screwed.`,
                 option:['Suffer'],
                 optionDesc:['Lose All Currency, Lose Relic - Stocks'],
-                link:[1,2],
+                link:[1],
             },{
                 desc:`Guess it wasn't worth the risk.`,
                 option:['Exit'],
@@ -8254,6 +8254,424 @@ You capture him without incident.`,
                 link:[-1],
             },{
                 desc:`You learn who his top commander is: .`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Followed',id:241,list:-1,
+        pages:[
+            {
+                desc:
+`"I've finally caught up with you!" you hear from behind.
+Turning around, you see the girl you dined and dashed from some
+time ago. Somehow, she's still chasing you after all this time.
+"Give me my money!" she screams, but you're already running away.`,
+                option:['Escape'],
+                optionDesc:['Lose 1 Health'],
+                link:[1],
+            },{
+                desc:`You escape from her wrath.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Candidate',id:242,list:0,
+        pages:[
+            {
+                desc:
+`You see a large stadium, where an event is taking
+place, so you get your free admission and enter.
+Within, a man speaks on his electoral campaign, and
+how he plans to "Make the Management Great Again."
+Once he's done, the viewers filter out, and you
+are stopped by a volunteer asking for donations.`,
+                option:['Donate','Debate','Decline'],
+                optionDesc:['Lose 50 Currency, Add a Relic - Proof of Donation','Lose 2 Max Health, Add a Relic - Debate Medals',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You hand over your money, get your
+proof of donation, and leave.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You battle him with your words in support
+of the Admiral-Manager. While the experience
+is uniquely draining, you come out satisfied.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You ignore him and leave the stadium.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'HVM Garrison',id:243,list:0,
+        pages:[
+            {
+                desc:
+`You a single HVM soldier standing around a truck,
+while in the distance you can spot the HVM outpost.
+He's distracted, talking to someone on the radio.`,
+                option:['Ambush Him','Follow Him'],
+                optionDesc:['',''],
+                link:[1,5],
+            },{
+                desc:
+`You sneak up behind him and kill him without trouble.
+Examining the body, his name tag reads CPL. Ray Earle,
+and a bag lies on his back, making a beeping sound.`,
+                option:['Steal From Him','Leave Him Alone'],
+                optionDesc:['',''],
+                link:[2,4],
+            },{
+                desc:
+`You carefully pick through his possessions,
+realizing that the beeping is coming from a timer.
+Finding not a single trap on his body,
+you take everything you can find of value.`,
+                option:['Take Stuff'],
+                optionDesc:['Gain a Relic - HVM Orders, Gain 125 Currency'],
+                link:[-1],
+            },{
+                desc:
+`As you open the bag, the explosion hits.
+HVM can't help itself from using such underhanded tactics.`,
+                option:['Ouch'],
+                optionDesc:['Lose 25 Health'],
+                link:[-1],
+            },{
+                desc:`You leave his body where it is and continue on your path.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Following the truck, he eventually reaches what looks to be
+a drop site. He waits there, and soon enough, the drop arrives.`,
+                option:['Take it','Leave'],
+                optionDesc:['Gain 100 Currency, Start Fight',''],
+                link:[-2,-1],
+            },
+        ],
+    },{
+        name:'Dangerous Game',id:244,list:0,
+        pages:[
+            {
+                desc:
+`You are rudely awakened by gunshots from a nearby forest,
+along with two men talking to each other..
+Taking a look, you spot a hunter and his companion hunting... something.
+You can't really see what it is from where you are.
+It at least isn't you, is it?`,
+                option:['Join in the Game','Watch the Game','Go Back to Sleep'],
+                optionDesc:['','',''],
+                link:[1,3,4],
+            },{
+                desc:
+`The hunters are preoccupied,
+enough that they don't notice you following them.
+But before you get a chance to strike, 
+they call it quits and leave for the town.`,
+                option:['Leave'],
+                optionDesc:['Upgrade a Card'],
+                link:[-1],
+            },{
+                desc:
+`As you follow one of the hunters, he seems
+to notice something. You prepare to run, but
+before you can, he turns around and opens fire.`,
+                option:['Battle'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },{
+                desc:
+`The hunters fail to catch their prey, but
+they're much more skilled than you initially believed.
+You could take this to be a learning experience, or more,
+but this is a dangerous game they're playing.`,
+                option:['Leave'],
+                optionDesc:['Add a Card'],
+                link:[-1],
+            },{
+                desc:
+`You get fairly good, albeit short rest.
+The hunters are gone by the time you wake up.`,
+                option:['Continue'],
+                optionDesc:['Heal 10 Health'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Isolated Post',id:245,list:0,
+        pages:[
+            {
+                desc:
+`You encounter an outpost in a clearing in the forest,
+manned by what seems to be a single rebel. He claims that
+he's heard from a friend that a Management raid is expected.
+He asks for your support in stopping the attack.
+The post has some light defenses, which you might need.`,
+                option:['Man the Walls','Man the Artillery','Go Elsewhere'],
+                optionDesc:['','',''],
+                link:[1,3,4],
+            },{
+                desc:
+`The Management force arrives fast, but he spots them in time.
+It's just a few auxiliaries, nothing too much for you to handle.
+They retreat once they recognize success is impossible.
+After the assault, the rebel finds something they left behind.
+Not knowing what to do, he gives it to you.`,
+                option:['Take it'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:
+`The Management force arrives before you get a chance to react.
+And when the battle starts, he doen't provide much help.
+You both get away, but not without some injuries.`,
+                option:['Leave'],
+                optionDesc:['Become Cursed - Minor Injury'],
+                link:[-1],
+            },{
+                desc:
+`You hear a distant noise that can only mean one thing.
+It's the engine of incoming Management SCT Fighters.
+Working with the other defender, you manage to shoot
+down one fighter and convince the other two to retreat.
+With the sky empty, your eyes return to crash site before
+you, where the unlucky fighter's pilot lies dead.
+You're a little injured too, but graciously alive.`,
+                option:['Collect Parts'],
+                optionDesc:['Lose 27 Health, Gain a Relic - SCT Parts'],
+                link:[-1],
+            },{
+                desc:`You leave him to fend for himself.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:`Helpful Village`,id:246,list:0,
+        pages:[
+            {
+                desc:
+`With an hour or so of free time, you stop at a
+nearby village, friendly to the rebels. Asking a
+random local for directions, you learn that the village
+has both a navigator and smith residing in it.`,
+                option:['Go to the Navigator','Go to the Smith'],
+                optionDesc:['',''],
+                link:[1,4],
+            },{
+                desc:
+`You find a navigator in his workplace, producing maps.
+Around in his shop are some completed products,
+for a price of course. Finding the one for the local
+area, you see a surprising amount of hidden passages
+and private roads revealed, but there's no way you're
+remembering all this information without buying it.`,
+                option:['Buy the Map','Decline'],
+                optionDesc:['Lose 50 Currency, Gain 2 Free Move',''],
+                link:[2,3],
+            },{
+                desc:'You pay the price and he hands the map over.',
+                option:['Take the Map'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You leave him to his work.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You find the smith still working at his forge,
+repairing some older weapons. When you arrive, he asks
+if you'd like his services in improving your tools.`,
+                option:['Purchase Upgrades','Decline'],
+                optionDesc:['Lose 125 Currency, Deluxe Upgrade a Card',''],
+                link:[5,6],
+            },{
+                desc:
+`He gets to work and returns your reforged items later.
+They look at least a little shinier and higher quality.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You'd rather not pay his hefty prices.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Netherworld Portal',id:247,list:0,
+        pages:[
+            {
+                desc:
+`As you pass through a seemingly empty forest,
+you find a glowing pinkish portal. Peering through, you
+spot a unique sight - ghosts and phantoms, unlike the ones
+you're use to as they take forms similar to humans, abound
+and celebrate what looks to be the birthday of their ruler,
+as she's sitting in the center and talking loudly.
+You're probably not welcome, but while they're all distracted
+you might be able to steal something through the portal...`,
+                option:['Grab Some Butterflies','Grab a Weapon','Grab a Ghost','It`s Too Risky'],
+                optionDesc:['','','',''],
+                link:[1,2,3,5],
+            },{
+                desc:
+`You manage to grab a spirit within your hands.
+When you secure it in a bottle, it appears to be a bunch
+of butterflies hovering around a central spirit flame.
+They don't have any physical presence, but you're certain
+you'll be able to use them for something.`,
+                option:['Keep it'],
+                optionDesc:['Gain a Relic - Death Butterflies'],
+                link:[-1],
+            },{
+                desc:
+`You manage to grab a sword through the portal without them noticing.
+Unfortunately it's a ghost sword and can't slice physical objects,
+but you might still be able to use it for something.`,
+                option:['Keep it'],
+                optionDesc:['Gain a Relic - Ghostblade'],
+                link:[-1],
+            },{
+                desc:
+`You fail to grab anything, but a few of the
+ghostly lights seem to absorb themselves into your hands,
+granting you a tiny bit of their power.`,
+                option:['Keep it'],
+                optionDesc:['Add Temptation of the Next World to Deck'],
+                link:[-1],
+            },{
+                desc:
+`As you reach a hand through the portal, you're immediately noticed.
+You manage to pull your hand back just in time, and the phantoms
+are unable to pass through the portal, securing your safety.
+Your hand's a little burnt though.`,
+                option:['Leave'],
+                optionDesc:['Lose 5 Health'],
+                link:[-1],
+            },{
+                desc:
+`You decide that intervening in such a place is risky.
+Besides, ghost objects aren't useful in the real world, right?`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Prison Informant',id:248,list:0,
+        pages:[
+            {
+                desc:
+`The prisoner gang has been acting up recently,
+you're informed, but there's some good news -
+one prisoner with some valuable intel is thinking
+about defecting and could join your side.
+The rebels tell you the plan - you'll kill the other
+prisoners while leaving him alive, so he has every
+chance he can get to switch sides. It's unlikely
+he'll defect until the others are all defeated,
+however, so you'll have to deal with all of them.`,
+                option:['Follow the Plan','Attack Alone','Decline'],
+                optionDesc:['Start Fight','Start Fight',''],
+                link:[-2,-2,1],
+            },{
+                desc:
+`You decide against it, thinking that it's a trap.
+The informant isn't confirmed to be real, after all.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Gangster Informant',id:249,list:0,
+        pages:[
+            {
+                desc:
+`Some interesting news comes in: there's a gang war
+going on in the city. One of the highest-ranking
+lieutenants in the gang has contacted the rebels,
+as he wants out - and is willing to hand over access
+to some of the gangsters' weapons arsenals.
+If you successfully kill the other gangsters,
+he'll give it up. You're promised some quick cash
+if you take go in to make the deal go smoothly.`,
+                option:['Follow the Plan','Attack Alone','Decline'],
+                optionDesc:['Start Fight','Start Fight',''],
+                link:[-2,-2,1],
+            },{
+                desc:
+`If this high-rank gangster wants out,
+he can do it himself.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Management Informant',id:250,list:0,
+        pages:[
+            {
+                desc:
+`Due to recent changes in Management command structure
+in the local area, it looks like a member of the
+Management military is looking to defect and share secrets.
+Once you kill the other Management soldiers there,
+the informant is ready to switch sides.`,
+                option:['Follow the Plan','Attack Alone','Decline'],
+                optionDesc:['Start Fight','Start Fight',''],
+                link:[-2,-2,1],
+            },{
+                desc:
+`The Management would set up a trap like this.
+You're not risking yourself for some random guy.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Duck Mines',id:251,list:0,
+        pages:[
+            {
+                desc:
+`You encounter a group of ducks at work near a mineshaft.
+One of them drags a cart of green minerals while another
+carries several pickaxes. They look ragged and dirty,
+not exactly the richest ducks around. One approaches you.
+"Would you be interested in buying some of the minerals
+from us? I'll give you a discount!"`,
+                option:['Buy Titanite','Steal it','Decline'],
+                optionDesc:['Lose 40 Currency, Add a Titanite to Deck','Add a Titanite to Deck, Start Fight',''],
+                link:[1,-2,2],
+            },{
+                desc:
+`He hands you the mineral and celebrates with the others,
+before they leave as a group down the road.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'They head back to the road, slowly moving.',
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],

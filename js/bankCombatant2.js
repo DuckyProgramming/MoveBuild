@@ -1633,7 +1633,7 @@ combatant.prototype.setupGraphics=function(direction){
             }
         break
         //mark e
-        case 'Drunk Boss': case 'Enforcer': case 'Bomber Boy': case 'Chief Engineering Officer': case 'Gangmaster': case 'Paramilitary': case 'Nerfmaster': case 'Big Bounce':
+        case 'Drunk Boss': case 'Enforcer': case 'Bomber Boy': case 'Chief Engineering Officer': case 'Gangmaster': case 'Paramilitary': case 'Nerfmaster': case 'Big Bounce': case 'General Zaroff':
             this.anim={direction:direction,head:direction,mouth:{x:8,y:5,open:0},eye:[0,0],eyeStyle:[0,0],
                 legs:[{top:9,bottom:0,length:{top:19,bottom:19}},{top:9,bottom:0,length:{top:19,bottom:19}}],
                 arms:[{top:24,bottom:9,length:{top:19,bottom:19}},{top:24,bottom:9,length:{top:19,bottom:19}}]}
@@ -1736,6 +1736,21 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.belt=true
                     this.trigger.display.hat=true
                 break
+                case 'General Zaroff':
+                    this.color={skin:{head:[240,220,180],body:[80,100,80],legs:[70,90,70],arms:[75,95,75]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.pocket=[60,80,60]
+                    this.color.moustache=[80,50,20]
+                    this.color.beard=[90,60,30]
+                    this.color.tie=[160,150,120]
+                    this.fades.pocket=1
+                    this.fades.moustache=1
+                    this.fades.beard=1
+                    this.fades.tie=1
+                    this.trigger.display.pocket=true
+                    this.trigger.display.moustache=true
+                    this.trigger.display.beard=true
+                    this.trigger.display.tie=true
+                break
             }
         break
         case 'Pointy': case 'Little Guy': case 'Rich Kid': case 'Latency': case 'Speedrunner': case 'Ollie':
@@ -1804,7 +1819,7 @@ combatant.prototype.setupGraphics=function(direction){
             }
         break
         case 'Duck': case 'Fungal Duck': case 'Duckforce': case 'Blue Duck': case 'Void Duck': case 'Golden Duck': case 'Bowler Duck': case 'Ducky Donka': case 'Ducky McDuff': case 'Sick Duck':
-        case 'Zombie Duck': case 'Pistol Duck': case 'Ducksquad':
+        case 'Zombie Duck': case 'Pistol Duck': case 'Ducksquad': case 'Duck Miner': case 'Screen Door Duck':
             this.anim={direction:direction,eye:[0,0],legs:[{top:24,length:{top:10}},{top:24,length:{top:10}}],arms:[{top:54,length:{top:10}},{top:54,length:{top:10}}]}
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1}}
             this.spin={legs:[{top:90},{top:-90}],arms:[{top:90},{top:-90}],eye:[-18,18]}
@@ -1887,6 +1902,18 @@ combatant.prototype.setupGraphics=function(direction){
                     this.color.helmet=[180,140,80]
                     this.fades.helmet=1
                     this.trigger.display.helmet=true
+                break
+                case 'Duck Miner':
+                    this.color={eye:{back:[0,0,0]},beak:{main:[255,140,25],mouth:[0,0,0],nostril:[0,0,0]},skin:{head:[255,235,25],body:[255,225,15],legs:[255,210,0],arms:[255,215,5]}}
+                    this.color.helmet=[[155,145,0],[20,20,20],[250,250,250]]
+                    this.fades.helmet=1
+                    this.trigger.display.helmet=true
+                break
+                case 'Screen Door Duck':
+                    this.color={eye:{back:[0,0,0]},beak:{main:[255,140,25],mouth:[0,0,0],nostril:[0,0,0]},skin:{head:[255,235,25],body:[255,225,15],legs:[255,210,0],arms:[255,215,5]}}
+                    this.color.shield=[180,180,180]
+                    this.fades.shield=1
+                    this.trigger.display.shield=true
                 break
             }
         break
@@ -4825,6 +4852,21 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.circlet=true
                     this.trigger.display.shock=true
                     this.shocks=[[],[]]
+                break
+                case 'HVM Corporal':
+                    this.color={skin:{head:[240,220,180],body:[75,125,90],legs:[45,105,65],arms:[125,95,75]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.belt=[[25,60,25],[0,20,0]]
+                    this.color.hat=[[85,70,80],[170,110,50]]
+                    this.color.badge=[[200,100,50],[150,75,25]]
+                    this.color.visor=[200,255,200]
+                    this.fades.belt=1
+                    this.fades.hat=1
+                    this.fades.badge=1
+                    this.fades.visor=1
+                    this.trigger.display.belt=true
+                    this.trigger.display.hat=true
+                    this.trigger.display.badge=true
+                    this.trigger.display.visor=true
                 break
                 default:
                     this.color={skin:{head:[240,220,180],body:[95,95,95],legs:[90,90,90],arms:[100,100,100]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}

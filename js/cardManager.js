@@ -1015,7 +1015,7 @@ class cardManager{
         if(this.battle.relicManager.hasRelic(108,this.player)&&this.battle.relicManager.detail[108][this.player]==0){
             this.battle.relicManager.detail[108][this.player]=1
         }else{
-            if(this.battle.modded(30)||this.battle.modded(65)){
+            if(this.battle.modded(30)||this.battle.modded(65)||this.battle.modded(277)){
                 if(this.battle.modded(30)){
                     for(let a=0,la=1+floor(random(0,2));a<la;a++){
                         this.subFatigue('Spiked',bypass,reserve)
@@ -1023,6 +1023,9 @@ class cardManager{
                 }
                 if(this.battle.modded(65)){
                     this.subFatigue('Burn',bypass,reserve)
+                }
+                if(this.battle.modded(277)){
+                    this.subFatigue('Hazard',bypass,reserve)
                 }
             }else{
                 this.subFatigue('Fatigue',bypass,reserve)

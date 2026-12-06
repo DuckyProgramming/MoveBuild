@@ -16773,7 +16773,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.rect(0,0,6,8,1)
             layer.fill(255,50,50,fade)
         break
-        case 275:
+        case 275: case 543:
             layer.fill(200,fade)
             layer.stroke(175,fade)
             layer.strokeWeight(1)
@@ -16786,7 +16786,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.triangle(9,3,-4.5,0,-4.5,6)
             layer.rect(-5.5,3,1,6)
         break
-        case 276:
+        case 276: case 544:
             layer.fill(200,fade)
             layer.stroke(175,fade)
             layer.strokeWeight(1)
@@ -16798,7 +16798,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.triangle(9,3,-4.5,0,-4.5,6)
             layer.rect(-5.5,3,1,6)
         break
-        case 277:
+        case 277: case 545:
             layer.fill(200,fade)
             layer.stroke(175,fade)
             layer.strokeWeight(1)
@@ -19527,6 +19527,45 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.triangle(0,0,-3,-3,3,-3)
             layer.triangle(0,0,-3,3,3,3)
         break
+        case 541:
+            layer.fill(150,175,200,fade)
+            layer.triangle(0,6,-3,-3,3,-3)
+            layer.fill(255,50,50,fade)
+            layer.rect(-1.5,0,6,6)
+            layer.triangle(-4.5,-3,1.5,-3,3,-6)
+            layer.triangle(-4.5,3,1.5,3,3,6)
+            layer.arc(1.5,0,9,6,-90,90)
+        break
+        case 542:
+            layer.fill(200,fade)
+            layer.stroke(175,fade)
+            layer.strokeWeight(1)
+            layer.rect(0,0,6,8,1)
+            layer.strokeWeight(1.5)
+            layer.stroke(0,95,0,fade)
+            for(let a=0,la=6;a<la;a++){
+                layer.line(0,0,5*lsin(a/la*360),5*lcos(a/la*360))
+            }
+            layer.stroke(0,145,0,fade)
+            for(let a=0,la=3;a<la;a++){
+                layer.line(0,0,3.5*lsin(a/la*360+40),3.5*lcos(a/la*360+40))
+            }
+            layer.stroke(0,195,0,fade)
+            layer.point(0,0)
+        break
+        case 546:
+            layer.strokeWeight(1.5)
+            layer.stroke(0,95,0,fade)
+            for(let a=0,la=6;a<la;a++){
+                layer.line(0,0,5*lsin(a/la*360),5*lcos(a/la*360))
+            }
+            layer.stroke(0,145,0,fade)
+            for(let a=0,la=3;a<la;a++){
+                layer.line(0,0,3.5*lsin(a/la*360+40),3.5*lcos(a/la*360+40))
+            }
+            layer.stroke(0,195,0,fade)
+            layer.point(0,0)
+        break
 
     }
     //mark i
@@ -19561,7 +19600,8 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             case 429: case 431: case 432: case 440: case 445: case 446: case 447: case 449: case 450: case 451:
             case 452: case 457: case 458: case 463: case 464: case 466: case 467: case 471: case 472: case 473:
             case 477: case 485: case 486: case 489: case 491: case 492: case 495: case 497: case 501: case 504:
-            case 505: case 509: case 510: case 512: case 529: case 539:
+            case 505: case 509: case 510: case 512: case 529: case 539: case 542: case 543: case 544: case 545:
+            case 546:
                 layer.text(effect[0],0,0)
             break
             case 20: case 31: case 47: case 59: case 66: case 69: case 97: case 99: case 103: case 133:
@@ -19597,7 +19637,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             case 478: case 479: case 480: case 481: case 482: case 483: case 484: case 487: case 490: case 493:
             case 496: case 498: case 500: case 502: case 503: case 506: case 511: case 513: case 514: case 516:
             case 517: case 521: case 522: case 523: case 524: case 525: case 526: case 527: case 530: case 531:
-            case 533:
+            case 533: case 541:
                 layer.text(`${effect[0]}|${effect[1]}`,0,0)
             break
             case 21:
@@ -21494,6 +21534,17 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 			layer.triangle(-3,-3,2,-3,2,-6)
 			layer.arc(2,-3,10,16,90,180)
         break
+        case 200:
+            layer.stroke(60,fade)
+            layer.strokeWeight(1.5)
+            layer.line(-4,-12,-4,-24)
+            layer.line(-4,-12,-12,-4)
+            layer.line(-12,-4,-24,-4)
+            layer.line(-6,-6,-6,-18)
+            layer.line(-6,-6,-18,-6)
+            layer.line(-6,-18,-4,-20)
+            layer.line(-18,-6,-20,-4)
+        break
         //mark g
     }
     layer.pop()
@@ -21695,4 +21746,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 197-Barbed Wire
 198-Take Per Turn
 199-Cannot Add Block
+200-Dev Card
 */
