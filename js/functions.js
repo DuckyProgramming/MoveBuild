@@ -4133,7 +4133,9 @@ function outItem(){
 	console.log(`Common: ${manager.listing.item[0].length}
 Uncommon: ${manager.listing.item[1].length}
 Rare: ${manager.listing.item[2].length}
-Temp: ${manager.listing.item[3].length}`)
+Temp: ${manager.listing.item[3].length}
+
+Event: ${types.item.filter(item=>item.rarity==-2||item.rarity==-3).length}`)
 }
 function outItemCard(){
 	let set=[
