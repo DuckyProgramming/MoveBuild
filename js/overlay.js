@@ -129,6 +129,14 @@ class overlay{
                 this.picks=0
                 this.timer=0
             break
+            case 32:
+                this.cards=[]
+                this.pos=[]
+                this.shift=0
+                this.timer=0
+                this.hide=0
+                this.picked=0
+            break
         }
     }
     getPosKey(){
@@ -2382,6 +2390,48 @@ class overlay{
                     this.relics.push(new relic(this.layer,this.battle,this.player,this.layer.width/2-la*30+30+a*60,this.layer.height/2,set[a],1))
                 }
             break
+            case 32:
+                this.cards=[]
+                this.pos=[[],[],[]]
+                let mix=[0,1,2]
+                    .map(value=>({value,sort:random(0,1)}))
+                    .sort((a,b)=>a.sort-b.sort)
+                    .map(({value})=>value)
+                for(let a=0,la=3;a<la;a++){
+                    let type
+                    switch(a){
+                        case 0:
+                            let list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[this.player].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[this.player].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[this.player].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[this.player].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[this.player].listing.card[this.battle.player[this.player]])
+                            type=randin(list[3])
+                            //type=randin(list[2])
+                        break
+                        case 1:
+                            type=randin(this.battle.cardManagers[this.player].listing.card[constants.playerNumber+2][3])
+                        break
+                        case 2:
+                            type=randin(this.battle.cardManagers[this.player].listing.card[0][0])
+                        break
+                    }
+                    this.cards.push(new card(this.layer,this.battle,this.player,this.layer.width/2-120+mix[a]*120,this.layer.height/2+20,type,0,this.battle.standardColorize(type),0))
+                    this.cards[a].upSize=true
+                    this.pos[0].push([this.layer.width/2-120+mix[a]*120,this.layer.height/2+20])
+                    this.pos[2].push(random(0.25,0.5))
+                }
+                this.pos[1]=this.pos[0]
+                    .map(value=>({value,sort:random(0,1)}))
+                    .sort((a,b)=>a.sort-b.sort)
+                    .map(({value})=>value)
+                while(this.pos[0][0]==this.pos[1][0]&&this.pos[0][1]==this.pos[1][1]){
+                    this.pos[1]=this.pos[0]
+                        .map(value=>({value,sort:random(0,1)}))
+                        .sort((a,b)=>a.sort-b.sort)
+                        .map(({value})=>value)
+                }
+                this.shift=0
+                this.timer=0
+                this.hide=0
+                this.picked=-1
+            break
         
         }
     }
@@ -4497,7 +4547,9 @@ class overlay{
                 for(let a=0,la=this.sets.length;a<la;a++){
                     this.layer.push()
                     this.layer.translate(this.layer.width/2-150+a%4*100,this.layer.height/2-130+floor(a/4)%3*130)
-                    this.cards[this.sets[a]].display()
+                    if(this.fades[a]<1){
+                        this.cards[this.sets[a]].display()
+                    }
                     this.layer.fill(0,this.fade)
                     //this.layer.rect(0,0,95*this.fades[a],125*this.fades[a],10*this.fades[a])
                     this.layer.rect(0,0,95*this.fades[a],125*this.fades[a],7.5*this.fades[a])
@@ -4517,6 +4569,28 @@ class overlay{
                     relic.displayInfo()
                     relic.update(true,0,inputs)
                 })
+            break
+            case 32:
+                this.layer.fill(160,this.fade*0.8)
+                this.layer.rect(this.layer.width/2,this.layer.height/2,400,200,10)
+                this.layer.rect(this.layer.width/2,this.layer.height/2+125,120,40,10)
+                this.layer.fill(0,this.fade*0.8)
+                this.layer.textSize(30)
+                this.layer.text('Add a Card',this.layer.width/2,this.layer.height/2-70)
+                this.layer.textSize(20)
+                this.layer.text('Skip',this.layer.width/2,this.layer.height/2+125)
+                for(let a=0,la=this.cards.length;a<la;a++){
+                    this.cards[a].fade=1
+                    this.cards[a].anim.select=0
+                    this.cards[a].anim.afford=1
+                    if(this.hide<1){
+                        this.cards[a].display()
+                    }
+                    if(this.hide>0){
+                        this.layer.fill(0,this.fade)
+                        this.layer.rect(this.cards[a].position.x,this.cards[a].position.y,95*this.hide,125*this.hide,7.5*this.hide)
+                    }
+                }
             break
             
         }
@@ -4857,6 +4931,75 @@ class overlay{
                         this.cards[a].size=smoothAnim(this.cards[a].size,!this.cards[a].deSize,0,1,5)
                     }
                 break
+                case 32:
+                    for(let a=0,la=this.cards.length;a<la;a++){
+                        if(this.cards[a].upSize&&this.cards[a].size<1){
+                            this.cards[a].size=round(this.cards[a].size*5+1)/5
+                        }else if(this.cards[a].deSize&&this.cards[a].size>0){
+                            this.cards[a].size=round(this.cards[a].size*5-1)/5
+                        }
+                        if(game.tooltip){
+                            let mouseover=pointInsideBox({position:inputs.rel},this.cards[a])
+                            this.cards[a].anim.tooltip=smoothAnim(this.cards[a].anim.tooltip,this.cards[a].tooltip.active&&mouseover,0,1,5)
+                        }
+                    }
+                    this.timer++
+                    if(this.picked>=0){
+                        if(this.timer<=10){
+                            this.hide-=1/10
+                        }
+                        if(this.timer==40){
+                            this.cards[this.picked].upSize=false
+                            this.cards[this.picked].deSize=true
+                        }
+                        if(this.timer==60){
+                            this.active=false
+                            this.cards.forEach(card=>card.upSize=false)
+                            this.cards.forEach(card=>card.deSize=true)
+                        }
+                    }else{
+                        if(this.timer>=180&&this.timer<190){
+                            this.hide+=1/10
+                        }else if(this.timer>=210&&this.timer<360){
+                            this.shift+=1/10
+                            for(let a=0,la=3;a<la;a++){
+                                this.cards[a].position.x=map(constrain(this.shift,0,1),0,1,this.pos[0][a][0],this.pos[1][a][0])
+                                this.cards[a].position.y=map(constrain(this.shift,0,1),0,1,this.pos[0][a][1],this.pos[1][a][1])+lsin(constrain(this.shift,0,1)*180)*(this.pos[0][a][0]-this.pos[1][a][0])*this.pos[2][a]
+                            }
+                            if(this.shift>=1.5){
+                                this.shift-=1.5
+                                this.pos[0]=this.pos[1]
+                                this.pos[1]=this.pos[0]
+                                    .map(value=>({value,sort:random(0,1)}))
+                                    .sort((a,b)=>a.sort-b.sort)
+                                    .map(({value})=>value)
+                                while(this.pos[0][0]==this.pos[1][0]&&this.pos[0][1]==this.pos[1][1]){
+                                    this.pos[1]=this.pos[0]
+                                        .map(value=>({value,sort:random(0,1)}))
+                                        .sort((a,b)=>a.sort-b.sort)
+                                        .map(({value})=>value)
+                                }
+                                this.pos[2]=[]
+                                for(let a=0,la=3;a<la;a++){
+                                    this.pos[2].push(random(0.25,0.5))
+                                }
+                            }
+                        }else if(this.timer==360){
+                            if(this.shift>0.5){
+                                for(let a=0,la=3;a<la;a++){
+                                    this.cards[a].position.x=this.pos[1][a][0]
+                                    this.cards[a].position.y=this.pos[1][a][1]
+                                }
+                            }else{
+                                for(let a=0,la=3;a<la;a++){
+                                    this.cards[a].position.x=this.pos[0][a][0]
+                                    this.cards[a].position.y=this.pos[0][a][1]
+                                }
+                            }
+                            this.cards=this.cards.sort((a,b)=>a.position.x-b.position.x)
+                        }
+                    }
+                break
             }
         }else if(!this.active){
             switch(this.type){
@@ -4899,9 +5042,10 @@ class overlay{
                                 case 1:
                                     this.battle.relicManager.activate(8,[this.player,[]])
                                 break
-                                case 2:
+                                /*case 2:
                                     this.battle.relicManager.listing.relic[this.rewards[a].relic.rarity].push(this.rewards[a].relic.type)
-                                break
+                                break*/
+                                //a relic can now only appear once even if you skip it
                             }
                             this.rewards[a].usable=false
                         }
@@ -6297,6 +6441,10 @@ class overlay{
                                 case 1:
                                     this.battle.cardManagers[this.player].hand.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
                                 break
+                                case 2:
+                                    this.battle.relicManager.addRelic(657,this.player)
+                                    this.battle.relicManager.detail[657][this.player].push([this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition])
+                                break
                             }
                             switch(this.args[2]){
                                 case 2:
@@ -6535,12 +6683,25 @@ class overlay{
                     }else if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2,y:this.layer.height/2+180},width:120,height:40})){
                         this.active=false
                     }else{
+                        let got
                         switch(this.args[0]){
                             case 1:
-                                let got=this.battle.relicManager.onClick('all',[this.page,this.args[1],this.args[2],this.player])
+                                got=this.battle.relicManager.onClick('all',[this.page,this.args[1],this.args[2],this.player])
                                 if(got>=1){
                                     this.active=false
                                     this.got=got
+                                    this.battle.relicManager.addRelic(got,this.player)
+                                    this.battle.relicManager.detail[468][this.player]=got
+                                }
+                            break
+                            case 2:
+                                got=this.battle.relicManager.onClick('all',[this.page,this.args[1],this.args[2],this.player])
+                                if(got>=1){
+                                    this.active=false
+                                    this.got=got
+                                    this.battle.relicManager.addRelic(658,this.player)
+                                    this.battle.relicManager.detail[658][this.player].push(got)
+                                    this.battle.relicManager.delist(this.got)
                                 }
                             break
                         }
@@ -6637,6 +6798,18 @@ class overlay{
                         this.active=false
                     }
                 break
+                case 32:
+                    if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2,y:this.layer.height/2+125},width:120,height:40})){
+                        this.active=false
+                    }
+                    for(let a=0,la=this.cards.length;a<la;a++){
+                        if(this.picked==-1&&this.timer>=300&&pointInsideBox({position:inputs.rel},this.cards[a])&&!this.cards[a].deSize){
+                            this.picked=a
+                            this.timer=0
+                            this.battle.cardManagers[this.player].deck.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
+                        }
+                    }
+                break
             
             }
         }
@@ -6660,9 +6833,10 @@ class overlay{
                                 case 1:
                                     this.battle.relicManager.activate(8,[this.player,[]])
                                 break
-                                case 2:
+                                /*case 2:
                                     this.battle.relicManager.listing.relic[this.rewards[a].relic.rarity].push(this.rewards[a].relic.type)
-                                break
+                                break*/
+                                //a relic can now only appear once even if you skip it
                             }
                             this.rewards[a].usable=false
                         }
@@ -8066,6 +8240,10 @@ class overlay{
                                 case 1:
                                     this.battle.cardManagers[this.player].hand.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
                                 break
+                                case 2:
+                                    this.battle.relicManager.addRelic(657,this.player)
+                                    this.battle.relicManager.detail[657][this.player].push([this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition])
+                                break
                             }
                             switch(this.args[2]){
                                 case 2:
@@ -8263,8 +8441,7 @@ class overlay{
                     }
                     if(code==LEFT_ARROW&&this.page>0){
                         this.page--
-                    }else if(code==RIGHT_ARROW&&
-                    this.page<ceil((finalTotal-1)/30)-1){
+                    }else if(code==RIGHT_ARROW&&this.page<ceil((finalTotal-1)/30)-1){
                         this.page++
                     }else if(code==ENTER||code==ESCAPE){
                         this.active=false
@@ -8392,6 +8569,18 @@ class overlay{
                     })
                     if(code==ENTER||code==ESCAPE){
                         this.active=false
+                    }
+                break
+                case 32:
+                    if(code==ENTER||code==ESCAPE){
+                        this.active=false
+                    }
+                    for(let a=0,la=this.cards.length;a<la;a++){
+                        if(this.picked==-1&&this.timer>=300&&key==inputs.hexadec[a]&&!this.cards[a].deSize){
+                            this.picked=a
+                            this.timer=0
+                            this.battle.cardManagers[this.player].deck.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
+                        }
                     }
                 break
             }

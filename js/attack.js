@@ -2610,7 +2610,8 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0]+this.effect[1]*this.userCombatant.metal,this.user)
                     break
                     case 6593:
-                        this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.name.includes('Duck')?2:1),this.user)
+                        //this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.name.includes('Duck')?2:1),this.user)
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.spec.includes(31)?2:1),this.user)
                     break
                     case 6767:
                         this.targetCombatant.takeDamage(this.effect[0]*(this.userCombatant.stance!=0?2:1),this.user)
@@ -11582,7 +11583,7 @@ class attack{
                             this.userManager.addRandomAbstract(2,0,0,0,1,[0],[3,2,0])
                         }
                     break
-                    case 4160: case 9681: case 10797:
+                    case 4160: case 9681:
                         this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
                     break
                     case 4164:
@@ -14017,6 +14018,9 @@ class attack{
                     break
                     case 10781:
                         this.userCombatant.statusEffect('Counter',this.effect[1]*this.handSize)
+                    break
+                    case 10797:
+                        this.userCombatant.statusEffect('Energy Next Turn',this.effect[2])
                     break
                     case 10798:
                         this.userCombatant.statusEffect('(N) Next Turn',1)
@@ -39920,7 +39924,8 @@ class attack{
                         }
                     break
                     case 3452:
-                        if(this.targetCombatant.life<=0&&this.targetCombatant.name.includes('Duck')){
+                        //if(this.targetCombatant.life<=0&&this.targetCombatant.name.includes('Duck')){
+                        if(this.targetCombatant.life<=0&&this.targetCombatant.spec.includes(31)){
                             this.battle.addCurrency(this.effect[1],this.player)
                         }
                     break
@@ -40064,7 +40069,8 @@ class attack{
                         }
                     break
                     case 12313:
-                        if(this.targetCombatant.life<=0&&this.targetCombatant.name.includes('Duck')){
+                        //if(this.targetCombatant.life<=0&&this.targetCombatant.name.includes('Duck')){
+                        if(this.targetCombatant.life<=0&&this.targetCombatant.spec.includes(31)){
                             this.battle.addCurrency(this.effect[1],this.player)
                             if(this.procedure[0]!=undefined&&this.userManager.hand.sendAbstract(this.userManager.exhaust.cards,this.effect[0],26,0,[this.procedure[0].id])==0){
                                 if(this.userManager.discard.sendAbstract(this.userManager.exhaust.cards,this.effect[0],26,0,[this.procedure[0].id])==0){

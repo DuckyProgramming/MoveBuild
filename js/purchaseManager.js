@@ -188,7 +188,8 @@ class purchaseManager{
                             ))
                         }
                     }else{
-                        list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[0].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[0].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[0].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[0].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[0].listing.card[this.battle.player[0]])
+                        this.setup(2)
+                        /*list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[0].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[0].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[0].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[0].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[0].listing.card[this.battle.player[0]])
                         let valid=[]
                         for(let a=0,la=this.battle.cardManagers[0].deck.cards.length;a<la;a++){
                             if(!this.battle.cardManagers[0].deck.cards[a].basic&&!this.battle.cardManagers[0].deck.cards[a].spec.includes(80)){
@@ -207,7 +208,7 @@ class purchaseManager{
                                 list[3].splice(index,1)
                                 valid.splice(index2,1)
                             }
-                        }
+                        }*/
                     }
                 }else{
                     if(this.battle.currency.money[0]>=100&&this.battle.currency.money[1]>=100){
@@ -336,7 +337,7 @@ class purchaseManager{
                             }
                         }
                     }else{
-                        for(let a=0,la=this.battle.players;a<la;a++){
+                        /*for(let a=0,la=this.battle.players;a<la;a++){
                             list=variants.mtg?copyArrayStack(this.battle.cardManagers[a].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[a].listing.junk[constants.playerNumber+1])):variants.ultraprism?copyArrayStack(this.battle.cardManagers[a].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[a].listing.allPlayerCard):copyArrayStack(this.battle.cardManagers[a].listing.card[this.battle.player[a]])
                             let valid=[]
                             for(let b=0,lb=this.battle.cardManagers[a].deck.cards.length;b<lb;b++){
@@ -357,7 +358,8 @@ class purchaseManager{
                                     valid.splice(index2,1)
                                 }
                             }
-                        }
+                        }*/
+                        this.setup(2)
                     }
                 }
                 for(let a=0,la=this.battle.players;a<la;a++){
@@ -410,11 +412,16 @@ class purchaseManager{
                             valid.push(a)
                         }
                     }
-                    for(let a=0,la=2;a<la;a++){
+                    //for(let a=0,la=2;a<la;a++){
+                    for(let a=0,la=3;a<la;a++){
                         if(valid.length>0){
                             let index=floor(random(0,list[3].length))
                             let index2=floor(random(0,valid.length))
-                            this.purchases.push(new purchase(this.layer,this.battle,0,450,210+a*240,4,
+                            if(a==0){
+                                this.purchases.push(new purchase(this.layer,this.battle,0,450,300,7,[0],[],24))
+                            }
+                            //this.purchases.push(new purchase(this.layer,this.battle,0,450,210+a*240,4,
+                            this.purchases.push(new purchase(this.layer,this.battle,0,450,180+a*140,4,
                                 [0],
                                 [list[3][index],0,this.battle.standardColorize(list[3][index]),valid[index2]],
                                 19
@@ -432,11 +439,16 @@ class purchaseManager{
                                 valid.push(b)
                             }
                         }
-                        for(let b=0,lb=2;b<lb;b++){
+                        //for(let b=0,lb=2;b<lb;b++){
+                        for(let b=0,lb=3;b<lb;b++){
                             if(valid.length>0){
                                 let index=floor(random(0,list[3].length))
                                 let index2=floor(random(0,valid.length))
-                                this.purchases.push(new purchase(this.layer,this.battle,a,270+a*360,210+b*240,4,
+                                if(b==0){
+                                    this.purchases.push(new purchase(this.layer,this.battle,0,270+a*360,300,7,[0,0],[],24))
+                                }
+                                //this.purchases.push(new purchase(this.layer,this.battle,a,270+a*360,210+b*240,4,
+                                this.purchases.push(new purchase(this.layer,this.battle,a,270+a*360,180+b*140,4,
                                     [0,0],
                                     [list[3][index],0,this.battle.standardColorize(list[3][index]),valid[index2]],
                                     19
@@ -751,6 +763,7 @@ class purchaseManager{
         19 trade offer
         20-22 item
         23 troll relic
+        24 trade offer background
         */
     }
     editSelf(player,tag,type){

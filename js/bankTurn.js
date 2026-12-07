@@ -658,6 +658,9 @@ turn.prototype.update=function(){
                         }
                         this.userCombatant.status.main[42]=0
                         this.userCombatant.life=0
+                        if(this.userCombatant.spec.includes(18)){
+                            this.userCombatant.spec.splice(this.userCombatant.spec.indexOf(18),1)
+                        }
                         this.remove=true
                     }
                 break

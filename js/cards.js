@@ -35783,15 +35783,15 @@ types.card=[
     },{
         name:'Turquoise\nLake',rarity:1,list:15,
         levels:[
-            {effect:[8,2],attack:9115,cost:1,target:[2,1,2],spec:[0,1],class:1},
-            {effect:[12,3],attack:9115,cost:1,target:[2,1,2],spec:[0,1],class:1},
-            {effect:[14,4],attack:9115,cost:1,target:[2,1,2],spec:[0,1],class:1},
+            {effect:[8,2],attack:9115,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[12,3],attack:9115,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[14,4],attack:9115,cost:1,target:[2,1,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:15,color:[4],
             levels:[
-                {effect:[12,4],attack:9115,cost:[4,4],target:[2,1,2],spec:[0,1],class:1},
-                {effect:[18,6],attack:9115,cost:[4,4],target:[2,1,2],spec:[0,1],class:1},
-                {effect:[20,8],attack:9115,cost:[4,4],target:[2,1,2],spec:[0,1],class:1},
+                {effect:[12,4],attack:9115,cost:[4,4],target:[2,1,2],spec:[0],class:1},
+                {effect:[18,6],attack:9115,cost:[4,4],target:[2,1,2],spec:[0],class:1},
+                {effect:[20,8],attack:9115,cost:[4,4],target:[2,1,2],spec:[0],class:1},
             ],
         },
     },{

@@ -19,7 +19,7 @@ types={
             name:'Azis',life:66,behavior:0,spec:[0],move:{type:1,speed:1},attack:[{type:311,effect:[4]},{type:313,effect:[]},{type:411,effect:[14,2]}],description:`Resident of the Swamp of Constance\nand Master of the so-called "Orbs",\nhe once served the Management as a\nsecurity contractor but switched sides\nopportunistically to join the "winners".`,
             age:`28`,home:`Swamp of Constance`,moniker:'The Executor',identifier:['Brother','Mister'],
         },{
-            name:'Donakho',life:70,behavior:0,spec:[0],move:{type:9,speed:1},attack:[{type:314,effect:[]},{type:315,effect:[]},{type:507,effect:[]}],description:`Duck flown in by Management programs\nto aid in reconstruction of the\nStanis Generator Installation.\nAfter being offered a better chance\nby Randy, he switched sides fast.`,
+            name:'Donakho',life:70,behavior:0,spec:[0,31],move:{type:9,speed:1},attack:[{type:314,effect:[]},{type:315,effect:[]},{type:507,effect:[]}],description:`Duck flown in by Management programs\nto aid in reconstruction of the\nStanis Generator Installation.\nAfter being offered a better chance\nby Randy, he switched sides fast.`,
             age:`38`,home:`Alicu`,moniker:'The Builder',identifier:['Duck','Duck'],
         },{
             name:'Setsuna',life:68,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:508,effect:[10]},{type:509,effect:[22]},{type:510,effect:[12]}],description:`Once just a simple trainee, dragged\ninto war by her younger sister Lira.\nShe would do anything to protect\nher, becoming a key member despite\nher reluctance at the "Meeting of Five".`,
@@ -58,7 +58,7 @@ types={
             name:'Merlin',life:62,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:38,effect:[26]},{type:420,effect:[3]},{type:93,effect:[1]}],description:`A ghost of a long-dead musical\ntradition on Konai, attempting to\nreclaim this lost ground for the arts.\nAwakened to return by great upheaval;\nthis is the chance to make a change.`,
             age:`15`,home:`Sozoa Valley`,moniker:'The Fanfare',identifier:['Sister','Miss'],
         },{
-            name:'Ducopo',life:65,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:60,effect:[9,2,'Expenditure']},{type:421,effect:[3]},{type:422,effect:[6]}],description:`Wild duck looking for somewhere\nsafe to settle, never finding somewhere\njsut right for his tastes.\nHaving surveyed most of Konai's landscapes,\nhe now sells that service to the rebels.`,
+            name:'Ducopo',life:65,behavior:0,spec:[0,31],move:{type:0,speed:1},attack:[{type:60,effect:[9,2,'Expenditure']},{type:421,effect:[3]},{type:422,effect:[6]}],description:`Wild duck looking for somewhere\nsafe to settle, never finding somewhere\njsut right for his tastes.\nHaving surveyed most of Konai's landscapes,\nhe now sells that service to the rebels.`,
             age:`36`,home:`Vitalian Plain`,moniker:'The Adventurist',identifier:['Duck','Duck'],
         },{
             name:'Randy',life:71,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:133,effect:[9]},{type:423,effect:[6]},{type:424,effect:[20]}],description:`Technician hired by the Management to\nmaintain industrial hardware, but\nfound that destroying things was\nmuch more fun. On the run after his stunt\nat the Stanis Generator Installation.`,
@@ -73,7 +73,7 @@ types={
             name:'Decratite',life:57,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:458,effect:[1]},{type:516,effect:[15,1]},{type:460,effect:[13,5]}],description:`Eternal guardian force of Somber Falls,\nconvinced to leave by its endless quiet.\nImagined that the rest of Konai,\nwhile decidedly not home, might\njust have something actually going on.`,
             age:`70`,home:`Somber Falls`,moniker:'The Disciple',identifier:['Brother','Mister'],
         },{
-            name:'Dukelis',life:63,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:462,effect:[11,1]},{type:463,effect:[18,1,'Worker']},{type:2,effect:[5]}],description:`Told tales of the glorious past\nrevolutions by elder duck farmers,\nhe hopes to carry on their work.\nBut with the Management clamping down,\nhe had to join with the council.`,
+            name:'Dukelis',life:63,behavior:0,spec:[0,31],move:{type:0,speed:1},attack:[{type:462,effect:[11,1]},{type:463,effect:[18,1,'Worker']},{type:2,effect:[5]}],description:`Told tales of the glorious past\nrevolutions by elder duck farmers,\nhe hopes to carry on their work.\nBut with the Management clamping down,\nhe had to join with the council.`,
             age:`27`,home:`Markovo Zone`,moniker:'The Collectivist',identifier:['Duck','Duck'],
         },{
             name:'Meri',life:49,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:466,effect:[10]},{type:467,effect:[10]},{type:465,effect:[10,10]}],description:`Chief courier of the council,\nchosen personally by the Operator\nto act as the main liaison between\nrural rebels and their much weaker\ncounterparts holed up in Rueso.`,
@@ -83,7 +83,7 @@ types={
             age:`19`,home:`Daistilia`,moniker:'The Emissary',identifier:['Sister','Miss'],
         }, 
         {name:'Human',life:25,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[10]}],description:`Just a guy`},
-        {name:'Duck',life:20,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:5,effect:[1,'Dazed']}],description:`Typical duck`},
+        {name:'Duck',life:20,behavior:2,spec:[31],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:5,effect:[1,'Dazed']}],description:`Typical duck`},
         {name:'Bouncer',life:27,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:4,effect:[6]},{type:3,effect:[4]}],description:`Likes his personal space`},
         {name:'Thug',life:32,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:6,effect:[8]}],description:`Beats people up`},
         {name:'Biker',life:32,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:7,effect:[8]}],description:`Now bikeless`},
@@ -94,7 +94,7 @@ types={
         {name:'Trenchcoat Gunner',life:45,behavior:1,spec:[],move:{type:1,speed:1},attack:[{type:12,effect:[10]}],description:`Keeps a low profile`},
         {name:'Goon',life:45,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:14,effect:[4,1,'Hurt']},{type:4,effect:[12]}],description:`Bars you from life`},
         {name:'Slaver',life:46,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:15,effect:[7,2]},{type:17,effect:[2,1]}],description:`Former policeman`},
-        {name:'Fungal Duck',life:26,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:19,effect:[3]},{type:18,effect:[1]}],description:`Default enemy design`},
+        {name:'Fungal Duck',life:26,behavior:2,spec:[31],move:{type:0,speed:1},attack:[{type:19,effect:[3]},{type:18,effect:[1]}],description:`Default enemy design`},
         {name:'Orb Walker',life:81,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:16,effect:[12]},{type:22,effect:[8,1,'Dazed']}],description:`Why is he so overpowered?`},
         {name:'Pointy',life:30,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]}],description:`Stabby gaming`},
         {name:'Romeo',life:40,behavior:3,spec:[],move:{type:0,speed:1},attack:[{type:6,effect:[12]},{type:15,effect:[10,2]},{type:21,effect:[]}],description:`Kinda useless`},
@@ -105,7 +105,7 @@ types={
         {name:'Gangster',life:40,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:6,effect:[8]},{type:4,effect:[6]}],description:`Crime man`},
         {name:'Ninja',life:32,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:9,effect:[9]},{type:20,effect:[4]}],description:`Wishes he was still cool`},
         {name:'Red',life:36,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[7]},{type:15,effect:[5,1]},{type:25,effect:[4]}],description:`The people`},
-        {name:'Big Duck',life:50,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:5,effect:[2,'Dazed']},{type:2,effect:[3]},{type:6,effect:[8]}],description:`My boy grew up`},
+        {name:'Big Duck',life:50,behavior:1,spec:[0,31],move:{type:0,speed:1},attack:[{type:5,effect:[2,'Dazed']},{type:2,effect:[3]},{type:6,effect:[8]}],description:`My boy grew up`},
         {name:'Batter',life:48,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:14,effect:[12,1,'Concussion']},{type:4,effect:[6]},{type:26,effect:[1]}],description:`Uses people as baseballs`},
         {name:'Slippery Gangster',life:36,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:9,effect:[8]},{type:20,effect:[3]}],description:`Can't hit this man`},
         {name:'Gangster Gunner',life:24,behavior:1,spec:[],move:{type:1,speed:1},attack:[{type:12,effect:[8]}],description:`Our ranged support`},
@@ -117,7 +117,7 @@ types={
         {name:'Big Spike Slime',life:21,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[11]},{type:32,effect:[6,1,'Spiked']},{type:33,effect:[2]}],description:`At least he's not a slimoid`},
         {name:'Moss Creature',life:22,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[3]},{type:10,effect:[2]}],description:`Teamwork somehow`},
         {name:'Goblin',life:8,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[1]},{type:1,effect:[2]},{type:1,effect:[3]},{type:1,effect:[4]},{type:31,effect:[1]},{type:31,effect:[2]},{type:13,effect:[1,1,'Light\nBleed']}],description:`Spammed`},
-        {name:'Agent Duck',life:60,behavior:0,spec:[1],move:{type:0,speed:2},attack:[{type:34,effect:[5]},{type:35,effect:[10]},{type:36,effect:[4,2,'Hurt']},{type:37,effect:[12,4]},{type:4,effect:[12]}],description:`He returns`},
+        {name:'Agent Duck',life:60,behavior:0,spec:[1,31],move:{type:0,speed:2},attack:[{type:34,effect:[5]},{type:35,effect:[10]},{type:36,effect:[4,2,'Hurt']},{type:37,effect:[12,4]},{type:4,effect:[12]}],description:`He returns`},
         {name:'Nerfer',life:50,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:1,effect:[8]},{type:6,effect:[6]},{type:4,effect:[8]},{type:33,effect:[3]},{type:61,effect:[3]},{type:62,effect:[3]}],description:`Makes you worse`},
         {name:'Buffer',life:50,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:1,effect:[8]},{type:6,effect:[6]},{type:4,effect:[8]},{type:26,effect:[2]},{type:63,effect:[2]},{type:25,effect:[10]}],description:`Makes his guys better`},
         {name:'Scrapper',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[7]},{type:64,effect:[4]},{type:4,effect:[12]}],description:`Takes you apart`},
@@ -125,7 +125,7 @@ types={
         {name:'Looter',life:56,behavior:7,spec:[0],move:{type:0,speed:1},attack:[{type:68,effect:[]},{type:4,effect:[8]},{type:67,effect:[16,40]},{type:67,effect:[12,20]}],description:`Looting people instead`},
         {name:'Mugger',life:42,behavior:7,spec:[0],move:{type:0,speed:1},attack:[{type:68,effect:[]},{type:4,effect:[6]},{type:67,effect:[9,60]},{type:69,effect:[5]}],description:`Got a little extra violent`},
         {name:'Little Guy',life:15,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[5]},{type:4,effect:[6]}],description:`Not really a threat`},
-        {name:'Blue Duck',life:30,behavior:2,spec:[1],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:5,effect:[1,'Dazed']}],description:`Lost a flying race with you in 2016`},
+        {name:'Blue Duck',life:30,behavior:2,spec:[1,31],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:5,effect:[1,'Dazed']}],description:`Lost a flying race with you in 2016`},
         {name:'Management Prototype',life:90,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:116,effect:[8]},{type:31,effect:[4]},{type:4,effect:[6]}],description:`Doesn't work as intended`},
         {name:'Management Robot',life:90,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Mass produced soldier`},
         {name:'Management Soldier',life:135,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:14,effect:[8,1,'Electrocuted']},{type:60,effect:[12,2,'Dazed']},{type:10,effect:[6]}],description:`Wishes he was paid`},
@@ -153,7 +153,7 @@ types={
         {name:'Flying Rock',life:14,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:4,effect:[6]},{type:22,effect:[4,1,'Dazed']},{type:6,effect:[7]}],description:`Vaguely spherical`},
         {name:'Repulsor',life:22,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:106,effect:[4]},{type:87,effect:[8]},{type:6,effect:[6]}],description:`Sends you to the shadow realm`},
         {name:'Champion',life:180,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:107,effect:[10,2]},{type:108,effect:[15,9]}],description:`Appointed up`},
-        {name:'Management Autoduck',life:60,behavior:2,spec:[19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:2,effect:[4]},{type:5,effect:[2,'Dazed']}],description:`Supposed to be better than duck`},
+        {name:'Management Autoduck',life:60,behavior:2,spec:[19,31],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:2,effect:[4]},{type:5,effect:[2,'Dazed']}],description:`Supposed to be better than duck`},
         {name:'Modicum',life:10,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[4]},{type:16,effect:[3]},{type:109,effect:[5]}],description:`Spammy boy`},
         {name:'Slimoid',life:36,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:1,effect:[12]},{type:22,effect:[6,1,'Hazard']},{type:23,effect:[2]}],description:`You thought it wouldn't split`},
         {name:'Big Slimoid',life:54,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[18]},{type:32,effect:[9,1,'Hazard']},{type:33,effect:[2]}],description:`Recursion`},
@@ -220,13 +220,13 @@ types={
         {name:'Concentric',life:177,behavior:0,spec:[],move:{type:1,speed:1},attack:[{type:286,effect:[27]},{type:287,effect:[19,2]},{type:288,effect:[12,1]},{type:289,effect:[2]}],description:`Unacceptably low spawn rate`},
         {name:'Embodimental Destabilization',life:121,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:291,effect:[16]},{type:292,effect:[9]},{type:293,effect:[10,5]},{type:294,effect:[2,2]},{type:520,effect:[8,2,2]}],description:`This is getting out of hand!`},
         {name:'Dimension Wanderer',life:360,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:296,effect:[15]},{type:300,effect:[2]},{type:297,effect:[9,1]},{type:298,effect:[9,1]},{type:299,effect:[9,1]}],description:`Literally a copypaste of Chronos`},
-        {name:'Golden Duck',life:38,behavior:16,spec:[],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
+        {name:'Golden Duck',life:38,behavior:29,spec:[31],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
         {name:'Management Shotgunner',life:146,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:364,effect:[24,3,1,'Electrocuted']},{type:365,effect:[7,2]}],description:`At least he doesn't OHKO`},
         {name:'Management Light Infantry',life:135,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:367,effect:[6]},{type:368,effect:[10,1]}],description:`How can he dodge with that armor?`},
         {name:'Gangster Assassin',life:72,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:369,effect:[22,1]}],description:`Good at stabbing`},
-        {name:'Ducky Donka',life:48,behavior:2,spec:[0],move:{type:0,speed:1},attack:[{type:370,effect:[2,2]}],description:`Legit`},
-        {name:'Ducky McDuff',life:48,behavior:2,spec:[0],move:{type:0,speed:1},attack:[{type:371,effect:[2,2]}],description:`Probably not legit`},
-        {name:'Sick Duck',life:13,behavior:2,spec:[],move:{type:2,speed:1},attack:[{type:394,effect:[2,1]},{type:5,effect:[1,'Cough']}],description:`Not referencing real events I promise`},
+        {name:'Ducky Donka',life:48,behavior:2,spec:[0,31],move:{type:0,speed:1},attack:[{type:370,effect:[2,2]}],description:`Legit`},
+        {name:'Ducky McDuff',life:48,behavior:2,spec:[0,31],move:{type:0,speed:1},attack:[{type:371,effect:[2,2]}],description:`Probably not legit`},
+        {name:'Sick Duck',life:13,behavior:2,spec:[31],move:{type:2,speed:1},attack:[{type:394,effect:[2,1]},{type:5,effect:[1,'Cough']}],description:`Not referencing real events I promise`},
         {name:'Spirit of Wealth',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Seeing dollar signs`},
         {name:'Spirit of Elegance',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Who needs Max Health?`},
         {name:'Puffball',life:14,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:396,effect:[4,8]},{type:6,effect:[6]}],description:`Strangely fluffy`},
@@ -246,8 +246,8 @@ types={
         {name:'Shield Prison Guard',life:62,behavior:0,spec:[7],move:{type:0,speed:1},attack:[{type:399,effect:[8,10]},{type:353,effect:[12,1]}],description:`Not as good as riot police`},
         {name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:417,effect:[10]},{type:418,effect:[10]}],description:`Poor rotational alignment`},
         {name:'Graphite Block',life:30,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:426,effect:[1]},{type:30,effect:[6,6]},{type:396,effect:[6,6]}],description:`Can be made into a packager`},
-        {name:'Zombie Duck',life:10,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[6]},{type:31,effect:[3]}],description:`You again?`},
-        {name:'Pistol Duck',life:24,behavior:0,spec:[],move:{type:1,speed:1},attack:[{type:236,effect:[3]}],description:`Brought a gun to... a gun fight?`},
+        {name:'Zombie Duck',life:10,behavior:0,spec:[31],move:{type:0,speed:1},attack:[{type:1,effect:[6]},{type:31,effect:[3]}],description:`You again?`},
+        {name:'Pistol Duck',life:24,behavior:0,spec:[31],move:{type:1,speed:1},attack:[{type:236,effect:[3]}],description:`Brought a gun to... a gun fight?`},
         {name:'Hit Squad',life:36,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:4,effect:[12]},{type:427,effect:[9,1]},{type:428,effect:[9,1]}],description:`Take him out!`},
         {name:'Old Konaian',life:45,behavior:1,spec:[1],move:{type:14,speed:1},attack:[{type:429,effect:[13]},{type:430,effect:[9,2]}],description:`Classic style`},
         {name:'Caporegime',life:37,behavior:3,spec:[0],move:{type:12,speed:1},attack:[{type:431,effect:[2,'Hit Squad']},{type:21,effect:[1]}],description:`Won't do it himself`},
@@ -264,7 +264,7 @@ types={
         {name:'Big Bounce',life:81,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:10,effect:[12]},{type:447,effect:[10]},{type:39,effect:[1,'Bouncer']}],description:`Bounces you hard`},
         {name:'Pinstripe',life:123,behavior:0,spec:[0],move:{type:1,speed:1},attack:[{type:444,effect:[3]},{type:445,effect:[13]},{type:446,effect:[9]}],description:`Purchased a machine gun`},
         {name:'Lost Management Officer',life:44,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:18,effect:[2]},{type:81,effect:[8,3,'Dazed']}],description:`Wishes his subordinates were here`},
-        {name:'Ducksquad',life:20,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[2]}],description:`Duck with purpose`},
+        {name:'Ducksquad',life:20,behavior:2,spec:[31],move:{type:0,speed:1},attack:[{type:2,effect:[2]}],description:`Duck with purpose`},
         {name:'Lockdown',life:216,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:111,effect:[2]},{type:98,effect:[24]},{type:407,effect:[5]},{type:408,effect:[27,9]},{type:409,effect:[22,11]}],description:`Stay in jail`},
         {name:'Crusader',life:109,behavior:21,spec:[0],move:{type:0,speed:1},attack:[{type:342,effect:[8,2]},{type:6,effect:[12]},{type:344,effect:[15]},{type:29,effect:[11]},{type:347,effect:[15]}],description:`Two millennia late to the party`},
         {name:'Mini Puffball',life:1,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:16,effect:[5]},{type:4,effect:[6]}],description:`Apparently fluffy`},
@@ -291,13 +291,15 @@ types={
         {name:'Vengeful Speed',life:182,behavior:1,spec:[1],move:{type:0,speed:2},attack:[{type:11,effect:[3]},{type:77,effect:[4]},{type:367,effect:[6]},{type:380,effect:[8]}],description:`PVZ Fusion looking`},
         {name:'Volt King',life:162,behavior:6,spec:[0],move:{type:0,speed:2},attack:[{type:497,effect:[6]},{type:59,effect:[10]},{type:45,effect:[6]},{type:53,effect:[10,1,'Electrocuted']},{type:5,effect:[1,'Electrocuted']}],description:`One with nothing`},
         {name:'Big Bush Thing',life:36,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:28,effect:[10]},{type:110,effect:[5,5]},{type:111,effect:[4]}],description:`Preparing his child for greatness`},
-        {name:'Fat Duck',life:40,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[3]},{type:109,effect:[5]}],description:`Hamburger`},
+        {name:'Fat Duck',life:40,behavior:2,spec:[31],move:{type:0,speed:1},attack:[{type:2,effect:[3]},{type:109,effect:[5]}],description:`Hamburger`},
         {name:'HVM Corporal',life:134,behavior:0,spec:[0],move:{type:1,speed:1},attack:[{type:49,effect:[15]},{type:541,effect:[13,2]}],description:`Never implicated`},
         {name:'General Zaroff',life:87,behavior:0,spec:[0],move:{type:2,speed:2},attack:[{type:81,effect:[10,1,'Hemorrhage']},{type:81,effect:[10,1,'Convulsive']},{type:81,effect:[10,1,'Hazard']}],description:`Loves his games`},
         {name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:543,effect:[14,1]},{type:544,effect:[12,1]},{type:545,effect:[16,1]}],description:`Why do enemies award you now?`},
-        {name:'Duck Miner',life:18,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:542,effect:[12,1]}],description:`Is this even legal?`},
-        {name:'Screen Door Duck',life:20,behavior:0,spec:[9],move:{type:0,speed:1},attack:[{type:3,effect:[4]}],description:`Robbed a suburban home`},
+        {name:'Duck Miner',life:18,behavior:10,spec:[31],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:542,effect:[12,1]}],description:`Is this even legal?`},
+        {name:'Screen Door Duck',life:20,behavior:0,spec:[9,31],move:{type:0,speed:1},attack:[{type:3,effect:[4]}],description:`Robbed a suburban home`},
         {name:'Hunterbob',life:100,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:303,effect:[22,2]}],description:`8 years of shooting ducks`},
+        {name:'Battle Dummy',life:80,behavior:28,spec:[],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Literally doesn't attack`},
+        {name:'Elite Dummy',life:160,behavior:28,spec:[18],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`No proven training effect`},
         //mark enemy
 
         {name:'Prisoner Informant',life:28,behavior:1,spec:[22],move:{type:0,speed:1},attack:[{type:96,effect:[5]},{type:97,effect:[5]},{type:4,effect:[10]}],description:`Whose side is he on?`},
@@ -306,13 +308,13 @@ types={
         
         {name:'Inconsistent',life:69,behavior:0,spec:[],move:{type:5,speed:1},attack:[{type:245,effect:[6]},{type:245,effect:[9]}],description:`Nice!`},
         {name:'Latency',life:13,behavior:0,spec:[],move:{type:1,speed:5},attack:[{type:1,effect:[5]}],description:`...`},
-        {name:'Void Duck',life:120,behavior:2,spec:[1],move:{type:0,speed:1},attack:[{type:2,effect:[8]},{type:5,effect:[3,'Dazed']}],description:`Got spam-clicked on`},
+        {name:'Void Duck',life:120,behavior:2,spec:[1,31],move:{type:0,speed:1},attack:[{type:2,effect:[8]},{type:5,effect:[3,'Dazed']}],description:`Got spam-clicked on`},
         
         {name:'Embodimental Element',life:51,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[8]},{type:31,effect:[5]},{type:294,effect:[2,2]}],description:`Tandemaus`},
         {name:'Kugelblitz Particle',life:31,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:374,effect:[7,1]},{type:375,effect:[7,1]}],description:`He's smol`},
         {name:'Pure Swordsman',life:30,behavior:1,spec:[0],move:{type:0,speed:2},attack:[{type:107,effect:[6,1]}],description:`Appointed up`},
         
-        {name:'Duckforce',life:25,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:19,effect:[3]},{type:38,effect:[6]},{type:5,effect:[1,'Dazed']}],description:`Elite assault duck`},
+        {name:'Duckforce',life:25,behavior:2,spec:[31],move:{type:0,speed:1},attack:[{type:19,effect:[3]},{type:38,effect:[6]},{type:5,effect:[1,'Dazed']}],description:`Elite assault duck`},
         {name:'Shield Particle',life:10,behavior:5,spec:[],move:{type:0,speed:1},attack:[{type:16,effect:[5]},{type:4,effect:[10]}],description:`They shall return`},
         {name:'Flame',life:5,behavior:5,spec:[],move:{type:0,speed:2},attack:[{type:22,effect:[2,1,'Burn']},{type:6,effect:[4]}],description:`Very annoying`},
         {name:'Hexaghost Orb',life:16,behavior:5,spec:[],move:{type:0,speed:0},attack:[{type:54,effect:[4,1,'Burn']},{type:4,effect:[6]},{type:70,effect:[5]}],description:`Should probably kill it`},
@@ -334,7 +336,7 @@ types={
         {name:'Zenith Eye E',life:37,behavior:0,spec:[0],move:{type:2,speed:1},attack:[{type:483,effect:[8,2]}],description:`surely`},
         {name:'Zenith Eye F',life:37,behavior:0,spec:[0],move:{type:2,speed:1},attack:[{type:484,effect:[8,2]}],description:`break`},
         
-        {name:'General Duckion',life:175,behavior:11,spec:[0,3,2],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:39,effect:[2,'Duckforce']},{type:10,effect:[10]},{type:465,effect:[10,10]},{type:40,effect:[3]}],description:`Duck leader`},
+        {name:'General Duckion',life:175,behavior:11,spec:[0,3,2,31],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:39,effect:[2,'Duckforce']},{type:10,effect:[10]},{type:465,effect:[10,10]},{type:40,effect:[3]}],description:`Duck leader`},
         {name:'Slime Boss',life:90,behavior:0,spec:[5,6,2],move:{type:0,speed:1},attack:[{type:403,effect:[11]},{type:53,effect:[10,1,'Stuck']},{type:54,effect:[15,1,'Stuck']},{type:48,effect:[12]},{type:55,effect:[2]}],description:`Very fat slime`},
         {name:'Slow King',life:135,behavior:6,spec:[2],move:{type:0,speed:1},attack:[{type:56,effect:[6]},{type:38,effect:[18]},{type:59,effect:[7]},{type:60,effect:[10,1,'Tired']},{type:57,effect:[]}],description:`King of nothing`},
         {name:'Donu',life:75,behavior:0,spec:[0,12],move:{type:0,speed:1},attack:[{type:26,effect:[1]},{type:59,effect:[5]}],description:`Not so yummy`},
@@ -342,7 +344,7 @@ types={
         {name:'Hexaghost Core',life:96,behavior:4,spec:[0,2],move:{type:0,speed:0},attack:[{type:71,effect:[10]},{type:72,effect:[12,1]},{type:39,effect:[2,'Flame']},{type:73,effect:[8,1,'Burn']},{type:74,effect:[1,'Burn']},{type:21,effect:[]}],description:`Controls the boss`},
         {name:'Wiz',life:140,behavior:0,spec:[0,2],move:{type:7,speed:1},attack:[{type:200,effect:[8]},{type:425,effect:[9]},{type:155,effect:[1,'Buried']}],description:`Learned some sick moves`},
         {name:'Thoughtless',life:144,behavior:17,spec:[0],move:{type:0,speed:1},attack:[{type:147,effect:[5]},{type:404,effect:[12,1]},{type:405,effect:[9,3]},{type:83,effect:[10,1,'Trough']}],description:`No brain lol`},
-        {name:'The Looker',life:125,behavior:19,spec:[0],move:{type:0,speed:1},attack:[{type:21,effect:[]},{type:468,effect:[7,2]},{type:405,effect:[8,8]},{type:471,effect:[10]}],description:`Does he see?`},
+        {name:'The Looker',life:125,behavior:19,spec:[0,31],move:{type:0,speed:1},attack:[{type:21,effect:[]},{type:468,effect:[7,2]},{type:405,effect:[8,8]},{type:471,effect:[10]}],description:`Does he see?`},
         
         {name:'Roger Reviv',life:320,behavior:4,spec:[0,2],move:{type:0,speed:1},attack:[{type:43,effect:[20,2]},{type:46,effect:[15,3]},{type:44,effect:[10,2]},{type:45,effect:[5]},{type:39,effect:[1,'Cartel']}],description:`Cartel leader`},
         {name:'Sharpshot',life:330,behavior:0,spec:[0,4,2],move:{type:1,speed:1},attack:[{type:47,effect:[6]},{type:48,effect:[12]},{type:49,effect:[8]},{type:51,effect:[6]},{type:50,effect:[5,1]}],description:`Gunning for a promotion`},
@@ -390,7 +392,7 @@ types={
         //{name:'-h Eternal Judge',life:666,behavior:0,spec:[0,2],move:{type:0,speed:1},attack:[{type:356,effect:[]},{type:357,effect:[5]},{type:358,effect:[13,1,'Trial']},{type:359,effect:[66]}],description:`Fine... I'll do it myself`},
         
         //{name:'Legacy',life:113,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:278,effect:[14,2]},{type:279,effect:[17,2]},{type:405,effect:[24,2]}],description:`Just you wait...`},
-        //{name:'General Duckion',life:175,behavior:0,spec:[0,3,2],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:40,effect:[3]},{type:39,effect:[2,'Duckforce']},{type:41,effect:[6]},{type:465,effect:[10,10]},{type:42,effect:[6]}],description:`Duck leader`},
+        //{name:'General Duckion',life:175,behavior:0,spec:[0,3,2,31],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:40,effect:[3]},{type:39,effect:[2,'Duckforce']},{type:41,effect:[6]},{type:465,effect:[10,10]},{type:42,effect:[6]}],description:`Duck leader`},
         //{name:'Rewriter',life:750,behavior:0,spec:[0,2],move:{type:1,speed:1},attack:[{type:244,effect:[]},{type:72,effect:[36,2]},{type:191,effect:[8]},{type:192,effect:[18]},{type:301,effect:[]},{type:193,effect:[32,1]},{type:194,effect:[15,3,'Dazed']},{type:195,effect:[27]},{type:302,effect:[]},{type:39,effect:[1,'Nil']},{type:189,effect:[6,'Glitch','Glitched Giant']}],description:`Well actually... no`},
         //{name:'Vengeful',life:70,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:211,effect:[8]},{type:212,effect:[7]},{type:213,effect:[6]},{type:214,effect:[9]},{type:210,effect:[1]}],description:`Remember last time?`},
         //{name:'Defective Robot A',life:64,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]}],description:`Badly produced soldier`},
@@ -410,7 +412,8 @@ types={
         //{name:'Big Slimoid',life:54,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[18]},{type:32,effect:[9,1,'Glued']},{type:33,effect:[2]}],description:`Recursion`},
         //{name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]},{type:539,effect:[4,'Fear']}],description:`One hundred years of solitude`},
         //{name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:275,effect:[14]},{type:276,effect:[12]},{type:277,effect:[16]}],description:`Why do enemies award you now?`},
-        //{name:'Duck Miner',life:18,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:542,effect:[10,1]},{type:546,effect:[10]}],description:`Is this even legal?`},
+        //{name:'Duck Miner',life:18,behavior:0,spec:[31],move:{type:0,speed:1},attack:[{type:542,effect:[10,1]},{type:546,effect:[10]}],description:`Is this even legal?`},
+        //{name:'Golden Duck',life:38,behavior:16,spec:[31],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -490,10 +493,10 @@ types={
         {name:'AllyMonkey',life:24,behavior:0,spec:[17],move:{type:0,speed:2},attack:[{type:11,effect:[2]}],description:`Your best friend`},
         {name:'Antizone',life:100,behavior:0,spec:[],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Basically indestructable`},
         {name:'L',life:6,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:136,effect:[6]}],description:`LOBSTER!`},
-        {name:'-h Fat Duck',life:40,behavior:2,spec:[17],move:{type:0,speed:1},attack:[{type:2,effect:[3]},{type:109,effect:[5]}],description:`Hotdog taco hamburger`},
+        {name:'-h Fat Duck',life:40,behavior:2,spec:[17,31],move:{type:0,speed:1},attack:[{type:2,effect:[3]},{type:109,effect:[5]}],description:`Hotdog taco hamburger`},
         {name:'Man',life:16,behavior:0,spec:[17],move:{type:0,speed:1},attack:[{type:21,effect:[]}],description:`Small brain?`},
         {name:'Yes Man',life:12,behavior:0,spec:[],move:{type:2,speed:1},attack:[{type:366,effect:[1]}],description:`Can't make decisions`},
-        {name:'Bowler Duck',life:48,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[4]},{type:4,effect:[14]}],description:`He's broke, actually`},
+        {name:'Bowler Duck',life:48,behavior:2,spec:[31],move:{type:0,speed:1},attack:[{type:2,effect:[4]},{type:4,effect:[14]}],description:`He's broke, actually`},
         
         {name:'Medic',life:20,behavior:0,spec:[13],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Not a combat man`},
         {name:'Smith',life:20,behavior:0,spec:[14],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Walking rest site`},
@@ -1418,7 +1421,7 @@ types={
         {name:'Barbcoin',internal:'Random Value',id:321,rarity:-2,list:0,mtg:0,world:[0,3],description:'The Sell Value of This\nRelic is Dynamic'},
         {name:'Gaming Console',internal:'Glitched Cards',id:322,rarity:-2,list:0,mtg:0,world:[0,3],description:'Glitched Cards Can Appear'},
         {name:'SCT Parts',internal:'Click to Block',id:323,rarity:-2,list:0,mtg:0,world:[0,3],description:'Click to Add 15 Block\n1 Use Per Encounter'},
-        {name:'Managerial History',internal:'Click For Energy',id:324,rarity:-2,list:0,mtg:1,world:[0,3],description:'Click to Gain 2 Energy\n1 Use Per Encounter'},
+        {name:'Dharmatic Sutra',internal:'Click For Energy',id:324,rarity:-2,list:0,mtg:1,world:[0,3],description:'Click to Gain 2 Energy\n1 Use Per Encounter'},
         {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:325,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Rest Site'},
         {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:326,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Shop'},
         {name:'Bottled Firefly',internal:'6 Card 3 Damage All',id:327,rarity:-2,list:0,mtg:0,world:[0,3],description:'Deal 3 Damage to All Enemies\nAfter Playing 6 Cards,\nTriggers Once Per Turn'},
@@ -1477,7 +1480,7 @@ types={
         {name:'The Order',internal:'Ascending Cost Mana',id:375,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (N) When You Play\n3 Cards With Ascending Cost'},
         {name:'The Trail',internal:'3 Cost Mana',id:376,rarity:2,list:0,mtg:2,world:[0,3],description:'Cards Costing 3 or More\nGive (N) When Played'},
         {name:'Frozen Frog',internal:'Extra Mana Double Damage',id:377,rarity:2,list:0,mtg:2,world:[0,3],description:'When You End Your Turn With\n3 or More Mana, Your Next\nAttack Played Deals Double Damage'},
-        {name:'Managerial History',internal:'Click For Mana',id:378,rarity:-1,list:0,mtg:2,world:[0,3],description:'Click to Gain (E) (E) (E)\n1 Use Per Encounter'},
+        {name:'Dharmatic Sutra',internal:'Click For Mana',id:378,rarity:-1,list:0,mtg:2,world:[0,3],description:'Click to Gain (E) (E) (E)\n1 Use Per Encounter'},
         {name:'Kinetic Converter',internal:'Low Play Mana',id:379,rarity:2,list:0,mtg:2,world:[0,3],description:'When You Play Less Than 4 Cards,\nGain (R) Next Turn'},
         
         {name:'Medicine Cabinet',internal:'Turn 1 Mana/Turn 2 Heal/Turn 3 Temporary Strength',id:380,rarity:2,list:0,mtg:2,world:[0,3],description:'Gain (E) on Turn 1\nHeal 2 Health on Turn 2\nGain 3 Temporary Strength on Turn 3'},
@@ -1702,7 +1705,7 @@ types={
 
         {name:'Dampening Sphere',internal:'No Retain Block',id:580,rarity:3,list:0,mtg:0,world:[0,3],description:'Enemies Can Never Retain Block'},
         {name:'Festival Pole',internal:'Rest Transform',id:581,rarity:2,list:0,mtg:0,world:[0,2],description:'Can Transform Cards\nWhen Resting'},
-        {name:'Quantum Quadrilateral',internal:'Quantum Card',id:582,rarity:3,list:0,mtg:0,world:[0,3],description:'Add Any Random Card to\nHand at the Start of Combat\nIt Retains and Transforms Until Played'},
+        {name:'Quantum Quadrilateral',internal:'Quantum Card',id:582,rarity:-2,list:0,mtg:0,world:[0,3],description:'Add Any Random Card to\nHand at the Start of Combat\nIt Retains and Transforms Until Played'},
         {name:'Merchant Monocle',internal:'Buy Rare Get Common',id:583,rarity:3,list:0,mtg:0,world:[0,2],description:'After Purchasing a Rare Card or Relic,\na Common One Becomes Free'},
         {name:'Cheese Board',internal:'2 Max HP / Starting Temporary Strength',id:584,rarity:0,list:0,mtg:0,world:[0,3],description:'When Taken, Gain 2 Max HP\nGain 2 Temporary Strength on Turn 1'},
         {name:'Appraisal Glass',internal:'Item Sell Value',id:585,rarity:3,list:0,mtg:0,world:[0,2],description:'Selling Items Gives\n5x More Currency'},
@@ -1784,6 +1787,12 @@ types={
         {name:'Tin Pan',internal:'6 Turn Draw',id:654,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 1 Card\nEvery 6 Turns'},
         {name:'Slim Hat',internal:'Weak Shop Energy',id:655,rarity:-2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy After\nEntering a Shop'},
         {name:'Slim Hat',internal:'Weak Shop Mana',id:656,rarity:-2,list:0,mtg:2,world:[0,2],description:'Gain (N) (N) (N) After\nEntering a Shop'},
+        {name:'Card Order Slip',internal:'World 3 Card',id:657,rarity:-2,list:0,mtg:0,world:[0,3],description:'Receive a Card in World 3'},
+        {name:'Relic Order Slip',internal:'World 3 Relic',id:658,rarity:-2,list:0,mtg:0,world:[0,3],description:'Receive a Relic in World 3'},
+        {name:'Greyed Insignia',internal:'Robot Damage',id:659,rarity:-2,list:0,mtg:0,world:[0,3],description:'Deal 6 More\nDamage to Robots'},
+
+        {name:'Managerial History',internal:'Attack Respawn',id:660,rarity:-2,list:0,mtg:1,world:[0,3],description:'At the Start of Your Turn,\nPut a Random Attack in Your\nDiscard Pile in Your Hand'},
+        {name:'Brightbulb',internal:'Basic Draw 2',id:661,rarity:-1,list:0,mtg:1,world:[0,3],description:'Draw 2 More\nCards Every Turn'},
 
         //mark mtg mark r
     ],item:[
@@ -1954,7 +1963,7 @@ types={
         {name:'Mundane Dust',internal:'Nothing',id:1011,rarity:-1,list:-1,menu:false,temp:true,mtg:0,description:'No Effect'},
         {name:'Cream Paper',internal:'Sanae Card',id:1012,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Choose a Sanae Card\nto Add to Deck'},
         {name:'Pink Paper',internal:'Sakura Card',id:1013,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Choose a Sakura Card\nto Add to Deck'},
-        {name:'Quality Coffee',internal:'3 Energy/Draw and Upgrade 3',id:1014,rarity:-2,list:-1,menu:false,temp:false,mtg:1,description:'Gain 3 Energy,\nDraw and Upgrade 3 Cards'},
+        {name:'Quality Coffee',internal:'3 Energy/Draw and Upgrade 3',id:1014,rarity:-1,list:-1,menu:false,temp:false,mtg:1,description:'Gain 3 Energy,\nDraw and Upgrade 3 Cards'},
         {name:'Energy Drink',internal:'2 Mana',id:1015,rarity:3,list:0,menu:false,temp:true,mtg:2,description:'Gain (E) (E)\nTemporary'},
         {name:'Quality Coffee',internal:'4 Mana/Draw and Upgrade 3',id:1016,rarity:-1,list:-1,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E) (E),\nDraw and Upgrade 3 Cards'},
         {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Energy, Draw 1',id:1017,rarity:-1,list:-1,menu:false,temp:true,mtg:1,description:'Deal [9D] to a Random Enemy,\nGain 1 Energy, Draw 1 Card'},
@@ -1983,6 +1992,8 @@ types={
 
         {name:'Grimroire Page',internal:'Rare Discover',id:1030,rarity:-2,list:-1,menu:true,temp:false,mtg:1,description:'Discover a Rare Card\nFrom Any Character\nIt Costs 0'},
         {name:'Duck Pills',internal:'Pain Discard Pull',id:1031,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Put a Card in Discard\nPile in Your Hand\nLose 4 Health'},
+        {name:'Warm Tea',internal:'Draw and Upgrade 3 Free',id:1032,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Draw and Upgrade 3 Cards\nThey Cost 0'},
+        {name:'Hot Tea',internal:'3 Strength/Draw and Upgrade 3 Free',id:1033,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Gain 3 Strength\nDraw and Upgrade 3 Cards\nThey Cost 0'},
 
         //mark i
     ],color:{
@@ -4451,6 +4462,26 @@ types={
             ],ally:[
             ],
         },{
+            level:['Basic 3'],class:0,world:-1,
+            name:'Elite Dummy',
+            player:{position:[[{x:1,y:1}],[{x:2,y:1},{x:1,y:2}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Elite Dummy'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Basic 3'],class:0,world:-1,
+            name:'Battle Dummy',
+            player:{position:[[{x:1,y:1}],[{x:2,y:1},{x:1,y:2}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Battle Dummy'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
             level:['Dihole 5'],class:0,world:-1,
             name:'Duck Hunt Reverse',
             player:{position:[[{x:4,y:4}],[{x:4,y:3},{x:3,y:4}]]},
@@ -6209,6 +6240,17 @@ types={
             ],assaultReinforce:[
             ],ally:[
                 {position:{x:1,y:2},name:'Ducky McDuff'},
+            ],
+        },{
+            level:['Dual Induction 3'],class:0,world:-1,
+            name:`Ducky's Chocolate Experience (3)`,
+            player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
+            enemy:[
+                {position:{x:1,y:2},name:'Ducky McDuff'},
+                {position:{x:5,y:2},name:'Ducky Donka'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
             ],
         },{
             level:['Rooftop 5'],class:0,world:-1,
@@ -9655,9 +9697,9 @@ When they are hit, their armor decreases by 1.`,
         {name:'General Zaroff',desc:'Replace Fatigue With Hazard'},
         {name:'Duck Miner',desc:'You Cannot Add Less Than 5 Block'},
         {name:'Screen Door Duck',desc:'You Cannot Gain Armor or Metallicize'},
-        {name:'Hunterbob',desc:'You Cannot Gain Strength'},//280
-        //{name:'',desc:'You Cannot Gain Dexterity'},
-        //these are totally fine mods but unfortunately i ran out of names
+        {name:'Battle Dummy',desc:'You Cannot Gain Strength'},//280
+        {name:'Elite Dummy',desc:'You Cannot Gain Dexterity'},
+        {name:'Hunterbob',desc:'Deal 4 Less Damage to Ducks'},
 
         //mark mod
     ],deckmode:[

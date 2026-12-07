@@ -11401,8 +11401,8 @@ combatant.prototype.display=function(){
                 if(this.name=='Bowler Duck'&&this.trigger.display.hat){
                     /*this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
                     this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)*/
-                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.helmet)
-                    this.layer.stroke(...this.flashColor(this.color.hat[1]),this.fade*this.fades.helmet)
+                    this.layer.fill(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
+                    this.layer.stroke(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
                     this.layer.strokeWeight(2)
                     this.layer.line(-15,-45,15,-45)
                     this.layer.quad(-11,-45,11,-45,8,-51,-8,-51)
@@ -11410,8 +11410,8 @@ combatant.prototype.display=function(){
                 if(this.name=='Ducky Donka'&&this.trigger.display.hat){
                     /*this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
                     this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)*/
-                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.helmet)
-                    this.layer.stroke(...this.flashColor(this.color.hat[1]),this.fade*this.fades.helmet)
+                    this.layer.fill(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
+                    this.layer.stroke(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
                     this.layer.strokeWeight(3)
                     this.layer.line(-13,-50,13,-50)
                     this.layer.quad(-7,-50,7,-50,7,-60,-7,-60)
@@ -11419,8 +11419,8 @@ combatant.prototype.display=function(){
                 if(this.name=='Ducky McDuff'&&this.trigger.display.hat){
                     /*this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)
                     this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade*this.fades.hat)*/
-                    this.layer.fill(...this.flashColor(this.color.hat[0]),this.fade*this.fades.helmet)
-                    this.layer.stroke(...this.flashColor(this.color.hat[1]),this.fade*this.fades.helmet)
+                    this.layer.fill(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
+                    this.layer.stroke(...this.flashColor(this.color.hat),this.fade*this.fades.hat)
                     this.layer.strokeWeight(3)
                     this.layer.line(-14,-48,14,-48)
                     this.layer.quad(-10,-48,10,-48,8.5,-57,-8.5,-57)
@@ -13914,7 +13914,8 @@ combatant.prototype.display=function(){
                             }
                         }
                     }
-                    this.layer.fill(this.flashColor(this.color.in)[0],this.flashColor(this.color.in)[1],this.flashColor(this.color.in)[2],this.fade*this.fades.body)
+                    //this.layer.fill(this.flashColor(this.color.in)[0],this.flashColor(this.color.in)[1],this.flashColor(this.color.in)[2],this.fade*this.fades.body)
+                    this.layer.fill(...this.flashColor(this.color.in),this.fade*this.fades.body)
                     this.layer.rect(0,-24,8,48,2)
                     this.layer.fill(...this.flashColor(this.color.out),this.fade*this.fades.body)
                     for(let a=0,la=15;a<la;a++){
@@ -13936,14 +13937,17 @@ combatant.prototype.display=function(){
             case 'Projector': case 'Shieldzone':
             case 'Projector+': case 'Shieldzone+':
                 if(this.trigger.display.light){
-                    this.layer.fill(this.flashColor(this.color.light)[0],this.flashColor(this.color.light)[1],this.flashColor(this.color.light)[2],this.fade*this.fades.light*0.1*this.anim.light)
+                    //this.layer.fill(this.flashColor(this.color.light)[0],this.flashColor(this.color.light)[1],this.flashColor(this.color.light)[2],this.fade*this.fades.light*0.1*this.anim.light)
+                    this.layer.fill(...this.flashColor(this.color.light),this.fade*this.fades.light*0.1*this.anim.light)
                     for(let a=0,la=10;a<la;a++){
                         this.layer.quad(-16,-16,16,-16,18+a,-28-a*2,-18-a,-28-a*2)
                     }
                 }
                 if(this.trigger.display.body){
-                    this.layer.fill(this.flashColor(this.color.in)[0],this.flashColor(this.color.in)[1],this.flashColor(this.color.in)[2],this.fade*this.fades.body)
-                    this.layer.stroke(this.flashColor(this.color.out)[0],this.flashColor(this.color.out)[1],this.flashColor(this.color.out)[2],this.fade*this.fades.body)
+                    /*this.layer.fill(this.flashColor(this.color.in)[0],this.flashColor(this.color.in)[1],this.flashColor(this.color.in)[2],this.fade*this.fades.body)
+                    this.layer.stroke(this.flashColor(this.color.out)[0],this.flashColor(this.color.out)[1],this.flashColor(this.color.out)[2],this.fade*this.fades.body)*/
+                    this.layer.fill(...this.flashColor(this.color.in),this.fade*this.fades.body)
+                    this.layer.stroke(...this.flashColor(this.color.out),this.fade*this.fades.body)
                     this.layer.strokeWeight(4)
                     this.layer.quad(-20,0,20,0,16,-16,-16,-16)
                     switch(this.name){
@@ -16041,6 +16045,56 @@ combatant.prototype.display=function(){
                             //this.layer.text(this.monologue.text[a],80*ls,-84-80*lc)
                             this.layer.text(this.monologue.text[a],160*ls,-34-130*lc)
                         }
+                    }
+                }
+            break
+            case 'Battle Dummy':
+                if(this.trigger.display.body){
+                    this.layer.fill(...this.flashColor(this.color.out),this.fade*this.fades.body)
+                    this.layer.rect(0,-24,8,48,2)
+                    this.layer.fill(...this.flashColor(this.color.in),this.fade*this.fades.body)
+                    this.layer.ellipse(0,-36,36,36)
+                    for(let a=0,la=2;a<la;a++){
+                        if(lcos(this.anim.direction-18+a*36)>0){
+                            this.layer.fill(...this.flashColor(this.color.hit),this.fade*this.fades.body)
+                            this.layer.ellipse(18*lsin(this.anim.direction-18+a*36),-36,4*lcos(this.anim.direction-18+a*36),4)
+                        }
+                    }
+                    if(lcos(this.anim.direction-24)&&lcos(this.anim.direction+24)>0){
+                        this.layer.stroke(...this.flashColor(this.color.hit),this.fade*this.fades.body)
+                        this.layer.strokeWeight(2)
+                        this.layer.noFill()
+                        this.layer.ellipse(9*lsin(this.anim.direction-24)+9*lsin(this.anim.direction+24),-36,24*abs(lsin(this.anim.direction-24)-lsin(this.anim.direction+24)),24)
+                    }
+                }
+            break
+            case 'Elite Dummy':
+                if(this.trigger.display.body){
+                    this.layer.fill(...this.flashColor(this.color.out),this.fade*this.fades.body)
+                    this.layer.rect(0,-24,8,48,2)
+                    this.layer.fill(...this.flashColor(this.color.in),this.fade*this.fades.body)
+                    this.layer.ellipse(0,-36,36,36)
+                    for(let a=0,la=2;a<la;a++){
+                        if(lcos(this.anim.direction-18+a*36)>0){
+                            this.layer.fill(...this.flashColor(this.color.hit),this.fade*this.fades.body)
+                            this.layer.ellipse(18*lsin(this.anim.direction-18+a*36),-36,4*lcos(this.anim.direction-18+a*36),4)
+                        }
+                    }
+                    this.layer.stroke(...this.flashColor(this.color.hit),this.fade*this.fades.body)
+                    this.layer.strokeWeight(1.5)
+                    this.layer.noFill()
+                    for(let a=0,la=2;a<la;a++){
+                        if(lcos(this.anim.direction-21+a*42)>0&&lcos(this.anim.direction-15+a*30)>0){
+                            this.layer.line(18*lsin(this.anim.direction-21+a*42),-40,18*lsin(this.anim.direction-15+a*30),-38.5)
+                        }
+                    }
+                    if(lcos(this.anim.direction-15)&&lcos(this.anim.direction+15)>0){
+                        this.layer.strokeWeight(2)
+                        this.layer.arc(9*lsin(this.anim.direction-15)+9*lsin(this.anim.direction+15),-30,15*abs(lsin(this.anim.direction-15)-lsin(this.anim.direction+15)),10,-135,-45)
+                    }
+                    if(lcos(this.anim.direction-24)&&lcos(this.anim.direction+24)>0){
+                        this.layer.strokeWeight(2)
+                        this.layer.ellipse(9*lsin(this.anim.direction-24)+9*lsin(this.anim.direction+24),-36,24*abs(lsin(this.anim.direction-24)-lsin(this.anim.direction+24)),24)
                     }
                 }
             break

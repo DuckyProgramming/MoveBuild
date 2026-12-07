@@ -2902,7 +2902,7 @@ function upgrade(){
 function quickRelic(type,player=0){
 	current.relicManager.addRelic(type,player)
 }
-function quickItem(type,player){
+function quickItem(type,player=0){
 	current.itemManager.addItem(type,player)
 }
 function qi(name){
@@ -4135,7 +4135,7 @@ Uncommon: ${manager.listing.item[1].length}
 Rare: ${manager.listing.item[2].length}
 Temp: ${manager.listing.item[3].length}
 
-Event: ${types.item.filter(item=>item.rarity==-2||item.rarity==-3).length}`)
+Event: ${types.item.filter(item=>(item.rarity==-2||item.rarity==-3)&&item.mtg!=2).length}`)
 }
 function outItemCard(){
 	let set=[
@@ -4430,7 +4430,7 @@ Shop: ${manager.listing.relic[3].length}/${manager.listing.all[3].length}
 Boss: ${manager.listing.relic[4].length}/${manager.listing.all[4].length}
 Total: ${manager.listing.relic.reduce((a,c)=>a+c.length,0)}/${manager.listing.all.reduce((a,c)=>a+c.length,0)}
 
-Event: ${types.relic.filter(relic=>relic.rarity==-2||relic.rarity==-3).length}`)
+Event: ${types.relic.filter(relic=>(relic.rarity==-2||relic.rarity==-3)&&relic.mtg!=2).length}`)
 }
 function outSpec(level=0){
 	let totals=[]

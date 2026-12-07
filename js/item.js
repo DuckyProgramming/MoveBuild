@@ -1170,6 +1170,24 @@ class item{
                 case '12 Random Damage, 1 Energy, Draw 1': case '12 Random Damage, 1 Mana, Draw 1':
                     displaySymbol(this.layer,0,0,194,0,1,this.fade)
                 break
+                case 'Draw and Upgrade 3 Free':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,9,0,0.75,this.fade)
+                    displaySymbol(this.layer,4.5,0,7,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',-3,0)
+                break
+                case '3 Strength/Draw and Upgrade 3 Free':
+                    displaySymbol(this.layer,-9,0,11,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,9,0,0.5,this.fade)
+                    displaySymbol(this.layer,11,0,7,0,0.4,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-9,0)
+                    this.layer.text('3',6,0)
+                break
 
                 //mark p
             }

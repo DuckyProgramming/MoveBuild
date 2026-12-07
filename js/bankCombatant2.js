@@ -2731,7 +2731,7 @@ combatant.prototype.setupGraphics=function(direction){
                 break
             }
         break
-        case 'Spike Pillar': case 'Sticky Pillar':
+        case 'Spike Pillar': case 'Sticky Pillar': case 'Battle Dummy': case 'Elite Dummy':
         case 'Spike Pillar+': case 'Sticky Pillar+':
             this.anim={direction:direction}
             this.fades={body:1}
@@ -2742,6 +2742,9 @@ combatant.prototype.setupGraphics=function(direction){
             switch(this.name){
                 case 'Spike Pillar+': case 'Sticky Pillar+':
                     this.color={in:[200,195,190],out:[160,155,150],cap:[120,95,90]}
+                break
+                case 'Battle Dummy': case 'Elite Dummy':
+                    this.color={in:[200,195,190],out:[160,155,150],hit:[160,80,80]}
                 break
                 default:
                     this.color={in:[200,195,190],out:[160,155,150]}

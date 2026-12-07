@@ -844,7 +844,8 @@ class combatant{
                 this.statusEffect('Control',1)
             }
         }
-        if(this.name.includes('Duck')){
+        //if(this.name.includes('Duck')){
+        if(this.spec.includes(31)){
             if(this.battle.modded(22)){
                 this.life*=2
                 this.base.life*=2
@@ -1119,6 +1120,9 @@ class combatant{
             break
             case 'Duck Miner':
                 this.addBlock(diffUnfair?15:10)
+            break
+            case 'Battle Dummy':
+                this.statusEffect('Currency',50)
             break
         }
         //mark b
@@ -2348,7 +2352,7 @@ class combatant{
             case 'Spheron': case 'Flame': case 'Hexaghost Orb': case 'Hexaghost Core': case 'Host': case 'Host Drone': case 'Thornvine': case 'Keystone': case 'Spirit of Wealth': case 'Spirit of Elegance':
             case 'Bronze Orb A': case 'Bronze Orb B': case 'Sentry': case 'Flying Rock': case 'Repulsor': case 'Dead Shell': case 'Management Drone': case 'Personnel Carrier': case 'Louse': case 'Hwurmp':
             case 'Glimmerrer': case 'Antihwurmp': case 'Half Spikeball': case 'Snail': case 'Infested Prism': case 'Zenith Eye A': case 'Zenith Eye B': case 'Zenith Eye C': case 'Zenith Eye D': case 'Zenith Eye E':
-            case 'Zenith Eye F':
+            case 'Zenith Eye F': case 'Battle Dummy': case 'Elite Dummy':
             //this is two different chunks which both share absolutely no subparts
             case 'Wall': case 'Spike Pillar': case 'Projector': case 'Readout': case 'Strengthener': case 'Barbed Pillar': case 'Gun Rack': case 'Metal Box': case 'Upgrader': case 'Transformer':
             case 'Doubler': case 'Exhauster': case 'Teleporter Start': case 'Teleporter End': case 'Antizone': case 'Mirror Shield': case 'Exploding Wall': case 'Shieldzone': case 'Swap Wall': case 'Swarm Wall':
@@ -3006,6 +3010,12 @@ class combatant{
                         break
                         case 27:
                             this.intent=this.battle.tileManager.tiles.filter(tile=>tile.type.includes(7)).length<10?this.attack.length-1:modulo(this.turnsAlive-2,this.attack.length-1)
+                        break
+                        case 28:
+                            this.intent=this.turnsAlive>=3?1:0
+                        break
+                        case 29:
+                            this.intent=this.turnsAlive>=5?1:0
                         break
                     }
                     this.convertIntent()
@@ -4000,11 +4010,17 @@ class combatant{
                 if(this.block>0&&this.battle.relicManager.hasRelic(641,userCombatant.id)){
                     damage+=2*this.battle.relicManager.active[641][userCombatant.id+1]
                 }
+                if(this.spec.includes(19)&&this.battle.relicManager.hasRelic(659,userCombatant.id)){
+                    damage+=6*this.battle.relicManager.active[659][userCombatant.id+1]
+                }
                 if(distTargetCombatant(0,this,userCombatant)>=2&&this.battle.relicManager.hasRelic(175,userCombatant.id)){
                     damage+=3*this.battle.relicManager.active[175][userCombatant.id+1]
                 }
                 if(this.battle.relicManager.hasRelic(486,userCombatant.id)){
                     this.clearDefenseBuff()
+                }
+                if(this.spec.includes(31)&&this.battle.modded(28)){
+                    damage=max(min(damage,1),damage-4)
                 }
             }
             /*if(userCombatant.status.main[49]>0){
@@ -7878,7 +7894,7 @@ class combatant{
             case 'Discounter+': case 'Dexterizer+':
                 this.animSet.loop=0
             break
-            case 'Bronze Orb A': case 'Bronze Orb B': case 'Sentry': case 'Management Drone': case 'Personnel Carrier':
+            case 'Bronze Orb A': case 'Bronze Orb B': case 'Sentry': case 'Management Drone': case 'Personnel Carrier': case 'Battle Dummy': case 'Elite Dummy':
             //again, two entire sets with minimal animation
             case 'Wall': case 'Spike Pillar': case 'Turret': case 'Explosive Turret': case 'Multiturret': case 'Repulse Turret': case 'Machine Gun': case 'Barbed Pillar': case 'Miniturret': case 'Teleporter Start':
             case 'Teleporter End': case 'Antizone': case 'Mirror Shield': case 'Armored Turret': case 'Shotgun': case 'Exploding Wall': case 'Swarm Turret': case 'Megaturret': case 'Motor Turret': case 'Shieldzone':
@@ -8788,7 +8804,7 @@ class combatant{
                     break
                 }
             break
-            case 'Bronze Orb A': case 'Bronze Orb B': case 'Sentry': case 'Management Drone': case 'Personnel Carrier':
+            case 'Bronze Orb A': case 'Bronze Orb B': case 'Sentry': case 'Management Drone': case 'Personnel Carrier': case 'Battle Dummy': case 'Elite Dummy':
             //again, two sets with no animation
             case 'Wall': case 'Spike Pillar': case 'Turret': case 'Readout': case 'Explosive Turret': case 'Multiturret': case 'Barbed Pillar': case 'Repulse Turret': case 'Machine Gun': case 'Miniturret':
             case 'Teleporter Start': case 'Teleporter End': case 'Antizone': case 'Mirror Shield': case 'Armored Turret': case 'Shotgun': case 'Exploding Wall': case 'Swarm Turret': case 'Megaturret': case 'Motor Turret':
@@ -9238,7 +9254,7 @@ class combatant{
                                 case 16: this.layer.text('On Survival, Gain 25 Currency',40,305+ticker); break
                                 case 17: this.layer.text('Auto-Aims',40,305+ticker); break
                                 case 18: this.layer.text('On Defeat, Gain a Relic',40,305+ticker); break
-                                case 19: this.layer.text('Robot',40,305+ticker); break
+                                //case 19: this.layer.text('Robot',40,305+ticker); break
                                 case 20: this.layer.text('Attacks When You Play the First Card Each Turn',40,305+ticker); break
                                 case 21: this.layer.text('On Survival, Heal 15 HP\nand Gain 250 Currency',40,305+ticker); break
                                 case 22: this.layer.text('On Survival, Gain 100 Currency',40,305+ticker); break
@@ -9249,9 +9265,10 @@ class combatant{
                                 case 27: this.layer.text('On Survival, Upgrade a Card',40,305+ticker); break
                                 case 29: this.layer.text('Gains Abilities Based on Current Intent:\nBlock, Dodge, Counter, Moves When You Move',40,308+ticker); break
                                 case 30: this.layer.text('On Survival, Heal 10 HP',40,305+ticker); break
+                                case 31: this.layer.text('Duck',40,305+ticker); break
 
                             }
-                            ticker+=this.spec[a]==29?16:10
+                            ticker+=this.spec[a]==19||this.spec[a]==31?0:this.spec[a]==29?16:10
                         }
                     }
                     if(this.name=='Eternal Judge'||this.name=='-h Eternal Judge'){

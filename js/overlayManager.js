@@ -210,6 +210,9 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,21,[1,0])],//pick a character for locked archive
                     [new overlay(this.layer,this.battle,0,2,[133])],//make card delayed-costing, no return, 200
                     [new overlay(this.layer,this.battle,0,2,[68,0])],//make number cards ethereal, no return
+                    [new overlay(this.layer,this.battle,0,8,[2,0,2])],//new card to deck, return as order
+                    [new overlay(this.layer,this.battle,0,22,[2,[0,1],0])],//all common and uncommon relics, return as order
+                    [new overlay(this.layer,this.battle,0,32,[])],//new card to deck, three-card monte
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

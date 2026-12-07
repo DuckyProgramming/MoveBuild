@@ -2410,14 +2410,16 @@ class relic{
                 break
                 case 'Click to Block':
                     displaySymbol(this.layer,-6,0,27,0,1,this.fade)
-                    displaySymbol(this.layer,10,0,120,0,1,this.fade)
+                    //displaySymbol(this.layer,10,0,120,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,120,0,1.2,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('15',-6,0)
                 break
                 case 'Click For Energy':
                     displaySymbol(this.layer,-6,0,9,0,1,this.fade)
-                    displaySymbol(this.layer,10,0,120,0,1,this.fade)
+                    //displaySymbol(this.layer,10,0,120,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,120,0,1.2,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('2',-6,0)
@@ -2821,7 +2823,8 @@ class relic{
                 break
                 case 'Click For Mana':
                     displayMtgManaSymbol(this.layer,-6,0,6,0,0.8,this.fade,-1,[])
-                    displaySymbol(this.layer,10,0,120,0,1,this.fade)
+                    //displaySymbol(this.layer,10,0,120,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,120,0,1.2,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('3',-6,0)
@@ -4898,6 +4901,32 @@ class relic{
                     this.layer.text('$',0,10)
                     this.layer.textSize(10)
                     this.layer.text('3',0,-8)
+                break
+                case 'World 3 Card':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,97,0,1.2,this.fade)
+                break
+                case 'World 3 Relic':
+                    displaySymbol(this.layer,-7,0,1,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,0,97,0,1.2,this.fade)
+                break
+                case 'Robot Damage':
+                    displaySymbol(this.layer,0,0,201,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',0,0)
+                break
+                case 'Attack Respawn':
+                    displaySymbol(this.layer,0,-4,8,0,1,this.fade)
+                    displaySymbol(this.layer,0,-4,18,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,-4,5,0,0.4,this.fade)
+                    displaySymbol(this.layer,0,10,4,0,0.6,this.fade)
+                break
+                case 'Basic Draw 2':
+                    displaySymbol(this.layer,-7,-3,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,7,-3,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,10,4,0,0.6,this.fade)
                 break
 
                 //mark p

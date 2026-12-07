@@ -119,6 +119,17 @@ class itemManager{
     quantityItem(type,player){
         return this.items[player].filter(item=>item.type==type).length
     }
+    loseItem(type,player){
+        for(let a=0,la=this.items[player].length;a<la;a++){
+            if(this.items[player][a].type==type){
+                this.items[player][a].type=1
+                this.items[player][a].refresh()
+                this.total[player]--
+                return true
+            }
+        }
+        return false
+    }
     loseRandom(player){
         let possible=[]
         for(let a=0,la=this.items[player].length;a<la;a++){
@@ -275,6 +286,9 @@ class itemManager{
         for(let a=0,la=this.items[player].length;a<la;a++){
             this.addItem(type,player)
         }
+    }
+    getRandomItem(player){
+        return randin(this.items[player].filter(item=>item.type>1)).type
     }
     activateNode(){
         for(let a=0,la=this.tempEffectiveness.length;a<la;a++){
@@ -942,6 +956,13 @@ class itemManager{
                 this.battle.overlayManager.overlays[7][player].active=true
                 this.battle.overlayManager.overlays[7][player].activate()
                 userCombatant.loseHealth(4*effectiveness)
+            break
+            case 1032:
+                this.battle.cardManagers[player].drawAbstract(3*effectiveness,-1,32,[])
+            break
+            case 1033:
+                userCombatant.statusEffect('Strength',3*effectiveness)
+                this.battle.cardManagers[player].drawAbstract(3*effectiveness,-1,32,[])
             break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness

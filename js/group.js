@@ -3363,7 +3363,7 @@ class group{
                         &&!(effect==89&&(this.cards[b].level>=2||this.cards[b].class!=args[0]&&args[0]!=0||this.cards[b].spec.includes(37)||this.cards[b].id==args[1]))
                         &&!(effect==90&&(this.cards[b].class!=args[0]||this.cards[b].getCost(1)<=0||this.cards[b].spec.includes(5)||this.cards[b].spec.includes(41)||this.cards[b].spec.includes(55)||this.cards[b].spec.includes(59)||this.cards[b].spec.includes(60)))
                         &&!(effect==91&&this.cards[b].edition!=0)
-                        &&!(effect==92&&this.cards[b].class!=args[1])
+                        &&!((effect==92||effect==94)&&this.cards[b].class!=args[1])
                     ){
                         list.push(b)
                     }
@@ -3460,7 +3460,7 @@ class group{
                             }
                         }
                     break
-                    case 16:
+                    case 16: case 94:
                         if(massed&&this.id!=0){
                             //userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
                             for(let a=0,la=1+userCombatant.getStatus('Mass Pull Boost');a<la;a++){
@@ -3581,6 +3581,16 @@ class group{
                         this.cards[index].retain=true
                     break
                     case 37:
+                        if(massed&&this.id!=0){
+                            //userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+                            for(let a=0,la=1+userCombatant.getStatus('Mass Pull Boost');a<la;a++){
+                                this.cards[index].callPullEffect()
+                            }
+                            this.battle.cardManagers[this.player].reserve.parseDrawEffects(this.battle.cardManagers[this.player].hand)
+                            if(userCombatant.getStatus('Mass Pull Damage Random')>0){
+                                this.battle.combatantManager.randomEnemyEffect(3,[userCombatant.getStatus('Mass Pull Damage Random'),userCombatant.id])
+                            }
+                        }
                         this.send(args[0],index,index+1,6)
                     break
                     case 39:
@@ -3683,6 +3693,16 @@ class group{
                         this.cards[index].discardEffect.push(0)
                         return true
                     case 61: case 76:
+                        if(massed&&this.id!=0){
+                            //userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+                            for(let a=0,la=1+userCombatant.getStatus('Mass Pull Boost');a<la;a++){
+                                this.cards[index].callPullEffect()
+                            }
+                            this.battle.cardManagers[this.player].reserve.parseDrawEffects(this.battle.cardManagers[this.player].hand)
+                            if(userCombatant.getStatus('Mass Pull Damage Random')>0){
+                                this.battle.combatantManager.randomEnemyEffect(3,[userCombatant.getStatus('Mass Pull Damage Random'),userCombatant.id])
+                            }
+                        }
                         this.send(args[0],index,index+1,4)
                     break
                     case 64:
@@ -4933,6 +4953,11 @@ class group{
                                 this.battle.cardManagers[this.player].hand.copySelf(this.battle.cardManagers[this.player].hand.cards.length-1)
                             }
                         }
+                    break
+                    case 32:
+                        list[list.length-1]=upgradeCard(list[list.length-1])
+                        this.generalUpgrade(list[list.length-1])
+                        list[list.length-1].setCost(0,[0])
                     break
                 }
             }

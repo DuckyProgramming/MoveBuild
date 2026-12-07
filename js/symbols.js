@@ -21554,6 +21554,15 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.line(-6,-18,-4,-20)
             layer.line(-18,-6,-20,-4)
         break
+        case 201:
+            layer.stroke(0,fade)
+            layer.strokeWeight(3)
+            layer.noFill()
+            layer.rect(0,0,25,25)
+            layer.strokeWeight(6)
+            layer.point(-6,0)
+            layer.point(6,0)
+        break
         //mark g
     }
     layer.pop()
@@ -21756,4 +21765,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 198-Take Per Turn
 199-Cannot Add Block
 200-Dev Card
+201-Robot
 */

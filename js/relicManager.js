@@ -122,7 +122,7 @@ class relicManager{
                         this.detail[this.detail.length-1].push([0,0])
                     }
                 break
-                case 458: case 493:
+                case 458: case 493: case 657: case 658:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push([])
@@ -206,6 +206,9 @@ class relicManager{
                 possible.splice(index,1)
             }
         }
+    }
+    delist(relic){
+        this.listing.relic=this.listing.relic.map(a=>a.filter(b=>b!=relic))
     }
     addRelic(type,player){
         if(this.active[538][player+1]){
@@ -355,6 +358,9 @@ class relicManager{
             let possible=this.listing.relic[rarity].filter(relic=>(types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld))
             let index=floor(random(0,possible.length))
             //this.addRelic(possible[index],player)
+            if(this.listing.relic[rarity].includes(possible[index])){
+                this.listing.relic[rarity].splice(this.listing.relic[rarity].indexOf(possible[index]),1)
+            }
             res=possible[index]
         }
         if(this.battle.overlayManager.overlays[0][player].active){
@@ -984,6 +990,9 @@ class relicManager{
             case 631:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(3)
             break
+            case 661:
+                this.battle.cardManagers[player].drawAmount+=2
+            break
 
             //mark a
         }
@@ -1479,7 +1488,11 @@ class relicManager{
             case 631:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(3)
             break
+            case 661:
+                this.battle.cardManagers[player].drawAmount-=2
+            break
 
+            //mark l
         }
         this.deactivate(type,player)
         this.lost[player].push(type)
@@ -2723,6 +2736,11 @@ class relicManager{
                         this.battle.cardManagers[args[1]].draw(this.active[654][args[1]+1])
                     }
                 }
+                if(this.active[660][args[1]+1]>0){
+                    for(let a=0,la=this.active[660][args[1]+1];a<la;a++){
+                        this.battle.cardManagers[args[1]].randomEffect(3,94,[this.battle.cardManagers[args[1]].hand.cards,1])
+                    }
+                }
                 if(this.battle.modded(143)){
                     this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)
                 }
@@ -3284,6 +3302,22 @@ class relicManager{
                     if(this.active[346][a+1]>0&&args[0]!=4){
                         for(let b=0,lb=this.active[346][a+1];b<lb;b++){
                             this.battle.itemManager.addRandomItem(a)
+                        }
+                    }
+                    if(this.active[657][a+1]>0&&this.battle.nodeManager.world>=2){
+                        for(let b=0,lb=max(this.active[657][a+1],this.detail[657][a].length);b<lb;b++){
+                            this.battle.cardManagers[a].deck.add(...this.detail[657][a][b])
+                        }
+                        for(let b=0,lb=this.active[657][a+1];b<lb;b++){
+                            this.loseRelic(657,a)
+                        }
+                    }
+                    if(this.active[658][a+1]>0&&this.battle.nodeManager.world>=2){
+                        for(let b=0,lb=max(this.active[658][a+1],this.detail[658][a].length);b<lb;b++){
+                            this.addRelic(this.detail[658][a][b],a)
+                        }
+                        for(let b=0,lb=this.active[658][a+1];b<lb;b++){
+                            this.loseRelic(658,a)
                         }
                     }
                     switch(args[0]){
@@ -3964,8 +3998,8 @@ class relicManager{
                     if(args[1].includes(this.allRelics[a].rarity)&&(args[2]==1||this.active[this.allRelics[a].type][args[3]+1]<=0&&!this.relics.some(relic=>relic.type==this.allRelics[a].type&&relic.player==args[3]))){
                         if(index>=args[0]*30&&index<args[0]*30+30){
                             if(dist(inputs.rel.x,inputs.rel.y,this.layer.width/2-150+position%6*60,this.layer.height/2-120+floor(position/6)*60)<20){
-                                this.addRelic(this.allRelics[a].type,args[3])
-                                this.detail[468][args[3]]=this.allRelics[a].type
+                                /*this.addRelic(this.allRelics[a].type,args[3])
+                                this.detail[468][args[3]]=this.allRelics[a].type*/
                                 return this.allRelics[a].type
                             }
                             position++

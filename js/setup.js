@@ -42,7 +42,9 @@ function setup(){
             /*money(1000)
             quickNode(4)*/
 
-            //event('The Last Chance')
+            current.packManagers[0].packs[0].take()
+            event(last(types.event).name)
+            //event('Top Trader')
 
             //fight('Admiral-Manager')
 
@@ -95,7 +97,7 @@ function setup(){
 
             /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(657+a,0)
+                quickRelic(662+a,0)
             }*/
             //current.overlayManager.closeAll()
 

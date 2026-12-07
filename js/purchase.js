@@ -232,11 +232,6 @@ class purchase{
                     this.relic.display(0)
                 break
                 case 4:
-                    this.layer.fill(160)
-                    this.layer.rect(0,-25,300,200,10)
-                    this.layer.fill(0)
-                    this.layer.textSize(30)
-                    this.layer.text('Trade Offer',0,-95)
                     this.card.size=1
                     this.card.display()
                     this.base.size=1
@@ -458,6 +453,15 @@ class purchase{
                 case 6:
                     this.item.display(0)
                 break
+                case 7:
+                    this.layer.fill(160)
+                    //this.layer.rect(0,-25,300,200,10)
+                    this.layer.rect(0,0,300,480,10)
+                    this.layer.fill(0)
+                    this.layer.textSize(30)
+                    //this.layer.text('Trade Offer',0,-95)
+                    this.layer.text('Trade Offers',0,-210)
+                break
             }
             if(!this.costFollow){
                 this.layer.scale(1/min(this.size,1))
@@ -617,6 +621,7 @@ class purchase{
                 this.card.anim.afford=1
             break
         }
+        //note type 7 cannot be hovered or bought
         this.upSize=!this.battle.overlayManager.anyActive&&this.position.x>0&&this.position.x<this.layer.width&&(
             this.type==1&&pointInsideBox({position:inputs.rel},{position:this.position,width:this.card.width*this.midSize,height:this.card.height*this.midSize})||
             this.type==2&&pointInsideBox({position:inputs.rel},{position:this.position,width:90*this.midSize,height:120*this.midSize})||
@@ -634,11 +639,13 @@ class purchase{
         }
     }
     onClick(){
+        //note type 7 cannot be hovered or bought
         if(this.size>=1&&(this.position.x<this.layer.width&&
             this.type==1&&pointInsideBox({position:inputs.rel},{position:this.position,width:this.card.width*this.midSize,height:this.card.height*this.midSize})||
             this.type==2&&pointInsideBox({position:inputs.rel},{position:this.position,width:90*this.midSize,height:120*this.midSize})||
             this.type==3&&dist(inputs.rel.x,inputs.rel.y,this.position.x,this.position.y)<20*this.relic.size||
-            this.type==4&&pointInsideBox({position:inputs.rel},{position:{x:this.position.x,y:this.position.y-25},width:300,height:200})||
+            //this.type==4&&pointInsideBox({position:inputs.rel},{position:{x:this.position.x,y:this.position.y-25},width:300,height:200})||
+            this.type==4&&pointInsideBox({position:inputs.rel},{position:{x:this.position.x,y:this.position.y},width:250,height:120})||
             this.type==5&&pointInsideBox({position:inputs.rel},{position:this.position,width:72*this.midSize,height:96*this.midSize})||
             this.type==6&&dist(inputs.rel.x,inputs.rel.y,this.position.x,this.position.y)<20*this.item.size
         )&&!this.battle.overlayManager.anyActive){

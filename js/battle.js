@@ -3572,6 +3572,9 @@ class battle{
                     break
                     case 2: case 3:
                         let part=1000
+                        let char=15 
+                        let allData=[]
+                        let specData=[]
                         let active=types.card.filter(card=>card.levels[0].class==graphics.test-1&&card.levels[0].cost==1&&card.levels[0].effect.length>0&&card.levels[0].effect[0]<=50)
                         let maximum=[
                             active.reduce((acc,card)=>max(acc,card.levels[0].attack),0),
@@ -3584,6 +3587,10 @@ class battle{
                             set1[series][0]++
                             //set1[series][1]+=card.levels[0].effect[0]
                             set1[series][1].push(card.levels[0].effect[0])
+                            allData.push(card.levels[0].effect[0])
+                            if(card.list==char){
+                                specData.push(card.levels[0].effect[0])
+                            }
                         })
                         active.forEach(card=>{
                             let prop=[
@@ -3631,6 +3638,12 @@ class battle{
                         for(let a=0,la=ceil(maximum[1]/10);a<la;a++){
                             this.layer.text(`${a*10}`,margin-20,this.layer.height-margin-(this.layer.height-margin*2)*a*10/maximum[1])
                         }
+                        let mean=allData.reduce((a,b)=>a+b,0)/allData.length
+                        let variance=allData.reduce((a,b)=>a+(b-mean)**2,0)/allData.length
+                        this.layer.text(`Mean: ${round(mean*100)/100}\nVariance: ${round(variance*100)/100}\nn: ${allData.length}`,this.layer.width-100,100)
+                        mean=specData.reduce((a,b)=>a+b,0)/specData.length
+                        variance=specData.reduce((a,b)=>a+(b-mean)**2,0)/specData.length
+                        this.layer.text(`${types.combatant[char].name.toUpperCase()}:\nMean: ${round(mean*100)/100}\nVariance: ${round(variance*100)/100}\nn: ${specData.length}`,this.layer.width-100,200)
                     break
                     case 4: case 5: case 6: case 7: case 11: case 12:
                         /*
@@ -4160,7 +4173,7 @@ class battle{
                                 }
                             }
                         }
-                        if(!over){
+                        if(!over&&this.encounter.name!='Battle Dummy'&&this.encounter.name!='Elite Dummy'){
                             let io=a=>a<=1?1-a:a
                             reward=reward.sort((a,b)=>io(a.type)-io(b.type))
                             this.overlayManager.overlays[0][a].activate([0,reward])

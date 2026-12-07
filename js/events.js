@@ -1415,7 +1415,7 @@ reorient yourself, and make it out.`,
             },
         ],
     },{
-        name:'Luvocorp UFO',id:36,list:0,
+        name:'Luvocorp UFO',id:36,list:-1,
         pages:[
             {
                 desc:
@@ -1440,7 +1440,7 @@ leaves without you, much to your confusion.`,
 `The UFO continues its downward course and lands directly
 on top of you before you can escape, crushing you.
 You wake up not long later. The UFO is gone.`,
-                option:['Get up'],
+                option:['Get Up'],
                 optionDesc:['Lose 6 Health'],
                 link:[-1],
             },
@@ -1506,7 +1506,7 @@ from the dirt and attack you.`,
 As you consume mushroom after mushroom,
 you feel yourself entering into a daze and pass out.
 As you wake, you feel very odd.`,
-                option:['Get up'],
+                option:['Get Up'],
                 optionDesc:['Heal 25 Health, Become Cursed - Parasite'],
                 link:[-1],
             },
@@ -2437,8 +2437,10 @@ the Management's time when they search for it.`,
                 desc:
 `You encounter two backdoors seeming floating in space,
 opened and revealing a space-like dimension beyond.
-They appear suddenly and you've never seen something
-like this before. Do you dare to enter?`,
+The left one shimmers in a pristine white while the
+right one looks to be absorbing all light entirely.
+You've never seen something like this before.
+Do you dare to enter?`,
                 option:['Enter the Left Door','Enter the Right Door','Leave'],
                 optionDesc:['Make a Card Erratic','Make a Card Negative',''],
                 link:[1,1,3],
@@ -3110,7 +3112,7 @@ hands you some money to keep quiet.`,
             },
         ],
     },{
-        name:`Engineer's Pet`,id:88,list:0,
+        name:`Engineer's Animal`,id:88,list:-1,
         pages:[
             {
                 desc:
@@ -3900,12 +3902,12 @@ but the speed of the fall makes you dizzy.`,
                 link:[-1],
             },{
                 desc:'You look great, but injure your leg.',
-                option:['Get up'],
+                option:['Get Up'],
                 optionDesc:['Remove a Card'],
                 link:[-1],
             },{
                 desc:'You fail the landing and faceplant.',
-                option:['Get up'],
+                option:['Get Up'],
                 optionDesc:[''],
                 link:[-1],
             },{
@@ -3960,7 +3962,7 @@ Those gangster assassins are no joke.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Experience`,id:118,list:0,
+        name:`McDuff's Chocolate Experience`,id:118,list:-1,
         pages:[
             {
                 desc:
@@ -4265,7 +4267,7 @@ the coins you have collected becoming increasingly heavy.
             },
         ],
     },{
-        name:'Coffee Shop',id:128,list:0,
+        name:'Coffee Shop',id:128,list:-1,
         pages:[
             {
                 desc:
@@ -4648,7 +4650,7 @@ You can go ahead and take what's in the vault.`,
             },
         ],
     },{
-        name:'Tape',id:138,list:0,
+        name:'Tape',id:138,list:-1,
         pages:[
             {
                 desc:
@@ -6190,7 +6192,7 @@ Maybe it's time I spent a little more time on the surface."`,
             },
         ],
     },{
-        name:'The Veteran',id:186,list:0,
+        name:'The Old Man',id:186,list:-1,
         pages:[
             {
                 desc:
@@ -6718,7 +6720,7 @@ By the time the morning comes, you're somewhat grateful.`,
             },
         ],
     },{
-        name:'Stone of All Time',id:200,list:0,
+        name:'Rock of All Time',id:200,list:-1,
         pages:[
             {
                 desc:
@@ -8771,7 +8773,7 @@ One offers to induct you into the group.`,
             },
         ],
     },{
-        name:'Lost Temple',id:255,list:0,
+        name:'Broken Temple',id:255,list:-1,
         pages:[
             {
                 desc:
@@ -9083,6 +9085,493 @@ it quickly devours it and hands you a box.`,
             },{
                 desc:`It tries to catch up, but you're way too fast.`,
                 option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:`Ducky's Chocolate Experience`,id:263,list:0,
+        pages:[
+            {
+                desc:
+`You see two ducks, each dressed in strange clothing,
+having an argument. Each claims he came up with some
+idea first, about a chocolate experience.`,
+                option:['Help Ducky Donka','Help Ducky McDuff','Attack Them Both',`Don't`],
+                optionDesc:['Start Fight, Gain a Relic - Ducky Donka Ticket','Start Fight, Gain a Relic - Ducky McDuff Ticket','Start Fight, Gain Both Relics',''],
+                link:[-2,-2,-2,1],
+            },{
+                desc:
+`You choose not to take a side in so frivolous
+a dispute as the one the ducks are having.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Guess the Card',id:264,list:0,
+        pages:[
+            {
+                desc:
+`You enter a gameshow, seeing a giant flashing screen.
+The announcer's voice rings from around you.
+"You have the chance to win a reward, if you answer my
+question correctly! The fee to play is just 50 bits!"`,
+                option:['Accept','Decline'],
+                optionDesc:['Lose 50 Currency',''],
+                link:[1,4],
+            },{
+                desc:
+`"Great!" he says. "Tell me, then...
+Which of the following cards has the following description:
+\n$d"`,
+                option:['','','','',''],
+                optionDesc:['','','','',''],
+                link:[3,3,3,3,3],
+            },{
+                desc:`
+"Congratulations, you're the winner!"
+You take your prize and make your getaway.`,
+                option:['Take it'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:`
+A reused sound effect of disapproval plays.
+Looks like you didn't win anything.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`
+Some audience members mock you for your cowardice,
+but you take no mind and move on.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Advanced Orders',id:265,list:0,
+        pages:[
+            {
+                desc:
+`You are on your merry way when a sudden phone call arrives.
+It's the Operator. He's in contact with some smugglers who
+are planning to capture a Management supply ship. If there's
+anything you want from there, he can ask them to find it.\n
+The catch - it'll take some money and some time.
+The fee's not much, but you'll have to wait for them to deliver.`,
+                option:['Order a Card','Order a Relic','Decline'],
+                optionDesc:['Lose 80 Currency, Choose a Card to Receive in World 3','Lose 80 Currency, Choose a Relic to Receive in World 3',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You ask for a card to be delivered.
+He responds that your order is in.
+Now, you can do nothing but wait.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You ask for a relic to be delivered.
+He responds that your order is in.
+Now, you can do nothing but wait.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You've got much bigger problems to deal with now.
+The Operator must be a fool to trust those smugglers.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Three-Card Monte',id:266,list:0,
+        pages:[
+            {
+                desc:
+`In the lower levels of the city, you meet a trenchcoat-
+wearing man in a barely illuminated street corner.
+"Up for a game of three-card monte?" he asks you.`,
+                option:['Play','Decline'],
+                optionDesc:['',''],
+                link:[1,2],
+            },{
+                desc:`You choose to play his game.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You don't have time for his tricks.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:`Engineer's Pet`,id:267,list:0,
+        pages:[
+            {
+                desc:
+`As you walk, a cat appears beside you, suddenly grabbing
+one of your items and running off. Following it, it enters a
+shed, where an engineer is working on his projects.
+"Looks like he likes your stuff, huh?" he tells you.
+"If you let him keep it, I'll make it worth your while.`,
+                option:['Payment','Repairs','Swap','Take it Back'],
+                optionDesc:['','','',''],
+                link:[1,2,3,4],
+            },{
+                desc:'Letting him keep your item, he pays you well.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'Letting him keep your item, he refines your tools.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'Letting him keep your item, you receive another.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'Taking it back, you leave his shed.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{//200
+        name:'Stone of All Time',id:268,list:0,
+        pages:[
+            {
+                desc:
+`On the side of a mountain you see a man pushing a rock up the mountain.
+After he makes a bit of progress, it slides all the way back down.
+"This is impossible!" he says, before storming off, his task undone.
+You approach the rock after he leaves. It's only a bit heavy.`,
+                option:['Push it','Punch it','Leave'],
+                optionDesc:['Gain 5 Max HP, Lose Item - $i','Lose 8 Health, Upgrade a Random Attack',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You drop everything you have with you and start pushing it up the hill.
+A good few hours later, you somehow manage to reach the top.
+Perhaps it wasn't so impossible after all.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You give it a solid punch, and to your surprise, it cracks in half.
+Your fist does hurt just a little, but not too badly.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't want to interfere with whatever torture
+method the world has devised for that man to suffer.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Luvocorp',id:269,list:0,
+        pages:[
+            {
+                desc:
+`You notice a strangely shaped object in the sky. As it
+descends toward you, you can make out a logo and the word
+"Luvocorp" on the side. It continues its approach, moving
+quickly enough that you don't think you can escape.`,
+                option:['Knock it Off Course','Dodge it','Get Hit'],
+                optionDesc:['Upgrade a Random Defense','Upgrade a Random Movement','Lose 10 Health, Gain a Relic - Quantum Quadrilateral'],
+                link:[1,2,3],
+            },{
+                desc:
+`You block the UFO with all of your strength,
+causing it to bounce backwards and land harmlessly nearby.
+The engine halts for a second before starting up again,
+and it leaves without you, much to your confusion.`,
+                option:[`It's Gone`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You move rapidly to the side as it whizzes pass you,
+barely failing to graze your skin. It crashes into the
+ground a fair distance away, before once again taking flight.`,
+                option:[`It's Gone`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The UFO continues its downward course and lands directly
+on top of you before you can escape, crushing you.
+You wake up not long later. The UFO is gone, somehow.`,
+                option:['Get Up'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Veteran',id:270,list:0,
+        pages:[
+            {
+                desc:
+`You come across a lone campfire in the darkness,
+with a shadowy figure sitting beside it. As you approach,
+you see that the figure is an old man, seemingly with nothing
+to do, yet he wears a uniform that can only mean one thing:
+This man was once a colonel in the Management army.
+WIth some convincing, he might be wiling to help you.`,
+                option:['Try to Convince Him','Bribe Him','Ignore Him'],
+                optionDesc:['','Lose 50 currency',''],
+                link:[1,2,3],
+            },{
+                desc:`He's not at all convinced by your speech.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You get him to be sympathetic to the cause.
+He's too old to go with you, but maybe he has
+something of value for you to learn.`,
+                option:['Talk','Ask for Help'],
+                optionDesc:['Add an Uncommon Colorless Card','Gain a Relic - Greyed Insignia'],
+                link:[4,5],
+            },{
+                desc:`You're disinterested in what might be an enemy.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're spend some time speaking with him.
+It seems his war knowledge, mostly from the last war,
+won't be too useful in the current revolution, but
+the discussion is pretty illuminating either way.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`He tells you that while he himself is too old
+to help, he still remembers a lot about how the
+Management armies and structured and where its weaknesses
+lie. You leave feeling ready to take them on.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Tape Roll',id:271,list:0,
+        pages:[
+            {
+                desc:
+`You find a roll of unique tape on the ground.
+Maybe you could use it for something.`,
+                option:['Combine Some Cards','Stick a Single Card','Leave'],
+                optionDesc:['Drawlink 2 Cards','Make a Card Retain',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You take some tape from the roll and
+stick two of your cards together.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You take some tape from the roll and
+wrap it around a card. It's sticky now.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You don't need that stuff.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Lost Temple',id:272,list:0,
+        pages:[
+            {
+                desc:
+`In the center of an ancient temple,
+you discover that the treasures within are undisturbed.
+At the end, you discover three pedestals. On the left one
+lies a shining gold bar, the center holds a neatly-bound book,
+and the right one holds a elaborately illustrated scroll.`,
+                option:['Take the Bar','Read the Book','Take the Scroll',`Escape`],
+                optionDesc:['Gain a Relic - Gold Bar','Gain a Relic - Managerial History','Gain a Relic - Dharmatic Sutra',''],
+                link:[2,6,11,1],
+            },{
+                desc:`You won't fall for such an obvious trap.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you grab the bar, a trapdoor opens in the roof,
+causing a giant stone ball to fall in front of you.
+You realize the ground is slightly slanted
+as the ball begins rolling toward you.`,
+                option:['Get Hit','Duck','Run'],
+                optionDesc:['Lose 30 Health','Lose 5 Max Health','Become Cursed - Injury'],
+                link:[3,4,5],
+            },{
+                desc:
+`The full force of the rolling ball nearly flattens you,
+but you're able to bring it to a stop.`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`The ball rolls over you and ends up at the end of the hall.`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You get out of the way, but your foot appears broken...`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The book is flipped to a random page. It's about an
+abandoned Management project, known as Project Duality.`,
+                option:['Read'],
+                optionDesc:[''],
+                link:[7],
+            },{
+                desc:
+`Project Duality was engineered as a counterpart to Project Godhood.
+While Project Godhood was about unlocking the source of life, Project
+Duality was about creating a device that could shift cosmic objects.
+This had already been accomplished using massive attachable engine
+rings, but the goal of Project Duality was to move objects from
+a distance such that it could move stars or even black holes.`,
+                option:['Read'],
+                optionDesc:[''],
+                link:[8],
+            },{
+                desc:
+`Project Duality went off to a bad start, with engineering faults
+and incompetent leadership delaying the beginning of construction.
+Three Directors were removed from the Project as delays mounted,
+and costs were far overbudget. Ultimately, only the timely intervention
+of the Admiral-Manager himself could save the plan, but even he
+thought it wasn't worth the expenditures.`,
+                option:['Read'],
+                optionDesc:[''],
+                link:[9],
+            },{
+                desc:
+`The ultimate device, named the Diploid, was completed after
+6 years of construction, and used to rearrange stellar objects
+to the Management's desires, but only for a few decades before
+it was infiltrated by rebel operatives. The fatal weakness of
+the Diploid was its weak manpower commitment, resulting in a
+frail defense that collapsed quickly, with the rebels managing
+to enter the control rooms and disable the device entirely.
+It was never repaired. The Admiral-Manager fired those involved
+and advised his successors never to repeat their mistakes.`,
+                option:['Take'],
+                optionDesc:[''],
+                link:[10],
+            },{
+                desc:
+`As you keep the book, a trapdoor opens in the roof,
+causing a giant stone ball to fall in front of you.
+You realize the ground is slightly slanted
+as the ball begins rolling toward you.`,
+                option:['Get Hit','Duck','Run'],
+                optionDesc:['Lose 30 Health','Lose 5 Max Health','Become Cursed - Injury'],
+                link:[3,4,5],
+            },{
+                desc:
+`As you grab the scroll, which you discover to your
+disappointment you can't read, a trapdoor opens in the
+roof, causing a giant stone ball to fall in front of you.
+You realize the ground is slightly slanted
+as the ball begins rolling toward you.`,
+                option:['Get Hit','Duck','Run'],
+                optionDesc:['Lose 30 Health','Lose 5 Max Health','Become Cursed - Injury'],
+                link:[3,4,5],
+            },
+        ],
+    },{
+        name:'Tea Shop',id:273,list:0,
+        pages:[
+            {
+                desc:
+`You enter a small tea shop, filled with a few people
+enjoying their breakfast. Perhaps you could order something.`,
+                option:['Buy Tea','Buy Hot Tea','Buy a Scone','Buy Nothing'],
+                optionDesc:['Lose 25 Currency, Gain an Item - Warm Tea','Lose 50 Currency, Gain an Item - Hot Tea','Lose 25 Currency, Gain 3 Max Health',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You get handed your cup of tea. While not of the
+traditional Konaian brewing style, it really does
+look a little better than what you're used to.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You get handed your cup of tea. You can already feel
+its heat even just holding it up to your face.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You get handed your scone.
+It looks pretty decent, and its taste matches.`,
+                option:['Eat it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You don't feel like having anything.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Test Your Might',id:274,list:0,
+        pages:[
+            {
+                desc:
+`You run across a crudely built dummy on the ground.
+Suddenly, a man steps out from behind a corner.
+"It looks like you've stumbled across my little game!"
+he says. "Defeat the dummy quick enough, and you win
+a prize! Lose, and you look like an idiot!"`,
+                option:['Fight a Small Dummy','Fight a Strong Dummy','Give Up'],
+                optionDesc:['Start Fight','Start Fight','Lose 1 Health'],
+                link:[-2,-2,1],
+            },{
+                desc:
+`"Are you really that unconfident in yourself?"
+he asks as you step away.`,
+                option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
             },

@@ -1,13 +1,25 @@
 CS 166 [ENDSIEG ULTIMATE]
 
 12-shift daiyousei
+split disperse its stupid
+butterfly flash could be nerfed (numbers only)
+same for embodimental thunder
+split visions to give buffer
+forgotten days nerfed but no longer exhausts
+spiraling sight is downright mess
+safe moment shouldn't force exhaust
+embodimental thunder should be reworked yet again, now just says 18 damage, elemental form: apply 1 stun and exhaust
+
 [screw powers build?]
+
+bridge to resentment [electromagnetic bridge] - 1 cost, damage, dark matter, return on shuffle
 
 sovereign serpent - block, damage in all directions equal to faith gained this combat
 miracle from nothing - discard your hand, get a miracle
 omikuji barrage could give faith maybe idk
 cobalt scatter - damage, increases, gain faith
-bridge to resentment [electromagnetic bridge] - 1 cost, damage, dark matter, return on shuffle
+
+change the elemental discuses (also rename the set)
 
 extermination stab deals double damage if you just gained faith
 tertiary circle replaced:
@@ -28,21 +40,10 @@ spilt tectonics?
 
 instead of having 2 trade offers, i think we can fit 3
 
-ducky mcduff event, you can attack them both (but the fight is hard)
-a card quiz that's better than guess the damage (using card names as choices)
-the past
-    erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
-    search the past - get a relic from the first 2 stashes
-    the future is better - make a card in your deck duplicate once
-advanced orders - world 1, the operator asks if you want anything
-    order a card - choose any card from your character to get, but only in act 3
-    [same thing but for relics]
-three-card monte - a cursed card reward but the cards are a rare, a colorless, and a curse
 self-help book
     make a defense foil
     make an attack holographic but lose 1 max hp
     make a power negative but lose 2 max hp
-[the trial]
 glowing waters - get glowwater bottle item (exhaust your hand draw 10 cards) or lose max hp and get ambergris (take another turn, heal 50% health)
 item converter - can spend items (only common, uncommon, and rare) which become card rewards of the same rarity
 the arioscape
@@ -63,16 +64,12 @@ gustfelled plateau
     wander around - make a card echo
     visit the lake - make a card replenish
     sleep - heal 20 health
-rename coffee shop to tea shop
-    warm tea - renamed quality coffee
-    hot tea - also gives strength, but more expensive
 the legends were true - you find the map
     [get treasure map which is now an event relic]
     ransack the place - get an item slot, gain an item
 ravine of drowned stars (world 2)
     collect offerings - gain 500 currency but get a curse
     grab the metal thing - gain a sword relic that gives you strength for every elite you defeat with it
-alternate option for take - make a card retain and that's it
 hardware store - the place is full of nails
     collect them - get a bunch of nails items
     clean the area - remove a card from your deck, gain minor injury
@@ -81,24 +78,21 @@ spinelily - some cursed plant
     look deeper - lose 6 health, add an uncommon card
     look even deeper - lose 15 health, 
     find the core - lose 30 health, gain an event relic
-split engineer's pet to also let you swap for a new relic (both relics are known)
-split stone of all time so you can know what item its gonna steal from you
-? third option in the backdoors - transform a card (but again, you risk backfire)
-not yourself - [the archivist] but instead of getting a card reward, you transform one of your cards into a random one
+not yourself - [the archivist] but instead of getting a card reward, you transform one of your cards into a random one from that character
 happy mart is now called dongo's, with new option - bargain bin, get a random common relic but for cheap
 enlighten (disband) is now an event card and is attached to humanic writings
-dummy - you have 5 turns to kill the dummy, and he carries the relic feature from [relic] elite
-the veteran can now give you a relic - [decayed rank insignia - deal 10 more damage to robots] and is locked to world 2
 socialites
     fight somebody - lose 3 health, upgrade a random card
     enjoy wine - heal to full health but get drunk
-split managerial history, it now does:
-    each turn, put a random card from your discard pile in your hand
-    now you can find 3 different valuable relics at that event (gold bar, managerial history, sutra of dharmatic power)
-[any more sts2 events]
+the past
+    erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
+    search the past - get a relic from the first 2 stashes
+    the future is better - make a card in your deck duplicate once
+[the trial]
+even more troll relics?
 [160 events!]
 
-there's hella not the right number of relics rn (-8?)
+there's hella not the right number of relics rn (-10 or more)
 [rare] lost wisp - 8 damage to all enemies when a power is played
 [rare] mighty wing - when you deal 25 or more damage, gain 1 strength
 ? divide preserved insect into 3 relics that apply to both elites and bosses
@@ -107,7 +101,9 @@ split frozen wisdom
 split enlightened duck
 a relic that lets you choose one of 2 events when you enter unknown
 managerial statue - 20 or more money => add 20
+you can shop (enter a shop) at a rest site
 
 fernando overalls ugly
+shiru top joiner
 
 
