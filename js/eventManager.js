@@ -263,6 +263,10 @@ class eventManager{
                 !(this.listing.event[a]==278&&this.battle.currency.money[this.player]<150)&&
                 !(this.listing.event[a]==279&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==280&&(this.battle.currency.money[this.player]<250||this.battle.cardManagers[this.player].deck.numberAbstract(19,[1])<2))&&
+                !(this.listing.event[a]==281&&(userCombatant.life<21||this.battle.nodeManager.world!=0||!this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==282&&!this.battle.itemManager.hasEmpty(this.player))&&
+                !(this.listing.event[a]==283&&this.battle.cardManagers[this.player].deck.numberAbstract(9,[[3]])<4)&&
+                !(this.listing.event[a]==286&&(userCombatant.life>userCombatant.base.life-10||this.battle.cardManagers[this.player].deck.numberAbstract(3,[1])<3))&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -3824,6 +3828,77 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             userCombatant.gainMaxHP(5)
                         }else if(this.page==0&&a==2){
                             this.battle.cardManagers[this.player].randomEffect(0,38,[0])
+                        }
+                    break
+                    case 281:
+                        if(this.page==0&&a==0){
+                            this.harm(userCombatant,20)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('World 3 Currency',types.relic)]}]])
+                        }else if(this.page==0&&a==1){
+                            this.harm(userCombatant,10)
+                            for(let b=0,lb=this.battle.itemManager.items[this.player].length;b<lb;b++){
+                                this.battle.itemManager.addRandomItem(this.player)
+                            }
+                        }
+                    break
+                    case 282:
+                        if(this.page==0&&a==0){
+                            this.battle.cardManagers[this.player].randomEffect(0,95,[74])
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].randomEffect(0,79,[62])
+                        }else if(this.page==0&&a==2){
+                            this.battle.itemManager.addItem(findName('Gust Bread',types.item),this.player)
+                        }
+                    break
+                    case 283:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[6][this.player].active=true
+                            this.battle.overlayManager.overlays[6][this.player].activate()
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].allEffect(0,127)
+                        }else if(this.page==0&&a==2){
+                            this.battle.cardManagers[this.player].deck.add(findName('Enlighten',types.card),0,0)
+                        }
+                    break
+                    case 284:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[6][this.player].active=true
+                            this.battle.overlayManager.overlays[6][this.player].activate()
+                            this.battle.cardManagers[this.player].deck.add(findName('Minor\nInjury',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==1){
+                            for(let b=0,lb=this.battle.itemManager.items[this.player].length;b<lb;b++){
+                                this.battle.itemManager.addItem(findName('Nails',types.item),this.player)
+                            }
+                        }else if(this.page==0&&a==2){
+                            this.battle.overlayManager.overlays[3][this.player].active=true
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,3,1])
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,3,1])
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,3,1])
+                            this.battle.cardManagers[this.player].deck.add(findName('Injury',types.card),0,constants.playerNumber+2)
+                        }
+                    break
+                    case 285:
+                        if(this.page==0&&a==0){
+                            this.battle.addCurrency(500,this.player)
+                            this.battle.cardManagers[this.player].deck.add(findName('Cleaning\nCrew',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Boss Strength',types.relic)]}]])
+                            this.battle.cardManagers[this.player].deck.add(findName('Vexed',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==2){
+                            this.battle.loseCurrency(1,this.player)
+                            userCombatant.heal(1)
+                        }
+                    break
+                    case 286:
+                        if(this.page==0&&a==0){
+                            userCombatant.heal(9)
+                            this.battle.overlayManager.overlays[5][this.player].active=true
+                            this.battle.overlayManager.overlays[5][this.player].activate()
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[206][this.player].active=true
+                            this.battle.overlayManager.overlays[206][this.player].activate([1,4])
                         }
                     break
                 }

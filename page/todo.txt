@@ -40,22 +40,6 @@ when frying pan is exhausted, shuffle a copy into draw pile
 doom blade - target loses 25 health, take damage equal to target's health
 spilt tectonics?
 
-sapphire seed (only if you have 3 exhausting cards)
-    eat - heal 9, upgrade a card
-    plant - make an exhausting card polychrome
-gustfelled plateau
-    wander around - make a card echo
-    visit the lake - make a card replenish
-    sleep - heal 20 health
-the legends were true - you find the map
-    [get treasure map which is now an event relic]
-    ransack the place - get an item slot, gain an item
-ravine of drowned stars (world 2)
-    collect offerings - gain 500 currency but get a curse
-    grab the metal thing - gain a sword relic that gives you strength for every elite you defeat with it
-hardware store - the place is full of nails
-    collect them - get a bunch of nails items
-    clean the area - remove a card from your deck, gain minor injury
 spinelily - some cursed plant
     collect petals - add a common card
     look deeper - lose 6 health, add an uncommon card
@@ -64,7 +48,6 @@ spinelily - some cursed plant
 glowing waters - get glowwater bottle item (exhaust your hand draw 10 cards) or lose max hp and get ambergris (take another turn, heal 50% health)
 not yourself - [the archivist] but instead of getting a card reward, you transform one of your cards into a random one from that character
 happy mart is now called dongo's, with new option - bargain bin, get a random common relic but for cheap
-enlighten (disband) is now an event card and is attached to humanic writings
 character info quiz?
 socialites
     fight somebody - lose 3 health, upgrade a random card

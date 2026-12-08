@@ -2043,6 +2043,12 @@ class group{
                         this.cards[a].triggerWish()
                     }
                 break
+                case 127:
+                    if(this.cards[a].basic&&this.cards[a].class==3&&this.cards[a].level==0){
+                        this.cards[a]=upgradeCard(this.cards[a])
+                        this.generalUpgrade(this.cards[a])
+                    }
+                break
                 //mark all
             }
         }
@@ -3364,6 +3370,7 @@ class group{
                         &&!(effect==90&&(this.cards[b].class!=args[0]||this.cards[b].getCost(1)<=0||this.cards[b].spec.includes(5)||this.cards[b].spec.includes(41)||this.cards[b].spec.includes(55)||this.cards[b].spec.includes(59)||this.cards[b].spec.includes(60)))
                         &&!(effect==91&&this.cards[b].edition!=0)
                         &&!((effect==92||effect==94)&&this.cards[b].class!=args[1])
+                        &&!(effect==95&&(this.cards[b].spec.includes(args[0])||this.cards[b].spec.includes(1)||this.cards[b].spec.includes(15)))
                     ){
                         list.push(b)
                     }
@@ -3781,7 +3788,7 @@ class group{
                     case 78:
                         this.cards[index].triggerWish()
                     break
-                    case 79:
+                    case 79: case 95:
                         this.cards[index].spec.push(args[0])
                         this.cards[index].additionalSpec.push(args[0])
                     break
@@ -5446,6 +5453,10 @@ class group{
         }
         this.sorted=active
     }
+    sortSpec(spec){
+        this.lastSort=5
+        this.sorted=this.cards.filter(card=>card.spec.includes(spec))
+    }
     remove(index){
         let possible=!this.cards[index].spec.includes(7)&&!(this.battle.initialized&&this.battle.modded(97))
         if(possible){
@@ -6106,6 +6117,19 @@ class group{
                                 position++
                                 this.finalPosition=position
                             }
+                        }
+                    break
+                    case 18:
+                        this.sortSpec(args[2])
+                        for(let a=0,la=this.sorted.length;a<la;a++){
+                            this.sorted[a].deSize=!(position>=args[1]*15&&position<args[1]*15+15)
+                            this.sorted[a].fade=1
+                            this.sorted[a].relIndex=position
+                            this.sorted[a].position.x=this.layer.width/2-200+position%5*100
+                            this.sorted[a].position.y=this.layer.height/2-130+floor(position/5)%3*130
+                            this.sorted[a].anim.afford=1
+                            this.sorted[a].display(this.id==0)
+                            position++
                         }
                     break
                     default:

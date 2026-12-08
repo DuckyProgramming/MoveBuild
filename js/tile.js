@@ -278,6 +278,14 @@ class tile{
                         }
                     }
                 break
+                case 30:
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                        if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
+                            //this.battle.combatantManager.combatants[this.combatant].takeDamage(5,-1,0)
+                            this.battle.combatantManager.combatants[this.combatant].statusEffect(`Take Per Turn`,5)
+                        }
+                    }
+                break
             }
         }
     }
@@ -712,6 +720,15 @@ class tile{
                     this.layer.ellipse(0,0,8)
                     this.layer.fill(100,255,255,this.fade*this.anim.part[a])
                     this.layer.quad(0,-3,-3,0,0,3,3,0)
+                break
+                case 30:
+                    this.layer.fill(175,125,115,this.fade*this.anim.part[a])
+                    for(let b=0,lb=9;b<lb;b++){
+                        for(let c=0,lc=9-b%2-max(3,abs(b-4))*2;c<lc;c++){
+                            this.layer.triangle(-2+10-lc*10+c*20,2+3/2-lb*3/2+b*3,2+10-lc*10+c*20,2+3/2-lb*3/2+b*3,10-lc*10+c*20,3/2-lb*3/2+b*3)
+                            this.layer.triangle(-1+10-lc*10+c*20,2+3/2-lb*3/2+b*3,1+10-lc*10+c*20,2+3/2-lb*3/2+b*3,10-lc*10+c*20,-5+3/2-lb*3/2+b*3)
+                        }
+                    }
                 break
             }
         }

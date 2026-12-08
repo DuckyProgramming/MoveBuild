@@ -1802,6 +1802,8 @@ types={
         {name:'Pumpkin Seed',internal:'12 Exhaust Draw',id:668,rarity:-2,list:0,mtg:0,world:[0,3],description:'When 12 Cards Are Exhausted,\nDraw a Card'},
         {name:'Palace Model',internal:'Death Intangible',id:669,rarity:-2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Intangible\nif You Have None'},
 
+        {name:'Blade of the Rising',internal:'Boss Strength',id:670,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Strength\non Boss Combats'},
+
         //mark mtg mark r
     ],item:[
         {name:'',internal:'',id:0,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:''},
@@ -2002,6 +2004,8 @@ types={
         {name:'Duck Pills',internal:'Pain Discard Pull',id:1031,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Put a Card in Discard\nPile in Your Hand\nLose 4 Health'},
         {name:'Warm Tea',internal:'Draw and Upgrade 3 Free',id:1032,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Draw and Upgrade 3 Cards\nThey Cost 0'},
         {name:'Hot Tea',internal:'3 Strength/Draw and Upgrade 3 Free',id:1033,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Gain 3 Strength\nDraw and Upgrade 3 Cards\nThey Cost 0'},
+        {name:'Gust Bread',internal:'Move/Heal 10',id:1034,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Move 1 Tile\nHeal 10 HP'},
+        {name:'Nails',internal:'Nails Tile',id:1035,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Create 1 Nails Tile'},
 
         //mark i
     ],color:{
@@ -9352,6 +9356,12 @@ If you have an even number of cards in hand, both center cards count.`,
 When they are hit, their armor decreases by 1.`,
         },{name:'Metallicize',mtg:0,basic:false,desc:
 `Combatants with metallicize add block equal to their metallicize each turn.`,
+        },{name:'Bolt Tile',mtg:0,basic:false,desc:
+`Spawns a Bolt when stepped on.`,
+        },{name:'Glitch Tile',mtg:0,basic:false,desc:
+`Spawns a Glitch when stepped on.`,
+        },{name:'Nails Tile',mtg:0,basic:false,desc:
+`Deals 5 every turn when stepped on.`,
         },
         //mark dict
     ],diff:[

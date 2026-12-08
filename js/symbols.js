@@ -21583,6 +21583,17 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.point(-6,0)
             layer.point(6,0)
         break
+        case 202:
+            layer.fill(90,95,100,fade)
+            regPoly(layer,0,0,6,24,10.8,0)
+            layer.fill(175,125,110,fade)
+            for(let a=0,la=5;a<la;a++){
+                for(let b=0,lb=1+a%2;b<lb;b++){
+                    layer.triangle(-2+10-lb*10+b*20,2+3/2-la*3/2+a*3,2+10-lb*10+b*20,2+3/2-la*3/2+a*3,10-lb*10+b*20,3/2-la*3/2+a*3)
+                    layer.triangle(-1+10-lb*10+b*20,2+3/2-la*3/2+a*3,1+10-lb*10+b*20,2+3/2-la*3/2+a*3,10-lb*10+b*20,-5+3/2-la*3/2+a*3)
+                }
+            }
+        break
         //mark g
     }
     layer.pop()
@@ -21786,4 +21797,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 199-Cannot Add Block
 200-Dev Card
 201-Robot
+202-Nails Tile
 */

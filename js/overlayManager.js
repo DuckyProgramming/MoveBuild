@@ -214,6 +214,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,22,[2,[0,1],0])],//all common and uncommon relics, return as order
                     [new overlay(this.layer,this.battle,0,32,[])],//new card to deck, three-card monte
                     [new overlay(this.layer,this.battle,0,2,[134,0,0])],//class -> edition, no return
+                    [new overlay(this.layer,this.battle,0,2,[135,0,0])],//spec -> edition, no return
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

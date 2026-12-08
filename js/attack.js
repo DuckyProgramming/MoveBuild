@@ -462,7 +462,7 @@ class attack{
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
-            case 12443: case 12444: case 12445: case 12446:
+            case 12443: case 12444: case 12445: case 12446: case 12482:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -39248,6 +39248,9 @@ class attack{
                         if(this.userCombatant.getStatus('History')>0){
                             this.userCombatant.statusEffect('History',this.effect[1])
                         }
+                    break
+                    case 12482:
+                        this.targetTile.addType(30)
                     break
 
                 }

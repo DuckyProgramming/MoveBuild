@@ -1023,6 +1023,9 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('-4',8,0)
                 break
+                case 'Nails Tile':
+                    displaySymbol(this.layer,0,0,202,0,0.8,this.fade)
+                break
 
                 //mark b
 
@@ -1187,6 +1190,13 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('3',-9,0)
                     this.layer.text('3',6,0)
+                break
+                case 'Move/Heal 10':
+                    displaySymbol(this.layer,0,0,2,0,1,this.fade)
+                    displaySymbol(this.layer,-2,0,20,0,1.5,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('10',0,0)
                 break
 
                 //mark p

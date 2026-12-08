@@ -1778,6 +1778,9 @@ class relicManager{
                             if(this.active[640][a+1]>0){
                                 this.getPlayer(a).statusEffect('Counter All Combat',this.active[640][a+1])
                             }
+                            if(this.active[670][a+1]>0&&this.battle.encounter.class==2){
+                                this.getPlayer(a).statusEffect('Strength',2*this.active[670][a+1])
+                            }
                         }
                         if(this.active[96][0]>0&&args[1]==1){
                             this.battle.combatantManager.allEffect(1,[1-this.active[96][0]*0.2])

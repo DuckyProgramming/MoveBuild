@@ -9841,9 +9841,257 @@ with how the day has gone, and exit as well.`,
                 link:[-1],
             },
         ],
+    },{
+        name:'Royal Vault',id:281,list:0,
+        pages:[
+            {
+                desc:
+`You finally manage to break your way into the vault of
+the Royal Family of Konai. It's a little sad to have to
+desecrate history like this, but there's nothing that
+those old royals would've wanted more than to see their
+planet once again liberated from Management control.\n
+Inside, you find nothing, except for a map on a pedestal
+and some crates stacked randomly around the room.
+What a disappointment.`,
+                option:['Take the Map','Search the Crates','Escape'],
+                optionDesc:['Gain a Relic - Treasure Map, Lose 20 Health','Fill All Item Slots, Lose 10 Health',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You pick up the map from the pedestal, and at that
+moment you hear a rumbling from above. Taking no
+chances, you run out of there as fast as you can,
+but are hit by plenty of debris regardless.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Ignoring the map, you rummage through the crates
+and find plenty of old supplies in surprisingly
+good condition. But soon enough, you hear a rumbling
+from above, and recognize your cue to leave before
+the entire room rapidly collapses, with some bits
+of debris just grazing you on the way out.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Feeling the walls already halfway on their way to
+collapsing, you take no chances and get out.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Gustfelled Plateau',id:282,list:0,
+        pages:[
+            {
+                desc:
+`You have finally climbed up the Gustfelled Plateau, known for
+its unique bowl shape centered around a lake, which channels the
+wind atop the plateau in a constant loop around itself.
+The plateau's been settled for a long time by now, there's amenities
+there and everything, and the bread is known to be particularly good.`,
+                option:['Wander Around','Visit the Lake','Rest'],
+                optionDesc:['Make a Random Card Echo','Make a Random Card Replenish','Gain an Item - Gust Bread'],
+                link:[1,2,3],
+            },{
+                desc:
+`The wind you've been forced to experience the whole time you've
+been on the plateau, but now's the time to see the rest of its
+natural beauty, including its jagged rock formations, which you
+climb, and the bent trees, which you... also climb.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You take a look at the lake, tinted green and covered with a
+mat of lilypads as far as the eye can see. The water doesn't look
+the cleanest, but that doesn't stop you from immersing yourself.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`It's probably better to just take the night off.
+You enjoy the bread and take some with you for later.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Humanic Script',id:283,list:0,
+        pages:[
+            {
+                desc:
+`Finding a mysterious square rock,
+you quickly notice strange scripts on it.
+This is the language of the pre-Management humans,
+perhaps a relic of the first colonists of Konai.
+They only changed their scripts to match the
+Management after the Grand Alliance War, after all.
+As you continue to read, the meanings become clear.`,
+                option:['Elegance','Simplicity','Clarity','Give Up'],
+                optionDesc:['Remove a Card','Upgrade all Basic Movements','Add Enlighten to Deck',''],
+                link:[1,2,3,4],
+            },{
+                desc:`The answer was elegance. Very neat.`,
+                option:[`That's What it Meant`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`The truth is simple. As always.`,
+                option:[`That's What it Meant`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`The solution will be clarity. You see it now.`,
+                option:[`That's What it Meant`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`Reading has never been your greatest skill.`,
+                option:[`That's What it Meant`],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Hardware Store',id:284,list:0,
+        pages:[
+            {
+                desc:
+`Amid the mixture of high-rises and ruins of
+Rueso, you find a particularly depressing street,
+lined with boarded-up store fronts.\n
+One looks a little less ruined than the others,
+which looks to be the remnants of a hardware store.
+Taking a step inside, you barely stop yourself before
+stepping on a bed of nails. In fact, the inside seems to
+full of nothing but nails, haphazardly coating the floors.`,
+                option:['Wipe Away the Nails','Collect the Nails','Step Carefully','Leave'],
+                optionDesc:['Remove a Card, Become Cursed - Minor Injury','Fill All Item Slots With Nail Items','Add 3 Colorless Cards, Become Cursed - Injury',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You grab a broom and sweep the nails away.
+Over time, you're able to clear most of them,
+and the experience is almost therapeutic.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You grab a feel nails, one at at time.
+It's a slow process, and you barely make a dent
+in the mat of nails before you give up and leave.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You carefully try to tipetoe around the nails and
+ransack the shelves. It looks like you're not the first
+one here, as a lot have already been cleaned out, but
+you find a veritable selection of tools regardless.\n
+However, despite your careful step, you aren't perfect,
+and have taken a couple wounds by the time you're done.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`This seems like something a serial killer would set up.
+It's definitely not worth going in there.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Ravine of Drowned Stars',id:285,list:0,
+        pages:[
+            {
+                desc:
+`Trekking through the cold Charchallan Range, you reach a
+notable landmark - the Ravine of Drowned Stars, so-named
+because of the reflections from the coins that it has
+gathered over time, from visitors just like yourself.
+At the bottom, beneath all the money, though, something
+catches your eye - a short, rusty-looking sword.`,
+                option:['Collect Offerings','Dive For the Sword','Toss a Coin'],
+                optionDesc:['Gain 500 Currency, Become Cursed - Cleaning Crew','Gain a Relic - Blade of the Rising, Become Cursed - Vexed','Lose 1 Currency, Heal 1 Health'],
+                link:[1,2,3],
+            },{
+                desc:
+`You feel a little bad quite literally ruining the
+attraction, but desparate times call for desparate measures.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You dive into the freezing water and swim to the
+bottom, and with great difficulty pull the sword out.
+Returning to the surface, you catch your breath.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You sit at the edge and toss a coin in like many
+have done before. How many of them there must have been...`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Rare Seed',id:286,list:0,
+        pages:[
+            {
+                desc:
+`On the ground, you find what looks to be a tiny green gem.
+You almost miss it at first, but soon become intrigued and
+return to examine it. It's a seed, surely based on how it looks,
+but you've never seen something like it before.`,
+                option:['Eat it','Plant it','Leave it There'],
+                optionDesc:['Heal 9 Health, Upgrade a Card','Make an Exhaust Card Polychrome',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You toss the seed in your mouth and chew it up.
+The taste is pretty nice, but your enjoyment is brief.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`When you carefully plant it into the ground and
+nourish it with a bit of water, it starts to sprout.
+You don't have the time to stick around and nurture,
+it further, but the experience has stuck with you.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't trust your expertise with plants.
+After all, maybe touching it could kill you.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
     },
     /*{
-        name:'',id:204,list:0,
+        name:'',id:281,list:0,
         pages:[
             {
                 desc:

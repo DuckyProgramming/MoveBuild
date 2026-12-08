@@ -3206,20 +3206,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Enlighten',rarity:-1,list:-8,
-        levels:[
-            {effect:[1],attack:3446,cost:0,target:[0],spec:[],class:11},
-            {effect:[1],attack:3447,cost:0,target:[0],spec:[],class:11},
-            {effect:[1],attack:3447,cost:0,target:[0],spec:[22],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[1],attack:3446,cost:[],target:[0],spec:[],class:11},
-                {effect:[1],attack:3447,cost:[],target:[0],spec:[],class:11},
-                {effect:[1],attack:3447,cost:[],target:[0],spec:[22],class:11},
-            ],
-        },
-    },{
         name:'Pea\nShooter',rarity:-1,list:-8,
         levels:[
             {effect:[8],attack:1248,cost:2,target:[2,1,3],spec:[0,2,35],class:1},

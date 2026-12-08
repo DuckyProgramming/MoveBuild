@@ -2229,7 +2229,7 @@ attack.prototype.update=function(){
         case 12159: case 12160: case 12161: case 12197: case 12198: case 12199: case 12200: case 12201: case 12202: case 12204:
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
-        case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468:
+        case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||

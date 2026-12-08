@@ -66870,6 +66870,20 @@ types.card=[
                 {effect:[36,36,10],attack:12481,cost:[4,-1],target:[2,1,3],spec:[0],class:1},
             ],
         },
+    },{
+        name:'Enlighten',rarity:-8,list:0,
+        levels:[
+            {effect:[1],attack:3446,cost:0,target:[0],spec:[],class:11},
+            {effect:[1],attack:3447,cost:0,target:[0],spec:[],class:11},
+            {effect:[1],attack:3447,cost:0,target:[0],spec:[22],class:11},
+        ],mtg:{
+            rarity:-8,list:0,color:[0],
+            levels:[
+                {effect:[1],attack:3446,cost:[],target:[0],spec:[],class:11},
+                {effect:[1],attack:3447,cost:[],target:[0],spec:[],class:11},
+                {effect:[1],attack:3447,cost:[],target:[0],spec:[22],class:11},
+            ],
+        },
     },
 
     //mark e

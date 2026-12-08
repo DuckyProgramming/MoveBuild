@@ -964,6 +964,13 @@ class itemManager{
                 userCombatant.statusEffect('Strength',3*effectiveness)
                 this.battle.cardManagers[player].drawAbstract(3*effectiveness,-1,32,[])
             break
+            case 1034:
+                userCombatant.heal(10*effectiveness)
+                this.battle.cardManagers[player].hand.selfCall(6,[3,[1],3,[1,1,1]])
+            break
+            case 1035:
+                this.battle.cardManagers[player].hand.selfCall(6,[12482,[],11,[8,1,1]])
+            break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness
         if(!types.item[type].temp){
