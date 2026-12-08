@@ -208,6 +208,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case -175: string+=`When Exhausted,\nDeal ${this.calculateEffect(effect[0],0)} Damage\nto a Random Enemy`; break
         case -176: string+=`When Drawn,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}\nAdd ${effect[1]} Pristine${pl(effect[1])} to Hand`; break
         case -177: string+=`When Exhausted,\nTake ${effect[0]} Damage`; break
+        case -178: string+=`When Drawn,\nOffcolor Cards\nCost 1 More`; break
 
         //mark n
 

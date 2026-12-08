@@ -69819,6 +69819,20 @@ types.disband=[
                 {effect:[36,36,10],attack:11675,cost:[4,-1],target:[2,1,3],spec:[0,1],class:1},
             ],
         },
+    },{
+        name:'Haunted',rarity:-1,list:-8,
+        levels:[
+            {effect:[6],attack:-177,cost:0,target:[0],spec:[4,5],class:6},
+            {effect:[4],attack:-177,cost:0,target:[0],spec:[4,5],class:6},
+            {effect:[2],attack:-177,cost:0,target:[0],spec:[4,5],class:6},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+2],
+            levels:[
+                {effect:[6],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
+                {effect:[4],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
+                {effect:[2],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
+            ],
+        },
     },
 
     //mark di

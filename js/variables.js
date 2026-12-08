@@ -1793,6 +1793,13 @@ types={
 
         {name:'Managerial History',internal:'Attack Respawn',id:660,rarity:-2,list:0,mtg:1,world:[0,3],description:'At the Start of Your Turn,\nPut a Random Attack in Your\nDiscard Pile in Your Hand'},
         {name:'Brightbulb',internal:'Basic Draw 2',id:661,rarity:-1,list:0,mtg:1,world:[0,3],description:'Draw 2 More\nCards Every Turn'},
+        {name:'Council Pin',internal:'Starting Cheap Offcolor',id:662,rarity:-2,list:0,mtg:0,world:[0,3],description:'On Turn 1,\nDraw an Offcolor Card, it Costs 1 Less'},
+        {name:'Pink Marble',internal:'Turn 5 Strength',id:663,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength\non Turn 5'},
+        {name:'Slate Marble',internal:'Turn 5 Dexterity',id:664,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Dexterity\non Turn 5'},
+        {name:'Spaghetti Ticket',internal:'Weak Shop Heal',id:665,rarity:-2,list:0,mtg:0,world:[0,2],description:'Heal 4 HP When\nYou Enter a Shop'},
+        {name:'Pink Coin',internal:'Weak Unknown Heal',id:666,rarity:-2,list:0,mtg:0,world:[0,2],description:'Heal 2 HP When Entering an Unknown'},
+        {name:'Black Glove',internal:'Weak Fatigue Block',id:667,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Block When\nYou Play a Fatigue'},
+        {name:'Pumpkin Seed',internal:'12 Exhaust Draw',id:668,rarity:-2,list:0,mtg:0,world:[0,3],description:'When 12 Cards Are Exhausted,\nDraw a Card'},
 
         //mark mtg mark r
     ],item:[

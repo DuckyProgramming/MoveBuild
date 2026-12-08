@@ -9576,6 +9576,182 @@ he asks as you step away.`,
                 link:[-1],
             },
         ],
+    },{
+        name:'Self-Help Book',id:275,list:0,
+        pages:[
+            {
+                desc:
+`On the ground, you find a self-help book, a truly
+chunky volume that looks to include all kinds of stuff.
+You don't have the time to read the whole book, however.`,
+                option:['Read the Front','Read a Random Page','Read the Back'],
+                optionDesc:['Make an Attack Holographic','Make a Power Negative','Make a Defense Foil'],
+                link:[1,2,3],
+            },{
+                desc:
+`You hold the book in your hands and look at the front.
+It reads:\n
+TOP 10 WAYS TO DEFEAT THE MANAGEMENT
+FEATURING IMPRESSIVE STRATEGIES
+#1. Deal more damage!
+#2. Kill enemies faster!
+#3. Win every fight!`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You open the book to a random page and take a look.
+There are a couple diagrams and several paragraphs of
+text on the page. Ignoring them, you see a note at the bottom.
+It reads:\n
+NOTE: In order to play cards, you must first have cards.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You flip the book over and look at the back.
+It reads:\n
+THE MANAGEMENT HATES THIS ONE TRICK
+TO AVOID TAKING DAMAGE FROM THEIR ATTACKS!
+-> Just don't get hit! <-`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Item Converter',id:276,list:0,
+        pages:[
+            {
+                desc:
+`You find a strange machine full of blinking lights
+in various colors. At the top lies a funnel, which you
+seem to be able to toss anything into, while at the bottom,
+it has just a single little tube, for pellets to exit.`,
+                option:['Throw Something in','Leave'],
+                optionDesc:['Lose Item - $i, Gain a Card Reward',''],
+                link:[1,3],
+            },{
+                desc:
+`You toss in your item, and several seconds of flashing
+lights, jingling sounds, and anticipation later, from
+the bottom a tiny pellet appears. You eat it without thinking.
+The machine is still running. Maybe it can be used again?`,
+                option:['Throw Something in','Finished'],
+                optionDesc:['Lose Item - $i, Gain a Card Reward',''],
+                link:[1,3],
+            },{
+                desc:
+`You toss in your item, and several seconds of flashing
+lights, jingling sounds, and anticipation later, from
+the bottom a tiny pellet appears. You eat it without thinking.
+Out of items, you go on your way.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You decide you've had enough fun for the day.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Arioscape',id:277,list:0,
+        pages:[
+            {
+                desc:
+`Unluckily, your mission entails you take a detour to the
+Arioscape. Devoid of life other than the Solonia flower and
+the occasional scavenger, you're not exactly happy to be there.
+You're sure there are places to visit here, but the
+dust-filled air is already starting to bother you.`,
+                option:['Visit the Lake','Visit the Abandoned Villages','Return to Civilization'],
+                optionDesc:['','',''],
+                link:[2,3,1],
+            },{
+                desc:
+`You're well and truly sick of the Arioscape by now.
+You make your leave at once and are glad to be out.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You visit the lake. Its clear blue color impresses you,
+but otherwise the place is devoid of anything of note.`,
+                option:['Bathe','Leave'],
+                optionDesc:['Lose 2 Health, Gain 1 Max Health',''],
+                link:[4,-1],
+            },{
+                desc:
+`You visit the village, without a soul in sight.
+This place used to be inhabited by scavengers until the
+Management drove them out in favor of mining contractors.
+Along the streets and in houses, you see various bits and bobs.
+However, the air here is even more choking than elsewhere.`,
+                option:['Search','Leave'],
+                optionDesc:['Lose 2 Max Health, Transform a Card',''],
+                link:[5,-1],
+            },{
+                desc:
+`You spend some time relaxing in the lake. Or at least,
+you're as relaxed as can be in such a dreary place.`,
+                option:['Bathe','Leave'],
+                optionDesc:['Lose 2 Health, Gain 1 Max Health',''],
+                link:[4,-1],
+            },{
+                desc:
+`You look around the various houses, taking some parts
+there, some fabric there, some junk elsewhere.`,
+                option:['Search','Leave'],
+                optionDesc:['Lose 2 Max Health, Transform a Card',''],
+                link:[5,-1],
+            },
+        ],
+    },{
+        name:'Council Pins',id:278,list:0,
+        pages:[
+            {
+                desc:
+`The Operator calls you with an announcement.
+With so many members in the council, and each of you having
+a unique symbol, he thinks its time to make you all unique pins.
+However, he's a little short on change at the moment, so
+it won't be free for you to receive yours.`,
+                option:['Buy it','What a Waste','Hang Up'],
+                optionDesc:['Lose 150 Currency, Gain a Relic - Council Pin','Remove 2 Cards, Become Cursed - Rivalry',''],
+                link:[1,2,3],
+            },{
+                desc:
+`Intrigued by the proposal, you wire him the money.
+A day later, your pristine pin arrives in the mail.
+Other than the cheap metal, it does look pretty good.
+The gem in the center is set in your favorite color,
+and you can even spot a bit of iridescent glow inside.`,
+                option:['Keep it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You complain loudly about the poor handling of council funds.
+The entire planet is counting on the Operator to lead the
+revolution to victory, and yet here he is running out of
+money and wasting his time on useless little decorations.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`It's another one of the Operator's "great ideas".
+And just like all the others, you want no part in it.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
     },
     /*{
         name:'',id:204,list:0,
@@ -9601,4 +9777,4 @@ he asks as you step away.`,
             },
         ],
     },*/
-]   
+]

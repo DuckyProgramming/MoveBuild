@@ -8012,17 +8012,27 @@ class card{
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         let costChange=0
         if(!this.nonCalc){
-            if(userCombatant.getStatus('Colorless Cost Up')>0&&this.colorless()){
-                costChange+=userCombatant.getStatus('Colorless Cost Up')
-            }
-            if(userCombatant.getStatus('Colorless Cost Down')>0&&this.colorless()){
-                costChange-=userCombatant.getStatus('Colorless Cost Down')
+            if(this.colorless()){
+                if(userCombatant.getStatus('Colorless Cost Up')>0){
+                    costChange+=userCombatant.getStatus('Colorless Cost Up')
+                }
+                if(userCombatant.getStatus('Colorless Cost Down')>0){
+                    costChange-=userCombatant.getStatus('Colorless Cost Down')
+                }
             }
             if(userCombatant.getStatus('Temporary All Cost Up')>0){
                 costChange+=userCombatant.getStatus('Temporary All Cost Up')
             }
             if(userCombatant.getStatus('Temporary All Cost Down')>0){
                 costChange-=userCombatant.getStatus('Temporary All Cost Down')
+            }
+            if(variants.mtg&&!arrayCompareLoose(this.color,this.battle.player[this.player])||!variants.mtg&&this.color!=this.battle.player[this.player]){
+                if(userCombatant.getStatus('Temporary Offcolor Cost Up')>0){
+                    costChange+=userCombatant.getStatus('Temporary Offcolor Cost Up')
+                }
+                if(userCombatant.getStatus('Temporary Offcolor Cost Down')>0){
+                    costChange-=userCombatant.getStatus('Temporary Offcolor Cost Down')
+                }
             }
             switch(type==2?args[0]:this.class){
                 case 2:
@@ -8051,11 +8061,17 @@ class card{
             if(userCombatant.getStatus('All Cost Up')>0){
                 costChange+=userCombatant.getStatus('All Cost Up')
             }
-            if(userCombatant.getStatus('Blueprint Cost Down')>0&&(type==2?args[0]:this.class)==7){
-                costChange-=userCombatant.getStatus('Blueprint Cost Down')
-            }
-            if(userCombatant.getStatus('Power Cost Up')>0&&(type==2?args[0]:this.class)==4){
-                costChange+=userCombatant.getStatus('Power Cost Up')
+            switch(type==2?args[0]:this.class){
+                case 4:
+                    if(userCombatant.getStatus('Power Cost Up')>0){
+                        costChange+=userCombatant.getStatus('Power Cost Up')
+                    }
+                break
+                case 7:
+                    if(userCombatant.getStatus('Blueprint Cost Down')>0){
+                        costChange-=userCombatant.getStatus('Blueprint Cost Down')
+                    }
+                break
             }
             if(userCombatant.getStatus('Smite Cost Down')>0&&this.name=='Smite'){
                 costChange-=userCombatant.getStatus('Smite Cost Down')

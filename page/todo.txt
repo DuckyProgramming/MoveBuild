@@ -38,21 +38,6 @@ when frying pan is exhausted, shuffle a copy into draw pile
 doom blade - target loses 25 health, take damage equal to target's health
 spilt tectonics?
 
-instead of having 2 trade offers, i think we can fit 3
-
-self-help book
-    make a defense foil
-    make an attack holographic but lose 1 max hp
-    make a power negative but lose 2 max hp
-glowing waters - get glowwater bottle item (exhaust your hand draw 10 cards) or lose max hp and get ambergris (take another turn, heal 50% health)
-item converter - can spend items (only common, uncommon, and rare) which become card rewards of the same rarity
-the arioscape
-    visit the baths - spend 2 health for 1 max hp, price increases by 2 each time (you can keep spamming it)
-    visit the abandoned villages - spend 2 max hp to upgrade a random card, price increases by 2 each time (you can keep spamming it)
-council pins - the admiral manager has come up with pins for his best rebel operatives, for a small price
-    buy it (relic) for 150 currency
-    what a waste - remove 2 cards, but get an unremovable curse
-    leave
 market day - local farmers and craftspeople are meeting in the town square, there are thick crowds
     socialize - transform 2 cards, lose all of your currency
     enjoy some food - gain 5 max hp
@@ -78,9 +63,11 @@ spinelily - some cursed plant
     look deeper - lose 6 health, add an uncommon card
     look even deeper - lose 15 health, 
     find the core - lose 30 health, gain an event relic
+glowing waters - get glowwater bottle item (exhaust your hand draw 10 cards) or lose max hp and get ambergris (take another turn, heal 50% health)
 not yourself - [the archivist] but instead of getting a card reward, you transform one of your cards into a random one from that character
 happy mart is now called dongo's, with new option - bargain bin, get a random common relic but for cheap
 enlighten (disband) is now an event card and is attached to humanic writings
+character info quiz?
 socialites
     fight somebody - lose 3 health, upgrade a random card
     enjoy wine - heal to full health but get drunk
@@ -89,7 +76,6 @@ the past
     search the past - get a relic from the first 2 stashes
     the future is better - make a card in your deck duplicate once
 [the trial]
-even more troll relics?
 [160 events!]
 
 there's hella not the right number of relics rn (-10 or more)

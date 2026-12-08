@@ -4209,6 +4209,9 @@ class group{
                     this.battle.cardManagers[this.player].hand.add(findName('Pristine',types.card),0,0)
                 }
             break
+            case -178:
+                userCombatant.statusEffect('Temporary Offcolor Cost Up',1)
+            break
 
             //mark n
             

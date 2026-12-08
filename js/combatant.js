@@ -113,7 +113,7 @@ constants.status={
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
-        'Intangible Cycle 3 2','Intangible Cycle 3 3',
+        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -229,7 +229,7 @@ constants.status={
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
-        2,2,
+        2,2,2,
     ],
     /*
     0-none
@@ -354,7 +354,7 @@ constants.status={
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
-        2,2,
+        2,2,3,
     ]
     /*
     0-good

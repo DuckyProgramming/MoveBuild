@@ -4928,6 +4928,67 @@ class relic{
                     displaySymbol(this.layer,7,-3,8,0,0.8,this.fade)
                     displaySymbol(this.layer,0,10,4,0,0.6,this.fade)
                 break
+                case 'Starting Cheap Offcolor':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,77,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,0,9,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Turn 5 Strength':
+                    displaySymbol(this.layer,-8,0,11,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('5',8,-3)
+                break
+                case 'Turn 5 Dexterity':
+                    displaySymbol(this.layer,-8,0,12,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('5',8,-3)
+                break
+                case 'Weak Shop Heal':
+                    displaySymbol(this.layer,6,0,2,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('$',-10,0)
+                    this.layer.textSize(10)
+                    this.layer.text('4',6,0)
+                break
+                case 'Weak Unknown Heal':
+                    displaySymbol(this.layer,8,0,2,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(20)
+                    this.layer.text('?',-8,0)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,0)
+                break
+                case 'Weak Fatigue Block':
+                    displaySymbol(this.layer,-8,0,60,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',8,0)
+                break
+                case '12 Exhaust Draw':
+                    displaySymbol(this.layer,-8,0,54,0,1,this.fade)
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('12',-8,0)
+                break
 
                 //mark p
             }
@@ -4978,7 +5039,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail}/3`,0,-16)
                     break
-                    case '12 Attack Damage': case '12 Attack Energy':
+                    case '12 Attack Damage': case '12 Attack Energy': case '12 Exhaust Draw':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%12}/12`,0,-16)

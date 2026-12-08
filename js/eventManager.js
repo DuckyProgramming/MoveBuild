@@ -15,6 +15,8 @@ class eventManager{
 
         this.listing={event:[],complete:[],all:[]}
         this.posKey=this.layer.width/2+225*(this.player*2-this.battle.players+1)
+
+        this.initial()
     }
     save(){
         let composite={
@@ -215,7 +217,7 @@ class eventManager{
                 !(this.listing.event[a]==225&&(userCombatant.life<7||this.battle.nodeManager.world!=1))&&
                 !(this.listing.event[a]==226&this.battle.currency.money[this.player]<125)&&
                 !(this.listing.event[a]==227&&this.battle.nodeManager.world!=0)&&
-                !(this.listing.event[a]==228&&this.battle.nodeManager.world!=0||this.battle.cardManagers[this.player].deck.cards.filter(card=>card.class==1).length<2||this.battle.cardManagers[this.player].deck.cards.filter(card=>card.class==2).length<2)&&
+                !(this.listing.event[a]==228&&(this.battle.nodeManager.world!=0||this.battle.cardManagers[this.player].deck.numberAbstract(4,[[1]]).length<4||this.battle.cardManagers[this.player].deck.numberAbstract(4,[[2]]).length<4))&&
                 !(this.listing.event[a]==229&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==230&&userCombatant.life<21)&&
                 !(this.listing.event[a]==232&&userCombatant.life<10)&&
@@ -255,6 +257,10 @@ class eventManager{
                 !(this.listing.event[a]==272&&(userCombatant.life<36||userCombatant.base.life<6))&&
                 !(this.listing.event[a]==273&&(this.battle.currency.money[this.player]<50||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==265&&(userCombatant.life<2||this.battle.nodeManager.world!=1))&&
+                !(this.listing.event[a]==275&&this.battle.cardManagers[this.player].deck.numberAbstract(4,[[4]]).length<2)&&
+                !(this.listing.event[a]==276&&this.battle.itemManager.hasEmpty(this.player))&&
+                !(this.listing.event[a]==277&&(userCombatant.life<21||userCombatant.base.life<21))&&
+                !(this.listing.event[a]==278&&this.battle.currency.money[this.player]<150)&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -569,6 +575,13 @@ It's time to finish this.`
             case 268:
                 this.selection=this.battle.itemManager.getRandomItem(this.player)
                 this.pages[0].optionDesc[0]=this.pages[0].optionDesc[0].replace('$i',types.item[this.selection].name)
+            break
+            case 276:
+                this.selection=this.battle.itemManager.getRandomItem(this.player)
+                this.pages[0].optionDesc[0]=this.pages[0].optionDesc[0].replace('$i',types.item[this.selection].name)
+            break
+            case 277:
+                this.selection=2
             break
         }
     }
@@ -3579,6 +3592,12 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                                 'Weak Death Temporary Dexterity',
                                 '6 Turn Draw',
                                 variants.mtg?'Weak Shop Mana':'Weak Shop Energy',
+                                'Turn 5 Strength',
+                                'Turn 5 Dexterity',
+                                'Weak Shop Heal',
+                                'Weak Unknown Heal',
+                                'Weak Fatigue Block',
+                                '12 Exhaust Draw',
                             ]),types.relic)]}]])
                         }
                     break
@@ -3729,6 +3748,57 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.setupBattle(types.encounter[findName('Elite Dummy',types.encounter)])
                         }else if(this.page==0&&a==2){
                             this.harm(userCombatant,1)
+                        }
+                    break
+                    case 275:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[205][this.player].active=true
+                            this.battle.overlayManager.overlays[205][this.player].activate([1,3])
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[205][this.player].active=true
+                            this.battle.overlayManager.overlays[205][this.player].activate([4,5])
+                        }else if(this.page==0&&a==2){
+                            this.battle.overlayManager.overlays[205][this.player].active=true
+                            this.battle.overlayManager.overlays[205][this.player].activate([2,2])
+                        }
+                    break
+                    case 276:
+                        if((this.page==0||this.page==1)&&a==0){
+                            this.battle.overlayManager.overlays[3][this.player].active=true
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,types.item[this.selection].rarity==-2?1:constrain(types.item[this.selection].rarity,0,2),0])
+                            this.battle.itemManager.loseItem(this.selection,this.player)
+                            if(this.battle.itemManager.total[this.player]==0){
+                                tempPage++
+                            }else{
+                                this.selection=this.battle.itemManager.getRandomItem(this.player)
+                                this.pages[1].optionDesc[0]=`Lose Item - ${types.item[this.selection].name}, Gain a Card Reward`
+                            }
+                        }
+                    break
+                    case 277:
+                        if((this.page==2||this.page==4)&a==0){
+                            this.harm(userCombatant,this.selection)
+                            userCombatant.gainMaxHP(1)
+                            this.selection+=2
+                            this.pages[4].optionDesc[0]=`Lose ${this.selection} Health, Gain 1 Max Health`
+                        }else if((this.page==3||this.page==5)&a==0){
+                            this.harmMax(userCombatant,this.selection)
+                            this.battle.overlayManager.overlays[9][this.player].active=true
+                            this.battle.overlayManager.overlays[9][this.player].activate()
+                            this.selection+=2
+                            this.pages[5].optionDesc[0]=`Lose ${this.selection} Max Health, Upgrade a Card`
+                        }
+                    break
+                    case 278:
+                        if(this.page==0&a==0){
+                            this.battle.loseCurrency(150,this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Starting Cheap Offcolor',types.relic)]}]])
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[15][this.player].active=true
+                            this.battle.overlayManager.overlays[15][this.player].activate([])
+                            this.battle.overlayManager.overlays[15][this.player].args[1]=2
+                            this.battle.cardManagers[this.player].deck.add(findName('Rivalry',types.card),0,constants.playerNumber+2)
                         }
                     break
                 }

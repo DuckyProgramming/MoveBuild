@@ -65125,17 +65125,17 @@ types.card=[
             ],
         },
     },{
-        name:'Haunted',rarity:3,list:constants.playerNumber+2,
+        name:'Rivalry',rarity:3,list:constants.playerNumber+2,
         levels:[
-            {effect:[6],attack:-177,cost:0,target:[0],spec:[4,5],class:6},
-            {effect:[4],attack:-177,cost:0,target:[0],spec:[4,5],class:6},
-            {effect:[2],attack:-177,cost:0,target:[0],spec:[4,5],class:6},
+            {effect:[],attack:-178,cost:3,target:[0],spec:[7],class:6},
+            {effect:[],attack:-178,cost:2,target:[0],spec:[7],class:6},
+            {effect:[],attack:-178,cost:1,target:[0],spec:[7],class:6},
         ],mtg:{
             rarity:3,list:constants.playerNumber+2,color:[constants.playerNumber+2],
             levels:[
-                {effect:[6],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
-                {effect:[4],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
-                {effect:[2],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
+                {effect:[],attack:-178,cost:[-1,-1,-1],target:[0],spec:[7],class:6},
+                {effect:[],attack:-178,cost:[-1,-1],target:[0],spec:[7],class:6},
+                {effect:[],attack:-178,cost:[-1],target:[0],spec:[7],class:6},
             ],
         },
     },

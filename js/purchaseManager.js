@@ -539,6 +539,12 @@ class purchaseManager{
                     'Weak Death Temporary Dexterity',
                     '6 Turn Draw',
                     variants.mtg?'Weak Shop Mana':'Weak Shop Energy',
+                    'Turn 5 Strength',
+                    'Turn 5 Dexterity',
+                    'Weak Shop Heal',
+                    'Weak Unknown Heal',
+                    'Weak Fatigue Block',
+                    '12 Exhaust Draw',
                 ]
                 if(this.battle.players==1){
                     /*for(let a=0,la=group.length;a<la;a++){
@@ -551,11 +557,12 @@ class purchaseManager{
                         ))
                         group.splice(index,1)
                     }*/
-                    for(let a=0,la=8;a<la;a++){
+                    for(let a=0,la=12;a<la;a++){
                         let index=floor(random(0,group.length))
                         let price=round(random(48,96))
                         let free=floor(random(0,8))
-                        this.purchases.push(new purchase(this.layer,this.battle,0,300+(a%4)*100,250+floor(a/4)*100,3,
+                        //this.purchases.push(new purchase(this.layer,this.battle,0,300+(a%4)*100,250+floor(a/4)*100,3,
+                        this.purchases.push(new purchase(this.layer,this.battle,0,300+(a%4)*100,200+floor(a/4)*100,3,
                             [this.battle.relicManager.hasRelic(85,-1)&&a==free?0:price*(this.battle.relicManager.hasRelic(345,0)?2:1)],
                             [findInternal(group[index],types.relic)],
                             23
@@ -576,11 +583,12 @@ class purchaseManager{
                         ))
                         group.splice(index,1)
                     }*/
-                    for(let a=0,la=8;a<la;a++){
+                    for(let a=0,la=12;a<la;a++){
                         let index=floor(random(0,group.length))
                         let price=round(random(48,96))
                         let free=floor(random(0,8))
-                        this.purchases.push(new purchase(this.layer,this.battle,-1,300+(a%4)*100,250+floor(a/4)*100,3,
+                        //this.purchases.push(new purchase(this.layer,this.battle,-1,300+(a%4)*100,250+floor(a/4)*100,3,
+                        this.purchases.push(new purchase(this.layer,this.battle,-1,300+(a%4)*100,200+floor(a/4)*100,3,
                             [
                                 this.battle.relicManager.hasRelic(85,0)&&a==free?0:price*(this.battle.relicManager.hasRelic(345,0)?2:1),
                                 this.battle.relicManager.hasRelic(85,1)&&a==free?0:price*(this.battle.relicManager.hasRelic(345,1)?2:1)

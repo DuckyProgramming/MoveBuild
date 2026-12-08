@@ -267,7 +267,7 @@ class battle{
             this.optionManagers.push(new optionManager(this.layer,this,a))
             this.perkManagers.push(new perkManager(this.layer,this,a))
             this.eventManagers.push(new eventManager(this.layer,this,a))
-            this.eventManagers[a].initial()
+            //this.eventManagers[a].initial()
         }
         this.optionManagers.forEach(optionManager=>optionManager.assemble())
         this.perkManagers.forEach(perkManager=>perkManager.assemble())

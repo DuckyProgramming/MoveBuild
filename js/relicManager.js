@@ -110,7 +110,7 @@ class relicManager{
                 case 439: case 441: case 442: case 450: case 452: case 453: case 457: case 459: case 468: case 470:
                 case 473: case 497: case 508: case 521: case 523: case 544: case 545: case 546: case 550: case 553:
                 case 569: case 625: case 626: case 634: case 638: case 639: case 645: case 646: case 647: case 648:
-                case 649: case 654: case 655: case 656:
+                case 649: case 654: case 655: case 656: case 668:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -1955,6 +1955,12 @@ class relicManager{
                                 this.getPlayer(a).statusEffect('Strength',2*this.active[409][a+1])
                                 this.getPlayer(a).statusEffect('Dexterity',2*this.active[409][a+1])
                             }
+                            if(this.active[663][a+1]>0){
+                                this.getPlayer(a).statusEffect('Strength',this.active[663][a+1])
+                            }
+                            if(this.active[664][a+1]>0){
+                                this.getPlayer(a).statusEffect('Dexterity',this.active[664][a+1])
+                            }
                         }
                         if(this.battle.modded(58)){
                             this.battle.quickReinforce('Management Soldier')
@@ -2400,6 +2406,9 @@ class relicManager{
                             this.detail[656][args[1]]=0
                             this.battle.addSpecificEnergy(3*this.active[656][args[1]+1],args[1],0)
                         }
+                        if(this.active[662][args[1]+1]>0){
+                            this.battle.cardManagers[args[1]].drawAbstract(this.active[662][args[1]+1],21,3,[])
+                        }
                         if(this.battle.modded(62)){
                             for(let a=0,la=3;a<la;a++){
                                 this.battle.cardManagers[args[1]].fatigue()
@@ -2839,11 +2848,19 @@ class relicManager{
                 if(this.active[245][args[1]+1]>0&&args[2].getCost(0)>=3){
                     pl.statusEffect('Energy Next Turn',this.active[245][args[1]+1])
                 }
-                if(this.active[251][args[1]+1]>0&&args[2].name=='Fatigue'){
-                    this.battle.cardManagers[this.battle.turn.main].draw(this.active[251][args[1]+1])
-                }
-                if(this.active[279][args[1]+1]>0&&args[2].name=='Fatigue'){
-                    pl.addBlock(3*this.active[279][args[1]+1])
+                if(args[2].name=='Fatigue'){
+                    if(this.active[251][args[1]+1]>0){
+                        this.battle.cardManagers[this.battle.turn.main].draw(this.active[251][args[1]+1])
+                    }
+                    if(this.active[279][args[1]+1]>0){
+                        pl.addBlock(3*this.active[279][args[1]+1])
+                    }
+                    if(this.active[568][args[1]+1]>0){
+                        pl.statusEffect('Vigor',2*this.active[568][args[1]+1])
+                    }
+                    if(this.active[667][args[1]+1]>0){
+                        pl.addBlock(this.active[667][args[1]+1])
+                    }
                 }
                 if(this.active[293][args[1]+1]>0){
                     this.detail[293][args[1]]++
@@ -2925,9 +2942,6 @@ class relicManager{
                 }
                 if(this.active[562][args[1]+1]>0&&args[2].spec.includes(15)){
                     pl.heal(4*this.active[562][args[1]+1])
-                }
-                if(this.active[568][args[1]+1]>0&&args[2].name=='Fatigue'){
-                    pl.statusEffect('Vigor',2*this.active[568][args[1]+1])
                 }
                 if(this.active[569][args[1]+1]>0){
                     this.detail[569][args[1]]++
@@ -3393,6 +3407,9 @@ class relicManager{
                             if(this.active[656][a+1]>0&&this.detail[656][a]==0){
                                 this.detail[656][a]=1
                             }
+                            if(this.active[665][a+1]>0){
+                                this.getPlayer(a).heal(4*this.active[665][a+1])
+                            }
                             if(this.battle.modded(184)){
                                 this.getPlayer(a).loseHealth(10)
                             }
@@ -3469,6 +3486,12 @@ class relicManager{
                         this.battle.cardManagers[args[0]].draw(this.active[649][args[0]+1])
                     }
                 }
+                if(this.active[668][args[0]+1]>0){
+                    this.detail[668][args[0]]++
+                    if(this.detail[668][args[0]]%12==0){
+                        this.battle.cardManagers[args[0]].draw(this.active[668][args[0]+1])
+                    }
+                }
             break
             case 11://removing card [player,class]
                 if(this.active[104][args[0]+1]>0){
@@ -3489,6 +3512,9 @@ class relicManager{
                         for(let a=0,la=this.battle.players;a<la;a++){
                             if(this.active[99][a+1]>0){
                                 this.getPlayer(a).heal(5*this.active[99][a+1])
+                            }
+                            if(this.active[666][a+1]>0){
+                                this.getPlayer(a).heal(2*this.active[666][a+1])
                             }
                         }
                     break
