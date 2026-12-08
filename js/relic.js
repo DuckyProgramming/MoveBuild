@@ -4989,6 +4989,13 @@ class relic{
                     this.layer.textSize(10)
                     this.layer.text('12',-8,0)
                 break
+                case 'Death Intangible':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,-2,48,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',9,0)
+                break
 
                 //mark p
             }

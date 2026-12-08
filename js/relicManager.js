@@ -2794,6 +2794,9 @@ class relicManager{
                     if(this.active[651][a+1]>0){
                         this.getPlayer(a).statusEffect('Temporary Dexterity',this.active[651][a+1])
                     }
+                    if(this.active[669][a+1]>0&&this.getPlayer(a).getStatus('Intangible')==0){
+                        this.getPlayer(a).statusEffect('Intangible',this.active[669][a+1])
+                    }
                 }
                 if(this.active[514][0]>0){
                     this.battle.combatantManager.allEffect(62,['Cannot Die',1,args[0]])

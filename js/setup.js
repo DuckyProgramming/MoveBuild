@@ -42,9 +42,8 @@ function setup(){
             /*money(1000)
             quickNode(4)*/
 
-            //current.packManagers[0].packs[0].take()
-            //event(last(types.event).name)
-            //event('Top Trader')
+            current.packManagers[0].packs[0].take()
+            event(last(types.event).name)
 
             //fight('Admiral-Manager')
 

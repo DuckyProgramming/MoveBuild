@@ -1308,7 +1308,7 @@ types={
         {name:'Aluminum Foil',internal:'Double Upgraded Card Rewards',id:219,rarity:1,list:0,mtg:0,world:[0,2],description:'Card Rewards Have a 10% Chance\nto be Double Upgraded'},
 
         {name:'Boiler Plate',internal:'Item Card Draw',id:220,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 1 Card on Turn 1\nFor Every Item You Have'},
-        {name:'Treasure Map',internal:'World 3 Currency',id:221,rarity:3,list:0,mtg:0,world:[0,1],description:'Gain 1000 Currency if or When\nit is World 3 or Later'},
+        {name:'Treasure Map',internal:'World 3 Currency',id:221,rarity:-2,list:0,mtg:0,world:[0,1],description:'Gain 1000 Currency if or When\nit is World 3 or Later'},
         {name:'Expired Coupon',internal:'Energy/Enemy Buffer',id:222,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies That Hit You\nGain 1 Buffer'},
         {name:'Paper Snowflake',internal:'Last Card Free',id:223,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Make the\nLast Card in Deck Free'},
         {name:'SSh36',internal:'Starting Conditioning',id:224,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Conditioning\non Turn 1'},
@@ -1698,7 +1698,7 @@ types={
         {name:'Tang Tang',internal:'Double Add',id:573,rarity:-2,list:0,mtg:0,world:[0,3],description:'Duplicate All Cards Added'},
         {name:'Spare Mail',internal:'2 Starting Block',id:574,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 2 Block\non Turn 1'},
         {name:'High Fidelity Headphones',internal:'Discover Editions',id:575,rarity:3,list:0,mtg:0,world:[0,3],description:'When You Discover,\nAt Least One Card Will Have an Edition'},
-        {name:'Gold Bridge Model',internal:'Death Temporary Dexterity',id:576,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Dexterity'},
+        {name:'Wooden Bridge',internal:'Death Temporary Dexterity',id:576,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Dexterity'},
         {name:'Bayeux Tapestry',internal:'First Power Free',id:577,rarity:2,list:0,mtg:0,world:[0,3],description:'The First Power\nEach Combat is Free'},
         {name:'Totem of Strength',internal:'Starting Strength All',id:578,rarity:3,list:0,mtg:0,world:[0,3],description:'You Gain 2 Strength and All Enemies\nGain 1 Strength on Turn 1'},
         {name:'WD-40',internal:'Innate Draw',id:579,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play an Innate Card,\nDraw 1 Card'},
@@ -1800,6 +1800,7 @@ types={
         {name:'Pink Coin',internal:'Weak Unknown Heal',id:666,rarity:-2,list:0,mtg:0,world:[0,2],description:'Heal 2 HP When Entering an Unknown'},
         {name:'Black Glove',internal:'Weak Fatigue Block',id:667,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Block When\nYou Play a Fatigue'},
         {name:'Pumpkin Seed',internal:'12 Exhaust Draw',id:668,rarity:-2,list:0,mtg:0,world:[0,3],description:'When 12 Cards Are Exhausted,\nDraw a Card'},
+        {name:'Palace Model',internal:'Death Intangible',id:669,rarity:-2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Intangible\nif You Have None'},
 
         //mark mtg mark r
     ],item:[

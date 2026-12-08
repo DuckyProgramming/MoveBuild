@@ -261,6 +261,8 @@ class eventManager{
                 !(this.listing.event[a]==276&&this.battle.itemManager.hasEmpty(this.player))&&
                 !(this.listing.event[a]==277&&(userCombatant.life<21||userCombatant.base.life<21))&&
                 !(this.listing.event[a]==278&&this.battle.currency.money[this.player]<150)&&
+                !(this.listing.event[a]==279&&this.battle.nodeManager.world!=2)&&
+                !(this.listing.event[a]==280&&(this.battle.currency.money[this.player]<250||this.battle.cardManagers[this.player].deck.numberAbstract(19,[1])<2))&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -3799,6 +3801,29 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.overlayManager.overlays[15][this.player].activate([])
                             this.battle.overlayManager.overlays[15][this.player].args[1]=2
                             this.battle.cardManagers[this.player].deck.add(findName('Rivalry',types.card),0,constants.playerNumber+2)
+                        }
+                    break
+                    case 279:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Death Intangible',types.relic)]}]])
+                        }else if(this.page==0&&a==1){
+                            this.battle.combatantManager.finalBossSwitch+=250
+                        }else if(this.page==0&&a==2){
+                            this.battle.overlayManager.overlays[14][this.player].active=true
+                            this.battle.overlayManager.overlays[14][this.player].activate()
+                        }
+                    break
+                    case 280:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[119][this.player].active=true
+                            this.battle.overlayManager.overlays[119][this.player].activate([])
+                            this.battle.overlayManager.overlays[119][this.player].args[1]=2
+                            this.battle.loseCurrency(this.battle.currency.money[this.player],this.player)
+                        }else if(this.page==0&&a==1){
+                            userCombatant.gainMaxHP(5)
+                        }else if(this.page==0&&a==2){
+                            this.battle.cardManagers[this.player].randomEffect(0,38,[0])
                         }
                     break
                 }

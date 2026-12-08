@@ -6139,7 +6139,7 @@ filling out the empty areas on your maps.`,
             },
         ],
     },{
-        name:'The Envoy',id:185,list:-1,
+        name:`Angle's Envoy`,id:185,list:-1,
         pages:[
             {
                 desc:
@@ -9747,6 +9747,95 @@ money and wasting his time on useless little decorations.`,
                 desc:
 `It's another one of the Operator's "great ideas".
 And just like all the others, you want no part in it.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Envoy',id:279,list:0,
+        pages:[
+            {
+                desc:
+`The weather today is particularly horrible. Storm clouds
+are everywhere, the horizon matted by frequent lightning.
+But this is a rare opportunity. Only when visibility is so poor
+can General Alexis Ambrose Angle's messengers get onto Konai safely.
+Plenty of rebels, even the higher-ups, are going to be there.
+You only get one chance to talk to her. What do you ask for?`,
+                option:['A Gift','Future Support','Leisure'],
+                optionDesc:['Gain a Relic - Palace Model','The Final Boss Loses 250 Health','Make a Card Innate'],
+                link:[1,2,3],
+            },{
+                desc:
+`"You're in luck!" she tells you.
+"I've brought something from Alexis just for you!"`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`She sighs, "I can't promise anything right now."
+"As you know, Alexis isn't exactly the most punctual guy.
+And I don't think you're anything close to his principal concern.
+But I'll make sure to put in a good word for you!"
+You're not fully convinced, but you hope Angle will have your
+back when you need it most.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"I'm not flush with free time about now..." she tells you,
+"but maybe Alexis's tasks can wait just a little longer.
+After all, it's about time I went out a little more".
+You know she'll be gone in a few hours, but you enjoy
+the little bit of time together showing her Konai's sights.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Market Day',id:280,list:0,
+        pages:[
+            {
+                desc:
+`You're passing by some of relatively no-name villages
+of West Konai when the normally-empty roads are suddenly
+bustling with activity. It's market time, and hundreds of
+local farmers and craftspeople have arrived in the town
+square, choking the pathways with thick crowds.`,
+                option:['Socialize','Buy Fresh Food','Enjoy the Atmosphere'],
+                optionDesc:['Transform 2 Cards, Lose All Currency','Gain 5 Max HP','Deluxe Upgrade a Random Upgraded Card'],
+                link:[1,2,3],
+            },{
+                desc:
+`Hours of enjoyment later, you stumble out of town.
+You're feeling a mix of emotions, dominated by excitement.
+It's only when you're almost an hour away that you mostly
+regain your senses and refocus on the path ahead.\n
+It's then that you realize you used up all of your money.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Pushing your way past the crowds, you find your way to
+the farmer's market, where local vegetable and fruit sellers
+are lined up along every street. You pick out your personal
+favorites and enjoy some bites as you leave the town.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're familiar with social gatherings, but none of this
+size. More than anything, you just want to experience the
+surroundings, regardless of how much you actualy get done.\n
+Once night falls, despite the town being well-illuminated
+by lamps, people start gradually leaving. You feel satisfied
+with how the day has gone, and exit as well.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
