@@ -971,6 +971,14 @@ class itemManager{
             case 1035:
                 this.battle.cardManagers[player].hand.selfCall(6,[12482,[],11,[8,1,1]])
             break
+            case 1036:
+                this.battle.cardManagers[player].allEffect(2,22)
+                this.battle.cardManagers[player].draw(10*effectiveness)
+            break
+            case 1037:
+                userCombatant.heal(userCombatant.base.life*effectiveness)
+                userCombatant.statusEffect('Extra Turn',effectiveness)
+            break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness
         if(!types.item[type].temp){

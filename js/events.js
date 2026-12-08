@@ -9124,28 +9124,28 @@ question correctly! The fee to play is just 50 bits!"`,
             },{
                 desc:
 `"Great!" he says. "Tell me, then...
-Which of the following cards has the following description:
-\n$d"`,
+Which of the following cards has the following description:"
+\n$d`,
                 option:['','','','',''],
                 optionDesc:['','','','',''],
                 link:[3,3,3,3,3],
             },{
-                desc:`
-"Congratulations, you're the winner!"
+                desc:
+`"Congratulations, you're the winner!"
 You take your prize and make your getaway.`,
                 option:['Take it'],
                 optionDesc:['Gain a Relic'],
                 link:[-1],
             },{
-                desc:`
-A reused sound effect of disapproval plays.
+                desc:
+`A reused sound effect of disapproval plays.
 Looks like you didn't win anything.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
             },{
-                desc:`
-Some audience members mock you for your cowardice,
+                desc:
+`Some audience members mock you for your cowardice,
 but you take no mind and move on.`,
                 option:['Leave'],
                 optionDesc:[''],
@@ -10015,14 +10015,13 @@ It's definitely not worth going in there.`,
             },
         ],
     },{
-        name:'Ravine of Drowned Stars',id:285,list:0,
+        name:'Ravine of the Drowned',id:285,list:0,
         pages:[
             {
                 desc:
 `Trekking through the cold Charchallan Range, you reach a
-notable landmark - the Ravine of Drowned Stars, so-named
-because of the reflections from the coins that it has
-gathered over time, from visitors just like yourself.
+notable landmark - the Ravine of the Drowned, filled with
+coins gathered over time, from visitors just like yourself.
 At the bottom, beneath all the money, though, something
 catches your eye - a short, rusty-looking sword.`,
                 option:['Collect Offerings','Dive For the Sword','Toss a Coin'],
@@ -10089,9 +10088,216 @@ After all, maybe touching it could kill you.`,
                 link:[-1],
             },
         ],
+    },{
+        name:'Spinelily',id:287,list:0,
+        pages:[
+            {
+                desc:
+`At the center of an indentation in the ground,
+you recognize the shape of a spinelily. They say
+it's a dangerous plant to touch, but not dangerous
+to approach, and you do just that.`,
+                option:['Collect Petals','Dig Into the Stigma','Dig Into the Style','Dig to the Core'],
+                optionDesc:['Add a Common Card','Lose 6 Health, Add an Uncommon Card','Lose 15 Health, Add a Rare Card','Lose 30 Health, Gain a Relic - Spinelily Core'],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You grab a couple petals carefully.
+The plant doesn't move at all.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You open its petals, a bit of a painful process,
+and grab a part from its stigma.
+The rest of the plant doesn't move at all.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You open its petals, a bit of a painful process,
+cut away the stigma, which hurts a little more,
+and grab a part from its style.
+The rest of the plant doesn't move at all.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You open its petals, a bit of a painful process,
+cut away the stigma, which hurts a little more,
+and do the same to the style, experiencing misery,
+and finally reach the core of the plant.
+Yanking it out, the plant collapses before you.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Valosian Beach',id:288,list:0,
+        pages:[
+            {
+                desc:
+`Centuries ago, the Management Navy defeated that of
+Konai above this beach. The flagship of Commodore Leibzo,
+the Valos, sacrificed itself in that battle, and it now
+lies just off the coast before your very eyes, the star-shaped
+motes of its decaying ammunition floating in the water.\n
+It's a story everyone on Konai grows up hearing,
+and now you can see it for yourself.`,
+                option:['Bottle Some Water','Rob the Wreckage','Take a Star','Leave'],
+                optionDesc:['Gain an Item - Glowwater','Lose 6 Max Health, Gain an Item - Ambergris','Lose 12 Max Health, Gain a Relic - Valosian Star',''],
+                link:[1,2,3],
+            },{
+                desc:
+`The water seems mostly normal but contains a few sparks.
+That's enough to interest you, and you take out
+a bottle and keep some of it for later.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The water is cool to the touch, but not enough to
+prevent you from swimming to the wreck and searching
+its remains. It definitely doesn't feel healthy in
+there, though, and after grabbing something that
+looks valuable, you turn to escape quickly.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You wade into the water and pick up a star mote,
+which emits a faint heat and a few sparks but seems
+to be otherwise safe to touch. Having it with you can't
+be great for your health, but its yours forever.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You choose not to stay. The place unsettles you.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Council Enjoyer',id:289,list:0,
+        pages:[
+            {
+                desc:
+`A tailcoat-wearing duck approaches you with a
+proposition - how well do you actually now the people
+of Konai? He bets that if you're told a council
+member's moniker, you won't be able to name them.\n
+Despite claiming such council knowledge,
+he fails to recognzie you.`,
+                option:['Accept','Decline'],
+                optionDesc:['Lose 50 Currency',''],
+                link:[1,4],
+            },{
+                desc:
+`"Of course!" he says. "Riddle me this...
+Which of the following characters has the moniker of
+"$m"?`,
+                option:['','','','',''],
+                optionDesc:['','','','',''],
+                link:[3,3,3,3,3],
+            },{
+                desc:`
+"Alright, you got me" he says and sulks off,
+tossing a small stack of coins as he does.
+You take your prize, satisfied with yourself.`,
+                option:['Take it'],
+                optionDesc:['Gain 100 Currency'],
+                link:[-1],
+            },{
+                desc:
+`"That ain't right, buddy" he laughs,
+and runs off with your money in tow.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"Aw... come on, give me a chance!" he says,
+but you remain resolute in your refusal.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Tribunal',id:290,list:0,
+        pages:[
+            {
+                desc:
+`The Operator contacts you with a low-priority request.
+You have been randomly picked among the council members
+to serve on the tribunal for a recently captured war
+criminal. He'd like you to be there, but if you're busy,
+you can name somebody else to fill your place.`,
+                option:['Be There','Decline'],
+                optionDesc:['','Lose 1 Health'],
+                link:[2,1],
+            },{
+                desc:
+`You choose to name a friend on the council instead.
+Justice should be served, but you need not be its server.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You arrive at the tribunal and see the man who stands
+accused waiting at the center of the room, clearly saddened.
+The judge, Grand Arbiter Agustin, begins to speak.
+The man before you is Lord Basil Hanyel, ruler of a
+third of the Sozoa Valley. Under his rule, peasants toiled
+away in horrific conditions for years until a rebel patrol
+burned the place down and liberated them from their suffering.
+The other members of the tribunal seem somewhat convinced,
+but you find the lack of evidence disturbing.\n
+It seems that your vote will be the decider.
+What do you declare?`,
+                option:['To the Guillotine!','Not Enough Evidence','Let Him Go'],
+                optionDesc:['Gain 400 Currency, Become Cursed - Regret','Gain 2 Relics, Become Cursed - Unproven','Transform 2 Cards, Become Cursed - Anxiety'],
+                link:[3,4,5],
+            },{
+                desc:
+`You decide that the peasants deserve the swiftess justice.
+Hanyel is marched out of the room to his death, without a word.
+Did you make the right choice?`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You can't come to any kind of conclusion with so
+little to work with. The trial is adjourned for days
+until more investigations can occur, freeing you up.
+You still don't know what to think.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You think the patrol's testimony is pretty suspect.
+They haven't brought much evidence, and they weren't
+exactly in the right to make hundreds homeless.
+Could it really have been true?`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
     },
     /*{
-        name:'',id:281,list:0,
+        name:'',id:291,list:0,
         pages:[
             {
                 desc:

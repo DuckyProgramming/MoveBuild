@@ -40,15 +40,8 @@ when frying pan is exhausted, shuffle a copy into draw pile
 doom blade - target loses 25 health, take damage equal to target's health
 spilt tectonics?
 
-spinelily - some cursed plant
-    collect petals - add a common card
-    look deeper - lose 6 health, add an uncommon card
-    look even deeper - lose 15 health, 
-    find the core - lose 30 health, gain an event relic
-glowing waters - get glowwater bottle item (exhaust your hand draw 10 cards) or lose max hp and get ambergris (take another turn, heal 50% health)
-not yourself - [the archivist] but instead of getting a card reward, you transform one of your cards into a random one from that character
+10 more events
 happy mart is now called dongo's, with new option - bargain bin, get a random common relic but for cheap
-character info quiz?
 socialites
     fight somebody - lose 3 health, upgrade a random card
     enjoy wine - heal to full health but get drunk
@@ -56,10 +49,12 @@ the past
     erase the past - heal health equal to how much you lost last combat [this event only spawns if you get pounded]
     search the past - get a relic from the first 2 stashes
     the future is better - make a card in your deck duplicate once
-[the trial]
-[160 events!]
+there are irrational numbers now?
+10 relics (some troll?)
+1 item
+EVENTS 160/300
 
-there's hella not the right number of relics rn (-10 or more)
+there's hella not the right number of relics rn (-10)
 [rare] lost wisp - 8 damage to all enemies when a power is played
 [rare] mighty wing - when you deal 25 or more damage, gain 1 strength
 ? divide preserved insect into 3 relics that apply to both elites and bosses

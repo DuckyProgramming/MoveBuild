@@ -1803,6 +1803,9 @@ types={
         {name:'Palace Model',internal:'Death Intangible',id:669,rarity:-2,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Intangible\nif You Have None'},
 
         {name:'Blade of the Rising',internal:'Boss Strength',id:670,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Strength\non Boss Combats'},
+        {name:'Spinelily Core',internal:'6 Turn Draw 3',id:671,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 3 Cards\nEvery 6 Turns'},
+        {name:'Valosian Bead',internal:'Foil Defense',id:672,rarity:-1,list:0,mtg:0,world:[0,3],description:'All Defenses Added\nWithout Editions Become Foil'},
+        {name:'Valosian Star',internal:'Shiny Attack',id:673,rarity:-2,list:0,mtg:0,world:[0,3],description:'All Attacks Added\nWithout Editions Become Shiny'},
 
         //mark mtg mark r
     ],item:[
@@ -2006,6 +2009,8 @@ types={
         {name:'Hot Tea',internal:'3 Strength/Draw and Upgrade 3 Free',id:1033,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Gain 3 Strength\nDraw and Upgrade 3 Cards\nThey Cost 0'},
         {name:'Gust Bread',internal:'Move/Heal 10',id:1034,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Move 1 Tile\nHeal 10 HP'},
         {name:'Nails',internal:'Nails Tile',id:1035,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Create 1 Nails Tile'},
+        {name:'Glowwater',internal:'Exhaust Hand/Draw 10',id:1036,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Exhaust Your Hand\nDraw 10 Cards'},
+        {name:'Ambergris',internal:'Turn/Full Heal',id:1037,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Take Another Turn\nHeal to Full'},
 
         //mark i
     ],color:{

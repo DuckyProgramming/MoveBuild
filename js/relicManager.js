@@ -110,7 +110,7 @@ class relicManager{
                 case 439: case 441: case 442: case 450: case 452: case 453: case 457: case 459: case 468: case 470:
                 case 473: case 497: case 508: case 521: case 523: case 544: case 545: case 546: case 550: case 553:
                 case 569: case 625: case 626: case 634: case 638: case 639: case 645: case 646: case 647: case 648:
-                case 649: case 654: case 655: case 656: case 668:
+                case 649: case 654: case 655: case 656: case 668: case 671:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -2751,6 +2751,12 @@ class relicManager{
                 if(this.active[660][args[1]+1]>0){
                     for(let a=0,la=this.active[660][args[1]+1];a<la;a++){
                         this.battle.cardManagers[args[1]].randomEffect(3,94,[this.battle.cardManagers[args[1]].hand.cards,1])
+                    }
+                }
+                if(this.active[671][args[1]+1]>0){
+                    this.detail[671][args[1]]++
+                    if(this.detail[671]%6==5){
+                        this.battle.cardManagers[args[1]].draw(3*this.active[671][args[1]+1])
                     }
                 }
                 if(this.battle.modded(143)){

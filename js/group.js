@@ -414,6 +414,13 @@ class group{
                             this.cards[this.cards.length-1]=upgradeCard(this.cards[this.cards.length-1])
                             this.generalUpgrade(this.cards[this.cards.length-1])
                         }
+                        if(this.cards[this.cards.length-1].edition==0){
+                            if(this.cards[this.cards.length-1].class==2&&this.battle.relicManager.hasRelic(672,this.player)){
+                                this.cards[this.cards.length-1].edition=2
+                            }else if(this.cards[this.cards.length-1].class==1&&this.battle.relicManager.hasRelic(673,this.player)){
+                                this.cards[this.cards.length-1].edition=1
+                            }
+                        }
                         this.battle.relicManager.activate(5,[this.player,this.cards[this.cards.length-1]])
                         if(types.card[type].rarity>=0||types.card[type].list>=0){
                             this.battle.stats.card[this.player]++

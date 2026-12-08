@@ -1198,6 +1198,19 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('10',0,0)
                 break
+                case 'Exhaust Hand/Draw 10':
+                    displaySymbol(this.layer,-8,0,16,0,0.75,this.fade)
+                    displaySymbol(this.layer,-8,0,8,0,0.75,this.fade)
+                    displaySymbol(this.layer,10,0,8,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('10',10,0)
+                break
+                case 'Turn/Full Heal':
+                    displaySymbol(this.layer,0,-10,75,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,5,2,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,5,10,0,0.4,this.fade)
+                break
 
                 //mark p
             }

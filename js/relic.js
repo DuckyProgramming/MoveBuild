@@ -5006,6 +5006,26 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('1',8,-3)
                 break
+                case '6 Turn Draw 3':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('6',7,1)
+                break
+                case 'Foil Defense':
+                    displaySymbol(this.layer,-7,0,78,0,1,this.fade)
+                    displaySymbol(this.layer,-7,0,17,0,0.4,this.fade)
+                    displaySymbol(this.layer,9,0,19,0,0.8,this.fade)
+                break
+                case 'Shiny Attack':
+                    displaySymbol(this.layer,-7,0,82,0,1,this.fade)
+                    displaySymbol(this.layer,-7,0,17,0,0.3,this.fade)
+                    displaySymbol(this.layer,9,0,18,0,0.7,this.fade)
+                break
 
                 //mark p
             }
@@ -5096,7 +5116,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${10-detail}/10`,0,-16)
                     break
-                    case '6 Turn Turn': case '6 Turn Control': case '6 Turn Intangible': case '6 Turn Energy': case '6 Turn Mana': case '6 Turn Draw':
+                    case '6 Turn Turn': case '6 Turn Control': case '6 Turn Intangible': case '6 Turn Energy': case '6 Turn Mana': case '6 Turn Draw': case '6 Turn Draw 3':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6+1}/6`,0,-16)

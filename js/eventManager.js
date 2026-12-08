@@ -267,6 +267,9 @@ class eventManager{
                 !(this.listing.event[a]==282&&!this.battle.itemManager.hasEmpty(this.player))&&
                 !(this.listing.event[a]==283&&this.battle.cardManagers[this.player].deck.numberAbstract(9,[[3]])<4)&&
                 !(this.listing.event[a]==286&&(userCombatant.life>userCombatant.base.life-10||this.battle.cardManagers[this.player].deck.numberAbstract(3,[1])<3))&&
+                !(this.listing.event[a]==287&&userCombatant.life<31)&&
+                !(this.listing.event[a]==288&&(userCombatant.base.life<17||!this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==290&&userCombatant.life<2)&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -588,6 +591,16 @@ It's time to finish this.`
             break
             case 277:
                 this.selection=2
+            break
+            case 289:
+                solution=range(1,constants.playerNumber+1).filter(a=>!this.battle.player.includes(a))
+                this.selection=solution.splice(floor(random(0,solution.length)),1)[0]
+                correct=floor(random(0,5))
+                this.pages[1].link[correct]=2
+                this.pages[1].desc=this.pages[1].desc.replace('$m',types.combatant[this.selection].moniker)
+                for(let a=0,la=5;a<la;a++){
+                    this.pages[1].option[a]=(correct==a?types.combatant[this.selection].name:types.combatant[solution.splice(floor(random(0,solution.length)),1)[0]].name).replaceAll('\n',' ')
+                }
             break
         }
     }
@@ -3899,6 +3912,60 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }else if(this.page==0&&a==1){
                             this.battle.overlayManager.overlays[206][this.player].active=true
                             this.battle.overlayManager.overlays[206][this.player].activate([1,4])
+                        }
+                    break
+                    case 287:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[3][this.player].active=true
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,0,0])
+                        }else if(this.page==0&&a==1){
+                            this.harm(userCombatant,6)
+                            this.battle.overlayManager.overlays[3][this.player].active=true
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,1,0])
+                        }else if(this.page==0&&a==2){
+                            this.harm(userCombatant,15)
+                            this.battle.overlayManager.overlays[3][this.player].active=true
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,2,0])
+                        }else if(this.page==0&&a==3){
+                            this.harm(userCombatant,30)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('6 Turn Draw 3',types.relic)]}]])
+                        }
+                    break
+                    case 288:
+                        if(this.page==0&&a==0){
+                            this.battle.itemManager.addItem(findName('Glowwater',types.item),this.player)
+                        }else if(this.page==0&&a==1){
+                            this.harmMax(userCombatant,6)
+                            this.battle.itemManager.addItem(findName('Ambergris',types.item),this.player)
+                        }else if(this.page==0&&a==2){
+                            this.harmMax(userCombatant,12)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Shiny Attack',types.relic)]}]])
+                        }
+                    break
+                    case 289:
+                        if(this.page==0&&a==0){
+                            this.battle.loseCurrency(50,this.player)
+                        }else if(this.page==2&&a==0){
+                            this.battle.addCurrency(100,this.player)
+                        }
+                    break
+                    case 290:
+                        if(this.page==0&&a==1){
+                            this.harm(userCombatant,1)
+                        }else if(this.page==2&&a==0){
+                            this.battle.addCurrency(400,this.player)
+                            this.battle.cardManagers[this.player].deck.add(findName('Regret',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==2&&a==1){
+                            this.battle.relicManager.addRandomRelic(this.player)
+                            this.battle.relicManager.addRandomRelic(this.player)
+                            this.battle.cardManagers[this.player].deck.add(findName('Unproven',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==2&&a==2){
+                            this.battle.overlayManager.overlays[119][this.player].active=true
+                            this.battle.overlayManager.overlays[119][this.player].activate([])
+                            this.battle.overlayManager.overlays[119][this.player].args[1]=2
+                            this.battle.cardManagers[this.player].deck.add(findName('Anxiety',types.card),0,constants.playerNumber+2)
                         }
                     break
                 }
