@@ -578,7 +578,7 @@ class itemManager{
                 this.battle.overlayManager.overlays[44][player].activate()
             break
             case 75:
-                userCombatant.heal(userCombatant.base.life*effectiveness)
+                userCombatant.heal(userCombatant.base.life*effectiveness*0.5)
             break
             case 76:
                 this.battle.purchaseManager.free[player]+=3
@@ -978,6 +978,9 @@ class itemManager{
             case 1037:
                 userCombatant.heal(userCombatant.base.life*effectiveness)
                 userCombatant.statusEffect('Extra Turn',effectiveness)
+            break
+            case 1038:
+                userCombatant.heal(userCombatant.base.life*effectiveness)
             break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness

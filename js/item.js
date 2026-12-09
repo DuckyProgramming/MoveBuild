@@ -566,9 +566,12 @@ class item{
                 case 'Edition':
                     displaySymbol(this.layer,0,0,88,0,1.5,this.fade)
                 break
-                case 'Heal All':
+                case 'Heal Half':
                     displaySymbol(this.layer,-8,0,2,0,0.6,this.fade)
                     displaySymbol(this.layer,8,0,10,0,0.4,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(8)
+                    this.layer.text('50%',8,0)
                 break
                 case '3 Free Items':
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
@@ -1210,6 +1213,10 @@ class item{
                     displaySymbol(this.layer,0,-10,75,0,0.8,this.fade)
                     displaySymbol(this.layer,-8,5,2,0,0.6,this.fade)
                     displaySymbol(this.layer,8,5,10,0,0.4,this.fade)
+                break
+                case 'Heal All':
+                    displaySymbol(this.layer,-8,0,2,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,10,0,0.4,this.fade)
                 break
 
                 //mark p

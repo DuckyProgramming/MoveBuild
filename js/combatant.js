@@ -113,7 +113,7 @@ constants.status={
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
-        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up',
+        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -229,7 +229,7 @@ constants.status={
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
-        2,2,2,
+        2,2,2,0,
     ],
     /*
     0-none
@@ -354,7 +354,7 @@ constants.status={
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
-        2,2,3,
+        2,2,3,2,
     ]
     /*
     0-good
@@ -4157,6 +4157,10 @@ class combatant{
                     this.statusEffect('No Block',userCombatant.status.main[886])
                     userCombatant.status.main[886]=0
                 }
+                if(userCombatant.status.main[1133]>0){
+                    this.statusEffect('Frail',userCombatant.status.main[1133])
+                    userCombatant.status.main[1133]=0
+                }
                 if(this.team==0&&userCombatant.team==0){
                     if(this.battle.modded(12)){
                         hit=false
@@ -5236,8 +5240,10 @@ class combatant{
                             }
                         }
                         if(reward.length>0){
-                            this.battle.overlayManager.overlays[25][a].active=true
-                            this.battle.overlayManager.overlays[25][a].activate([0,reward])
+                            /*this.battle.overlayManager.overlays[25][a].active=true
+                            this.battle.overlayManager.overlays[25][a].activate([0,reward])*/
+                            this.battle.overlayManager.overlays[0][a].active=true
+                            this.battle.overlayManager.overlays[0][a].activate([1,reward])
                         }
                     }
                 }
@@ -5507,6 +5513,9 @@ class combatant{
             }
             if(this.battle.relicManager.hasRelic(250,this.id)&&distance>=2){
                 this.battle.cardManagers[this.id].draw(this.battle.relicManager.active[250][this.id+1])
+            }
+            if(this.battle.relicManager.hasRelic(681,this.id)&&distance>=3){
+                this.battle.cardManagers[this.id].draw(this.battle.relicManager.active[681][this.id+1])
             }
             this.battle.cardManagers[this.id].hand.allEffectArgs(20,[this.tilePosition,{x:x,y:y},distance])
             if(this.status.main[379]<=0&&!comboBypass){
@@ -9556,10 +9565,14 @@ class combatant{
                         for(let a=0,la=this.battle.players;a<la;a++){
                             this.battle.cardManagers[a].trueAllGroupEffectArgs(65,[7237])
                             if(this.battle.relicManager.hasRelic(231,a)){
-                                this.battle.overlayManager.overlays[25][a].active=true
+                                /*this.battle.overlayManager.overlays[25][a].active=true
                                 this.battle.overlayManager.overlays[25][a].activate([0,[]])
                                 for(let b=0,lb=this.battle.relicManager.active[231][a+1];b<lb;b++){
                                     this.battle.overlayManager.overlays[25][a].activate([1,[{type:8,value:[]}]])
+                                }*/
+                                this.battle.overlayManager.overlays[0][a].active=true
+                                for(let b=0,lb=this.battle.relicManager.active[231][a+1];b<lb;b++){
+                                    this.battle.overlayManager.overlays[0][a].activate([1,[{type:8,value:[]}]])
                                 }
                             }
                         }
@@ -9614,8 +9627,11 @@ class combatant{
                 }
                 if(this.status.main[42]>0){
                     let player=this.battle.turn.main>=0&&this.battle.turn.main<this.battle.players?this.battle.turn.main:floor(random(0,this.battle.players))
-                    this.battle.overlayManager.overlays[25][player].active=true
+                    /*this.battle.overlayManager.overlays[25][player].active=true
                     this.battle.overlayManager.overlays[25][player].activate([0,[
+                        {type:0,value:[this.status.main[42]]}]])*/
+                    this.battle.overlayManager.overlays[0][player].active=true
+                    this.battle.overlayManager.overlays[0][player].activate([1,[
                         {type:0,value:[this.status.main[42]]}]])
                 }
                 if(this.status.main[80]>0){
@@ -9690,10 +9706,12 @@ class combatant{
                 }
                 if(this.spec.includes(18)){
                     let player=this.battle.turn.main>=0&&this.battle.turn.main<this.battle.players?this.battle.turn.main:floor(random(0,this.battle.players))
-                    this.battle.overlayManager.overlays[25][player].active=true
+                    //this.battle.overlayManager.overlays[25][player].active=true
                     /*this.battle.overlayManager.overlays[25][player].activate([0,[
                         {type:2,value:[]}]])*/
-                    this.battle.overlayManager.overlays[25][player].activate([0,[{type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]}]])
+                    //this.battle.overlayManager.overlays[25][player].activate([0,[{type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]}]])
+                    this.battle.overlayManager.overlays[0][player].active=true
+                    this.battle.overlayManager.overlays[0][player].activate([1,[{type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]}]])
                 }
                 if(this.name=='Prestige'&&this.base.life>(game.ascend>=31?10:20)){
                     this.doubleHalf()

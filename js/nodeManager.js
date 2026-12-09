@@ -22,6 +22,7 @@ class nodeManager{
         
         this.unknownPossibilities=[]
         this.read=[]
+        this.pastEncounters=[]
 
         this.initialListing()
     }

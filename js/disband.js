@@ -23760,7 +23760,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Shifting\nHistory',rarity:-1,list:-8,
+        name:'Shifting\nPast',rarity:-1,list:-8,
         levels:[
             {effect:[7,3,2],attack:2713,cost:1,target:[2,1,3],spec:[0],class:1},
             {effect:[10,3,3],attack:2713,cost:1,target:[2,1,3],spec:[0],class:1},
@@ -29500,7 +29500,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Bullet\nTime',rarity:-1,list:-8,
+        name:'Shooting\nTime',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:294,cost:3,target:[0],spec:[1],class:11},
             {effect:[],attack:294,cost:2,target:[0],spec:[1],class:11},
@@ -69246,7 +69246,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Rocky\nRumbling',rarity:-1,list:-8,
+        name:'Blocky\nRumbling',rarity:-1,list:-8,
         levels:[
             {effect:[8,24],attack:3774,cost:1,target:[0],spec:[],class:2},
             {effect:[12,33],attack:3774,cost:1,target:[0],spec:[],class:2},
@@ -69817,6 +69817,48 @@ types.disband=[
                 {effect:[6],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
                 {effect:[4],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
                 {effect:[2],attack:-177,cost:[],target:[0],spec:[4,5],class:6},
+            ],
+        },
+    },{
+        name:'Paper\nBall',rarity:-1,list:-8,
+        levels:[
+            {effect:[10],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[15],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[20],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
+        ],mtg:{
+            rarity:-1,list:8,color:[0],
+            levels:[
+                {effect:[16],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[24],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[32],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
+            ],
+        },
+    },{
+        name:'Ferrero',rarity:-1,list:-8,
+        levels:[
+            {effect:[3],attack:4048,cost:1,target:[0],spec:[1],class:11},
+            {effect:[5],attack:4048,cost:1,target:[0],spec:[1],class:11},
+            {effect:[7],attack:4048,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:8,color:[0],
+            levels:[
+                {effect:[4],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
+                {effect:[6],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
+                {effect:[8],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Lindt',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:5992,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[1],attack:5992,cost:0,target:[1,1,1],spec:[0],class:3},
+            {effect:[1],attack:5992,cost:0,target:[1,1,1],spec:[],class:3},
+        ],mtg:{
+            rarity:-1,list:8,color:[0],
+            levels:[
+                {effect:[1],attack:5992,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1],attack:5992,cost:[-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1],attack:5992,cost:[],target:[1,1,1],spec:[0],class:3},
             ],
         },
     },

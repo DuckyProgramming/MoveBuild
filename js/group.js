@@ -1148,7 +1148,8 @@ class group{
                 type==26&&args[0].includes(this.cards[a].class)&&args[1]!=this.cards[a].id||
                 type==27&&this.cards[a].name.includes(args[0])&&this.cards[a].class==args[1]||
                 type==28&&this.cards[a].getCost(4)||
-                type==29&&this.cards[a].getBasic(args[0])
+                type==29&&this.cards[a].getBasic(args[0])||
+                type==30&&args[0].includes(this.cards[a].class)&&!this.cards[a].getBasic(-1)
             ){
                 total++
             }
@@ -5465,23 +5466,25 @@ class group{
         this.sorted=this.cards.filter(card=>card.spec.includes(spec))
     }
     remove(index){
-        let possible=!this.cards[index].spec.includes(7)&&!(this.battle.initialized&&this.battle.modded(97))
-        if(possible){
-            let card=this.cards[index]
-            this.cards[index].callRemoveEffect()
-            this.allEffectArgs(55,[`callAnotherRemovedEffect`,[this.cards[index]]])
-            this.send(this.battle.cardManagers[this.player].remove.cards,index,index+1,0)
-            if(card.class!=14){
-                this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[[7241,10040]])
-                if(!card.getBasic(-1)&&this.cards.some((card,index2)=>card.name==card.name&&index!=index2)){
-                    this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[10573])
+        if(index>=0&&index<this.cards.length){
+            let possible=!this.cards[index].spec.includes(7)&&!(this.battle.initialized&&this.battle.modded(97))
+            if(possible){
+                let card=this.cards[index]
+                this.cards[index].callRemoveEffect()
+                this.allEffectArgs(55,[`callAnotherRemovedEffect`,[this.cards[index]]])
+                this.send(this.battle.cardManagers[this.player].remove.cards,index,index+1,0)
+                if(card.class!=14){
+                    this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[[7241,10040]])
+                    if(!card.getBasic(-1)&&this.cards.some((card,index2)=>card.name==card.name&&index!=index2)){
+                        this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[10573])
+                    }
+                }
+                if(card.spec.includes(82)){
+                    this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[[10765]])
                 }
             }
-            if(card.spec.includes(82)){
-                this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[[10765]])
-            }
+            return possible
         }
-        return possible
     }
     removeBypass(index){
         this.cards[index].callRemoveEffect()

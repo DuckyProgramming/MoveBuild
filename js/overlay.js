@@ -154,6 +154,8 @@ class overlay{
             case 1:
                 if(args[0]==0){
                     this.rewards=[]
+                }else{
+                    this.rewards=this.rewards.filter(reawrd=>reward.usable)
                 }
                 for(let a=0,la=args[1].length;a<la;a++){
                     let reward={type:args[1][a].type,value:args[1][a].value,fade:0,position:this.rewards.length*50,usable:true}

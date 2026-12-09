@@ -12621,6 +12621,12 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.triangle(4,1,5,1,4.5,-1)
             layer.ellipse(-4,4,2)
         break
+        case 1133:
+            layer.fill(150,0,0,fade)
+            regStar(layer,0,0,8,6,6,3.6,3.6,0)
+            layer.fill(150,175,200,fade)
+            layer.triangle(0,6,-3,-3,3,-3)
+        break
 
     }
     //mark s
@@ -21594,6 +21600,18 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
                 }
             }
         break
+        case 203:
+            for(let a=0,la=14;a<la;a++){
+                layer.fill(200+graphics.paperball[a][0]*0.5+a%2*40,175+graphics.paperball[a][0]*0.5+a%2*40,graphics.paperball[a][0]*0.5+a%2*40,fade)
+                //regPoly(layer,lsin((a+0.5)/la*360)*12,lcos((a+0.5)/la*360)*12,5,3.6,3.6,(a+0.5)/la*360)
+                regPoly(layer,lsin((a+0.5)/la*360)*11,lcos((a+0.5)/la*360)*11,5,3.6,3.6,(a+0.5)/la*360)
+            }
+            for(let a=0,la=21;a<la;a++){
+                layer.fill(200+graphics.paperball[a][0],175+graphics.paperball[a][0],graphics.paperball[a][0],fade)
+                regPoly(layer,lsin(a*137)*sqrt(la-1-a)*2.4,lcos(a*137)*sqrt(la-1-a)*2.4,5,3.6,3.6,graphics.paperball[a][1])
+                //regPoly(layer,lsin(a*137)*sqrt(a)*2.4,lcos(a*137)*sqrt(a)*2.4,5,3.6,3.6,graphics.paperball[a][1])
+            }
+        break
         //mark g
     }
     layer.pop()
@@ -21798,4 +21816,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 200-Dev Card
 201-Robot
 202-Nails Tile
+203-Golden Paper Ball
 */

@@ -346,7 +346,7 @@ reach the end. You've learned some, but you feel weakened.`,
             },
         ],
     },{
-        name:'Unstable Building',id:2,list:0,
+        name:'Unstable House',id:2,list:-1,
         pages:[
             {
                 desc:
@@ -374,7 +374,7 @@ of the box and they turn out to be potentially valuable.`,
             }
         ],
     },{
-        name:'Cliffs',id:3,list:0,
+        name:'Cliffs',id:3,list:-1,
         pages:[
             {
                 desc:
@@ -502,7 +502,7 @@ while you enjoy some well-earned rest.`,
             },
         ],
     },{
-        name:'Abandoned Forge',id:7,list:0,
+        name:'Ominous Forge',id:7,list:-1,
         pages:[
             {
                 desc:
@@ -1193,7 +1193,7 @@ until there's nothing left inside.`,
             },
         ],
     },{
-        name:'Closed Chamber',id:30,list:0,
+        name:'Closed Chamber',id:30,list:-1,
         pages:[
             {
                 desc:
@@ -1309,7 +1309,7 @@ leaving you alone once more.`,
             },
         ],
     },{
-        name:'Mind Bloom',id:33,list:0,
+        name:'Mind Bloom',id:33,list:-1,
         pages:[
             {
                 desc:
@@ -1369,7 +1369,7 @@ and then there's nothing.`,
             },
         ],
     },{
-        name:'Winding Halls',id:35,list:0,
+        name:'Winding Way',id:35,list:-1,
         pages:[
             {
                 desc:
@@ -4212,7 +4212,7 @@ They're surprisingly tasty.`,
             },
         ],
     },{
-        name:'Weapon Enlargement',id:126,list:0,
+        name:'Weapon Enlargement',id:126,list:-1,
         pages:[
             {
                 desc:
@@ -4521,7 +4521,7 @@ it more before you make any premature decisions.`,
             },
         ],
     },{
-        name:'Defense Enlargement',id:135,list:0,
+        name:'Defense Enlargement',id:135,list:-1,
         pages:[
             {
                 desc:
@@ -5829,7 +5829,7 @@ other farm, but just on the road, a girl sits in a wooden stall
 surrounded by bags of rice. She calls you over as you arrive.
 "Would you like some?" she asks you with a smile.`,
                 option:['Buy Some Rice','Raid the Farm','Decline'],
-                optionDesc:['Lose 50 Currency, Heal to Full','Gain an Item',''],
+                optionDesc:['Lose 50 Currency, Heal to Full','Gain an Item - Rice',''],
                 link:[1,2,3],
             },{
                 desc:
@@ -6457,7 +6457,7 @@ First, you need to sieze the redoubts guarding the main fort.`,
             },
         ],
     },{
-        name:'Chocolate Factory',id:191,list:0,
+        name:'Chocolate Factory',id:191,list:-1,
         pages:[
             {
                 desc:
@@ -6737,7 +6737,7 @@ You approach the rock after he leaves. It's only a bit heavy.`,
 A good few hours later, you somehow manage to reach the top.
 Perhaps it wasn't so impossible after all.`,
                 option:['Leave'],
-                optionDesc:['Gain 5 Max HP, Lose All Items'],
+                optionDesc:['Gain 5 Max Health, Lose All Items'],
                 link:[-1],
             },{
                 desc:
@@ -6875,7 +6875,7 @@ Maybe the Admiral-Manager's rule won't be so bad.`,
 the street, performing an unknown ritual.
 As you approach, they turn to you in unison.
 The largest smiles and extends a hand toward you.
-"Join us, |0|, and feel the power."`,
+"Join us, %c, and feel the power."`,
                 option:['Accept','Just a Nibble','Refuse'],
                 optionDesc:['Lose 25% Max Health, Remove All Basic Attacks','Make a Card Health-Costing',''],
                 link:[1,2,3],
@@ -7364,7 +7364,7 @@ but he doesn't bother to explain how.`,
             },
         ],
     },{
-        name:'Happy Mart',id:218,list:0,
+        name:'Happy Mart',id:218,list:-1,
         pages:[
             {
                 desc:
@@ -9090,7 +9090,7 @@ it quickly devours it and hands you a box.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Experience`,id:263,list:0,
+        name:`Ducky's Chocolate Factory`,id:263,list:-1,
         pages:[
             {
                 desc:
@@ -9259,7 +9259,7 @@ After he makes a bit of progress, it slides all the way back down.
 "This is impossible!" he says, before storming off, his task undone.
 You approach the rock after he leaves. It's only a bit heavy.`,
                 option:['Push it','Punch it','Leave'],
-                optionDesc:['Gain 5 Max HP, Lose Item - $i','Lose 8 Health, Upgrade a Random Attack',''],
+                optionDesc:['Gain 5 Max Health, Lose Item - $i','Lose 8 Health, Upgrade a Random Attack',''],
                 link:[1,2,3],
             },{
                 desc:
@@ -9684,7 +9684,7 @@ You make your leave at once and are glad to be out.`,
 but otherwise the place is devoid of anything of note.`,
                 option:['Bathe','Leave'],
                 optionDesc:['Lose 2 Health, Gain 1 Max Health',''],
-                link:[4,-1],
+                link:[4,1],
             },{
                 desc:
 `You visit the village, without a soul in sight.
@@ -9694,21 +9694,21 @@ Along the streets and in houses, you see various bits and bobs.
 However, the air here is even more choking than elsewhere.`,
                 option:['Search','Leave'],
                 optionDesc:['Lose 2 Max Health, Transform a Card',''],
-                link:[5,-1],
+                link:[5,1],
             },{
                 desc:
 `You spend some time relaxing in the lake. Or at least,
 you're as relaxed as can be in such a dreary place.`,
                 option:['Bathe','Leave'],
                 optionDesc:['Lose 2 Health, Gain 1 Max Health',''],
-                link:[4,-1],
+                link:[4,1],
             },{
                 desc:
 `You look around the various houses, taking some parts
 there, some fabric there, some junk elsewhere.`,
                 option:['Search','Leave'],
                 optionDesc:['Lose 2 Max Health, Transform a Card',''],
-                link:[5,-1],
+                link:[5,1],
             },
         ],
     },{
@@ -9807,7 +9807,7 @@ bustling with activity. It's market time, and hundreds of
 local farmers and craftspeople have arrived in the town
 square, choking the pathways with thick crowds.`,
                 option:['Socialize','Buy Fresh Food','Enjoy the Atmosphere'],
-                optionDesc:['Transform 2 Cards, Lose All Currency','Gain 5 Max HP','Deluxe Upgrade a Random Upgraded Card'],
+                optionDesc:['Transform 2 Cards, Lose All Currency','Gain 5 Max Health','Deluxe Upgrade a Random Upgraded Card'],
                 link:[1,2,3],
             },{
                 desc:
@@ -10295,9 +10295,464 @@ Could it really have been true?`,
                 link:[-1],
             },
         ],
+    },{
+        name:'Mind Expansion',id:291,list:0,
+        pages:[
+            {
+                desc:
+`While traveling, your thoughts suddenly appear to feel...
+real.\n
+Images of occurrences began to flow between your mind
+and reality, manifesting themselves in real forms.
+The sensation is quickly fleeting. What do you do?`,
+                option:['I am Smart','I am Rich','I am Strong'],
+                optionDesc:['Deluxe Upgrade 3 Cards, Become Cursed - 2 Fragiles','Gain 999 Currency, Become Cursed - 2 Normalities','Gain 30 Max Health, Become Cursed - 2 Doubts'],
+                link:[1,2,3],
+            },{
+                desc:`Can it really be this easy?`,
+                option:['I am?'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`Can it really be this easy?`,
+                option:['I am?'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`Can it really be this easy?`,
+                option:['I am?'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Unstable Building',id:292,list:0,
+        pages:[
+            {
+                desc:
+`You enter a building, looking for something of value.
+But as soon as you step inside, the walls start shaking.
+You quickly scan the room, seeing a briefcase and a medical
+kit left on opposite sides of the room. You don't have much
+time, as it looks like the building will collapse any minute,
+but there's still enough to grab something before you leave.`,
+                option:['Grab the Briefcase','Grab the Medical Kit','Run'],
+                optionDesc:['Lose 20 Health, Gain 300 Currency','Lose 20 Health, Gain an Item - Full Medkit',''],
+                link:[1,2,3],
+            },{
+                desc:
+`The building collapses as you carry the heavy case out,
+but you escape without major injuries. You get the materials out
+of the box and they turn out to be potentially valuable.`,
+                option:['Collect the Money'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The building collapses as you carry the heavy medkit out,
+but you escape without major injuries. The kit is exactly what
+you expect, filled to the brim with quality supplies..`,
+                option:['Keep the Kit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You run right out of the door with nothing in tow.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Ravine',id:293,list:0,
+        pages:[
+            {
+                desc:
+`When crossing a large chasm, you fail to watch your step,
+and the rock you're standing on collapses beneath your feet,
+sending you falling into a gap. You can see the bottom from
+where you are, but it is a long drop.`,
+                option:['Grab onto the Side','Try to Land on a Ledge','Hope for the Best'],
+                optionDesc:['Lose All Items','Remove 2 Random Cards','Lose 13 Health'],
+                link:[1,2,3],
+            },{
+                desc:
+`With some difficulty, you successfully grab on to the side and
+use friction with the edge to slow your fall. You seem to have
+dropped something along the way, but it could be anywhere now.`,
+                option:['Get Out of the Hole'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The only ledge you can see is just a little out of reach.
+You manage to fall onto it, but the force of the landing
+knocks you unconscious. When you get up, your head is spinning.`,
+                option:['Get Out of the Hole'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You land with a crash at the very bottom of the hole.
+After a minute of lying in pain, you get back up and leave.`,
+                option:['Get Out of the Hole'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Dongo Mart',id:294,list:0,
+        pages:[
+            {
+                desc:
+`You enter a seemingly cheery-looking shop named "Dongo Mart".
+THe namesake duck approaches from behind the counter and greets you.
+"Hello, %c, what would you like?" he says politely.\n
+You're starting to like the place, when he looks over you again.
+"Actually, we don't serve people like you, not that it's illegal..."\n
+He reconsiders the final time. "Fine, what service would you like?"
+You could take one of the services, but now you're angry at him.`,
+                option:['Adjustments','Bargain Bin','Featured Item','Punch Him'],
+                optionDesc:['Lose 80 Currency, Upgrade 2 Random Cards','Lose 60 Currency, Gain a Common Relic','Lose 120 Currency','Lose 1 Health'],
+                link:[1,2,3,4],
+            },{
+                desc:
+`He completes the service you asked for.
+"Okay, now get out" he says.
+Should've punched him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You take the bargain pin with trepidation.
+"Okay, now get out" he says.
+Should've punched him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You buy the featured relic begrudgingly.
+"Okay, now get out" he says.
+Should've punched him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hit him so hard that your fist might even hurt a little.
+He recoils from the collision. You leave, feeling satisfied.`,
+                option:['Serves Him Right'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Enlargements',id:295,list:0,
+        pages:[
+            {
+                desc:
+`At a rebel base, one engineer approaches you with an idea.
+He's been experimenting with larger versions of defense tools,
+and is interested in testing his techniques on one of yours.`,
+                option:['Accept','How About a Weapon?','Decline'],
+                optionDesc:['Double a Defense`s Effect and Cost','Lose 50 Currency, Double an Attack`s Effect and Cost',''],
+                link:[1,2,3],
+            },{
+                desc:
+`A couple hours later, he returns, carrying the enlarged
+tool with him. You pick it up, feeling its weight.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"I can give it a try," he says, "but it's not my specialty.
+I'll need to buy more supplies if you want that to work."
+A couple hours later, he returns, carrying the enlarged
+weapon with him. You pick it up, feeling its weight.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't trust this guy offer will be of any use.
+A larger tool will just be heavier and more unwieldy.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Past',id:296,list:0,
+        pages:[
+            {
+                desc:
+`You are sleeping one night when you wake up in
+a place that doesn't seem to be the one you left.
+Outside, people are living their lives as normal,
+but their clothes don't seem exactly right.
+The gossip is about the possibility of a rebellion
+starting after a recent incident. Others talk about
+delays in constructing the Minzi Bridge, which
+you confidently remember walking on just last week.\n
+It can only mean one thing... you're in the past.`,
+                option:['Erase the Past','Search the Past','Relive the Past','Go Back to Sleep'],
+                optionDesc:['Unremove %d From Your Deck','Receive a Relic Skipped During the 1st Stash','Fight a Random Previous Enemy',''],
+                link:[1,2,-2,3],
+            },{
+                desc:
+`You remember when you make a mistake in the past.
+You won't let that happen again, and try to
+stop your previous self from doing so.
+As you spot a glimpse of your past self, however,
+you suddenly wake up back in the present.`,
+                option:['Return to the Present'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You remember something you lost in the past.
+You won't let that happen, and try to
+stop your previous self from missing it.
+As you spot a glimpse of your past self, however,
+you suddenly wake up back in the present.`,
+                option:['Return to the Present'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You conclude that this cannot be anything but a nightmare.
+Returning to sleep, you are relieved to wake up in the present.`,
+                option:['Return to the Present'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Abandoned Forge',id:297,list:0,
+        pages:[
+            {
+                desc:
+`You come across an abandoned forge, complete with various
+smithing tools. It looks like nobody's used it for a long time.
+Despite that, it appears to be in mostly good condition.
+You might still be able to use it for its intended purpose.`,
+                option:['Use it','Take Tools','Toss Everything in','Leave'],
+                optionDesc:['Upgrade a Card','Gain a Relic - Bent Pliers, Become Cursed - Pain','Upgrade 4 Random Cards, Unupgrade 2 Random Cards',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You manage to figure out the methods of the
+forge and successfully do some smithing.`,
+                option:['Finish'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`
+As you attempt to take the pliers from the still-hot
+furnace, pain jets through your arm from the heat.
+You are able to lift them and take them with some
+difficulty, but your arm will be hurting for a while.`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You can't be bothered to figure out how to use
+the forge, so you just throw everything in instead.
+After waiting for a few hours, you can't tell how much
+of your stuff has been improved and how much has worsened.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You avoid the forge and continue on your path.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Drained',id:298,list:0,
+        pages:[
+            {
+                desc:
+`You enter a room, looking for anything of use,
+when the door locks behind you.
+A screen in the center of the room lights up,
+and a voice beguns speaking from within it.
+"What are you here for? And more importantly,
+what shall be the price?"`,
+                option:['Money','Success','Help','The Exit'],
+                optionDesc:['Lose 8 Health, Gain 50 Currency','Lose 8 Health, Add an Uncommon Colorless Card','Lose 24 Health, Gain a Relic',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`"You never change, do you?"
+"Money rains from the ceiling.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[0],
+            },{
+                desc:
+`"Maybe this will help?"
+A card appears in your hand.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[0],
+            },{
+                desc:
+`"This could be useful."
+A relic appears in your hand.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[0],
+            },{
+                desc:
+`"Right behind you."
+You see the door behind you has opened.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Winding Halls',id:299,list:0,
+        pages:[
+            {
+                desc:
+`As you slowly make your way up some twisting pathways,
+you constantly find yourself losing your way.
+The walls and ground seem to inexplicably shift before
+your eyes, and the constant whispering voices in the back
+of your head aren't helping things either.
+Passing by a structure you are certain you have previously seen,
+you start to question if you are going insane.
+You need to change something, and soon.`,
+                option:['Embrace Madness','Continue','Head Back'],
+                optionDesc:['Add 2 Madness to Deck, Lose 6 Max Health','Gain 4 Max Health, Become Cursed - Writhe','Lose 4 Max Health'],
+                link:[1,2,3],
+            },{
+                desc:
+`You change the way you think about this place.
+Things are beginning to make sense now.
+"Maybe those voices were right after all.
+Everything seems to just... click.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you take a moment to stop and carefully
+observe the undulating landscape around you,
+the hint of a pattern starts to emerge from within
+the randomness. Whenever the demented noises
+begin to interrupt your thoughts, you struggle
+through the mental pain and ignore it.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You spend what seems like an eternity lost in the maze.
+Slowly, you are able to retrace your steps,
+reorient yourself, and make it out.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Socialites',id:300,list:0,
+        pages:[
+            {
+                desc:
+`The Operator comes to you with an usual request.
+Some wealthy benefactors are considering funding the cause.
+However, somebody from the rebel will have to meet with
+them in person, and that task now falls to you.
+When you arrive, you find them at a party, talking
+with one another and engaging in various leisurely activities.
+You haven't felt this bored in a long, long time...`,
+                option:['Pick a Fight','Enjoy Wine','Endure the Evening','Leave'],
+                optionDesc:['Lose 5 Health, Upgrade a Random Attack','Heal to Full, Become Cursed - Drunk','Lose 5 Max Health, Gain a Random Relic',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`Frustrated with the utter degeneracy that surrounds you,
+you pick a particularly annoying socialite and insult him.
+When he talks back to you, you knock him out with a single blow.
+You hear security shouting, though, and quickly leave the venue.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Seeing how expensive their wine is, you decide to
+drink some since you probably will never see something
+this valuable again. The taste is exceedingly sweet.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You can feel your life draining from you in real time
+as you stand around the party in complete boredom.
+When it finally ends after an eternity, you manage
+to find the people the Operator talked about.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You can't bear this experience anymore.
+As soon as you see the door, you don't look back.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:`Ducky's Chocolate Experience`,id:301,list:0,
+        pages:[
+            {
+                desc:
+`You see two ducks, each dressed in strange clothing,
+having an argument. Each claims he came up with some
+idea first, about a chocolate experience.`,
+                option:['Help Ducky Donka','Help Ducky McDuff','Attack Them Both',`Don't`],
+                optionDesc:['Start Fight, Gain a Relic - Ducky Donka Ticket','Start Fight, Gain a Relic - Ducky McDuff Ticket','Start Fight, Gain Both Relics',''],
+                link:[-2,-2,-2,1],
+            },{
+                desc:
+`You choose not to take a side in so frivolous
+a dispute as the one the ducks are having.
+Before you leave, though, you notice that
+Ducky Donka is a little distracted...`,
+                option:['Steal Chocolate','Leave'],
+                optionDesc:['Gain a Relic - Golden Candies',''],
+                link:[2,3],
+            },{
+                desc:
+`Your thoughts get the better of you, and as
+the ducks keep arguing and square off to fight,
+you grab a bunch of candies from Donka's pocket.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You have enough decency to leave him be.
+Those ducks can figure their dispute out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
     },
     /*{
-        name:'',id:291,list:0,
+        name:'',id:301,list:0,
         pages:[
             {
                 desc:

@@ -1164,7 +1164,7 @@ types={
         {name:'Hexachoron',internal:'Per Enemy Block',id:88,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 1 Block Per Enemy\nat the Start of Your Turn'},
         {name:'Hummingbird Wing',internal:'2 Turn Half Damage',id:89,rarity:2,list:0,mtg:0,world:[0,3],description:'Take Half Damage in\nthe First 2 Turns'},
 
-        {name:'Cracked Urn',internal:'8 Turn Intangible',id:90,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
+        {name:'Jacked Urn',internal:'8 Turn Intangible',id:90,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
         {name:'Swear Jar',internal:'No Shop Currency',id:91,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency Every Node\nUntil Your Enter a Shop'},
         {name:'Meatball Ticket',internal:'Shop Heal',id:92,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 10 HP When\nYou Enter a Shop'},
         {name:'Top Hat',internal:'Shop Energy',id:93,rarity:0,list:0,mtg:1,world:[0,2],description:'Gain 3 Energy After\nEntering a Shop'},
@@ -1244,7 +1244,7 @@ types={
         {name:'Wintermelon',internal:'50 Max HP',id:160,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 50 Max HP'},
         {name:'Bent Pliers',internal:'Upgrade Random Turn',id:161,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every Turn, Upgrade a Random\nCard in Your Hand'},
         {name:'Audric Codex',internal:'Duplicate Random Turn',id:162,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every Turn, Duplicate a Random\nCard in Your Hand'},
-        {name:'Mark of Infinition',internal:'No Heal',id:163,rarity:-3,list:0,mtg:0,world:[0,3],description:'You Can No Longer Heal'},
+        {name:'Mark of Infinition',internal:'No Heal',id:163,rarity:-1,list:0,mtg:0,world:[0,3],description:'You Can No Longer Heal'},
         {name:'Mandelbox',internal:'Rarer Rewards',id:164,rarity:-1,list:0,mtg:0,world:[0,3],description:'Card Rewards Are Rarer'},
         {name:'Gold Bar',internal:'More Currency',id:165,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 25% More Currency'},
         {name:'Stocks',internal:'Currency Per Node',id:166,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 10 Currency Every Node'},
@@ -1326,7 +1326,7 @@ types={
         {name:'Clownfish',internal:'Edition Block',id:235,rarity:0,list:0,mtg:0,world:[0,3],description:'Add 2 Block When You Play\na Card With an Edition'},
         {name:'Philosophical Duck',internal:'Sell Relic',id:236,rarity:0,list:0,mtg:0,world:[0,2],description:'When Sold, Gain a Relic'},
         {name:'MS Paint',internal:'Starting Draw Retain',id:237,rarity:1,list:0,mtg:0,world:[0,3],description:'Draw 1 Card on Turn 1\nand Retain it Until Played'},
-        {name:'Orange Stake',internal:'Booster Pack Choice',id:238,rarity:0,list:0,mtg:0,world:[0,2],description:'Booster Packs Contain 2 More Choices'},
+        {name:'Orange Stake',internal:'Booster Pack Choice',id:238,rarity:3,list:0,mtg:0,world:[0,2],description:'Booster Packs Contain 2 More Choices'},
         {name:'Loaded Disk',internal:'Paper Items',id:239,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain a Cream Paper or Pink\nPaper Item on Turn 1'},
 
         {name:'Enlightened Duck',internal:'Boss Spectral Pack',id:240,rarity:-1,list:0,mtg:0,world:[0,1],description:'Open a Spectral Pack After Every Boss'},
@@ -1349,7 +1349,7 @@ types={
         {name:'House of Cards',internal:'Fragile Damage Up',id:256,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 2 Fragile Damage Up\non Turn 1'},
         {name:'Insanity Torch',internal:'Starting Madness',id:257,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 1 Madness\non Turn 1'},
         {name:'Wand of Exorcism',internal:'Elite Max HP',id:258,rarity:2,list:0,mtg:0,world:[0,2],description:'Gain 5 Max HP After Elite Combats'},
-        {name:'10 Foot Pole',internal:'Event Immunity',id:259,rarity:1,list:0,mtg:0,world:[0,2],description:'Events Cannot Cause You to\nLose Health or Max HP'},
+        {name:'10 Foot Pole',internal:'Event Immunity',id:259,rarity:-1,list:0,mtg:0,world:[0,2],description:'Events Cannot Cause You to\nLose Health or Max HP'},
 
         {name:'Block Toys',internal:'Standard Card Reward',id:260,rarity:2,list:0,mtg:0,world:[0,2],description:'Gain an Extra Card Reward\nFrom Normal Combats'},
         {name:'Abandoned Rose',internal:'Starting Upgrade',id:261,rarity:-1,list:0,mtg:0,world:[0,3],description:'Temporarily Upgrade 4 Random\nCards in Your Turn 1 Hand'},
@@ -1408,7 +1408,7 @@ types={
 
         {name:'Bedroll',internal:'Rest Free Card',id:310,rarity:1,list:0,mtg:0,world:[0,2],description:'Gain a Card Reward\nWhenever You Rest'},
         {name:'Purple Ribbon',internal:'Upgrade All Skills',id:311,rarity:1,list:0,mtg:0,world:[0,2],description:'Upgrade All Skills Added'},
-        {name:'Skill Magazine',internal:'Upgrade Random Skills',id:312,rarity:0,list:0,mtg:0,world:[1,3],description:'When Taken, Upgrade\n2 Random Skills'},
+        {name:'Skill Magazine',internal:'Upgrade Random Skills',id:312,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Upgrade\n2 Random Skills'},
         {name:'Bottled Amaranth',internal:'Innate Skill',id:313,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make a Skill Innate'},
         {name:'Ultimate Jade',internal:'2 Cost Down Per Turn',id:314,rarity:-1,list:0,mtg:0,world:[0,3],description:'Each Turn, 2 Random\nCards Cost 1 Less'},
         {name:'Proof of Donation',internal:'Normal Spectrals',id:315,rarity:-2,list:0,mtg:0,world:[0,3],description:'Spectral Cards Have a Chance to\nAppear in Normal Card Rewards'},
@@ -1657,7 +1657,7 @@ types={
         {name:'Muonball',internal:'Switching Dexterity',id:536,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Dexterity on Turn 1\n20% Chance to Oscillate Each Room'},
         {name:'Crowbar',internal:'First Enemy No Block',id:537,rarity:0,list:0,mtg:0,world:[0,3],description:'The First Enemy You Attack Each Combat\nFails the First Time They Add Block'},
         {name:'Snack Sack',internal:'Relic Heal',id:538,rarity:0,list:0,mtg:0,world:[0,3],description:'Heal 5 Health When You Gain a Relic'},
-        {name:'Five Rings',internal:'Card Add Heal',id:539,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 5 Health\nWhen a Card is Added'},
+        {name:'Five Rings',internal:'Card Add Heal 5',id:539,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 5 Health\nWhen a Card is Added'},
 
         {name:'Bag of Sticks',internal:'Turn 1 Weak',id:540,rarity:0,list:0,mtg:0,world:[0,3],description:'All Enemies Gain 1 Weak\non Turn 1'},
         {name:'Bag of Marbles',internal:'Turn 1 Vulnerable',id:541,rarity:0,list:0,mtg:0,world:[0,3],description:'All Enemies Gain 1 Vulnerable\non Turn 1'},
@@ -1725,7 +1725,7 @@ types={
         {name:'Centrosome',internal:'Duochrome',id:598,rarity:4,list:0,mtg:1,world:[2,3],description:'When Taken, Make a Card Polychrome\nand Duplicate it'},
         {name:'Reptile Trinket',internal:'Item Temporary Strength',id:599,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Item is Used,\nGain 3 Temporary Strength'},
 
-        {name:'Bloodstained Bowler Hat',internal:'Bowler',id:600,rarity:-2,list:0,mtg:0,world:[0,3],description:`Don't Forget Him`},
+        {name:'Bloodstained Bowler Hat',internal:'Bowler',id:600,rarity:-1,list:0,mtg:0,world:[0,3],description:`Don't Forget Him`},
         {name:'Swan Beak',internal:'Item Energy',id:601,rarity:-1,list:0,mtg:1,world:[0,3],description:'When an Item is Used,\nGain 1 Energy'},
         {name:'Swan Beak',internal:'Item Mana',id:602,rarity:-1,list:0,mtg:2,world:[0,3],description:'When an Item is Used,\nGain (E) (E)'},
         {name:'Muffin Mix',internal:'Max HP Rest Heal',id:603,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Heal at a Rest Site,\nGain 4 Max HP'},
@@ -1806,6 +1806,23 @@ types={
         {name:'Spinelily Core',internal:'6 Turn Draw 3',id:671,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 3 Cards\nEvery 6 Turns'},
         {name:'Valosian Bead',internal:'Foil Defense',id:672,rarity:-1,list:0,mtg:0,world:[0,3],description:'All Defenses Added\nWithout Editions Become Foil'},
         {name:'Valosian Star',internal:'Shiny Attack',id:673,rarity:-2,list:0,mtg:0,world:[0,3],description:'All Attacks Added\nWithout Editions Become Shiny'},
+        {name:'Prybar',internal:'First Enemy Frail',id:674,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Enemy You Attack Each Combat\nGains 1 Frail'},
+        {name:'Candy Bar',internal:'Weak Relic Heal',id:675,rarity:-2,list:0,mtg:0,world:[0,3],description:'Heal 2 Health When You Gain a Relic'},
+        {name:'One Ring',internal:'Weak Card Add Heal',id:676,rarity:-2,list:0,mtg:0,world:[0,2],description:'Heal 1 Health\nWhen a Card is Added'},
+        {name:'Dagger of Sparks',internal:'Weak 3 Attack Splash',id:677,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 3 Attacks Played,\nDeal 1 Splash Damage'},
+        {name:'Spinner of Sparks',internal:'Weak 3 Defense Splash',id:678,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 3 Defenses Played,\nDeal 1 Splash Damage'},
+        {name:'Candelabra',internal:'Weak Turn 3 Energy',id:679,rarity:-2,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy at\nthe Start of Turn 3'},
+
+        {name:'Candelabra',internal:'Weak Turn 3 Mana',id:680,rarity:-2,list:0,mtg:2,world:[0,3],description:'Gain (E) at\nthe Start of Turn 3'},
+        {name:'Sea Sponge',internal:'3 Tile Move Draw',id:681,rarity:-2,list:0,mtg:0,world:[0,3],description:'After Moving 3 or More\nTiles, Draw 1 Card'},
+        {name:'Broken Ruler',internal:'Weak Fatigue Vigor',id:682,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Vigor When\nYou Play a Fatigue'},
+        {name:'Pointy Stick',internal:'Single Turn 1 Weak',id:683,rarity:-2,list:0,mtg:0,world:[0,3],description:'A Random Enemy Gain 1 Weaks\non Turn 1'},
+        {name:'Sliced Marble',internal:'Single Turn 1 Vulnerable',id:684,rarity:-2,list:0,mtg:0,world:[0,3],description:'A Random Enemy Gain 1 Vulnerables\non Turn 1'},
+        {name:'Ruffled Chip',internal:'Single Turn 1 Frail',id:685,rarity:-2,list:0,mtg:0,world:[0,3],description:'A Random Enemy Gain 1 Frails\non Turn 1'},
+        {name:'Puff-Shroom',internal:'Weak Lasting Counter Once',id:686,rarity:-2,list:0,mtg:0,world:[0,3],description:'Counter the First Attack\nEach Combat For 5 Damage'},
+        {name:'Three Rings',internal:'Card Add Heal 3',id:687,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 3 Health\nWhen a Card is Added'},
+        {name:'Ferrero Rocher',internal:'Edition Add Heal',id:688,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 10 Health\nWhen a Card With\nan Edition is Added'},
+        {name:'Golden Candies',internal:'Edition Add Currency',id:689,rarity:-2,list:0,mtg:0,world:[0,2],description:'Gain 50 Currency\nWhen a Card With\nan Edition is Added'},
 
         //mark mtg mark r
     ],item:[
@@ -1893,7 +1910,7 @@ types={
         {name:'Vacuum Collapse',internal:'35 Damage/2 Prismatic Bombs',id:72,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Deal [35D], Add 2\nPrismatic Bombs to Draw Pile\nRange 1-6'},
         {name:'Binary Die',internal:'Double or Nothing',id:73,rarity:-1,list:0,menu:true,temp:false,mtg:0,description:'Randomly Duplicate a Card\nor Destroy it Permanently'},
         {name:'Replacement Papers',internal:'Edition',id:74,rarity:2,list:0,menu:true,temp:false,mtg:0,description:'Edition a Card'},
-        {name:'Full Medkit',internal:'Heal All',id:75,rarity:1,list:0,menu:true,temp:false,mtg:0,description:'Heal All Health'},
+        {name:'Medium Medkit',internal:'Heal Half',id:75,rarity:1,list:0,menu:true,temp:false,mtg:0,description:'Heal Half of Your Maximum Health'},
         {name:'Advance Coupon',internal:'3 Free Items',id:76,rarity:-1,list:0,menu:true,temp:false,mtg:0,description:'Make 3 Things Free\nat the Next Shop'},
         {name:'Intro Pack',internal:'Basic Cards',id:77,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Add 1 Strike, Defend,\nand Step to Hand'},
         {name:'Equilibrium System',internal:'Retain Hand',id:78,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Retain Your Hand This Turn'},
@@ -2011,6 +2028,7 @@ types={
         {name:'Nails',internal:'Nails Tile',id:1035,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Create 1 Nails Tile'},
         {name:'Glowwater',internal:'Exhaust Hand/Draw 10',id:1036,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Exhaust Your Hand\nDraw 10 Cards'},
         {name:'Ambergris',internal:'Turn/Full Heal',id:1037,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Take Another Turn\nHeal to Full'},
+        {name:'Full Medkit',internal:'Heal All',id:1038,rarity:-2,list:0,menu:true,temp:false,mtg:0,description:'Heal All Health'},
 
         //mark i
     ],color:{

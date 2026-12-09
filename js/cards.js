@@ -31993,7 +31993,7 @@ types.card=[
             ],
         },
     },{
-        name:'Deconstruction',rarity:2,list:15,
+        name:'Reconstruction',rarity:2,list:15,
         levels:[
             {effect:[1,1],attack:12469,cost:2,target:[0],spec:[1],class:11},
             {effect:[1,1],attack:12469,cost:1,target:[0],spec:[1],class:11},
@@ -47631,7 +47631,7 @@ types.card=[
             ],
         },
     },{
-        name:'Gravity\nWell',rarity:0,list:20,
+        name:'Pivot\nPoint',rarity:0,list:20,
         levels:[
             {effect:[5,1],attack:12466,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[8,1],attack:12466,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -66700,48 +66700,6 @@ types.card=[
                 {effect:[10,1,20,2],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
                 {effect:[15,1,30,3],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
                 {effect:[18,1,36,4],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
-            ],
-        },
-    },{
-        name:'Paper\nBall',rarity:-8,list:0,
-        levels:[
-            {effect:[10],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[15],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[20],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:-8,list:0,color:[0],
-            levels:[
-                {effect:[16],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[24],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[32],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-            ],
-        },
-    },{
-        name:'Ferrero',rarity:-8,list:0,
-        levels:[
-            {effect:[3],attack:4048,cost:1,target:[0],spec:[1],class:11},
-            {effect:[5],attack:4048,cost:1,target:[0],spec:[1],class:11},
-            {effect:[7],attack:4048,cost:1,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-8,list:0,color:[0],
-            levels:[
-                {effect:[4],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
-                {effect:[6],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
-                {effect:[8],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
-        name:'Lindt',rarity:-8,list:0,
-        levels:[
-            {effect:[1],attack:5992,cost:1,target:[1,1,1],spec:[0],class:3},
-            {effect:[1],attack:5992,cost:0,target:[1,1,1],spec:[0],class:3},
-            {effect:[1],attack:5992,cost:0,target:[1,1,1],spec:[],class:3},
-        ],mtg:{
-            rarity:-8,list:0,color:[0],
-            levels:[
-                {effect:[1],attack:5992,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1],attack:5992,cost:[-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1],attack:5992,cost:[],target:[1,1,1],spec:[0],class:3},
             ],
         },
     },{

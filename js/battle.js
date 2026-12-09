@@ -87,6 +87,7 @@ class battle{
         reader.readAsText(file)
         reader.onload=function(){
             this.battle.load(reader.result);
+            //i know it says this.battle but DON"T replace this
         }
     }
     loadCol(){
@@ -494,6 +495,9 @@ class battle{
         let effectiveEncounter=variants.randomCombat?this.simulateCombat(encounter):encounter
         this.lastEncounter=effectiveEncounter
         this.encounter.class=(game.ascend>=33||game.diff>=26)&&effectiveEncounter.class==4&&effectiveEncounter.world==3?2:effectiveEncounter.class
+        if(this.encounter.class<=1){
+            this.nodeManager.pastEncounters.push(effectiveEncounter)
+        }
         this.encounter.world=effectiveEncounter.world
         this.encounter.name=effectiveEncounter.name
         for(let a=0,la=this.energy.base.length;a<la;a++){

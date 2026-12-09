@@ -545,6 +545,12 @@ class purchaseManager{
                     'Weak Unknown Heal',
                     'Weak Fatigue Block',
                     '12 Exhaust Draw',
+                    'First Enemy Frail',
+                    'Weak Relic Heal',
+                    'Weak Card Add Heal',
+                    'Weak 3 Attack Splash',
+                    'Weak 3 Defense Splash',
+                    variants.mtg?'Weak Turn 3 Mana':'Weak Turn 3 Energy',
                 ]
                 if(this.battle.players==1){
                     /*for(let a=0,la=group.length;a<la;a++){

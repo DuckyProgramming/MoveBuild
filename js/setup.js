@@ -43,7 +43,7 @@ function setup(){
             quickNode(4)*/
 
             current.packManagers[0].packs[0].take()
-            event(last(types.event).name)
+            //event(last(types.event).name)
 
             //fight('Admiral-Manager')
 
@@ -94,9 +94,9 @@ function setup(){
                 current.modManager.addMod(280+a)
             }*/
 
-            /*for(let a=0,la=6;a<la;a++){
+            /*for(let a=0,la=4;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(663+a,0)
+                quickRelic(683+a,0)
             }*/
             //current.overlayManager.closeAll()
 

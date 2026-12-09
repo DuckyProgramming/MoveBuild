@@ -41,6 +41,7 @@ class eventManager{
     }
     pickEvent(){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+        let userManager=this.battle.cardManagers[this.player]
         let sublist=[]
         let effectiveEnergy=variants.mtg?[0,0,0,0,0,0,0]:this.battle.energy.base[this.player]
         if(variants.mtg){
@@ -59,10 +60,10 @@ class eventManager{
                 !(this.listing.event[a]==9&&(userCombatant.life<6||this.battle.nodeManager.world!=1))&&
                 !(this.listing.event[a]==10&&this.battle.nodeManager.world!=1)&&
                 !(this.listing.event[a]==12&&userCombatant.life<16)&&
-                !(this.listing.event[a]==13&&this.battle.cardManagers[this.player].deck.numberAbstract(14,[[6],7])<=0)&&
+                !(this.listing.event[a]==13&&userManager.deck.numberAbstract(14,[[6],7])<=0)&&
                 !(this.listing.event[a]==19&&userCombatant.life<13)&&
                 !(this.listing.event[a]==20&&this.battle.currency.money[this.player]<105)&&
-                !(this.listing.event[a]==22&&this.battle.cardManagers[this.player].deck.numberAbstract(8,[])<=0)&&
+                !(this.listing.event[a]==22&&userManager.deck.numberAbstract(8,[])<=0)&&
                 !(this.listing.event[a]==24&&this.battle.currency.money[this.player]<50)&&
                 !(this.listing.event[a]==25&&userCombatant.life>userCombatant.base.life-25)&&
                 !(this.listing.event[a]==26&&userCombatant.life<19)&&
@@ -70,7 +71,7 @@ class eventManager{
                 !(this.listing.event[a]==28&&this.battle.nodeManager.world!=0)&&
                 !(this.listing.event[a]==30&&userCombatant.life<25)&&
                 !(this.listing.event[a]==31&&this.battle.currency.money[this.player]<75)&&
-                !(this.listing.event[a]==32&&this.battle.cardManagers[this.player].deck.numberAbstract(9,[[1]])<4)&&
+                !(this.listing.event[a]==32&&userManager.deck.numberAbstract(9,[[1]])<4)&&
                 !(this.listing.event[a]==33&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==35&&userCombatant.base.life<7)&&
                 !(this.listing.event[a]==36&&userCombatant.life<7)&&
@@ -98,16 +99,16 @@ class eventManager{
                 !(this.listing.event[a]==63&&(this.listing.complete.length<=3||this.battle.nodeManager.world!=2))&&
                 !(this.listing.event[a]==66&&this.battle.currency.money[this.player]<50)&&
                 !(this.listing.event[a]==67&&this.battle.currency.money[this.player]<40)&&
-                !(this.listing.event[a]==68&&this.battle.cardManagers[this.player].deck.numberAbstract(8,[])<=0)&&
+                !(this.listing.event[a]==68&&userManager.deck.numberAbstract(8,[])<=0)&&
                 !(this.listing.event[a]==69&&userCombatant.life<7)&&
                 !(this.listing.event[a]==73&&this.battle.nodeManager.world!=1)&&
                 !(this.listing.event[a]==74&&userCombatant.life<9)&&
                 !(this.listing.event[a]==75&&(userCombatant.life>userCombatant.base.life-20||this.battle.currency.money[this.player]<35))&&
                 !(this.listing.event[a]==76&&userCombatant.life<9||userCombatant.base.life<17)&&
                 !(this.listing.event[a]==77&&this.battle.currency.money[this.player]<50)&&
-                !(this.listing.event[a]==78&&(userCombatant.life<21||this.battle.cardManagers[this.player].deck.numberAbstract(9,[[2]])<4))&&
+                !(this.listing.event[a]==78&&(userCombatant.life<21||userManager.deck.numberAbstract(9,[[2]])<4))&&
                 !(this.listing.event[a]==79&&userCombatant.life<27)&&
-                !(this.listing.event[a]==81&&(this.battle.cardManagers[this.player].deck.numberAbstract(4,[[1]])<=4||this.battle.cardManagers[this.player].deck.numberAbstract(4,[[2]])<=4))&&
+                !(this.listing.event[a]==81&&(userManager.deck.numberAbstract(4,[[1]])<=4||userManager.deck.numberAbstract(4,[[2]])<=4))&&
                 !(this.listing.event[a]==84&&(userCombatant.base.life<15||this.battle.currency.money[this.player]<25))&&
                 !(this.listing.event[a]==85&&this.battle.currency.money[this.player]<75)&&
                 !(this.listing.event[a]==86&&this.battle.currency.money[this.player]<150)&&
@@ -116,7 +117,7 @@ class eventManager{
                 !(this.listing.event[a]==88&&this.battle.relicManager.getRandomRelicRarity([this.player],1,[0,1,2,3]).length<3)&&
                 !(this.listing.event[a]==89&&userCombatant.life<31)&&
                 !(this.listing.event[a]==90&&this.battle.currency.money[this.player]<125)&&
-                !(this.listing.event[a]==92&&this.battle.cardManagers[this.player].deck.numberAbstract(14,[[6],7])<=0)&&
+                !(this.listing.event[a]==92&&userManager.deck.numberAbstract(14,[[6],7])<=0)&&
                 !(this.listing.event[a]==93&&this.battle.currency.money[this.player]<60)&&
                 !(this.listing.event[a]==94&&(this.battle.currency.money[this.player]<200||this.battle.nodeManager.world!=2))&&
                 !(this.listing.event[a]==95&&this.battle.nodeManager.world!=1)&&
@@ -138,7 +139,7 @@ class eventManager{
                 !(this.listing.event[a]==118&&this.battle.nodeManager.world!=0)&&
                 !(this.listing.event[a]==119&&this.battle.nodeManager.world!=0)&&
                 !(this.listing.event[a]==120&&userCombatant.life<19)&&
-                !(this.listing.event[a]==121&&this.battle.cardManagers[this.player].deck.numberAbstract(11,[])<=0)&&
+                !(this.listing.event[a]==121&&userManager.deck.numberAbstract(11,[])<=0)&&
                 !(this.listing.event[a]==122&&this.battle.currency.money[this.player]<50)&&
                 !(this.listing.event[a]==123&&userCombatant.life<41)&&
                 !(this.listing.event[a]==127&&this.battle.currency.money[this.player]<200)&&
@@ -151,7 +152,7 @@ class eventManager{
                 !(this.listing.event[a]==136&&userCombatant.life<6)&&
                 !(this.listing.event[a]==137&&userCombatant.life<11)&&
                 !(this.listing.event[a]==139&&this.battle.relicManager.total[this.player]<2)&&
-                !(this.listing.event[a]==140&&(this.battle.cardManagers[this.player].deck.numberAbstract(18,[[2]])<1||this.battle.currency.money[this.player]<150))&&
+                !(this.listing.event[a]==140&&(userManager.deck.numberAbstract(18,[[2]])<1||this.battle.currency.money[this.player]<150))&&
                 !(this.listing.event[a]==141&&this.battle.currency.money[this.player]<200)&&
                 !(this.listing.event[a]==142&&this.battle.nodeManager.world!=1)&&
                 !(this.listing.event[a]==143&&this.battle.nodeManager.world!=2)&&
@@ -164,7 +165,7 @@ class eventManager{
                 !(this.listing.event[a]==151&&this.battle.currency.money[this.player]<100)&&
                 !(this.listing.event[a]==153&&userCombatant.life<34)&&
                 !(this.listing.event[a]==154&&this.battle.currency.money[this.player]<40)&&
-                !(this.listing.event[a]==156&&this.battle.cardManagers[this.player].deck.numberAbstract(19,[1])<3)&&
+                !(this.listing.event[a]==156&&userManager.deck.numberAbstract(19,[1])<3)&&
                 !(this.listing.event[a]==158&&(userCombatant.life<9||userCombatant.base.life<13))&&
                 !(this.listing.event[a]==160&&userCombatant.life<31)&&
                 !(this.listing.event[a]==161&&userCombatant.life<11)&&
@@ -199,9 +200,9 @@ class eventManager{
                 !(this.listing.event[a]==200&&(userCombatant.life<2||this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==201&&this.battle.currency.money[this.player]<250)&&
                 !(this.listing.event[a]==202&&this.battle.nodeManager.world!=0)&&
-                !(this.listing.event[a]==204&&this.battle.cardManagers[this.player].deck.numberAbstract(9,[[1]])<4)&&
-                !(this.listing.event[a]==205&&(userCombatant.life<21||this.battle.cardManagers[this.player].deck.numberAbstract(9,[[2]])<4))&&
-                !(this.listing.event[a]==206&&(this.battle.cardManagers[this.player].deck.numberAbstract(18,[[2]])<1||this.battle.currency.money[this.player]<300))&&
+                !(this.listing.event[a]==204&&userManager.deck.numberAbstract(9,[[1]])<4)&&
+                !(this.listing.event[a]==205&&(userCombatant.life<21||userManager.deck.numberAbstract(9,[[2]])<4))&&
+                !(this.listing.event[a]==206&&(userManager.deck.numberAbstract(18,[[2]])<1||this.battle.currency.money[this.player]<300))&&
                 !(this.listing.event[a]==207&&(userCombatant.life>userCombatant.base.life-25||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==208&&(userCombatant.life<5||this.battle.currency.money[this.player]<125))&&
                 !(this.listing.event[a]==210&&this.battle.nodeManager.world!=1)&&
@@ -209,7 +210,7 @@ class eventManager{
                 !(this.listing.event[a]==213&&(this.battle.currency.money[this.player]<1000||userCombatant.life<6))&&
                 !(this.listing.event[a]==214&&(this.battle.currency.money[this.player]<100||this.battle.nodeManager.world>=2))&&
                 !(this.listing.event[a]==215&&this.battle.currency.money[this.player]<40)&&
-                !(this.listing.event[a]==216&&(this.battle.nodeManager.world!=1||this.battle.cardManagers[this.player].deck.cards.filter(card=>!card.basic&&!card.spec.includes(80)).length<2))&&
+                !(this.listing.event[a]==216&&(this.battle.nodeManager.world!=1||userManager.deck.cards.filter(card=>!card.basic&&!card.spec.includes(80)).length<2))&&
                 !(this.listing.event[a]==217&&this.battle.currency.money[this.player]<180)&&
                 !(this.listing.event[a]==218&&this.battle.currency.money[this.player]<120)&&
                 !(this.listing.event[a]==222&&(userCombatant.life<7||this.battle.currency.money[this.player]<50||this.battle.nodeManager.world!=0))&&
@@ -217,14 +218,14 @@ class eventManager{
                 !(this.listing.event[a]==225&&(userCombatant.life<7||this.battle.nodeManager.world!=1))&&
                 !(this.listing.event[a]==226&this.battle.currency.money[this.player]<125)&&
                 !(this.listing.event[a]==227&&this.battle.nodeManager.world!=0)&&
-                !(this.listing.event[a]==228&&(this.battle.nodeManager.world!=0||this.battle.cardManagers[this.player].deck.numberAbstract(4,[[1]]).length<4||this.battle.cardManagers[this.player].deck.numberAbstract(4,[[2]]).length<4))&&
+                !(this.listing.event[a]==228&&(this.battle.nodeManager.world!=0||userManager.deck.numberAbstract(4,[[1]]).length<4||userManager.deck.numberAbstract(4,[[2]]).length<4))&&
                 !(this.listing.event[a]==229&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==230&&userCombatant.life<21)&&
                 !(this.listing.event[a]==232&&userCombatant.life<10)&&
                 !(this.listing.event[a]==233&&userCombatant.life<9)&&
                 !(this.listing.event[a]==234&&(this.battle.nodeManager.world!=1||this.battle.currency.money[this.player]<25))&&
                 !(this.listing.event[a]==235&&(userCombatant.life>userCombatant.base.life-20||!this.battle.itemManager.hasEmpty(this.player)))&&
-                !(this.listing.event[a]==237&&this.battle.cardManagers[this.player].deck.numberAbstract(8,[])<=0)&&
+                !(this.listing.event[a]==237&&userManager.deck.numberAbstract(8,[])<=0)&&
                 !(this.listing.event[a]==238&&this.battle.currency.money[this.player]<100)&&
                 !(this.listing.event[a]==240&&this.battle.nodeManager.world!=0)&&
                 !(this.listing.event[a]==242&&(this.battle.currency.money[this.player]<50||userCombatant.base.life<3))&&
@@ -244,7 +245,7 @@ class eventManager{
                 !(this.listing.event[a]==256&&userCombatant.base.life<7)&&
                 !(this.listing.event[a]==257&&(this.battle.currency.money[this.player]<100||this.battle.relicManager.total[this.player]<1||this.battle.nodeManager.world!=0))&&
                 !(this.listing.event[a]==258&&this.battle.nodeManager.world!=1)&&
-                !(this.listing.event[a]==259&&(userCombatant.life<12||this.battle.cardManagers[this.player].deck.cards.filter(card=>card.class==11).length<1))&&
+                !(this.listing.event[a]==259&&(userCombatant.life<12||userManager.deck.cards.filter(card=>card.class==11).length<1))&&
                 !(this.listing.event[a]==260&&(this.battle.currency.money[this.player]<400||this.battle.relicManager.total[this.player]<2))&&
                 !(this.listing.event[a]==261&&(this.battle.currency.money[this.player]<125||userCombatant.life<7))&&
                 !(this.listing.event[a]==262&&this.battle.relicManager.total[this.player]<2)&&
@@ -257,19 +258,30 @@ class eventManager{
                 !(this.listing.event[a]==272&&(userCombatant.life<36||userCombatant.base.life<6))&&
                 !(this.listing.event[a]==273&&(this.battle.currency.money[this.player]<50||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==265&&(userCombatant.life<2||this.battle.nodeManager.world!=1))&&
-                !(this.listing.event[a]==275&&this.battle.cardManagers[this.player].deck.numberAbstract(4,[[4]]).length<2)&&
+                !(this.listing.event[a]==275&&userManager.deck.numberAbstract(4,[[4]]).length<2)&&
                 !(this.listing.event[a]==276&&this.battle.itemManager.hasEmpty(this.player))&&
                 !(this.listing.event[a]==277&&(userCombatant.life<21||userCombatant.base.life<21))&&
                 !(this.listing.event[a]==278&&this.battle.currency.money[this.player]<150)&&
                 !(this.listing.event[a]==279&&this.battle.nodeManager.world!=2)&&
-                !(this.listing.event[a]==280&&(this.battle.currency.money[this.player]<250||this.battle.cardManagers[this.player].deck.numberAbstract(19,[1])<2))&&
+                !(this.listing.event[a]==280&&(this.battle.currency.money[this.player]<250||userManager.deck.numberAbstract(19,[1])<2))&&
                 !(this.listing.event[a]==281&&(userCombatant.life<21||this.battle.nodeManager.world!=0||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==282&&!this.battle.itemManager.hasEmpty(this.player))&&
-                !(this.listing.event[a]==283&&this.battle.cardManagers[this.player].deck.numberAbstract(9,[[3]])<4)&&
-                !(this.listing.event[a]==286&&(userCombatant.life>userCombatant.base.life-10||this.battle.cardManagers[this.player].deck.numberAbstract(3,[1])<3))&&
+                !(this.listing.event[a]==283&&userManager.deck.numberAbstract(9,[[3]])<4)&&
+                !(this.listing.event[a]==286&&(userCombatant.life>userCombatant.base.life-10||userManager.deck.numberAbstract(3,[1])<3))&&
                 !(this.listing.event[a]==287&&userCombatant.life<31)&&
                 !(this.listing.event[a]==288&&(userCombatant.base.life<17||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==290&&userCombatant.life<2)&&
+                !(this.listing.event[a]==291&&this.battle.nodeManager.world!=2)&&
+                !(this.listing.event[a]==292&&userCombatant.life<21)&&
+                !(this.listing.event[a]==293&&(userCombatant.life<14||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==294&&this.battle.currency.money[this.player]<120)&&
+                !(this.listing.event[a]==295&&(this.battle.currency.money[this.player]<40||userManager.deck.numberAbstract(30,[[1]])<2||userManager.deck.numberAbstract(30,[[2]])<2))&&
+                !(this.listing.event[a]==296&&(this.battle.relicManager.stashSkip.length<=0||this.battle.nodeManager.pastEncounters.length<=0||userManager.remove.cards.length<=0))&&
+                !(this.listing.event[a]==297&&userManager.deck.numberAbstract(19,[1])<2)&&
+                !(this.listing.event[a]==298&&userCombatant.life<25)&&
+                !(this.listing.event[a]==299&&userCombatant.base.life<7)&&
+                !(this.listing.event[a]==300&&(userCombatant.life<6||userCombatant.life>userCombatant.base.life-20||userCombatant.base.life<6))&&
+                !(this.listing.event[a]==301&&this.battle.nodeManager.world!=0)&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -287,7 +299,6 @@ class eventManager{
                     (this.listing.event[a]==247&&effectiveEnergy[3]<1)||
                     (this.listing.event[a]==251&&effectiveEnergy[4]<1)
                 ))
-
             ){
                 sublist.push(this.listing.event[a])
             }
@@ -328,7 +339,7 @@ class eventManager{
         let correct
         let solution
         switch(this.id){
-            case 30:
+            case 30: case 298:
                 if(this.battle.relicManager.hasRelic(259,this.player)){
                     for(let a=0,la=this.pages[0].optionDesc.length;a<la;a++){
                         if(this.pages[0].optionDesc[a].length>0){
@@ -532,6 +543,9 @@ at the surface of Konai, scarred from years of rebellion.\n`
 `\n\nThe time for hesitation is over.
 It's time to finish this.`
             break
+            case 204:
+                this.pages[0].desc=this.pages[0].desc.replace('%c',types.combatant[this.battle.player[this.player]].identifier[0])
+            break
             case 232:
                 if(variants.mtg){
                     this.pages[0].optionDesc[0]='Replace a Base Mana With 2 Neutral Mana'
@@ -539,7 +553,7 @@ It's time to finish this.`
             break
             case 218:
                 this.selection=this.battle.relicManager.makeRelicSelection([3])[0]
-                this.pages[0].optionDesc[1]=`Lose 120 Relic, Gain a Relic - ${types.relic[this.selection].name}`
+                this.pages[0].optionDesc[1]=`Lose 120 Currency, Gain a Relic - ${types.relic[this.selection].name}`
             break
             case 230:
                 this.selection=4
@@ -602,6 +616,15 @@ It's time to finish this.`
                     this.pages[1].option[a]=(correct==a?types.combatant[this.selection].name:types.combatant[solution.splice(floor(random(0,solution.length)),1)[0]].name).replaceAll('\n',' ')
                 }
             break
+            case 294:
+                this.selection=this.battle.relicManager.makeRelicSelection([3])[0]
+                this.pages[0].desc=this.pages[0].desc.replace('%c',types.combatant[this.battle.player[this.player]].identifier[1])
+                this.pages[0].optionDesc[2]=`Lose 120 Currency, Gain a Relic - ${types.relic[this.selection].name}`
+            break
+            case 296:
+                this.selection=floor(random(0,this.battle.cardManagers[this.player].remove.cards.length))
+                this.pages[0].optionDesc[0]=this.pages[0].optionDesc[0].replace('%d',this.battle.cardManagers[this.player].remove.cards[this.selection].name.replaceAll('\n',' '))
+            break
         }
     }
     display(){
@@ -625,10 +648,11 @@ It's time to finish this.`
             if(this.fade[a]>0&&this.primaryFade>0){
                 this.layer.fill(0,this.fade[a]*this.primaryFade)
                 this.layer.textSize(10)
-                this.layer.text(this.pages[a].desc
+                this.layer.text(this.pages[a].desc,this.posKey,200)
+                /*this.layer.text(this.pages[a].desc
                     .replace('|0|',types.combatant[this.battle.player[this.player]].identifier[0])
                     .replace('|1|',types.combatant[this.battle.player[this.player]].identifier[1])
-                    ,this.posKey,200)
+                    ,this.posKey,200)*/
                 this.layer.textSize(12)
                 for(let b=0,lb=this.pages[a].option.length;b<lb;b++){
                     this.layer.text(b>0&&this.battle.relicManager.hasRelic(339,this.player)?'-':this.pages[a].option[b],this.posKey,300+b*50-(this.pages[a].optionDesc[b].length>0?2:0))
@@ -2875,6 +2899,9 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         if(this.page==0&&a==0){
                             this.harmMax(userCombatant,userCombatant.base.life/4)
                             this.battle.cardManagers[this.player].deck.removeAbstract(7,[[1]])
+                            /*for(let b=0,lb=4;b<lb;b++){
+                                this.battle.cardManagers[this.player].deck.add(findName('Bite',types.card),0,0)
+                            }*/
                         }else if(this.page==0&&a==1){
                             this.battle.overlayManager.overlays[93][this.player].active=true
                             this.battle.overlayManager.overlays[93][this.player].activate()
@@ -2888,6 +2915,9 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         if(this.page==0&&a==0){
                             this.harm(userCombatant,20)
                             this.battle.cardManagers[this.player].deck.removeAbstract(7,[[2]])
+                            /*for(let b=0,lb=3;b<lb;b++){
+                                this.battle.cardManagers[this.player].deck.add(findName('Shade',types.card),0,0)
+                            }*/
                         }else if(this.page==0&&a==1){
                             this.battle.overlayManager.overlays[200][this.player].active=true
                             this.battle.overlayManager.overlays[200][this.player].activate()
@@ -3617,6 +3647,12 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                                 'Weak Unknown Heal',
                                 'Weak Fatigue Block',
                                 '12 Exhaust Draw',
+                                'First Enemy Frail',
+                                'Weak Relic Heal',
+                                'Weak Card Add Heal',
+                                'Weak 3 Attack Splash',
+                                'Weak 3 Defense Splash',
+                                variants.mtg?'Weak Turn 3 Mana':'Weak Turn 3 Energy',
                             ]),types.relic)]}]])
                         }
                     break
@@ -3645,6 +3681,7 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }else if(this.page==0&&a==2){
                             this.battle.overlayManager.overlays[0][this.player].active=true
                             this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Rest Max HP',types.relic)]},{type:2,value:[findInternal('Shop Max HP',types.relic)]}]])
+                            transition.scene='battle'
                             this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (3)`,types.encounter)])
                         }
                     break
@@ -3796,16 +3833,20 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     break
                     case 277:
                         if((this.page==2||this.page==4)&a==0){
-                            this.harm(userCombatant,this.selection)
-                            userCombatant.gainMaxHP(1)
-                            this.selection+=2
-                            this.pages[4].optionDesc[0]=`Lose ${this.selection} Health, Gain 1 Max Health`
+                            if(userCombatant.life>this.selection){
+                                this.harm(userCombatant,this.selection)
+                                userCombatant.gainMaxHP(1)
+                                this.selection+=2
+                                this.pages[4].optionDesc[0]=`Lose ${this.selection} Health, Gain 1 Max Health`
+                            }
                         }else if((this.page==3||this.page==5)&a==0){
-                            this.harmMax(userCombatant,this.selection)
-                            this.battle.overlayManager.overlays[9][this.player].active=true
-                            this.battle.overlayManager.overlays[9][this.player].activate()
-                            this.selection+=2
-                            this.pages[5].optionDesc[0]=`Lose ${this.selection} Max Health, Upgrade a Card`
+                            if(userCombatant.base.life>this.selection){
+                                this.harmMax(userCombatant,this.selection)
+                                this.battle.overlayManager.overlays[9][this.player].active=true
+                                this.battle.overlayManager.overlays[9][this.player].activate()
+                                this.selection+=2
+                                this.pages[5].optionDesc[0]=`Lose ${this.selection} Max Health, Transform a Card`
+                            }
                         }
                     break
                     case 278:
@@ -3966,6 +4007,165 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.overlayManager.overlays[119][this.player].activate([])
                             this.battle.overlayManager.overlays[119][this.player].args[1]=2
                             this.battle.cardManagers[this.player].deck.add(findName('Anxiety',types.card),0,constants.playerNumber+2)
+                        }
+                    break
+                    case 291:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[104][this.player].active=true
+                            this.battle.overlayManager.overlays[104][this.player].activate([])
+                            this.battle.overlayManager.overlays[104][this.player].args[1]=3
+                            this.battle.cardManagers[this.player].deck.add(findName('Fragile',types.card),0,constants.playerNumber+2)
+                            this.battle.cardManagers[this.player].deck.add(findName('Fragile',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==1){
+                            this.battle.addCurrency(999,this.player)
+                            this.battle.cardManagers[this.player].deck.add(findName('Normality',types.card),0,constants.playerNumber+2)
+                            this.battle.cardManagers[this.player].deck.add(findName('Normality',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==2){
+                            userCombatant.gainMaxHP(30)
+                            this.battle.cardManagers[this.player].deck.add(findName('Doubt',types.card),0,constants.playerNumber+2)
+                            this.battle.cardManagers[this.player].deck.add(findName('Doubt',types.card),0,constants.playerNumber+2)
+                        }
+                    break
+                    case 292:
+                        if(this.page==0&&a==0){
+                            this.harm(userCombatant,20)
+                            this.battle.addCurrency(300,this.player)
+                        }else if(this.page==0&&a==1){
+                            this.harm(userCombatant,20)
+                            this.battle.itemManager.addItem(findName('Full Medkit',types.item),this.player)
+                        }
+                    break
+                    case 293:
+                        if(this.page==0&&a==0){
+                            this.battle.itemManager.loseAll(this.player)
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].randomEffect(0,21,[])
+                            this.battle.cardManagers[this.player].randomEffect(0,21,[])
+                        }else if(this.page==0&&a==2){
+                            this.harm(userCombatant,13)
+                        }
+                    break
+                    case 294:
+                        if(this.page==0&&a==0){
+                            this.battle.loseCurrency(80,this.player)
+                            this.battle.cardManagers[this.player].randomEffect(0,2,[0])
+                            this.battle.cardManagers[this.player].randomEffect(0,2,[0])
+                        }else if(this.page==0&&a==1){
+                            this.battle.loseCurrency(80,this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[this.battle.relicManager.makeRelicSelection([0])[0]]}]])
+                        }else if(this.page==0&&a==2){
+                            this.battle.loseCurrency(120,this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[this.selection]}]])
+                        }else if(this.page==0&&a==3){
+                            this.harm(userCombatant,1)
+                        }
+                    break
+                    case 295:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[102][this.player].active=true
+                            this.battle.overlayManager.overlays[102][this.player].activate()
+                        }else if(this.page==0&&a==1){
+                            this.battle.loseCurrency(50,this.player)
+                            this.battle.overlayManager.overlays[101][this.player].active=true
+                            this.battle.overlayManager.overlays[101][this.player].activate()
+                        }
+                    break
+                    case 296:
+                        if(this.page==0&&a==0){
+                            this.battle.cardManagers[this.player].remove.send(this.battle.cardManagers[this.player].deck.cards,this.selection,this.selection+1,0)
+                        }else if(this.page==0&&a==1){
+                            this.battle.relicManager.addRelic(this.battle.relicManager.stashSkip.splice(floor(random(0,this.battle.relicManager.stashSkip.length)),1)[0],this.player)
+                        }else if(this.page==0&&a==2){
+                            transition.scene='battle'
+                            this.battle.setupBattle(this.battle.nodeManager.pastEncounters.splice(floor(random(0,this.battle.nodeManager.pastEncounters.length)),1)[0])
+                        }
+                    break
+                    case 297:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[5][this.player].active=true
+                            this.battle.overlayManager.overlays[5][this.player].activate()
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Upgrade Random Turn',types.relic)]}]])
+                            this.battle.cardManagers[this.player].deck.add(findName('Pain',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==2){
+                            this.battle.cardManagers[this.player].randomEffect(0,3,[0])
+                            this.battle.cardManagers[this.player].randomEffect(0,3,[0])
+                            for(let a=0,la=4;a<la;a++){
+                                this.battle.cardManagers[this.player].randomEffect(0,2,[0])
+                            }
+                        }
+                    break
+                    case 298:
+                        if(this.page==0&&a==0){
+                            if(userCombatant.life<=(this.battle.relicManager.hasRelic(259,this.player)?4:8)){
+                                tempPage=-this.pages[this.page].link[a]
+                            }else{
+                                this.harmBypass(userCombatant,8)
+                                this.battle.addCurrency(50,this.player)
+                            }
+                        }else if(this.page==0&&a==1){
+                            if(userCombatant.life<=(this.battle.relicManager.hasRelic(259,this.player)?4:8)){
+                                tempPage=-this.pages[this.page].link[a]
+                            }else{
+                                this.harmBypass(userCombatant,8)
+                                this.battle.overlayManager.overlays[3][this.player].active=true
+                                this.battle.overlayManager.overlays[3][this.player].activate([0,1,1])
+                            }
+                        }else if(this.page==0&&a==2){
+                            if(userCombatant.life<=(this.battle.relicManager.hasRelic(259,this.player)?12:24)){
+                                tempPage=-this.pages[this.page].link[a]
+                            }else{
+                                this.harmBypass(userCombatant,24)
+                                this.battle.relicManager.addRandomRelic(this.player)
+                            }
+                        }
+                    break
+                    case 299:
+                        if(this.page==0&&a==0){
+                            this.battle.cardManagers[this.player].deck.add(findName('Madness',types.card),0,0)
+                            this.battle.cardManagers[this.player].deck.add(findName('Madness',types.card),0,0)
+                            this.harmMax(userCombatant,6)
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].deck.add(findName('Writhe',types.card),0,constants.playerNumber+2)
+                            userCombatant.gainMaxHP(4)
+                        }else if(this.page==0&&a==2){
+                            this.harmMax(userCombatant,4)
+                        }
+                    break
+                    case 300:
+                        if(this.page==0&&a==0){
+                            this.battle.cardManagers[this.player].deck.randomEffect(2,[1])
+                            this.harm(userCombatant,5)
+                        }else if(this.page==0&&a==1){
+                            userCombatant.heal(userCombatant.base.life)
+                            this.battle.cardManagers[this.player].deck.add(findName('Drunk',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==2){
+                            this.harmMax(userCombatant,5)
+                            this.battle.relicManager.addRandomRelic(this.player)
+                        }
+                    break
+                    case 301:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Rest Max HP',types.relic)]}]])
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (1)`,types.encounter)])
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Shop Max HP',types.relic)]}]])
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (2)`,types.encounter)])
+                        }else if(this.page==0&&a==2){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Rest Max HP',types.relic)]},{type:2,value:[findInternal('Shop Max HP',types.relic)]}]])
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (3)`,types.encounter)])
+                        }else if(this.page==1&&a==0){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Edition Add Currency',types.relic)]}]])
                         }
                     break
                 }
