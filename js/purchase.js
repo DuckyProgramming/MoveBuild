@@ -60,7 +60,8 @@ class purchase{
                 this.anim.afford.push(0)
             }
         }
-        if(game.ascend>=16||game.diff>=14){
+        //if(game.ascend>=16||game.diff>=14){
+        if(game.ascend>=16){
             for(let a=0,la=this.cost.length;a<la;a++){
                 this.cost[a]=this.cost[a]*1.1
             }

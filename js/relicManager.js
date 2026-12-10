@@ -389,12 +389,21 @@ class relicManager{
         }
     }
     addSetRelic(rarity,player){
+        let res
         if(this.listing.relic[rarity]==0){
-            this.addRelic(findName('Menger Square',types.relic),player)
+            //this.addRelic(findName('Menger Square',types.relic),player)
+            res=findName('Menger Square',types.relic),player
         }else{
             let possible=this.listing.relic[rarity].filter(relic=>(types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld))
             let index=floor(random(0,possible.length))
-            this.addRelic(possible[index],player)
+            //this.addRelic(possible[index],player)
+            res=possible[index],player
+        }
+        if(this.battle.overlayManager.overlays[0][player].active){
+            this.battle.overlayManager.overlays[0][player].activate([1,[{type:2,value:[res]}]])
+        }else{
+            this.battle.overlayManager.overlays[0][player].active=true
+            this.battle.overlayManager.overlays[0][player].activate([0,[{type:2,value:[res]}]])
         }
     }
     addSetRelicMult(rarity,player,mult){
@@ -3437,6 +3446,9 @@ class relicManager{
                             if(this.active[639][a+1]>0&&this.detail[639][a]==0){
                                 this.detail[639][a]=1
                             }
+                            if(this.active[690][a+1]>0){
+                                this.getPlayer(a).gainMaxHP(this.active[690][a+1])
+                            }
                             if(this.battle.modded(183)){
                                 this.getPlayer(a).loseHealth(10)
                             }
@@ -3477,6 +3489,9 @@ class relicManager{
                             }
                             if(this.active[665][a+1]>0){
                                 this.getPlayer(a).heal(4*this.active[665][a+1])
+                            }
+                            if(this.active[691][a+1]>0){
+                                this.getPlayer(a).gainMaxHP(this.active[691][a+1])
                             }
                             if(this.battle.modded(184)){
                                 this.getPlayer(a).loseHealth(10)

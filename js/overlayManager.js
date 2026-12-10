@@ -215,6 +215,8 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,32,[])],//new card to deck, three-card monte
                     [new overlay(this.layer,this.battle,0,2,[134,0,0])],//class -> edition, no return
                     [new overlay(this.layer,this.battle,0,2,[135,0,0])],//spec -> edition, no return
+                    [new overlay(this.layer,this.battle,0,2,[136])],//smush together upgrade
+                    [new overlay(this.layer,this.battle,0,2,[137,1,0])],//split/unupgrade upgraded card, no return
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

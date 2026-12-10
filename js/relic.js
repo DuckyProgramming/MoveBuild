@@ -2431,7 +2431,7 @@ class relic{
                     displaySymbol(this.layer,10,0,32,0,1,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('2',-7,0)
+                    this.layer.text('1',-7,0)
                 break
                 case 'Shop Max HP':
                     displaySymbol(this.layer,-6,0,10,0,0.5,this.fade)
@@ -2439,7 +2439,7 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('$',9,1)
                     this.layer.textSize(10)
-                    this.layer.text('2',-6,0)
+                    this.layer.text('1',-6,0)
                 break
                 case '6 Card 3 Damage All':
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
@@ -5167,6 +5167,21 @@ class relic{
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('50',9,0)
+                break
+                case 'Rest 2 Max HP':
+                    displaySymbol(this.layer,-7,0,10,0,0.5,this.fade)
+                    displaySymbol(this.layer,10,0,32,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-7,0)
+                break
+                case 'Shop 2 Max HP':
+                    displaySymbol(this.layer,-6,0,10,0,0.5,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('$',9,1)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-6,0)
                 break
 
                 //mark p

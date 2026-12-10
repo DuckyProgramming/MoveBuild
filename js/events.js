@@ -556,7 +556,7 @@ from grabbing you as more and more appear.`,
             },
         ],
     },{
-        name:'Backseat',id:9,list:0,
+        name:'Back in the Seat',id:9,list:-1,
         pages:[
             {
                 desc:
@@ -1446,7 +1446,7 @@ You wake up not long later. The UFO is gone.`,
             },
         ],
     },{
-        name:'Goo Puddle',id:37,list:0,
+        name:'Goo Puddle',id:37,list:-1,
         pages:[
             {
                 desc:
@@ -1478,7 +1478,7 @@ starts to melt away at your skin, you get the gold.`,
             },
         ],
     },{
-        name:'Mushrooms',id:38,list:0,
+        name:'Mushroom Ducks',id:38,list:-1,
         pages:[
             {
                 desc:
@@ -1540,7 +1540,7 @@ The sentries remain in place.`,
             },
         ],
     },{
-        name:'This is a Robbery',id:40,list:0,
+        name:'A Robbery',id:40,list:-1,
         pages:[
             {
                 desc:
@@ -1660,7 +1660,7 @@ The owner, tinkering with something in the back, turns to face you.
 "Come on in and buy something,
 I've got plenty of products here!"`,
                 option:['Buy Something','Get Out'],
-                optionDesc:['',''],
+                optionDesc:['Enter Shop',''],
                 link:[-2,1],
             },{
                 desc:
@@ -2227,7 +2227,7 @@ As you are left holding it, the mirror disappears.`,
             },
         ],
     },{
-        name:'Take Out the Trash',id:59,list:0,
+        name:'Taking Out the Trash',id:59,list:-1,
         pages:[
             {
                 desc:
@@ -2380,7 +2380,7 @@ You didn't win the prize this time.`,
             },
         ],
     },{
-        name:'Card Folder',id:64,list:0,
+        name:'Card Container',id:64,list:-1,
         pages:[
             {
                 desc:`
@@ -2632,7 +2632,7 @@ on the wall with details about each upcoming stop.`,
             },
         ],
     },{
-        name:'Too Lucky',id:72,list:0,
+        name:'Far Too Lucky',id:72,list:-1,
         pages:[
             {
                 desc:
@@ -2740,7 +2740,7 @@ before its battery runs out.`,
             },
         ],
     },{
-        name:'Late Night Barbecue',id:75,list:0,
+        name:'Late Barbecue',id:75,list:-1,
         pages:[
             {
                 desc:
@@ -2752,7 +2752,7 @@ Hearing her shouts, you head over.
 "Come on," she says, "have some skewers or you
 won't have any energy to fight with!"`,
                 option:['Grilled Lamprey','Grilled Mushrooms','Decline'],
-                optionDesc:['Heal 20 Health','Add a Card',''],
+                optionDesc:['Heal 20 Health','Add an Uncommon or Rare Card',''],
                 link:[1,1,2],
             },{
                 desc:
@@ -2993,7 +2993,7 @@ their materials, at least as much as you can carry.`,
             },
         ],
     },{
-        name:'Blessings of the Shrine',id:84,list:0,
+        name:'Blessings of the Fine',id:84,list:-1,
         pages:[
             {
                 desc:
@@ -3025,7 +3025,7 @@ you feel as if you have been blessed.`,
             },
         ],
     },{
-        name:'The Archivist',id:85,list:0,
+        name:'The Archives',id:85,list:-1,
         pages:[
             {
                 desc:
@@ -3142,7 +3142,7 @@ shed, where an engineer is working on his projects.
             },
         ],
     },{
-        name:'Trash Compactor',id:89,list:0,
+        name:'Waste Compactor',id:89,list:-1,
         pages:[
             {
                 desc:
@@ -3218,7 +3218,7 @@ Suddenly, you hear him approaching. There's little time.`,
             },
         ],
     },{
-        name:'Collection of Misfortune',id:92,list:0,
+        name:'Collector of Misfortune',id:92,list:-1,
         pages:[
             {
                 desc:
@@ -3250,7 +3250,7 @@ cursed energy entering you - you're helping her now.`,
             },
         ],
     },{
-        name:'Crypto Bro',id:93,list:0,
+        name:'Crypto Enjoyer',id:93,list:-1,
         pages:[
             {
                 desc:
@@ -3332,7 +3332,7 @@ Seeing him knocked out, you take what you find on him.`,
             },
         ],
     },{
-        name:'Financial Products',id:97,list:0,
+        name:'Financial Products',id:97,list:-1,
         pages:[
             {
                 desc:
@@ -3804,10 +3804,10 @@ like a lot of rebels didn't make it out alive...`,
 looks like a store for old tools and equipment.
 Maybe it's worth checking out what it has in stock?`,
                 option:['Consider Buying','Get Out'],
-                optionDesc:['',''],
+                optionDesc:['Enter Shop',''],
                 link:[-2,1],
             },{
-                desc:`You `,
+                desc:`You have other things to be doing.`,
                 option:['Exit'],
                 optionDesc:[''],
                 link:[-1],
@@ -3839,7 +3839,7 @@ They look at least a little shinier and higher quality.`,
             },
         ],
     },{
-        name:'Waste Dump',id:114,list:0,
+        name:'Waste Disposal Plant',id:114,list:-1,
         pages:[
             {
                 desc:
@@ -3918,7 +3918,7 @@ but the speed of the fall makes you dizzy.`,
             },
         ],
     },{
-        name:'Canyon',id:116,list:0,
+        name:'Canyon',id:116,list:-1,
         pages:[
             {
                 desc:
@@ -4938,7 +4938,7 @@ You find a stack of paperwork waiting, for your taxes.`,
             },
         ],
     },{
-        name:'Court',id:149,list:0,
+        name:'Court Appearance',id:149,list:-1,
         pages:[
             {
                 desc:
@@ -5125,14 +5125,29 @@ After a few hours, you decide to part ways.`,
 corner and take a look inside. The owner is well-dressed
 and has a fancy haircut, and offers his services.
 "I only work with the best!" he says.`,
-                option:['Remaster','Remake'],
-                optionDesc:['Remove an Upgraded Card','Transform an Upgraded Card'],
-                link:[1,1],
+                option:['Remaster','Remake','Leave'],
+                optionDesc:['Remove an Upgraded Card','Transform an Upgraded Card',''],
+                link:[1,2,3],
             },{
                 desc:
 `"Now that's what I like to see, real quality stuff!"
-he says and finishes your service. This being your first
-visit to the shop, it's on the house.`,
+he says as he polishes up your things. This being your
+first visit to the shop, it's on the house.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"Now that's what I like to see, real quality stuff!"
+he says as he rebuilds your things. This being your
+first visit to the shop, it's on the house.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"I guess you can't please them all..." he laments
+as you turn and walk out the door, ignoring him.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
@@ -6015,7 +6030,7 @@ She's not the most reliable ally to have, that's for sure.`,
             },
         ],
     },{
-        name:'Isolated Base',id:182,list:0,
+        name:'Isolated Base',id:182,list:-1,
         pages:[
             {
                 desc:
@@ -9045,7 +9060,7 @@ A small square lies inside, encased in thick glass.`,
 "I've got some relics for you," he tells you.
 "They're some of the best relics the world has ever seen."`,
                 option:['Buy Something','Slap Him','Run'],
-                optionDesc:['','Lose 6 Health, Gain a Relic',''],
+                optionDesc:['Enter Shop','Lose 6 Health, Gain a Relic',''],
                 link:[-2,1,2],
             },{
                 desc:
@@ -10730,9 +10745,402 @@ idea first, about a chocolate experience.`,
 a dispute as the one the ducks are having.
 Before you leave, though, you notice that
 Ducky Donka is a little distracted...`,
-                option:['Steal Chocolate','Leave'],
-                optionDesc:['Gain a Relic - Golden Candies',''],
+                option:['Steal a Ticket','Leave'],
+                optionDesc:['Gain a Relic - Golden Ticket',''],
                 link:[2,3],
+            },{
+                desc:
+`Your thoughts get the better of you, and as
+the ducks keep arguing and square off to fight,
+you grab a golden ticket from Donka's pocket.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You have enough decency to leave him be.
+Those ducks can figure their dispute out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Backseat',id:302,list:0,
+        pages:[
+            {
+                desc:
+`You're traveling in the back of a public bus when you
+realize that something feels off about the other passengers.
+Sure enough, you notice a poorly concealed weapon inside one's
+trenchcoat, and the other ones probably all have them as well.
+It seems that they have you surrounded and unprepared.`,
+                option:['Attack Them','Jump out of the Window','Act Normal'],
+                optionDesc:['Start Fight','Lose 7 Health',''],
+                link:[-2,1,2],
+            },{
+                desc:
+`It's not your best landing, but the bus is
+far away before they can get after you.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Your fears are never realized.
+When the bus reaches your stop, you get off, safe.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`A few minutes later, they jump you simultaneously.`,
+                option:['Fight Back'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },
+        ],
+    },{
+        name:'This is a Robbery',id:303,list:0,
+        pages:[
+            {
+                desc:
+`A man jumps at you from behind a tree and attempts to
+hold you at knifepoint, but you spot him and jump back.
+Ignoring the miss, he raises the knife and threatens you,
+while you raise your weapon in defiance.\n
+He announces, "If you want to pass, you'll have to pay!
+As for the price, all of your bits will do!"`,
+                option:['Resist','Pay Up'],
+                optionDesc:['Start Fight','Lose All Currency'],
+                link:[-2,1],
+            },{
+                desc:
+`You hand over your money. He laughs and runs off.
+"What a loser, haha!" you hear as he disappears.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'World of Goop',id:304,list:0,
+        pages:[
+            {
+                desc:
+`As you walk through a marsh, the ground
+collapses and you fall into a puddle made
+of goo, which quickly causes you to sink.
+You get out easily, but notice that some of
+your money is missing. Looking back into the
+puddle, you notice the money inside, alongside
+the money of others who have fallen in.`,
+                option:['Scoop the Goop','Gather Money','Leave'],
+                optionDesc:['Lose 11 Health, A Random Defend Costs 1 Less','Lose 11 Health, Gain 50 Currency','Lose 50 Currency'],
+                link:[1,2,3],
+            },{
+                desc:
+`Feeling the sting of the goo as the prolonged exposure
+starts to melt away at your skin, you manage to store some.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Feeling the sting of the goo as the prolonged exposure
+starts to melt away at your skin, you get the gold.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You decide that touching the goo isn't worth it.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Mushrooms',id:305,list:0,
+        pages:[
+            {
+                desc:
+`On the ground in front of you are multiple dead ducks,
+covered in mushrooms you are unable to identify.
+You are feeling like eating one for some reason,
+when one of the ducks suddenly seems to twitch.`,
+                option:['Brace Yourself','Eat Them','Crush Them'],
+                optionDesc:['Start Fight','Heal 25 Health, Become Cursed - Parasite','Lose 15 Health, Upgrade a Random Card'],
+                link:[-2,1,2],
+            },{
+                desc:
+`You give in to the unnatural desire to eat.
+As you consume mushroom after mushroom,
+you feel yourself entering into a daze and
+pass out. When you wake, you feel very odd.`,
+                option:['Get Up'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You refuse to let the unnatural feeling
+consume you, and in anger, obsessively crush
+every single mushroom that surrounds you,
+even as you tire out in real time.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Take Out the Trash',id:306,list:0,
+        pages:[
+            {
+                desc:
+`You find your way to the waste disposal site.
+You notice several boxes and cans around you.
+While browing, an employee suddenly notices you.
+You might be able to grab something before you run.`,
+                option:['Grab a Can','Grab a Box','Grab Two Boxes','Run'],
+                optionDesc:['','','',''],
+                link:[1,2,3,5],
+            },{
+                desc:
+`You grab a can and run off, making a clean escape.
+Once you're out of there, you find out what's inside.`,
+                option:['Run'],
+                optionDesc:['Add a Random Rare Card'],
+                link:[-1],
+            },{
+                desc:
+`You grab a box and run off, making a clean escape.
+Once you're out of there, you find out what's inside.`,
+                option:['Run'],
+                optionDesc:['Gain a Common Relic'],
+                link:[-1],
+            },{
+                desc:
+`You grab two boxes and run off, barely making it out.
+Once you're out of there, you find out what's inside.`,
+                option:['Run'],
+                optionDesc:['Gain 2 Common Relics'],
+                link:[-1],
+            },{
+                desc:
+`You grab two boxes and run off, but he's catching up.
+Not wanting to be caught, you drop them both.`,
+                option:['Run'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You get out of there.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Card Folder',id:307,list:0,
+        pages:[
+            {
+                desc:`
+As you watch a group of Management Officers pass you by
+on their truck, you see a folder containing tons of pieces
+of paper fall out the back. Picking it up, you see many
+individual markers for locations within the folder. In
+the distance, you can hear the engine sounds getting quieter,
+but you know that papers like these have internal codes -
+they'll come for you eventually unless you take what you
+need and throw the folder away once you're done.
+What might you be looking for?`,
+                option:['A 0 Cost Card','A 1 Cost Card','A 2 Cost Card','Any Cost Card'],
+                optionDesc:['','','',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`Finding the designated spot in the folder,
+you see only more delimiters within.
+What might you be looking for?`,
+                option:['An Attack','A Defense','A Skill','Anything'],
+                optionDesc:['','','',''],
+                link:[5,5,5,5],
+            },{
+                desc:
+`Finding the designated spot in the folder,
+you see only more delimiters within.
+What might you be looking for?`,
+                option:['An Attack','A Defense','A Skill','Anything'],
+                optionDesc:['','','',''],
+                link:[5,5,5,5],
+            },{
+                desc:
+`Finding the designated spot in the folder,
+you see only more delimiters within.
+What might you be looking for?`,
+                option:['An Attack','A Defense','A Skill','Anything'],
+                optionDesc:['','','',''],
+                link:[5,5,5,5],
+            },{
+                desc:
+`Finding the designated spot in the folder,
+you see only more delimiters within.
+What might you be looking for?`,
+                option:['An Attack','A Defense','A Skill','Anything'],
+                optionDesc:['','','',''],
+                link:[5,5,5,5],
+            },{
+                desc:
+`You take the card you find within and get moving,
+throwing the folder somewhere hard to maximize the
+time the Management waste when they search for it.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Late Night Barbecue',id:308,list:0,
+        pages:[
+            {
+                desc:
+`You come across a beast girl tending to a stand
+surrounded by a pleasant smell. These small businesses
+are everywhere now, ever since the new Management
+worker regulations on the planet were passed.
+Hearing her shouts, you head over.
+"Come on," she says, "have some skewers or you
+won't have any energy to fight with!"`,
+                option:['Grilled Lamprey','Grilled Mushrooms','Decline'],
+                optionDesc:['Heal 20 Health','Add an Uncommon Card From Any Character',''],
+                link:[1,1,2],
+            },{
+                desc:
+`She hands you the skewer.
+After eating it, you feel somewhat replenished.`,
+                option:['Pay Normally','Run'],
+                optionDesc:['Lose 35 Currency',''],
+                link:[3,4],
+            },{
+                desc:`You're not hungry right now.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You pay the price and leave. She thanks
+you for the business. Apparently, there
+aren't many customers around these days.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"Don't dine and dash!" she screams out
+in a high-pitched voice, but you're much
+too fast for her to catch up.`,
+                option:['Escape'],
+                optionDesc:['Lose 1 Health'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Too Lucky',id:309,list:0,
+        pages:[
+            {
+                desc:
+`You see a large pile of money lying on the ground
+in the middle of a forest. There's nothing around you,
+just some distant noises of rustling in the trees.`,
+                option:['Take it','Leave it'],
+                optionDesc:['',''],
+                link:[2,1],
+            },{
+                desc:`You don't trust the pile.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you start gathering the money, a strange creature
+appears out of the trees, silently, but noticed by you.
+"Looks like you're very lucky today..." it hisses,
+"If you want that to stay, it'll cost you..."`,
+                option:['Give Money Back','Split the Money','Punch Him'],
+                optionDesc:['Add a Lucky Charm to Deck','Gain 300 Currency','Gain 450 Currency, Become Cursed - Starve'],
+                link:[3,4,5],
+            },{
+                desc:
+`"How generous you are..." it responds,
+"You'll be real lucky in the future for that!"`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"I'll take my cut then..." it says,
+before disappearing back into the trees.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Managing to drive him away, your luck
+seems to have decreased somewhat.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Blessings of the Shrine',id:310,list:0,
+        pages:[
+            {
+                desc:
+`In the mountains, you find a shrine dedicated to an
+unknown god. It's empty at the moment, but it couldn't
+hurt to stay for a little while.`,
+                option:['Sacrifice','Donate','Leave'],
+                optionDesc:['Lose 14 Max Health, Add a Relic - Miracle Blessing','Lose 75 Currency, Upgrade a Card',''],
+                link:[1,2,3],
+            },{
+                desc:
+`As the pain subsides, you can almost hear the voice
+of a god thanking you and promising future blessings.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Throwing a few coins into the collection box,
+you feel as if you have been blessed.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You leave the shrine and head down the mountain.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:`Ducky's Chocolates`,id:311,list:-1,
+        pages:[
+            {
+                desc:
+`You see two ducks, each dressed in strange clothing,
+having an argument. Each claims he came up with some
+idea first, about a chocolate experience.`,
+                option:['Help Ducky Donka','Help Ducky McDuff','Attack Them Both',`Stay Back`],
+                optionDesc:['Start Fight, Gain a Relic - Ducky Donka Ticket','Start Fight, Gain a Relic - Ducky McDuff Ticket','Start Fight, Gain Both Relics',''],
+                link:[-2,-2,-2,1],
+            },{
+                desc:
+`You choose not to take a side in so frivolous
+a dispute as the one the ducks are having.
+Before you leave, though, you notice that
+Ducky Donka is a little distracted...`,
+                option:['Steal Chocolate','Steal a Ticket','Leave'],
+                optionDesc:['Add Golden Candy to Deck','Add a Relic - Golden Ticket',''],
+                link:[2,3,4],
             },{
                 desc:
 `Your thoughts get the better of you, and as
@@ -10745,6 +11153,346 @@ you grab a bunch of candies from Donka's pocket.`,
                 desc:
 `You have enough decency to leave him be.
 Those ducks can figure their dispute out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Archivist',id:312,list:0,
+        pages:[
+            {
+                desc:
+`In the Management Archives, you find a man moving
+papers back and forth, with a lighter handy just in case.
+He seems to recognize you.\n
+"Oh, you're one of the council members, aren't you?
+You know, I've been studying you and your compatriots.
+I'm willing to tell you about the others for a price."
+Who would you like to hear about?`,
+                option:['','','','Leave'],
+                optionDesc:['Lose 50 Currency, Add a Card','Lose 50 Currency, Add a Card','Lose 50 Currency, Add a Card',''],
+                link:[1,1,1,2],
+            },{
+                desc:'He explains a little and gives you a few pieces of paper.',
+                option:['I See'],
+                optionDesc:[''],
+                link:[0],
+            },{
+                desc:'You leave him to his work.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're out of money to keep paying him,
+so you leave him to his work.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Trash Compactor',id:313,list:0,
+        pages:[
+            {
+                desc:
+`You spot a pile of trash being processed, but it looks
+like something useful might be inside. The stuff at the top
+doesn't look useful, but maybe there's more valuable items within.`,
+                option:[`Search the Top`,'Search Inside','Dive in'],
+                optionDesc:['Gain a Common Relic','Lose 12 Health, Gain a Uncommon Relic','Lose 30 Health, Gain a Rare Relic'],
+                link:[1,2,3],
+            },{
+                desc:'You check the items near the top of the trash pile.',
+                option:['Take Something'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You look inside, digging some things out of the trash.',
+                option:['Take Something'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'Jumping in, you get pretty deep into the trash pile.',
+                option:['Take Something'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Collection of Misfortune',id:314,list:0,
+        pages:[
+            {
+                desc:
+`An aquamarine-haired girl stands in the forest ahead of you.
+She notices you right away. "I can sense great misfortune following
+you, weighing down on you. I could take care of that."`,
+                option:['Accept Help','Embrace Her','Leave'],
+                optionDesc:['Remove All Curses','Become Cursed - Multitudes, Gain a Relic - Hina Charm',''],
+                link:[1,2,3],
+            },{
+                desc:
+`She whispers something, and you feel your misfortunes
+fading away, as if the weight is lifted off your shoulders.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`She tries to stop you for your own safety, but you can already
+sense the cursed energy entering you. But as it happens, you don't
+feel your strength decreasing, but rather the opposite.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`She giggles as you leave.
+"You're as wary as ever!" she laughs.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Crypto Bro',id:315,list:0,
+        pages:[
+            {
+                desc:
+`A man walks up to you, advertisement in hand.
+"Invest in Barbcoin!" he tells you. "Guaranteed returns!"
+He explains how much your investment could be worth one day.`,
+                option:['Invest','Go Big','Decline'],
+                optionDesc:['Lose 60 Currency, Gain a Relic - Barbcoin','Lose 300 Currency, Gain 5 Relics - Barbcoin',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You hand over your money and receive a marker on a ledger.
+The investment will pay off at some point, right?`,
+                option:['Worth?'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hand tons of money and receive a marker on a ledger.
+The investment will pay off at some point, right?`,
+                option:['Worth?'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You're not taking that risk.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Darkest Sorcerer',id:316,list:0,
+        pages:[
+            {
+                desc:
+`A cloaked man stands before you, making a sincere
+but poorly executed attempt to look intimidating.
+Despite his best attempt, you couldn't care less.
+He clears his throat.\n
+"Hello, traveller. I am the most evil man of all time.
+I have connections to the deep dark. Very strong ones,
+in fact. You could call them... both deep and dark.
+If you pay me in your lifeforce, I could cast all
+sorts of deep, dark spells to strengthen your body...`,
+                option:['Teach Me!','Play Along','Watch Him','Slap Him'],
+                optionDesc:['Add Void Embrace to Deck','Lose 6 Max Health, Make a Card Negative','Unupgrade 2 Random Cards, Make a Card Negative',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`Almost mockingly, you enthusiastically ask him to
+teach him everything you know. He falls for the bait,
+and soon enough, is explaining the inner workings
+of his "most devious" spell, Void Embrace.`,
+                option:['Learn'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You roll your eyes and let him use his "spells" on you.
+You can feel your life draining, but not because his
+spells are working, but because of how sad the display is.
+But maybe it's not about the results?`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You refuse to volunteer yourself as test subject,
+but still show a little interest in his techniques.
+As he fumbles around, you feel like you don't learn
+a great deal. In some ways, you feel worse than before.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You slap him, knocking him back slightly.
+"You'll pay for this!" he screams. "I am the most
+evil man of all time, and I'll get my revenge!"
+You ignore him completely.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'This or That?',id:317,list:0,
+        pages:[
+            {
+                desc:
+`As you move through a busy street, you are suddenly
+jumped by two men, one from each side. Each grabs a card
+from you and starts running, but they aren't too fast.`,
+                option:['Chase the Left One','Chase the Right One','Do Nothing'],
+                optionDesc:['Remove Card - $1','Remove Card - $2','Remove Them Both'],
+                link:[1,2,3],
+            },{
+                desc:
+`You run after the man on the left. As you
+approach, he drops the card, which you collect.
+However, the right man is long gone.`,
+                option:['Take it Back'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You run after the man on the right. As you
+approach, he drops the card, which you collect.
+However, the left man is long gone.`,
+                option:['Take it Back'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You just don't care in the slightest,
+and continue on your merry way.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Tube Device',id:318,list:0,
+        pages:[
+            {
+                desc:
+`You find an abnormal ball-shaped object left
+at the bottom of a ditch. From it, three blue pipes
+and three orange pipes emerge. You read the fine
+print on the label, which is slightly decaying.\n
+"Blue: Less is More - 2 For 1.
+Orange: More is Less - 1 For 2."`,
+                option:['Use Blue','Use Orange','Throw it Away'],
+                optionDesc:['Combine Duplicate Cards Into an Upgraded Copy','Unupgrade and Duplicate a Card',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You toss your cards in the two top blue pipes.
+Seconds later, a single card emerges from the bottom.
+At that moment, the machine falls apart in your hands.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You toss your card in the top orange pipe.
+Seconds later, two cards emerge from the bottom.
+At that moment, the machine falls apart in your hands.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The machine looks like some pile of garbage.
+Not interested in using it, you toss it out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Waste Dump',id:319,list:0,
+        pages:[
+            {
+                desc:
+`Arriving at a local waste plant, you're given the
+opportunity to try it out, or maybe to buy some of
+their equipment. You don't have much use for waste
+disposal equipment, but those items may have some
+value in the short-term if you have lots of trash.`,
+                option:['Throw Something Away','Buy a Trash Can','Buy a Dumpster','Decline'],
+                optionDesc:['Remove a Card','Lose 400 Currency, Remove 2 Cards','Lose 1000 Currency, Remove 3 Cards',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You throw something onto the assembly line and
+watch as it is chewed up by the machine, with its
+remnants deposited into the plant's many reservoirs.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`With a trash can in tow, you're able to dispose
+of a lot of your old items, freeing up some space
+and lightening your load. But you have to return
+the trash can - you can't afford their long-term
+waste disposal plans.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The dumpster you purchased is too heavy for you to move,
+but you're able to fill it with trash to your heart's content.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You'd rather just leave this strange place.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Court',id:320,list:0,
+        pages:[
+            {
+                desc:
+`For your many crimes, you're sent to court.
+Before being tried, you're offered a chance to
+hire a lawyer from several options.`,
+                option:['Hire Meters Bladeworth','Hire Stucken Pained','Defend Yourself'],
+                optionDesc:['Lose 250 Currency','Lose 100 Currency, Lose 20 Health','Become Cursed - B-B-Busted'],
+                link:[1,2,3],
+            },{
+                desc:
+`The lawyer you hire successfully defends your innocence.
+You're let off without any punishment at all, but it
+looks like he's giving you quite the bill.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The lawyer you hire panics, and it's looking bad for you.
+At the very least, however, he gets your crime commuted.
+Still, it looks like you'll receive some punishment.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Your attempt to defend yourself goes poorly fast.
+You're found guilty on all charges.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],

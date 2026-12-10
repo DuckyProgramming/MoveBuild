@@ -2761,7 +2761,7 @@ function quickAddEdition(name,edition){
 		return 'Invalid'
 	}
 }
-function quickAddFull(name,group,level=0,color=0){
+function quickAddFull(name,group=0,level=0,color=0){
 	let type=findNameApprox(name,types.card)
 	if(type>=0){
 		current.cardManagers[constrain(current.turn.main,0,current.players-1)].getList(group).add(type,level,color)
@@ -2777,6 +2777,16 @@ function quickSummon(name){
 function quickSummonB(name){
 	current.combatantManager.summonCombatant({x:0,y:0},findName(name,types.combatant),-30+floor(random(0,2))*60)
 	current.counter.enemy--
+}
+function quickEvent(num=-1){
+	if(num!=-1){
+		constants.event=num
+	}else if(constants.event==undefined){
+		constants.event=0
+	}else{
+		constants.event++
+	}
+	event(types.event[current.eventManagers[0].listing.event[constants.event]].name)
 }
 function kill(index){
 	if(index<current.combatantManager.combatants.length){

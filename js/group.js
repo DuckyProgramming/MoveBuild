@@ -918,20 +918,23 @@ class group{
         }
         return collect
     }
-    countDupes(type){
+    countDupes(type,level=-1){
         let total=0
         let names=[]
         let numbers=[]
         for(let a=0,la=this.cards.length;a<la;a++){
-            if(names.includes(this.cards[a].name)){
-                numbers[names.indexOf(this.cards[a].name)]++
-            }else{
-                names.push(this.cards[a].name)
-                numbers.push(1)
+            if(this.cards[a].level==level||level==-1){
+                if(names.includes(this.cards[a].name)){
+                    numbers[names.indexOf(this.cards[a].name)]++
+                }else{
+                    names.push(this.cards[a].name)
+                    numbers.push(1)
+                }
             }
         }
         for(let a=0,la=this.cards.length;a<la;a++){
             if(
+                (this.cards[a].level==level||level==-1)&&
                 names.includes(this.cards[a].name)&&numbers[names.indexOf(this.cards[a].name)]>=2&&
                 !(type==1&&this.cards[a].getBasic(-1))
             ){
@@ -939,6 +942,23 @@ class group{
             }
         }
         return total
+    }
+    countDupesLevel(){
+        let sets=[]
+        for(let a=0,la=this.cards.length;a<la;a++){
+            let fail=true
+            for(let b=0,lb=sets.length;b<lb;b++){
+                if(sets[b][0]==this.cards[a].name&&sets[b][1]==this.cards[a].level){
+                    sets[b][2].push(this.cards[a])
+                    b=lb
+                    fail=false
+                }
+            }
+            if(fail){
+                sets.push([this.cards[a].name,this.cards[a].level,[this.cards[a]]])
+            }
+        }
+        return sets.reduce((acc,set)=>acc+set[a][2].length,0)
     }
     removeDupes(){
         for(let a=0,la=this.cards.length;a<la;a++){
@@ -1049,7 +1069,8 @@ class group{
                     type==3&&this.cards[a].class==5||
                     type==4&&args[0].includes(this.cards[a].class)||
                     type==5&&this.cards[a].rarity==args[0]||
-                    type==6&&this.cards[a].spec.includes(args[0])
+                    type==6&&this.cards[a].spec.includes(args[0])||
+                    type==7&&this.cards[a].getBasicMultiple(args[0])
                 )&&!(this.id==2&&this.cards[a].deSize)
             ){
                 if(this.id==2){
@@ -3353,7 +3374,7 @@ class group{
                         &&!(effect==51&&this.cards[b].spec.includes(57))
                         &&!(effect==52&&(!this.removable(a)||this.cards[b].class!=args[0]&&args[0]!=0))
                         &&!(effect==53&&(this.cards[b].spec.includes(48)||this.cards[b].attack==80))
-                        &&!((effect==54||effect==93)&&(this.cards[b].level>=2||!this.cards[b].basic))
+                        &&!(effect==54&&(this.cards[b].level>=2||!this.cards[b].basic))
                         &&!(effect==55&&(!this.removable(a)||!this.cards[b].colorless()))
                         &&!(effect==57&&(this.cards[b].class==args[0]&&args[0]!=0||this.cards[b].spec.includes(55)))
                         &&!(effect==58&&this.cards[b].class!=args[0]&&args[0]!=0)
@@ -3378,7 +3399,9 @@ class group{
                         &&!(effect==90&&(this.cards[b].class!=args[0]||this.cards[b].getCost(1)<=0||this.cards[b].spec.includes(5)||this.cards[b].spec.includes(41)||this.cards[b].spec.includes(55)||this.cards[b].spec.includes(59)||this.cards[b].spec.includes(60)))
                         &&!(effect==91&&this.cards[b].edition!=0)
                         &&!((effect==92||effect==94)&&this.cards[b].class!=args[1])
+                        &&!(effect==93&&!this.cards[b].basic)
                         &&!(effect==95&&(this.cards[b].spec.includes(args[0])||this.cards[b].spec.includes(1)||this.cards[b].spec.includes(15)))
+                        &&!(effect==96&&!this.cards[b].getBasic(2))
                     ){
                         list.push(b)
                     }
@@ -3841,7 +3864,7 @@ class group{
                         }
                         this.send(args[0],index,index+1,4)
                     break
-                    case 93:
+                    case 93: case 96:
                         this.cards[index].costDown(3,[1])
                     break
                     //mark random
@@ -5351,6 +5374,18 @@ class group{
         }
         return false
     }
+    smooshUpgrade(index){
+        for(let a=1,la=this.cards.length;a<la;a++){
+            let block=(a+index)%la
+            if(block!=index&&this.cards[block].name==this.cards[index].name&&this.cards[block].level==this.cards[index].level){
+                this.cards[index]=upgradeCard(this.cards[index])
+                this.generalUpgrade(this.cards[index])
+                this.remove(block)
+                return true
+            }
+        }
+        return false
+    }
     smooshNeg(index){
         for(let a=0,la=this.cards.length;a<la;a++){
             let block=(a+index)%la
@@ -6140,6 +6175,38 @@ class group{
                             this.sorted[a].anim.afford=1
                             this.sorted[a].display(this.id==0)
                             position++
+                        }
+                    break
+                    case 19:
+                        let sets=[]
+                        for(let a=0,la=this.cards.length;a<la;a++){
+                            let fail=true
+                            for(let b=0,lb=sets.length;b<lb;b++){
+                                if(sets[b][0]==this.cards[a].name&&sets[b][1]==this.cards[a].level){
+                                    sets[b][2].push(this.cards[a])
+                                    b=lb
+                                    fail=false
+                                }
+                            }
+                            if(fail){
+                                sets.push([this.cards[a].name,this.cards[a].level,[this.cards[a]]])
+                            }
+                        }
+                        for(let a=0,la=sets.length;a<la;a++){
+                            if(sets[a][2].length>=2){
+                                for(let b=0,lb=sets[a][2].length;b<lb;b++){
+                                    let card=sets[a][2][b]
+                                    card.deSize=!(position>=args[1]*15&&position<args[1]*15+15)
+                                    card.fade=1
+                                    card.relIndex=position
+                                    card.position.x=this.layer.width/2-200+position%5*100
+                                    card.position.y=this.layer.height/2-130+floor(position/5)%3*130
+                                    card.anim.afford=1
+                                    card.display(this.id==0)
+                                    position++
+                                    this.finalPosition=position
+                                }
+                            }
                         }
                     break
                     default:

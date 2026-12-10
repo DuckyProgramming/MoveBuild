@@ -2,8 +2,6 @@ CS 166 [ENDSIEG ULTIMATE]
 
 12-shift daiyousei
 split disperse its stupid
-butterfly flash could be nerfed (numbers only)
-same for embodimental thunder
 split visions to give buffer
 forgotten days nerfed but no longer exhausts
 spiraling sight is downright mess
@@ -35,12 +33,16 @@ when frying pan is exhausted, shuffle a copy into draw pile
 (new?) frantic fall - dodge, temporary strength, lose 1 energy next turn
 purloin -> pillage (attacks)
 return of night sparrow?
+photon blade - 10 damage, draw 1, put a card in hand on draw pile
+stomp - 12 damage in all directions, 3 cost but costs 1 less per attack played
 
 [latte makes a defense free (unless some coffee card already does this)]
 doom blade - target loses 25 health, take damage equal to target's health
 spilt tectonics?
 
-there's hella not the right number of relics rn (-10)
+maybe shops should be smaller in general, on both high and low diff
+
+there's hella not the right number of relics rn (-10 or more)
 4 common
     exhaust damage
     exhaust block
@@ -59,7 +61,6 @@ managerial statue - 20 or more money => add 20
 you can shop (enter a shop) at a rest site
 
 fernando overalls ugly
-shiru top joiner
 a bit of clipping with lira on the event
 
 brand new courland

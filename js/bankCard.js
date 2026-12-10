@@ -12767,6 +12767,14 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12480: string+=`Gain ${effect[0]} Intangible\nGain ${effect[1]} Weak`; break
         case 12481: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n4th Card in Hand:\nAdd ${this.calculateEffect(effect[1],1)} Block\nGain ${effect[2]} Currency\nand Exhaust`; break
         case 12482: string+=`Create 1 Nails Tile`; break
+        case 12483: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[1]}`; break
+        case 12484: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nLose ${effect[1]} Health\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
+        case 12485: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nGain ${effect[1]} Shock\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
+        case 12486: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nAdd ${effect[1]} Shiv${pl(effect[1])}\nto Hand\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
+        case 12487: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nScry ${effect[1]}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
+        case 12488: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nLose ${effect[1]} Currency\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
+        case 12489: string+=`All Cards in Hand\nCost ${effect[0]} Less Temporarily\nAdd ${effect[1]} Void${pl(effect[1])}\nto Discard Pile`; break
+        case 12490: string+=`All Cards in Hand\nCost ${effect[0]} Less Temporarily\nDraw ${effect[1]} Card${pl(effect[1])}\nAdd ${effect[2]} Void${pl(effect[2])}\nto Discard Pile`; break
 
         //mark p
         //mark q

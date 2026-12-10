@@ -14518,6 +14518,50 @@ class attack{
                     case 12416:
                         this.userCombatant.statusEffect('Radiation',this.effect[1])
                     break
+                    case 12483:
+                        if(this.debut){
+                            let list12483=[this.userManager.deck.cards,this.userManager.discard.cards,this.userManager.reserve.cards,this.userManager.hand.cards,this.userManager.exhaust.cards]
+                            for(let a=0,la=list12483.length;a<la;a++){
+                                for(let b=0,lb=list12483[a].length;b<lb;b++){
+                                    if(list12483[a][b].id==this.id){
+                                        list12483[a][b].effect[0]+=list12483[a][b].effect[1]
+                                    }
+                                }
+                            }
+                        }
+                    break
+                    case 12484: case 12485: case 12486: case 12487: case 12488:
+                        if(this.debut){
+                            let list12484=[this.userManager.deck.cards,this.userManager.discard.cards,this.userManager.reserve.cards,this.userManager.hand.cards,this.userManager.exhaust.cards]
+                            for(let a=0,la=list12484.length;a<la;a++){
+                                for(let b=0,lb=list12484[a].length;b<lb;b++){
+                                    if(list12484[a][b].id==this.id){
+                                        list12484[a][b].effect[0]+=list12484[a][b].effect[2]
+                                    }
+                                }
+                            }
+                        }
+                        switch(this.type){
+                            case 12484:
+                                this.userCombatant.loseHealth(this.effect[1])
+                            break
+                            case 12485:
+                                this.userCombatant.statusEffect('Shock',this.effect[1])
+                            break
+                            case 12486:
+                                for(let a=0,la=this.effect[1];a<la;a++){
+                                    this.userManager.hand.add(findName('Shiv',types.card),0,0)
+                                }
+                            break
+                            case 12487:
+                                this.battle.overlayManager.overlays[58][this.player].active=true
+                                this.battle.overlayManager.overlays[58][this.player].activate([this.effect[1],0])
+                            break
+                            case 12488:
+                                this.battle.loseCurrency(this.effect[1],this.player)
+                            break
+                        }
+                    break
 
                 }
                 //mark 2s
@@ -32277,6 +32321,19 @@ class attack{
                     case 12480:
                         this.userCombatant.statusEffect('Intangible',this.effect[0])
                         this.userCombatant.statusEffect('Weak',this.effect[1])
+                    break
+                    case 12489:
+                        this.userManager.allEffectArgs(2,21,[this.effect[0]])
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.battle.drop(this.player,findName('Void',types.card),0,constants.playerNumber+1)
+                        }
+                    break
+                    case 12490:
+                        this.userManager.allEffectArgs(2,21,[this.effect[0]])
+                        this.userManager.draw(this.effect[1])
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.battle.drop(this.player,findName('Void',types.card),0,constants.playerNumber+1)
+                        }
                     break
 
                 }

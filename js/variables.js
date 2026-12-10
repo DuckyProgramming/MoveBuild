@@ -1422,8 +1422,8 @@ types={
         {name:'Gaming Console',internal:'Glitched Cards',id:322,rarity:-2,list:0,mtg:0,world:[0,3],description:'Glitched Cards Can Appear'},
         {name:'SCT Parts',internal:'Click to Block',id:323,rarity:-2,list:0,mtg:0,world:[0,3],description:'Click to Add 15 Block\n1 Use Per Encounter'},
         {name:'Dharmatic Sutra',internal:'Click For Energy',id:324,rarity:-2,list:0,mtg:1,world:[0,3],description:'Click to Gain 2 Energy\n1 Use Per Encounter'},
-        {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:325,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Rest Site'},
-        {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:326,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nEntering a Shop'},
+        {name:'Ducky Donka Voucher',internal:'Rest 2 Max HP',id:325,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Rest Site'},
+        {name:'Ducky McDuff Voucher',internal:'Shop 2 Max HP',id:326,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Shop'},
         {name:'Bottled Firefly',internal:'6 Card 3 Damage All',id:327,rarity:-2,list:0,mtg:0,world:[0,3],description:'Deal 3 Damage to All Enemies\nAfter Playing 6 Cards,\nTriggers Once Per Turn'},
         {name:'Death Butterflies',internal:'First Enemy Mortal',id:328,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Enemy\nYou Attack Each Combat\nGains 3 Mortal'},
         {name:'Ghostblade',internal:'First Enemy Remove Block',id:329,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Enemy With Block\nYou Attack Each Combat\nLoses All Block'},
@@ -1822,7 +1822,10 @@ types={
         {name:'Puff-Shroom',internal:'Weak Lasting Counter Once',id:686,rarity:-2,list:0,mtg:0,world:[0,3],description:'Counter the First Attack\nEach Combat For 5 Damage'},
         {name:'Three Rings',internal:'Card Add Heal 3',id:687,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 3 Health\nWhen a Card is Added'},
         {name:'Ferrero Rocher',internal:'Edition Add Heal',id:688,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 10 Health\nWhen a Card With\nan Edition is Added'},
-        {name:'Golden Candies',internal:'Edition Add Currency',id:689,rarity:-2,list:0,mtg:0,world:[0,2],description:'Gain 50 Currency\nWhen a Card With\nan Edition is Added'},
+        {name:'Golden Ticket',internal:'Edition Add Currency',id:689,rarity:-2,list:0,mtg:0,world:[0,2],description:'Gain 50 Currency\nWhen a Card With\nan Edition is Added'},
+
+        {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:690,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Rest Site'},
+        {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:691,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Shop'},
 
         //mark mtg mark r
     ],item:[
@@ -4494,6 +4497,22 @@ types={
                 {position:{x:2,y:2},name:'Duck'},
             ],reinforce:[
             ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['2-Crushed 7'],class:0,world:-1,
+            name:'Trenchcoat Surrounded',
+            player:{position:[[{x:3,y:1}],[{x:3,y:1},{x:2,y:1}]]},
+            enemy:[
+                {position:{x:0,y:1},name:'Trenchcoat Gunner'},
+                {position:{x:2,y:0},name:'Trenchcoat'},
+                {position:{x:4,y:1},name:'Trenchcoat'},
+                {position:{x:3,y:2},name:'Trenchcoat'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:0},name:'Trenchcoat',turn:6},
+                {position:{x:1,y:2},name:'Trenchcoat',turn:6},
+                {position:{x:0,y:1},name:'Trenchcoat Gunner',turn:7},
             ],ally:[
             ],
         },{
@@ -9397,29 +9416,31 @@ When they are hit, their armor decreases by 1.`,
         {name:'Enemy HP',desc:'Enemies Have More Health and Gain More Block'},//7-9
         {name:'Start Cursed',desc:`Start With Pride`},//new
         {name:'Shortage',desc:'The Shop Offers Less Options'},//new
-        //{name:'Less Items',desc:'Lose 1 Item Slot'},//11
         {name:'Less Items',desc:'Items Drop Less Often'},//11
         {name:'Less Upgrades',desc:'Upgraded Cards are Less Common'},//12
-        //{name:'Poor Bosses',desc:'Bosses Do Not Drop Currency'},//13
         {name:'Poor Bosses',desc:'Bosses Drop Half Currency'},//13
         {name:'Less Max Health',desc:'Lose 10% Max Health'},//14
         {name:'Badlands',desc:'Battles Start With Randomly Positioned Anti-Player Spikes'},//26
         {name:'Elite Unknowns',desc:'Unknowns are More Likely to be Elites'},//15
-        {name:'Expensive Shops',desc:'Shop Items Cost 10% More'},//16
+        {name:'Expensive Remove',desc:'Card Serve Costs 20% More'},//16
         {name:'Enemy Tactics',desc:'Enemies Are More Dangerous'},//17-19
         {name:'Bad Cards',desc:'Basic Cards are Worse'},//20
         {name:'Broke',desc:'Start With No Currency'},//22
-        //{name:'Mimic',desc:'The Second Stash is an Elite'},//23
         {name:'Mimic',desc:'A Random Stash is an Elite'},//23
         {name:'Start More Cursed',desc:'Start With Ignominy'},//25
         {name:'Banlands',desc:'Anti-Player Spikes Apply Vulnerable'},//26
         {name:'Enemy Scaling',desc:'Enemies Scale Their Damage'},//27-29
         {name:'Price Gouging',desc:'Rarer and Unique Items in the Shop Cost Randomly More'},//new
         {name:'Unfriendly',desc:'Random Allies Give Less Benefit'},//new
-        //{name:'Ultimate',desc:'The Final Boss is Far Worse'},//30
         {name:'Unfair',desc:'All Enemies Have Their Unique Strengths Enhanced'},//31
         {name:'Brutal',desc:'Every Enemy is Buffed Heavily'},//32
         {name:'Terminal',desc:'Face The True Final Boss'},//new
+
+        //{name:'Expensive Shops',desc:'Shop Items Cost 10% More'},//16
+        //{name:'Less Items',desc:'Lose 1 Item Slot'},//11
+        //{name:'Poor Bosses',desc:'Bosses Do Not Drop Currency'},//13
+        //{name:'Mimic',desc:'The Second Stash is an Elite'},//23
+        //{name:'Ultimate',desc:'The Final Boss is Far Worse'},//30
         //{name:'Ruination',desc:'???'},//33
     ],ascend:[
         {name:'Base',desc:'No Changes'},//0

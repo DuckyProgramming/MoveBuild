@@ -10359,6 +10359,20 @@ types.invalid=[
                 {effect:[1],attack:76,cost:[3],target:[0],spec:[1,2],class:11},
             ],
         },
+    },{
+        name:'Goopy\nDefend',rarity:-1,list:-8,
+        levels:[
+            {effect:[8,1],attack:12483,cost:1,target:[0],spec:[],class:2},
+            {effect:[12,1],attack:12483,cost:1,target:[0],spec:[],class:2},
+            {effect:[15,1],attack:12483,cost:1,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[5,1],attack:12483,cost:[8],target:[0],spec:[],class:2},
+                {effect:[8,1],attack:12483,cost:[8],target:[0],spec:[],class:2},
+                {effect:[10,1],attack:12483,cost:[8],target:[0],spec:[],class:2},
+            ],
+        },
     },
 
     //mark er

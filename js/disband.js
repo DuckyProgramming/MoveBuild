@@ -69826,7 +69826,7 @@ types.disband=[
             {effect:[15],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
             {effect:[20],attack:3753,cost:1,target:[2,1,1],spec:[0,1],class:1},
         ],mtg:{
-            rarity:-1,list:8,color:[0],
+            rarity:-1,list:-8,color:[0],
             levels:[
                 {effect:[16],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
                 {effect:[24],attack:3753,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
@@ -69834,13 +69834,13 @@ types.disband=[
             ],
         },
     },{
-        name:'Ferrero',rarity:-1,list:-8,
+        name:'Golden\nCandy',rarity:-1,list:-8,
         levels:[
             {effect:[3],attack:4048,cost:1,target:[0],spec:[1],class:11},
             {effect:[5],attack:4048,cost:1,target:[0],spec:[1],class:11},
             {effect:[7],attack:4048,cost:1,target:[0],spec:[1],class:11},
         ],mtg:{
-            rarity:-1,list:8,color:[0],
+            rarity:-1,list:-8,color:[0],
             levels:[
                 {effect:[4],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
                 {effect:[6],attack:4048,cost:[-1,-1],target:[0],spec:[1],class:11},
@@ -69854,11 +69854,123 @@ types.disband=[
             {effect:[1],attack:5992,cost:0,target:[1,1,1],spec:[0],class:3},
             {effect:[1],attack:5992,cost:0,target:[1,1,1],spec:[],class:3},
         ],mtg:{
-            rarity:-1,list:8,color:[0],
+            rarity:-1,list:-8,color:[0],
             levels:[
                 {effect:[1],attack:5992,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
                 {effect:[1],attack:5992,cost:[-1],target:[1,1,1],spec:[0],class:3},
                 {effect:[1],attack:5992,cost:[],target:[1,1,1],spec:[0],class:3},
+            ],
+        },
+    },{
+        name:'Hunting\nRifle',rarity:-1,list:-8,
+        levels:[
+            {effect:[14,25],attack:12313,cost:1,target:[2,1,6],spec:[0,62],class:1},
+            {effect:[20,40],attack:12313,cost:1,target:[2,1,6],spec:[0,62],class:1},
+            {effect:[25,50],attack:12313,cost:1,target:[2,1,6],spec:[0,62],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[22,25],attack:12313,cost:[-1,-1],target:[2,1,6],spec:[0,62],class:1},
+                {effect:[32,40],attack:12313,cost:[-1,-1],target:[2,1,6],spec:[0,62],class:1},
+                {effect:[40,50],attack:12313,cost:[-1,-1],target:[2,1,6],spec:[0,62],class:1},
+            ],
+        },
+    },{
+        name:'Goop',rarity:-1,list:-8,
+        levels:[
+            {effect:[8,1],attack:1146,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,1.5],attack:1146,cost:1,target:[0],spec:[1],class:2},
+            {effect:[16,2],attack:1146,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,4],
+            levels:[
+                {effect:[2,2],attack:1146,cost:[1,4],target:[0],spec:[1],class:2},
+                {effect:[3,3],attack:1146,cost:[1,4],target:[0],spec:[1],class:2},
+                {effect:[4,4],attack:1146,cost:[1,4],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Bricking',rarity:-1,list:-8,
+        levels:[
+            {effect:[12,1,2],attack:3524,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,1.5,2],attack:3524,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,2,2],attack:3524,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,2],
+            levels:[
+                {effect:[12,2,2],attack:3524,cost:[1,2],target:[0],spec:[1],class:2},
+                {effect:[12,3,2],attack:3524,cost:[1,2],target:[0],spec:[1],class:2},
+                {effect:[12,4,2],attack:3524,cost:[1,2],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Iron\nPower',rarity:-1,list:-8,
+        levels:[
+            {effect:[4,1,1],attack:9577,cost:1,target:[0],spec:[1],class:2},
+            {effect:[6,1.5,1],attack:9577,cost:1,target:[0],spec:[1],class:2},
+            {effect:[8,2,1],attack:9577,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4,5],
+            levels:[
+                {effect:[2,2,1],attack:9577,cost:[4,5],target:[0],spec:[1],class:2},
+                {effect:[3,3,1],attack:9577,cost:[4,5],target:[0],spec:[1],class:2},
+                {effect:[4,4,1],attack:9577,cost:[4,5],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Machine\nBurning',rarity:-1,list:-8,
+        levels:[
+            {effect:[12,1,1],attack:9576,cost:1,target:[0],spec:[1],class:2},
+            {effect:[18,1.5,1],attack:9576,cost:1,target:[0],spec:[1],class:2},
+            {effect:[24,2,1],attack:9576,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[2,2,1],attack:9576,cost:[14,-1],target:[0],spec:[1],class:2},
+                {effect:[3,3,1],attack:9576,cost:[14,-1],target:[0],spec:[1],class:2},
+                {effect:[4,4,1],attack:9576,cost:[14,-1],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Stone\nPacking',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,1,3],attack:9578,cost:1,target:[0],spec:[1],class:2},
+            {effect:[9,1.5,4],attack:9578,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,2,5],attack:9578,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,2],
+            levels:[
+                {effect:[2,2,2],attack:9578,cost:[1,2,-1],target:[0],spec:[1],class:2},
+                {effect:[3,3,3],attack:9578,cost:[1,2,-1],target:[0],spec:[1],class:2},
+                {effect:[4,4,4],attack:9578,cost:[1,2,-1],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Real\nPains',rarity:-1,list:-8,
+        levels:[
+            {effect:[12,1,10],attack:9868,cost:1,target:[0],spec:[1],class:2},
+            {effect:[18,1.5,10],attack:9868,cost:1,target:[0],spec:[1],class:2},
+            {effect:[24,2,10],attack:9868,cost:1,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[2,2,10],attack:9868,cost:[8,-1],target:[0],spec:[1],class:2},
+                {effect:[3,3,10],attack:9868,cost:[8,-1],target:[0],spec:[1],class:2},
+                {effect:[4,4,10],attack:9868,cost:[8,-1],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Rift\nValley',rarity:-1,list:-8,
+        levels:[
+            {effect:[14,2,1],attack:8762,cost:2,target:[0],spec:[1],class:2},
+            {effect:[21,3,1],attack:8762,cost:2,target:[0],spec:[1],class:2},
+            {effect:[24,4,1],attack:8762,cost:2,target:[0],spec:[1],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,5],
+            levels:[
+                {effect:[16,2,1],attack:8762,cost:[1,5,-1],target:[0],spec:[1],class:2},
+                {effect:[24,3,1],attack:8762,cost:[1,5,-1],target:[0],spec:[1],class:2},
+                {effect:[28,4,1],attack:8762,cost:[1,5,-1],target:[0],spec:[1],class:2},
             ],
         },
     },
