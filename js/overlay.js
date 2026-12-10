@@ -6367,7 +6367,7 @@ class overlay{
                                     if(this.setupArgs[3].includes(2)){
                                         let cardClass=constrain(this.cards[a].class-1,0,10)
                                         if(cardClass==10){
-                                            this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)].faith+=this.setupArgs[5][2]
+                                            this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)].gainFaith(this.setupArgs[5][2])
                                         }else{
                                             this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)].statusEffect(['Strength','Dexterity'][cardClass],this.setupArgs[5][cardClass])
                                         }
@@ -8154,7 +8154,7 @@ class overlay{
                                     if(this.setupArgs[3].includes(2)){
                                         let cardClass=constrain(this.cards[a].class-1,0,10)
                                         if(cardClass==10){
-                                            this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)].faith+=this.setupArgs[5][2]
+                                            this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)].gainFaith(this.setupArgs[5][2])
                                         }else{
                                             this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)].statusEffect(['Strength','Dexterity'][cardClass],this.setupArgs[5][cardClass])
                                         }

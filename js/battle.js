@@ -1546,7 +1546,8 @@ class battle{
             }
         }
         if(userCombatant.name=='Daiyousei'){
-            userCombatant.vision++
+            //userCombatant.vision++
+            userCombatant.gainVision(userCombatant.elemental?-1:1)
         }
         if(userCombatant.fugue>0){
             userCombatant.fugue--
@@ -1957,7 +1958,7 @@ class battle{
             userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Temporary Card Play Temporary Strength'))
         }
         if(card.spec.includes(84)){
-            userCombatant.caffeine++
+            userCombatant.gainCaffeine(1)
             if(userCombatant.getStatus('Coffee Draw')>0){
                 this.cardManagers[player].draw(userCombatant.getStatus('Coffee Draw'))
             }

@@ -2563,7 +2563,7 @@ attack.prototype.update=function(){
                             this.userCombatant.metal+=this.effect[0]
                         break
                         case 8219:
-                            this.userCombatant.ringing+=this.effect[0]
+                            this.userCombatant.gainRinging(this.effect[0])
                         break
                         case 8704:
                             this.battle.combatantManager.areaAbstract(2,['Stun',this.effect[0]],this.targetTile.tilePosition,[3,this.userCombatant.id],[0,2],false,0)
@@ -2576,13 +2576,13 @@ attack.prototype.update=function(){
                         break
                         case 9111:
                             if(this.userCombatant.elemental){
-                                this.userCombatant.vision+=this.effect[0]
+                                this.userCombatant.gainVision(this.effect[0])
                                 this.battle.addEnergy(this.effect[1],this.player)
                             }
                         break
                         case 9112:
                             if(this.userCombatant.elemental){
-                                this.userCombatant.vision+=this.effect[0]
+                                this.userCombatant.gainVision(this.effect[0])
                                 this.battle.addSpecificEnergy(2,this.player,6)
                             }
                         break
@@ -3789,7 +3789,7 @@ attack.prototype.update=function(){
                         this.userManager.hand.add(findName('Shrapnel',types.card),0,constants.playerNumber+1)
                     break
                     case 8226:
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8906:
                         for(let a=0,la=this.effect[1];a<la;a++){
@@ -4285,7 +4285,7 @@ attack.prototype.update=function(){
                                 }
                             break
                             case 8218:
-                                this.userCombatant.ringing+=this.effect[1]
+                                this.userCombatant.gainRinging(this.effect[1])
                             break
                             case 8266:
                                 this.battle.attackManager.endAfter=true
@@ -6345,7 +6345,7 @@ attack.prototype.update=function(){
                             case 12422:
                                 this.userCombatant.statusEffect('Knowledge',this.effect[2])
                                 if(this.userCombatant.elemental){
-                                    this.userCombatant.vision+=this.effect[3]
+                                    this.userCombatant.gainVision(this.effect[3])
                                 }
                             break
                         }
@@ -8252,11 +8252,11 @@ attack.prototype.update=function(){
                 switch(this.type){
                     case 2667:
                         if(this.userCombatant.getStatus('Awakening')<=0){
-                            this.userCombatant.vision+=this.effect[1]
+                            this.userCombatant.gainVision(this.effect[1])
                         }
                     break
                     case 9092:
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                     break
                 }
             }else if(this.timer>=20){
@@ -8315,7 +8315,7 @@ attack.prototype.update=function(){
                 this.userCombatant.runAnimation(1/10,32)
                 if(this.timer==5||this.timer==15||this.timer==25||this.timer==35){
                     this.battle.combatantManager.randomEnemyEffect(0,[this.effect[0]])
-                    this.userCombatant.vision+=this.effect[1]
+                    this.userCombatant.gainVision(this.effect[1])
                 }else if(this.timer>=10+this.procedure[0]*30){
                     this.remove=true
                 }
@@ -15255,7 +15255,7 @@ attack.prototype.update=function(){
                         this.userCombatant.statusEffect('Random Mana Next Turn',-this.effect[1])
                     break
                     case 9044:
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 9045:
                         this.battle.overlayManager.overlays[8][this.player].active=true

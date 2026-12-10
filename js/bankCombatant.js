@@ -196,7 +196,8 @@ combatant.prototype.display=function(){
                     this.layer.quad(0,-20,-2.5,-24,0,-36,2.5,-24)
                 }
             }
-            this.layer.rotate(-this.time-864)
+            this.layer.rotate(-this.time-720)
+            //this.layer.rotate(-this.time-864)
             this.layer.translate(0,48)
         }
         switch(this.name){

@@ -4378,7 +4378,7 @@ class group{
                 }
             break
             case 2822: case 7344:
-                userCombatant.vision+=card.effect[0]
+                userCombatant.gainVision(card.effect[0])
             break
             case 2873: case 4450: case 4451: case 9712:
                 this.battle.combatantManager.randomNumberEffect(
@@ -4607,7 +4607,7 @@ class group{
                 this.battle.combatantManager.areaAbstract(0,[card.effect[0],userCombatant.id,0],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
             break
             case 7514:
-                userCombatant.vision+=card.effect[1]
+                userCombatant.gainVision(card.effect[1])
             break
             case 7605:
                 userCombatant.combo+=card.effect[1]

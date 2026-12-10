@@ -1069,13 +1069,16 @@ back their burnt form, saving you the trouble of processing them.`,
 Her gimmicks include: Vision/Elemental Form, History, and Knowledge.`,
 //Her gimmicks include: Vision/Elemental Form, History, Knowledge/Wisdom`,
 `Whenever you play a card, you gain 1 Vision. There are also cards that can grant Vision.
-When you have 12 Vision, lose 12 Vision, gain 1 Awakening, and enter Elemental Form.`,
+When you have 12 Vision, you will enter elemental form.`,
+//When you have 12 Vision, lose 12 Vision, gain 1 Awakening, and enter Elemental Form.`,
 /*`While in Elemental Form, you have 1 additional Strength. You lose 1 Awakening per turn.
 Once you run out of Awakening, you'll leave Elemental form on that turn.
 While the 1 Strength isn't much, many cards work around being in Elemental Form.`,*/
 `While in Elemental Form, many cards have additional effects.
-Beware that it is temporary, though, as you lose 1 Awakening per turn.
-Once you run out of Awakening, you'll leave Elemental form on that turn.`,
+However, each card played will now remove 1 Vision.
+Once you run out, you will exit Elemental Form.`,
+/*Beware that it is temporary, though, as you lose 1 Awakening per turn.
+Once you run out of Awakening, you'll leave Elemental form on that turn.`,*/
 `Rewinding a card refers to sending the card back to your draw pile.
 Most of the time, Rewinding a card will shuffle it in.`,
 `History is a status effect that you can apply to yourself.
@@ -2449,7 +2452,11 @@ while staying aware of when they can feed a quick combo.`,
                         }
                     break
                     case 2:
-                        this.battle.cardManagers[0].hand.add(findName('Elemental\nPower',types.card),0,15)
+                        this.battle.cardManagers[0].hand.add(findName('Immersion',types.card),0,15)
+                        for(let a=0,la=11;a<la;a++){
+                            this.battle.cardManagers[0].hand.add(findName('',types.card),0,15)
+                        }
+                        //this.battle.cardManagers[0].hand.add(findName('Elemental\nPower',types.card),0,15)
                     break
                     case 3:
                         this.battle.combatantManager.resetCombatants()

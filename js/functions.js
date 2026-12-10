@@ -2832,7 +2832,7 @@ function mantra(value){
 	current.combatantManager.combatants[0].mantra+=value
 }
 function elemental(){
-	current.combatantManager.combatants[0].vision+=12
+	current.combatantManager.combatants[0].gainVision(12)
 }
 function wish(value){
 	current.combatantManager.combatants[0].wish+=value

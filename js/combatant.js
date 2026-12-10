@@ -483,7 +483,8 @@ class combatant{
             inspiration:[0,0,0,0,0],fugue:0,
             faith:[0,0,0,0,0],
             favor:[0,0,0,0,0,0],
-            ringing:[0,0,0,0,0,0],
+            ringing:[0,0,0,0,0],
+            //ringing:[0,0,0,0,0,0],
         }
         this.dodges=[]
         this.communizers=[]
@@ -623,7 +624,8 @@ class combatant{
             inspiration:[0,0,0,0,0],fugue:0,
             faith:[0,0,0,0,0],
             favor:[0,0,0,0,0,0],
-            ringing:[0,0,0,0,0,0],
+            ringing:[0,0,0,0,0],
+            //ringing:[0,0,0,0,0,0],
         }
     }
     resetTempStatus(){
@@ -655,7 +657,7 @@ class combatant{
                         this.addBarrier(this.carry[a])
                     break
                     case 2:
-                        this.vision+=this.carry[a]
+                        this.gainVision(this.carry[a])
                     break
                     case 3:
                         this.statusEffect('Strength',this.carry[a])
@@ -4721,7 +4723,7 @@ class combatant{
                         userCombatant.statusEffect('Buffer',this.status.main[300])
                     }
                     if(this.status.main[312]>0){
-                        userCombatant.vision+=this.status.main[312]
+                        userCombatant.gainVision(this.status.main[312])
                     }
                     if(this.status.main[339]>0){
                         userCombatant.addBarrier(this.status.main[339])
@@ -6421,12 +6423,18 @@ class combatant{
         }
     }
     gainFavor(value){
-        this.favor+=value
-        if(this.status.main[819]>0&&this.id<this.battle.players){
-            this.battle.addEnergy(this.status.main[819],this.id)
-        }
-        if(this.status.main[820]>0&&this.id<this.battle.players){
-            this.battle.addSpecificEnergy(this.status.main[820],this.id,6)
+        if(value>0){
+            this.favor+=value
+            if(this.status.main[819]>0&&this.id<this.battle.players){
+                this.battle.addEnergy(this.status.main[819],this.id)
+            }
+            if(this.status.main[820]>0&&this.id<this.battle.players){
+                this.battle.addSpecificEnergy(this.status.main[820],this.id,6)
+            }
+            /*if(this.favor>=6){
+                this.favor-=6
+                this.battle.cardManagers[this.id].hand.add(findName('Miracle',types.card),0,0)
+            }*/
         }
     }
     gainFaith(value){
@@ -6438,12 +6446,85 @@ class combatant{
                     this.battle.cardManagers[this.id].draw(this.status.main[1090])
                 }
             }
+            if(this.faith>=6){
+                this.faith-=6
+                this.battle.overlayManager.overlays[193][this.id].active=true
+                this.battle.overlayManager.overlays[193][this.id].activate([0])
+                this.battle.cardManagers[this.id].discard.allEffectArgs(44,[11089])
+                this.battle.cardManagers[this.id].reserve.allEffectArgs(44,[11089])
+            }
+        }
+    }
+    gainRinging(value){
+        if(value>0){
+            this.ringing+=value
+            if(this.ringing>=6){
+                this.ringing-=6
+                this.bell(1)
+            }
         }
     }
     gainMantra(value){
         if(value>0){
             this.mantra+=value
             this.interiorStatus[3]+=value
+        }
+    }
+    gainVision(value){
+        if(value!=0){
+            this.vision+=value
+            if(this.vision>=12&&!this.elemental){
+                this.elemental=true
+                if(this.status.main[436]>0){
+                    this.addBlock(this.status.main[436])
+                }
+                if(this.status.main[659]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.cardManagers[this.id].draw(this.status.main[659])
+                }
+            }else if(this.vision<=0&&this.elemental){
+                this.elemental=false
+            }
+        }
+    }
+    gainCaffeine(value){
+        if(value>0){
+            this.caffeine+=value
+            let cap=3+this.status.main[876]
+            if(this.caffeine>=cap){
+                this.caffeine-=cap
+                //this.loseHealth(6)
+                this.loseHealth(3)
+                if(this.status.main[914]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addEnergy(this.status.main[914],this.id)
+                }
+                if(this.status.main[915]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[915],this.id,0)
+                }
+                if(this.status.main[916]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[916],this.id,3)
+                }
+                if(this.status.main[917]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[917],this.id,6)
+                }
+                if(this.status.main[918]>0){
+                    this.statusEffect('Strength',this.status.main[918])
+                }
+                if(this.status.main[931]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[931],this.id,1)
+                }
+                if(this.status.main[932]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[932],this.id,2)
+                }
+                if(this.status.main[933]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[933],this.id,4)
+                }
+                if(this.status.main[934]>0&&this.id>=0&&this.id<this.battle.players){
+                    this.battle.addSpecificEnergy(this.status.main[934],this.id,5)
+                }
+                if(this.status.main[1022]>0){
+                    this.statusEffect('Double Damage',this.status.main[1022])
+                }
+            }
         }
     }
     war(){
@@ -7141,28 +7222,30 @@ class combatant{
             break
         }
         if(this.elemental){
-            if(this.status.main[305]<=0){
-                if(this.status.main[6]>0){
-                    this.statusEffect('Strength',-1)
-                }
+            /*if(this.status.main[305]<=0){
+                //if(this.status.main[6]>0){
+                    //this.statusEffect('Strength',-1)
+                //}
+                //this was actually around uncommented for a long time and just ate your strength for no reason
+                //you used to get 1 strength when you entered elemental form but this idea was just poorly executed in general
                 this.elemental=false
-            }else{
-                if(this.status.main[499]>0){
-                    this.battle.addEnergy(this.status.main[499],this.id)
-                }else if(this.status.main[499]<0){
-                    this.battle.loseEnergy(-this.status.main[499],this.id)
-                }
-                if(this.status.main[580]>0){
-                    this.battle.addSpecificEnergy(this.status.main[580],this.id,6)
-                }else if(this.status.main[580]<0){
-                    this.battle.loseEnergy(-this.status.main[580],this.id)
-                }
-                if(this.status.main[500]>0){
-                    if(this.id<this.battle.players){
-                        this.battle.cardManagers[this.id].tempDraw.main+=this.status.main[500]
-                    }
+            }else{*/
+            if(this.status.main[499]>0){
+                this.battle.addEnergy(this.status.main[499],this.id)
+            }else if(this.status.main[499]<0){
+                this.battle.loseEnergy(-this.status.main[499],this.id)
+            }
+            if(this.status.main[580]>0){
+                this.battle.addSpecificEnergy(this.status.main[580],this.id,6)
+            }else if(this.status.main[580]<0){
+                this.battle.loseEnergy(-this.status.main[580],this.id)
+            }
+            if(this.status.main[500]>0){
+                if(this.id<this.battle.players){
+                    this.battle.cardManagers[this.id].tempDraw.main+=this.status.main[500]
                 }
             }
+            //}
         }
         for(let a=0,la=this.spec.length;a<la;a++){
             if(this.spec[a]<0){
@@ -7341,7 +7424,7 @@ class combatant{
                     case 488: this.wish+=this.status.main[this.status.ticker[a]]; break
                     case 491: this.miniStatus('Lose Health',this.status.main[this.status.ticker[a]]); break
                     case 493: if(this.id<this.battle.players){this.battle.cardManagers[this.id].hand.exhaustViable(this.status.main[this.status.ticker[a]])}; break
-                    case 496: this.vision+=this.status.main[this.status.ticker[a]]; break
+                    case 496: this.gainVision(this.status.main[this.status.ticker[a]]); break
                     case 497: this.miniStatus('Knowledge',this.status.main[this.status.ticker[a]]); break
                     case 498: this.miniStatus('Knowledge Next Turn',this.status.main[this.status.ticker[a]]); break
                     case 501: if(this.status.main[this.status.ticker[a]]<0){this.battle.loseSpecificEnergy(-this.status.main[this.status.ticker[a]],this.id,6)}else{this.battle.addSpecificEnergy(this.status.main[this.status.ticker[a]],this.id,6)} break
@@ -7459,7 +7542,7 @@ class combatant{
                     case 825: for(let b=0,lb=this.status.main[this.status.ticker[a]];b<lb;b++){this.holdOrb(2)} break
                     case 829: this.miniStatus('Vigor',this.status.main[this.status.ticker[a]]); break
                     case 830: this.miniStatus('Vigil',this.status.main[this.status.ticker[a]]); break
-                    case 842: this.ringing+=this.status.main[this.status.ticker[a]]; break
+                    case 842: this.gainRinging(this.status.main[this.status.ticker[a]]); break
                     case 844: this.miniStatus('Temporary Resonance',this.status.main[this.status.ticker[a]]); break
                     case 845: this.miniStatus('Temporary Resonance Next Turn',this.status.main[this.status.ticker[a]]); break
                     case 846: this.miniStatus('Temporary Resonance in 2 Turns',this.status.main[this.status.ticker[a]]); break
@@ -9407,12 +9490,12 @@ class combatant{
                 this.mantra-=10
                 this.enterStance(5)
             }
-            if(this.vision>=12){
-                this.vision-=12
-                this.statusEffect('Awakening',1)
-                /*if(!this.elemental){
-                    this.statusEffect('Strength',1)
-                }*/
+            /*if(this.vision>=12){
+                //this.vision-=12
+                //this.statusEffect('Awakening',1)
+                //if(!this.elemental){
+                    //this.statusEffect('Strength',1)
+                }//
                 this.elemental=true
                 if(this.status.main[436]>0){
                     this.addBlock(this.status.main[436])
@@ -9420,8 +9503,9 @@ class combatant{
                 if(this.status.main[659]>0&&this.id>=0&&this.id<this.battle.players){
                     this.battle.cardManagers[this.id].draw(this.status.main[659])
                 }
-            }
-            if(this.inspiration>=5){
+            }*/
+            //if(this.inspiration>=5){
+            if(this.inspiration>=5&&this.infoAnim.inspiration[4]>=1){
                 this.inspiration-=5
                 this.fugue+=5
                 this.battle.cardManagers[this.id].discard.allEffectArgs(44,[6989])
@@ -9430,22 +9514,26 @@ class combatant{
                     this.statusEffect('Strength',this.status.main[753])
                 }
             }
-            if(this.faith>=6){
+            //if(this.faith>=6){
+            /*if(this.faith>=6&&this.infoAnim.faith[5]>=1){
                 this.faith-=6
                 this.battle.overlayManager.overlays[193][this.id].active=true
                 this.battle.overlayManager.overlays[193][this.id].activate([0])
                 this.battle.cardManagers[this.id].discard.allEffectArgs(44,[11089])
                 this.battle.cardManagers[this.id].reserve.allEffectArgs(44,[11089])
-            }
-            if(this.favor>=6){
+            }*/
+            //if(this.favor>=6){
+            if(this.favor>=6&&this.infoAnim.favor[5]>=1){
                 this.favor-=6
                 this.battle.cardManagers[this.id].hand.add(findName('Miracle',types.card),0,0)
             }
-            if(this.ringing>=6){
-                this.ringing-=6
+            //if(this.ringing>=6){
+            /*if(this.ringing>=5&&this.infoAnim.ringing[4]>=1){
+                //this.ringing-=6
+                this.ringing-=5
                 this.bell(1)
-            }
-            if(this.caffeine>=3+this.status.main[findList('Caffeine Tolerance',this.status.name)]){
+            }*/
+            /*if(this.caffeine>=3+this.status.main[findList('Caffeine Tolerance',this.status.name)]){
                 this.caffeine-=3+this.status.main[findList('Caffeine Tolerance',this.status.name)]
                 //this.loseHealth(6)
                 this.loseHealth(3)
@@ -9479,7 +9567,7 @@ class combatant{
                 if(this.status.main[1022]>0){
                     this.statusEffect('Double Damage',this.status.main[1022])
                 }
-            }
+            }*/
             if(this.life<=0){
                 this.battle.itemManager.activateDeath(this.id)
                 if(this.life<=0){

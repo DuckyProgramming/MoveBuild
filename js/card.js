@@ -1715,7 +1715,7 @@ class card{
                 this.battle.cardManagers[this.player].hand.add(findName('Stride',types.card),0,0)
             break
             case 2834:
-                userCombatant.vision+=this.effect[1]
+                userCombatant.gainVision(this.effect[1])
             break
             case 4595:
                 this.battle.addSpecificEnergy(1,this.player,2)
@@ -2509,7 +2509,7 @@ class card{
                 userCombatant.statusEffect('Temporary Strength',this.effect[1])
             break
             case 8582:
-                userCombatant.caffeine+=this.effect[1]
+                userCombatant.gainCaffeine(this.effect[1])
             break
             case 8583: case 8654:
                 userCombatant.loseHealth(this.effect[1])

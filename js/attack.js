@@ -6815,7 +6815,7 @@ class attack{
                     break
                     case 6675:
                         this.userCombatant.addBlock(this.effect[1])
-                        this.userCombatant.vision+=this.effect[2]
+                        this.userCombatant.gainVision(this.effect[2])
                     break
                     case 6681:
                         if(this.userCombatant.stance==2){
@@ -7628,7 +7628,7 @@ class attack{
                     break
                     case 8167:
                         this.userCombatant.addBlock(this.effect[1])
-                        this.userCombatant.ringing+=this.effect[2]
+                        this.userCombatant.gainRinging(this.effect[2])
                     break
                     case 8173:
                         if(this.userManager.reserve.cards.length==0){
@@ -10068,7 +10068,7 @@ class attack{
                     break
                     case 6799:
                         this.userCombatant.statusEffect('Armor',this.effect[0])
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                     break
                     case 6836:
                         this.userCombatant.addBlock(this.effect[0]*(this.userCombatant.armed?3:1))
@@ -11082,7 +11082,7 @@ class attack{
                         }
                     break
                     case 2735:
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                     break
                     case 2764:
                         this.userManager.hand.rebound(1)
@@ -11519,7 +11519,7 @@ class attack{
                     case 3804:
                         if(this.userCombatant.elemental){
                             this.userCombatant.statusEffect('Counter All',this.effect[1])
-                            this.userCombatant.vision+=this.effect[2]
+                            this.userCombatant.gainVision(this.effect[2])
                         }
                     break
                     case 3806:
@@ -11552,7 +11552,7 @@ class attack{
                         }
                     break
                     case 3952:
-                        this.userCombatant.vision+=this.effect[1]*this.battle.combatantManager.getArea(this.userCombatant.team,this.userCombatant.tilePosition,1).length
+                        this.userCombatant.gainVision(this.effect[1])*this.battle.combatantManager.getArea(this.userCombatant.team,this.userCombatant.tilePosition,1).length
                     break
                     case 3955:
                         this.userCombatant.statusEffect('(E) on Hit',this.effect[1])
@@ -13040,7 +13040,7 @@ class attack{
                         this.userCombatant.statusEffect('Resonance',this.effect[1])
                     break
                     case 8170:
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8180:
                         this.targetCombatant.addBlock(this.effect[1])
@@ -13131,7 +13131,7 @@ class attack{
                         }
                     break
                     case 8422:
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8462:
                         this.userCombatant.statusEffect('Counter',this.effect[1]*this.battle.turn.total)
@@ -13155,7 +13155,7 @@ class attack{
                     case 8543:
                         this.userManager.draw(this.effect[1])
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[2])
-                        this.userCombatant.caffeine+=this.effect[3]
+                        this.userCombatant.gainCaffeine(this.effect[3])
                     break
                     case 8551:
                         this.battle.overlayManager.overlays[10][this.player].active=true
@@ -15316,7 +15316,7 @@ class attack{
                         }
                     break
                     case 2747:
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                     break
                     case 2750:
                         if(this.userCombatant.tilePosition.x>this.targetTile.tilePosition.x&&this.userCombatant.tilePosition.y==this.targetTile.tilePosition.y){
@@ -16868,7 +16868,7 @@ class attack{
                         this.battle.addSpecificEnergy(this.selfCall(26),this.player,0)
                     break
                     case 8176:
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8202:
                         this.userCombatant.statusEffect('Cannot Be Pushed',1)
@@ -16956,7 +16956,7 @@ class attack{
                         this.userCombatant.addBlock(this.userManager.hand.numberAbstract(20,[[2]])*this.effect[1])
                     break
                     case 8668:
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                         this.userCombatant.statusEffect('Temporary Dexterity',this.effect[2])
                     break
                     case 8702:
@@ -17048,7 +17048,7 @@ class attack{
                         }
                     break
                     case 8992:
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                         this.userCombatant.statusEffect('Temporary Draw',this.effect[2])
                     break
                     case 9000:
@@ -22118,7 +22118,7 @@ class attack{
                     break
                     case 8171:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8178:
                         this.battle.cardManagers[this.battle.players-1-this.player].hand.transform(this.effect[0])
@@ -22147,11 +22147,11 @@ class attack{
                     break
                     case 8227:
                         this.userCombatant.statusEffect('Vigor',this.effect[0])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8228:
                         this.userCombatant.statusEffect('Vigil',this.effect[0])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8241:
                         this.userCombatant.statusEffect('Extra Turn',1)
@@ -22255,30 +22255,30 @@ class attack{
                     break
                     case 8415:
                         this.battle.addEnergy(this.effect[0],this.player)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8416:
                         this.battle.addEnergy(this.effect[0],this.player)
                         this.userManager.draw(this.effect[1])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8417: case 8418: case 8419:
                         this.battle.addSpecificEnergy(this.type-8415,this.player,0)
-                        this.userCombatant.caffeine+=this.effect[0]
+                        this.userCombatant.gainCaffeine(this.effect[0])
                     break
                     case 8421:
                         this.userManager.hand.upgrade(this.effect[0])
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[1])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8434:
                         this.userManager.draw(this.effect[0])
                         this.userManager.hand.exhaust(this.effect[1])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8435:
                         this.battle.combatantManager.allEffect(48,['Weak',this.effect[0],`Vulnerable`,this.effect[1]])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8459:
                         this.userCombatant.statusEffect('Dodge',this.effect[0])
@@ -22373,11 +22373,11 @@ class attack{
                     break
                     case 8541:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8542:
                         this.userCombatant.statusEffect('Dexterity',this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8544:
                         this.battle.addEnergyGen(this.effect[0],this.player)
@@ -22398,27 +22398,27 @@ class attack{
                     case 8585:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('Energy in 2 Turns',this.effect[1])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8586:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('(K) in 2 Turns',1)
                         this.userCombatant.statusEffect('(N) in 2 Turns',1)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8587:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('(E) in 2 Turns',1)
                         this.userCombatant.statusEffect('(K) in 2 Turns',1)
                         this.userCombatant.statusEffect('(N) in 2 Turns',1)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8588:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('(E) in 2 Turns',1)
                         this.userCombatant.statusEffect('(K) in 2 Turns',2)
                         this.userCombatant.statusEffect('(N) in 2 Turns',1)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8619:
                         this.userCombatant.metal+=this.effect[0]
@@ -22511,37 +22511,37 @@ class attack{
                     case 8732: case 8733: case 8734:
                         this.battle.addSpecificEnergy(this.type-8730,this.player,0)
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8735:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('(K) in 2 Turns',2)
                         this.userCombatant.statusEffect('(N) in 2 Turns',1)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8736:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('(E) in 2 Turns',1)
                         this.userCombatant.statusEffect('(K) in 2 Turns',2)
                         this.userCombatant.statusEffect('(N) in 2 Turns',1)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8737:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('(E) in 2 Turns',1)
                         this.userCombatant.statusEffect('(K) in 2 Turns',3)
                         this.userCombatant.statusEffect('(N) in 2 Turns',1)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8740:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[1])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8741:
                         this.userCombatant.statusEffect('Dexterity',this.effect[0])
                         this.userCombatant.statusEffect('Temporary Dexterity',this.effect[1])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8751:
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[0])
@@ -24413,7 +24413,7 @@ class attack{
                     break
                     case 11258:
                         this.userManager.allEffect(2,4)
-                        this.userCombatant.faith+=this.effect[0]
+                        this.userCombatant.gainFaith(this.effect[0])
                     break
                     case 11277:
                         this.userManager.hand.allEffectArgs(85,[[2,11]])
@@ -26446,7 +26446,7 @@ class attack{
                         }
                     break
                     case 2683:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         if(this.userCombatant.elemental){
                             this.userCombatant.statusEffect('Dexterity',this.effect[1])
                         }
@@ -26458,7 +26458,7 @@ class attack{
                         this.userManager.hand.exhaust(this.effect[1])
                     break
                     case 2686:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         if(this.userCombatant.elemental){
                             this.userCombatant.statusEffect('Strength',this.effect[1])
                         }
@@ -26466,10 +26466,10 @@ class attack{
                     case 2687:
                         this.userManager.draw(this.effect[0])
                         this.userManager.hand.rewind(this.effect[1])
-                        this.userCombatant.vision+=this.effect[2]
+                        this.userCombatant.gainVision(this.effect[2])
                     break
                     case 2690:
-                        this.userCombatant.vision+=this.handSize*this.effect[0]
+                        this.userCombatant.gainVision(this.handSize*this.effect[0])
                         this.userManager.hand.allEffect(86)
                         this.userManager.draw(this.effect[1])
                     break
@@ -26480,14 +26480,14 @@ class attack{
                         }
                     break
                     case 2698:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userManager.hand.rewindAny()
                     break
                     case 2699:
                         this.userCombatant.statusEffect('History Per Turn',this.effect[0])
                     break
                     case 2703:
-                        this.userCombatant.vision+=this.handSize+this.effect[0]
+                        this.userCombatant.gainVision(this.handSize+this.effect[0])
                     break
                     case 2706:
                         this.userCombatant.statusEffect('3 Rewind Draw',this.effect[0])
@@ -26571,7 +26571,7 @@ class attack{
                         this.userManager.draw(this.effect[0]-ticker2867)
                     break
                     case 2869:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         if(this.userCombatant.elemental){
                             this.battle.addEnergy(this.effect[1],this.player)
                             this.userManager.draw(this.effect[2])
@@ -26957,7 +26957,7 @@ class attack{
                         this.userManager.hand.compact*=0.85
                     break
                     case 3607:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                     break
                     case 3609:
                         this.userCombatant.enterStance(6)
@@ -27343,7 +27343,7 @@ class attack{
                         this.userCombatant.heal(this.effect[4]*this.energy)
                     break
                     case 4615: case 4616: case 4617:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         if(this.userCombatant.elemental){
                             this.battle.addSpecificEnergy(this.type-4612,this.player,6)
                             this.userManager.draw(this.effect[1])
@@ -29215,7 +29215,7 @@ class attack{
                         this.battle.combatantManager.allEffect(73,[this.effect[1]])
                     break
                     case 7262:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userCombatant.statusEffect('Temporary Draw',this.effect[1])
                     break
                     case 7272:
@@ -29767,11 +29767,11 @@ class attack{
                     break
                     case 8169:
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8175:
                         this.userManager.hand.exhaust(this.effect[0])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8217:
                         this.userManager.draw(this.effect[0])
@@ -29928,7 +29928,7 @@ class attack{
                     break
                     case 8420:
                         this.userCombatant.statusEffect('Buffer',this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8433:
                         this.userManager.drawAbstract(this.effect[0],0,0,[11])
@@ -30321,14 +30321,14 @@ class attack{
                         }
                     break
                     case 9098:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userManager.draw(this.effect[1])
                         if(this.userCombatant.elemental){
                             this.userCombatant.statusEffect('Strength',this.effect[2])
                         }
                     break
                     case 9099:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userManager.draw(this.effect[1])
                         if(this.userCombatant.elemental){
                             this.userCombatant.statusEffect('Dexterity',this.effect[2])
@@ -30338,11 +30338,11 @@ class attack{
                         this.userManager.draw(this.effect[0])
                         this.userManager.hand.rewind(this.effect[1])
                         if(this.userCombatant.elemental){
-                            this.userCombatant.vision+=this.effect[2]
+                            this.userCombatant.gainVision(this.effect[2])
                         }
                     break
                     case 9104:
-                        this.userCombatant.vision+=this.handSize*this.effect[0]
+                        this.userCombatant.gainVision(this.handSize*this.effect[0])
                         this.userManager.hand.allEffect(86)
                         this.userManager.draw(this.handSize)
                     break
@@ -30380,7 +30380,7 @@ class attack{
                         }
                     break
                     case 9128:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userCombatant.statusEffect('Temporary Draw',this.effect[1])
                         this.userCombatant.statusEffect('Retain Block',this.effect[2])
                     break
@@ -31206,21 +31206,21 @@ class attack{
                         this.userCombatant.status.main[findList('Shock',this.userCombatant.status.name)]=0
                     break
                     case 10766:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userManager.draw(this.effect[1])
                         if(this.userCombatant.elemental){
                             this.userCombatant.statusEffect('Knowledge',this.effect[2])
                         }
                     break
                     case 10768:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userManager.hand.rewindAny()
                         if(this.userCombatant.elemental){
                             this.battle.addEnergy(this.effect[1],this.player)
                         }
                     break
                     case 10769:
-                        this.userCombatant.vision+=this.effect[0]
+                        this.userCombatant.gainVision(this.effect[0])
                         this.userManager.hand.rewindAny()
                         if(this.userCombatant.elemental){
                             this.battle.addSpecificEnergy(1,this.player,1)
@@ -31468,19 +31468,19 @@ class attack{
                         this.userCombatant.statusEffect('Divinity Bonus',this.effect[0])
                     break
                     case 11078:
-                        this.userCombatant.vision+=this.handSize
+                        this.userCombatant.gainVision(this.handSize)
                     break
                     case 11079:
-                        this.userCombatant.vision+=this.handSize+this.effect[0]
+                        this.userCombatant.gainVision(this.handSize+this.effect[0])
                     break
                     case 11080:
-                        this.userCombatant.vision+=this.handSize
+                        this.userCombatant.gainVision(this.handSize)
                         if(this.userCombatant.elemental){
                             this.userManager.draw(this.effect[0])
                         }
                     break
                     case 11081:
-                        this.userCombatant.vision+=this.handSize+this.effect[0]
+                        this.userCombatant.gainVision(this.handSize+this.effect[0])
                         if(this.userCombatant.elemental){
                             this.userManager.draw(this.effect[1])
                         }
@@ -32207,10 +32207,10 @@ class attack{
                         this.userManager.draw(this.userManager.hand.cards.length)
                     break
                     case 12208:
-                        this.userCombatant.vision+=this.handSize*this.effect[0]
+                        this.userCombatant.gainVision(this.handSize*this.effect[0])
                     break
                     case 12209:
-                        this.userCombatant.vision+=this.handSize*this.effect[0]+this.effect[1]
+                        this.userCombatant.gainVision(this.handSize*this.effect[0]+this.effect[1])
                     break
                     case 12221:
                         this.userManager.draw(this.userManager.exhaust.cards.length)
@@ -32291,7 +32291,7 @@ class attack{
                     break
                     case 12428:
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                         this.userCombatant.statusEffect('Knowledge',this.effect[2])
                         this.userCombatant.statusEffect('History',this.effect[3])
                     break
@@ -33653,7 +33653,7 @@ class attack{
                     break
                     case 8423:
                         this.userManager.hand.upgrade(this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                         if(this.debut){
                             this.userCombatant.heal(this.effect[2])
                         }
@@ -33682,7 +33682,7 @@ class attack{
                     case 8548:
                         this.userCombatant.heal(this.effect[0])
                         this.userManager.drawAbstract(this.effect[1],0,0,[3])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8559:
                         this.userManager.draw(this.effect[0])
@@ -33729,7 +33729,7 @@ class attack{
                     case 8622:
                         this.userCombatant.statusEffect('Armor',this.effect[0])
                         this.userManager.drawAbstract(this.effect[1],0,0,[3])
-                        this.userCombatant.caffeine+=this.effect[2]
+                        this.userCombatant.gainCaffeine(this.effect[2])
                     break
                     case 8660:
                         this.targetCombatant.status.main[findList('Control',this.targetCombatant.status.name)]=0
@@ -33740,12 +33740,12 @@ class attack{
                     break
                     case 8710:
                         this.userManager.hand.allEffectArgs(34,[1])
-                        this.userCombatant.caffeine+=this.effect[0]
+                        this.userCombatant.gainCaffeine(this.effect[0])
                     break
                     case 8711:
                         this.userManager.hand.allEffectArgs(34,[1])
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8714:
                         this.userCombatant.heal(this.effect[0])
@@ -33762,7 +33762,7 @@ class attack{
                     break
                     case 8738:
                         this.userManager.draw(this.effect[0],6)
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                         if(this.debut){
                             this.userCombatant.heal(this.effect[2])
                         }
@@ -33770,7 +33770,7 @@ class attack{
                     case 8742:
                         this.userManager.hand.allEffectArgs(34,[11])
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8768:
                         this.userCombatant.heal(this.effect[0])
@@ -42279,15 +42279,15 @@ class attack{
                     break
                     case 8652:
                         this.battle.combatantManager.allEffect(48,['Weak',this.effect[0]])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8653:
                         this.battle.combatantManager.allEffect(48,['Vulnerable',this.effect[0]])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8673:
                         this.userCombatant.statusEffect('Vigor',this.effect[0]*(this.lastPlayed[0].class==1?2:1))
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8694:
                         for(let a=0,la=this.effect[0];a<la;a++){
@@ -42306,7 +42306,7 @@ class attack{
                     break
                     case 8739:
                         this.userCombatant.statusEffect('Vigor',this.effect[0]*(this.lastPlayed[0].class==11?2:1))
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8770:
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[0])
@@ -42422,7 +42422,7 @@ class attack{
                     break
                     case 9333:
                         this.battle.combatantManager.lowestEffect(0,[this.effect[0]*(this.lastPlayed[0].class==11?2:1),this.user])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 9379:
                         this.userCombatant.statusEffect('Random Attack Cost Less Per Turn',this.effect[0])
@@ -46999,14 +46999,14 @@ class attack{
                     break
                     case 8168:
                         this.battle.combatantManager.allEffect(49,[this.effect[0]])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8172:
                         this.userCombatant.statusEffect('Bell Boost',this.effect[0])
                     break
                     case 8174:
                         this.targetCombatant.takeDamage(this.effect[0],this.player)
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8186:
                         this.battle.combatantManager.areaAbstract(2,['Weak',this.effect[0]],this.targetCombatant.tilePosition,[3,this.targetCombatant.id],[0,1],false,0)
@@ -47019,19 +47019,19 @@ class attack{
                     break
                     case 8192:
                         this.userCombatant.statusEffect('Ringing Per Turn',this.effect[0])
-                        this.userCombatant.ringing+=this.effect[1]
+                        this.userCombatant.gainRinging(this.effect[1])
                     break
                     case 8205:
                         this.userCombatant.statusEffect('Bell Block',1)
                     break
                     case 8206:
-                        this.userCombatant.ringing+=this.effect[0]
+                        this.userCombatant.gainRinging(this.effect[0])
                         for(let a=0,la=this.effect[1];a<la;a++){
                             this.battle.dropDrawShuffle(this.player,findName('Dazed',types.card),this.level,constants.playerNumber+1)
                         }
                     break
                     case 8215:
-                        this.userCombatant.ringing+=this.effect[0]
+                        this.userCombatant.gainRinging(this.effect[0])
                         this.userCombatant.statusEffect('Feint',this.effect[1])
                     break
                     case 8220:
@@ -47127,7 +47127,7 @@ class attack{
                         this.targetCombatant.statusEffect('Double Status',1)
                     break
                     case 8432:
-                        this.userCombatant.ringing+=this.effect[0]
+                        this.userCombatant.gainRinging(this.effect[0])
                     break
                     case 8436:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -47262,7 +47262,7 @@ class attack{
                     break
                     case 8672:
                         this.battle.combatantManager.allEffect(49,[this.effect[0]])
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 8674:
                         this.userCombatant.statusEffect('Skill to Attack Draw Skill',this.effect[0])
@@ -47410,12 +47410,12 @@ class attack{
                         if(this.userCombatant.elemental){
                             this.targetCombatant.statusEffect('Stun',this.effect[1])
                             this.battle.updateTargetting()
-                            this.userCombatant.vision+=this.effect[2]
+                            this.userCombatant.gainVision(this.effect[2])
                         }
                     break
                     case 9127:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        this.userCombatant.vision+=this.effect[1]
+                        this.userCombatant.gainVision(this.effect[1])
                     break
                     case 9133:
                         this.userCombatant.evoke(0,this.targetCombatant.id,[this.effect[0]])
@@ -48931,7 +48931,7 @@ class attack{
                         this.userManager.drawAbstract(this.effect[1],10,0,[4])
                     break
                     case 8701:
-                        this.userCombatant.caffeine+=this.effect[1]
+                        this.userCombatant.gainCaffeine(this.effect[1])
                     break
                     case 9069:
                         this.userCombatant.addBlock(this.effect[1])
