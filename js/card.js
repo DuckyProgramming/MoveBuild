@@ -1764,6 +1764,9 @@ class card{
                 this.battle.cardManagers[this.player].draw(this.effect[0])
                 this.battle.cardManagers[this.player].hand.exhaust(this.effect[1])
             break
+            case 12493:
+                this.battle.cardManagers[this.player].draw(this.effect[1])
+            break
         }
         if(userCombatant.getStatus('Rewind Cost Down')>0&&this.getCost(0)>0){
             this.costDown(0,[userCombatant.getStatus('Rewind Cost Down')])
@@ -2047,6 +2050,13 @@ class card{
             break
             case 12294: case 12295: case 12296:
                 this.battle.addEnergy(this.type-12292,this.player,6)
+            break
+            case 12491:
+                userCombatant.statusEffect('Buffer',this.effect[2])
+            break
+            case 12500:
+                userCombatant.addBlock(this.effect[1])
+                this.battle.cardManagers[this.player].reserve.add(this.type,this.level,this.color,this.edition)
             break
 
         }
@@ -3767,6 +3777,11 @@ class card{
             break
             case 12459:
                 if(userCombatant.turnStatus[7]>0){
+                    this.exhaust=true
+                }
+            break
+            case 12495:
+                if(userCombatant.elemental){
                     this.exhaust=true
                 }
             break

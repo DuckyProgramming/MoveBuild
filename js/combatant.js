@@ -6450,8 +6450,8 @@ class combatant{
                 this.faith-=6
                 this.battle.overlayManager.overlays[193][this.id].active=true
                 this.battle.overlayManager.overlays[193][this.id].activate([0])
-                this.battle.cardManagers[this.id].discard.allEffectArgs(44,[11089])
-                this.battle.cardManagers[this.id].reserve.allEffectArgs(44,[11089])
+                this.battle.cardManagers[this.id].discard.allEffectArgs(44,[11089,12504])
+                this.battle.cardManagers[this.id].reserve.allEffectArgs(44,[11089,12504])
             }
         }
     }
@@ -9519,8 +9519,8 @@ class combatant{
                 this.faith-=6
                 this.battle.overlayManager.overlays[193][this.id].active=true
                 this.battle.overlayManager.overlays[193][this.id].activate([0])
-                this.battle.cardManagers[this.id].discard.allEffectArgs(44,[11089])
-                this.battle.cardManagers[this.id].reserve.allEffectArgs(44,[11089])
+                this.battle.cardManagers[this.id].discard.allEffectArgs(44,[11089,12504])
+                this.battle.cardManagers[this.id].reserve.allEffectArgs(44,[11089,12504])
             }*/
             //if(this.favor>=6){
             if(this.favor>=6&&this.infoAnim.favor[5]>=1){

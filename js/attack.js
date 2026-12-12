@@ -35,6 +35,7 @@ class attack{
         this.lastPlayed=copyArrayCard(this.userManager.hand.lastPlayed)
         this.handSize=this.relPos==undefined?0:this.relPos[1]+1
         this.accurate=abs(this.relPos[0]-this.relPos[1]/2)<=0.5
+        this.elemental=this.userCombatant.elemental
         
         this.remove=false
         
@@ -354,7 +355,7 @@ class attack{
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
-            case 12463: case 12466: case 12468: case 12472: case 12481:
+            case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -462,7 +463,7 @@ class attack{
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
-            case 12443: case 12444: case 12445: case 12446: case 12482:
+            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -984,7 +985,7 @@ class attack{
                 }
             break
             case 2837: case 5362: case 9124:
-                if(this.userCombatant.elemental){
+                if(this.elemental){
                     this.procedure[0]=1
                     this.targetCombatant=this.battle.combatantManager.getArea(this.userCombatant.team,this.userCombatant.tilePosition,1)
                     this.direction=[]
@@ -4690,7 +4691,7 @@ class attack{
                         }
                     break
                     case 2680:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.overlayManager.overlays[57][this.player].active=true
                             this.battle.overlayManager.overlays[57][this.player].activate()
                         }else{
@@ -4705,12 +4706,12 @@ class attack{
                     break
                     case 2697:
                         this.userManager.hand.rewind(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addEnergy(this.effect[2],this.player)
                         }
                     break
                     case 2701: case 9107:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.draw(this.effect[2])
                         }
                     break
@@ -4727,7 +4728,7 @@ class attack{
                         }
                     break
                     case 2716:
-                        this.userManager.hand.add(findName(this.userCombatant.elemental?'Refreshed':'Disappointed',types.card),0,constants.playerNumber+1)
+                        this.userManager.hand.add(findName(this.elemental?'Refreshed':'Disappointed',types.card),0,constants.playerNumber+1)
                     break
                     case 2723:
                         if(this.userManager.hand.deAbstract(3,1,[])==1){
@@ -4736,7 +4737,7 @@ class attack{
                     break
                     case 2728:
                         this.userCombatant.statusEffect('Wisdom',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.addBlock(this.effect[2])
                         }
                     break
@@ -4761,7 +4762,7 @@ class attack{
                         }
                     break
                     case 2757:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Dodge',this.effect[1])
                         }
                     break
@@ -5131,7 +5132,7 @@ class attack{
                         }
                     break
                     case 3651:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Free Skill',1)
                         }
                     break
@@ -5753,19 +5754,19 @@ class attack{
                     break
                     case 4597:
                         this.userManager.hand.rewind(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(4,this.player,6)
                         }
                     break
                     case 4598:
                         this.userManager.hand.rewind(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(5,this.player,6)
                         }
                     break
                     case 4599:
                         this.userManager.hand.rewind(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(6,this.player,6)
                         }
                     break
@@ -7829,12 +7830,15 @@ class attack{
                             this.userManager.draw(this.handSize)
                         }
                     break
-                    case 8489:
+                    case 8489: case 12501:
                         let off=false
                         while(!off){
                             let result8489=this.userManager.drawReturn(1)
                             off=true
-                            if(result8489.length>0&&result8489[0].class==11){
+                            if(result8489.length>0&&(
+                                result8489[0].class==11&&this.type==8489||
+                                result8489[0].class==1&&this.type==12501
+                            )){
                                 off=false
                             }
                         }
@@ -7886,7 +7890,7 @@ class attack{
                         this.userManager.reserve.sendAbstract(this.userManager.hand.cards,(variants.mtg?this.cost.length:this.cost)==0?2:1,10,16,[71,72])
                     break
                     case 8667:
-                        this.userManager.hand.add(findName(this.userCombatant.elemental?'Refreshed':'Dazed',types.card),0,constants.playerNumber+1)
+                        this.userManager.hand.add(findName(this.elemental?'Refreshed':'Dazed',types.card),0,constants.playerNumber+1)
                     break
                     case 8676:
                         this.userManager.discard.sendAbstract(this.userManager.reserve.cards,-1,0,0,[11])
@@ -7979,7 +7983,7 @@ class attack{
                         }
                     break
                     case 8905:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             for(let a=0,la=this.effect[2];a<la;a++){
                                 this.userManager.hand.add(findName('Refreshed',types.card),0,constants.playerNumber+1)
                             }
@@ -8079,7 +8083,7 @@ class attack{
                         this.userCombatant.statusEffect('(E) Next Turn',3)
                     break
                     case 9097:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.overlayManager.overlays[57][this.player].active=true
                             this.battle.overlayManager.overlays[57][this.player].activate()
                         }
@@ -8091,7 +8095,7 @@ class attack{
                     break
                     case 9116:
                         this.userCombatant.addBlock(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Free Skill',1)
                         }
                     break
@@ -9511,7 +9515,7 @@ class attack{
                     break
                     case 12421:
                         this.userCombatant.statusEffect('Knowledge',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.addBlock(this.effect[2])
                         }
                     break
@@ -9535,6 +9539,11 @@ class attack{
                     case 12472:
                         this.targetCombatant.statusEffect('Bleed',this.effect[1])
                         this.userCombatant.metal+=this.effect[2]
+                    break
+                    case 12497:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
+                        }
                     break
 
                 }
@@ -9767,7 +9776,7 @@ class attack{
                         this.userCombatant.addBlock(this.effect[0]+this.effect[1]*this.userCombatant.balance)
                     break
                     case 2668:
-                        this.userCombatant.addBlock(this.userCombatant.elemental?this.effect[0]+this.effect[2]:this.effect[0])
+                        this.userCombatant.addBlock(this.elemental?this.effect[0]+this.effect[2]:this.effect[0])
                     break
                     case 2675:
                         this.userCombatant.addBlock(this.effect[0]+this.effect[1]*this.userCombatant.getStatus('Knowledge'))
@@ -9777,7 +9786,7 @@ class attack{
                         this.userCombatant.statusEffect('History',this.effect[1]*(this.battle.counter.enemy-this.battle.counter.killed))
                     break
                     case 2721:
-                        this.userCombatant.addBlock(this.userManager.hand.allEffectArgs(19,[])*this.effect[0]*(this.userCombatant.elemental?2:1))
+                        this.userCombatant.addBlock(this.userManager.hand.allEffectArgs(19,[])*this.effect[0]*(this.elemental?2:1))
                     break
                     case 2772:
                         if(this.userCombatant.block>0){
@@ -9915,7 +9924,7 @@ class attack{
                         let index4090=this.battle.tileManager.getTileIndex(this.userCombatant.tilePosition.x,this.userCombatant.tilePosition.y)
                         this.userCombatant.addBlock(this.effect[0]*(index4090>=0&&this.battle.tileManager.tiles[index4090].type.includes(19)?2:1))
                     break
-                    case 4112:
+                    case 4112: case 12491:
                         this.userCombatant.addBlock(this.effect[0]+this.effect[1]*this.userCombatant.wish)
                     break
                     case 4197:
@@ -10176,7 +10185,7 @@ class attack{
                         this.userCombatant.addBlock(this.effect[0]+this.effect[1]*this.userCombatant.getStatus('Vigor'))
                     break
                     case 8124:
-                        this.userCombatant.addBlock(this.effect[0]*(this.energy+(this.userCombatant.elemental?this.effect[2]:0)))
+                        this.userCombatant.addBlock(this.effect[0]*(this.energy+(this.elemental?this.effect[2]:0)))
                     break
                     case 8305:
                         this.userCombatant.takeDamage(this.effect[0],-1)
@@ -10223,7 +10232,7 @@ class attack{
                         this.userCombatant.addBlock(this.effect[1]*this.battle.combatantManager.areaAbstract(2,['Weak',this.effect[0]],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0))
                     break
                     case 9093:
-                        this.userCombatant.addBlock(this.effect[0]*(this.userCombatant.elemental?2:1))
+                        this.userCombatant.addBlock(this.effect[0]*(this.elemental?2:1))
                     break
                     case 9169:
                         this.userCombatant.addBlock(this.effect[0]+this.effect[1]*constrain(6-this.battle.tileManager.getAreaAll(this.userCombatant.tilePosition,1,1).length,0,6))
@@ -10480,6 +10489,10 @@ class attack{
                     break
                     case 12450:
                         this.userCombatant.addBlock(this.effect[0]*(this.userCombatant.turnStatus[7]>0?2:1))
+                    break
+                    case 12496:
+                        this.userCombatant.statusEffect('Block Next Turn',this.effect[0])
+                        this.userCombatant.statusEffect('Block in 2 Turns',this.effect[1])
                     break
                     default:
                         this.userCombatant.addBlock(this.effect[0])
@@ -11054,7 +11067,7 @@ class attack{
                         }
                     break
                     case 2676:
-                        for(let a=0,la=this.userCombatant.elemental?2:1;a<la;a++){
+                        for(let a=0,la=this.elemental?2:1;a<la;a++){
                             this.userManager.hand.add(findName('Refreshed',types.card),0,constants.playerNumber+1)
                         }
                     break
@@ -11065,7 +11078,7 @@ class attack{
                     break
                     case 2689:
                         this.userCombatant.statusEffect('History',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Retain Block',this.effect[2])
                             this.userCombatant.statusEffect('Retain History',this.effect[3])
                         }
@@ -11517,7 +11530,7 @@ class attack{
                         this.userManager.addRandomAbstract(2,this.level,0,0,0,[],[0])
                     break
                     case 3804:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Counter All',this.effect[1])
                             this.userCombatant.gainVision(this.effect[2])
                         }
@@ -13022,7 +13035,7 @@ class attack{
                         this.userCombatant.statusEffect('Feint',this.effect[1])
                     break
                     case 8124:
-                        this.userCombatant.statusEffect('Knowledge',this.effect[1]*(this.energy+(this.userCombatant.elemental?this.effect[2]:0)))
+                        this.userCombatant.statusEffect('Knowledge',this.effect[1]*(this.energy+(this.elemental?this.effect[2]:0)))
                     break
                     case 8141:
                         this.userManager.drawAbstract(this.effect[1],24,0,['Silver',52])
@@ -13312,7 +13325,7 @@ class attack{
                         }
                     break
                     case 8929:
-                        for(let a=0,la=this.userCombatant.elemental?this.effect[1]+this.effect[2]:this.effect[1];a<la;a++){
+                        for(let a=0,la=this.elemental?this.effect[1]+this.effect[2]:this.effect[1];a<la;a++){
                             this.userManager.hand.add(findName('Refreshed',types.card),0,constants.playerNumber+1)
                         }
                     break
@@ -13344,7 +13357,7 @@ class attack{
                         }
                     break
                     case 8991:
-                        this.userCombatant.statusEffect('Temporary Draw',this.userCombatant.elemental?this.effect[1]+this.effect[2]:this.effect[1])
+                        this.userCombatant.statusEffect('Temporary Draw',this.elemental?this.effect[1]+this.effect[2]:this.effect[1])
                     break
                     case 9002:
                         for(let a=0,la=this.effect[1];a<la;a++){
@@ -13378,7 +13391,7 @@ class attack{
                         this.battle.overlayManager.overlays[56][this.player].activate()
                     break
                     case 9114:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Regeneration',this.effect[1])
                         }
                     break
@@ -14562,6 +14575,11 @@ class attack{
                             break
                         }
                     break
+                    case 12492:
+                        if(this.elemental){
+                            this.userCombatant.statusEffect('Armor',this.effect[1])
+                        }
+                    break
 
                 }
                 //mark 2s
@@ -15311,7 +15329,7 @@ class attack{
                         }
                     break
                     case 2745:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addEnergy(this.effect[1],this.player)
                         }
                     break
@@ -15329,7 +15347,7 @@ class attack{
                         }
                     break
                     case 2752:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.addBlock(this.effect[1])
                         }
                     break
@@ -15890,19 +15908,19 @@ class attack{
                         }
                     break
                     case 4606:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(1,this.player,4)
                             this.battle.addSpecificEnergy(1,this.player,0)
                         }
                     break
                     case 4607:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(1,this.player,6)
                             this.battle.addSpecificEnergy(1,this.player,4)
                         }
                     break
                     case 4608:
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(2,this.player,6)
                         }
                     break
@@ -18876,7 +18894,7 @@ class attack{
                         }
                     break
                     case 2922:
-                        this.userCombatant.statusEffect(this.userCombatant.elemental?'Triple Damage':'Double Damage',this.effect[0])
+                        this.userCombatant.statusEffect(this.elemental?'Triple Damage':'Double Damage',this.effect[0])
                     break
                     case 2962: case 12328:
                         this.userCombatant.statusEffect('Dodge',this.effect[0])
@@ -26441,13 +26459,13 @@ class attack{
                     break
                     case 2677:
                         this.userCombatant.statusEffect('History',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.combatantManager.allEffect(30,[this.effect[1]])
                         }
                     break
                     case 2683:
                         this.userCombatant.gainVision(this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Dexterity',this.effect[1])
                         }
                     break
@@ -26459,7 +26477,7 @@ class attack{
                     break
                     case 2686:
                         this.userCombatant.gainVision(this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Strength',this.effect[1])
                         }
                     break
@@ -26475,7 +26493,7 @@ class attack{
                     break
                     case 2691:
                         this.userCombatant.statusEffect('Knowledge',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Wisdom',this.effect[1])
                         }
                     break
@@ -26509,8 +26527,8 @@ class attack{
                         this.userManager.hand.add(findName('Disappointed',types.card),0,constants.playerNumber+1)
                     break
                     case 2717:
-                        this.battle.overlayManager.overlays[this.userCombatant.elemental?29:8][this.player].active=true
-                        this.battle.overlayManager.overlays[this.userCombatant.elemental?29:8][this.player].activate()
+                        this.battle.overlayManager.overlays[this.elemental?29:8][this.player].active=true
+                        this.battle.overlayManager.overlays[this.elemental?29:8][this.player].activate()
                     break
                     case 2718:
                         let max2718=max(this.userCombatant.status.main[findList('Knowledge',this.userCombatant.status.name)],this.userCombatant.status.main[findList('History',this.userCombatant.status.name)])
@@ -26572,14 +26590,14 @@ class attack{
                     break
                     case 2869:
                         this.userCombatant.gainVision(this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addEnergy(this.effect[1],this.player)
                             this.userManager.draw(this.effect[2])
                         }
                     break
                     case 2870:
                         this.userManager.hand.rewind(this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.draw(this.effect[1],1)
                         }
                     break
@@ -26725,7 +26743,7 @@ class attack{
                     case 3154:
                         this.userCombatant.statusEffect('Buffer',this.effect[0])
                         this.userManager.hand.rewind(this.effect[1])
-                        this.userManager.draw(this.effect[2],this.userCombatant.elemental?1:0)
+                        this.userManager.draw(this.effect[2],this.elemental?1:0)
                     break
                     case 3168:
                         if(this.userCombatant.getStatus('History')>=this.effect[0]){
@@ -27344,7 +27362,7 @@ class attack{
                     break
                     case 4615: case 4616: case 4617:
                         this.userCombatant.gainVision(this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(this.type-4612,this.player,6)
                             this.userManager.draw(this.effect[1])
                         }
@@ -30323,21 +30341,21 @@ class attack{
                     case 9098:
                         this.userCombatant.gainVision(this.effect[0])
                         this.userManager.draw(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Strength',this.effect[2])
                         }
                     break
                     case 9099:
                         this.userCombatant.gainVision(this.effect[0])
                         this.userManager.draw(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Dexterity',this.effect[2])
                         }
                     break
                     case 9101:
                         this.userManager.draw(this.effect[0])
                         this.userManager.hand.rewind(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.gainVision(this.effect[2])
                         }
                     break
@@ -30361,7 +30379,7 @@ class attack{
                     break
                     case 9117:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,this.userCombatant.elemental?[0]:[],[[1,11]]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,this.elemental?[0]:[],[[1,11]]])
                     break
                     case 9123:
                         this.userManager.hand.allEffectArgs(18,[1])
@@ -30885,7 +30903,7 @@ class attack{
                     break
                     case 10201:
                         this.userCombatant.statusEffect('Buffer',this.effect[0])
-                        this.userManager.draw(this.effect[1],this.userCombatant.elemental?1:0)
+                        this.userManager.draw(this.effect[1],this.elemental?1:0)
                         this.userManager.hand.rewind(this.effect[2])
                     break
                     case 10246:
@@ -30907,7 +30925,7 @@ class attack{
                         this.battle.overlayManager.overlays[10][this.player].active=true
                         this.battle.overlayManager.overlays[10][this.player].activate([this.level,[21,[1,2,11]],57,[2],[],[this.effect[0],this.effect[1],this.effect[2]]])
                     break
-                    case 10284: case 10285: case 10900: case 11952:
+                    case 10284: case 10285: case 10900: case 11952: case 12504:
                         this.battle.overlayManager.overlays[10][this.player].active=true
                         this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[0],[]])
                     break
@@ -31208,21 +31226,21 @@ class attack{
                     case 10766:
                         this.userCombatant.gainVision(this.effect[0])
                         this.userManager.draw(this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Knowledge',this.effect[2])
                         }
                     break
                     case 10768:
                         this.userCombatant.gainVision(this.effect[0])
                         this.userManager.hand.rewindAny()
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addEnergy(this.effect[1],this.player)
                         }
                     break
                     case 10769:
                         this.userCombatant.gainVision(this.effect[0])
                         this.userManager.hand.rewindAny()
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(1,this.player,1)
                             this.battle.addSpecificEnergy(1,this.player,4)
                         }
@@ -31475,13 +31493,13 @@ class attack{
                     break
                     case 11080:
                         this.userCombatant.gainVision(this.handSize)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.draw(this.effect[0])
                         }
                     break
                     case 11081:
                         this.userCombatant.gainVision(this.handSize+this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.draw(this.effect[1])
                         }
                     break
@@ -32238,10 +32256,10 @@ class attack{
                         this.userCombatant.statusEffect('Pure Per Turn',this.effect[0])
                     break
                     case 12345:
-                        for(let a=0,la=this.effect[0]*(this.userCombatant.elemental?2:1);a<la;a++){
+                        for(let a=0,la=this.effect[0]*(this.elemental?2:1);a<la;a++){
                             this.userManager.discard.randomEffect(16,[this.userManager.hand.cards,'Fatigue'])
                         }
-                        for(let a=0,la=this.effect[1]*(this.userCombatant.elemental?2:1);a<la;a++){
+                        for(let a=0,la=this.effect[1]*(this.elemental?2:1);a<la;a++){
                             this.userCombatant.activateHistory()
                         }
                     break
@@ -32282,7 +32300,7 @@ class attack{
                     break
                     case 12420:
                         this.userCombatant.statusEffect('Knowledge',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('History',this.effect[1])
                         }
                     break
@@ -32334,6 +32352,11 @@ class attack{
                         for(let a=0,la=this.effect[2];a<la;a++){
                             this.battle.drop(this.player,findName('Void',types.card),0,constants.playerNumber+1)
                         }
+                    break
+                    case 12494:
+                        this.userCombatant.gainVision(this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Draw',this.effect[1])
+                        this.userCombatant.statusEffect('Retain History',this.effect[2])
                     break
 
                 }
@@ -34385,6 +34408,19 @@ class attack{
                     case 12460:
                         this.userCombatant.statusEffect('Radiation',this.effect[0])
                         this.userCombatant.statusEffect('Block Next Turn',this.effect[1])
+                    break
+                    case 12498:
+                        this.userCombatant.statusEffect('Control',this.effect[0])
+                        if(this.lastPlayed[0].class==11){
+                            this.userCombatant.statusEffect('Free Skill',1)
+                        }
+                    break
+                    case 12499:
+                        this.userCombatant.statusEffect('Control',this.effect[0])
+                        this.userManager.draw(this.effect[1])
+                        if(this.lastPlayed[0].class==11){
+                            this.userCombatant.statusEffect('Free Skill',1)
+                        }
                     break
 
                 }
@@ -36442,7 +36478,7 @@ class attack{
                     break
                     case 2924:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.heal(this.effect[1])
                         }
                     break
@@ -38069,7 +38105,7 @@ class attack{
                     break
                     case 9115:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Armor',this.effect[1])
                         }
                     break
@@ -39308,6 +39344,12 @@ class attack{
                     break
                     case 12482:
                         this.targetTile.addType(30)
+                    break
+                    case 12502:
+                        this.targetCombatant.loseHealth(this.effect[0])
+                        if(this.targetCombatant.life<=this.effect[1]){
+                            this.targetCombatant.life=0
+                        }
                     break
 
                 }
@@ -40697,13 +40739,13 @@ class attack{
                     case 2705:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.targetCombatant.statusEffect('Weak',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
                         }
                     break
                     case 2733:
                         this.targetCombatant.statusEffect('Weak',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Strength',this.effect[1])
                         }
                     break
@@ -40835,7 +40877,7 @@ class attack{
                     case 3069:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.userCombatant.statusEffect('Weak',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userCombatant.statusEffect('Vulnerable',this.effect[2])
                         }
                     break
@@ -42070,7 +42112,7 @@ class attack{
                         }
                     break
                     case 7789:
-                        if(this.userCombatant.elemental||this.userCombatant.luckCheck()){
+                        if(this.elemental||this.userCombatant.luckCheck()){
                             for(let a=0,la=this.effect[0];a<la;a++){
                                 this.battle.itemManager.addItem(findInternal(['Heal 3',variants.mtg?'2 Mana':'1 Energy','5 Damage','10 Block','Draw 2','1 Strength','1 Dexterity','1 Free Card'][floor(random(0,8))],types.item),this.player)
                             }
@@ -42885,7 +42927,7 @@ class attack{
                     break
                     case 11082:
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.targetCombatant.statusEffect('Weak',this.effect[1])
                             this.userCombatant.statusEffect('Knowledge',this.effect[1])
                         }
@@ -42934,14 +42976,14 @@ class attack{
                     break
                     case 11230:
                         this.userCombatant.statusEffect('Wisdom',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.hand.exhaust(this.effect[1])
                         }
                     break
                     case 11231:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('Wisdom',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.hand.exhaust(this.effect[2])
                         }
                     break
@@ -43027,7 +43069,7 @@ class attack{
                         }
                     break
                     case 11640:
-                        if(this.userCombatant.elemental||this.userCombatant.luckCheck()){
+                        if(this.elemental||this.userCombatant.luckCheck()){
                             for(let a=0,la=this.effect[0];a<la;a++){
                                 this.battle.itemManager.addRandomItem(this.player)
                             }
@@ -43673,14 +43715,14 @@ class attack{
                     break
                     case 12431:
                         this.userCombatant.statusEffect('History',this.effect[0])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.hand.exhaust(this.effect[1])
                         }
                     break
                     case 12432:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('History',this.effect[1])
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.userManager.hand.exhaust(this.effect[2])
                         }
                     break
@@ -43703,6 +43745,11 @@ class attack{
                     case 12473:
                         for(let a=0,la=this.effect[0];a<la;a++){
                             this.userManager.hand.add(findName('Dual\nDiscus',types.card),this.level,0)
+                        }
+                    break
+                    case 12503:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.addAbstract(findName('Shiv',types.card),this.level,0,0,[7],[0,this.effect[1]*this.userManager.exhaust.cards.length])
                         }
                     break
 
@@ -43758,7 +43805,7 @@ class attack{
                                     this.targetCombatant[a].statusEffect('Bleed',this.effect[0])
                                 break
                                 case 9103:
-                                    this.targetCombatant[a].takeDamage(this.effect[0]*(this.userCombatant.elemental?3:1),this.user)
+                                    this.targetCombatant[a].takeDamage(this.effect[0]*(this.elemental?3:1),this.user)
                                 break
                                 case 9583:
                                     let prelife9583=this.targetCombatant[a].life
@@ -44679,9 +44726,9 @@ class attack{
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[1])
                         this.userCombatant.statusEffect('Knowledge',this.effect[2])
                     break
-                    case 2696:
+                    case 2696: case 12495:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.targetCombatant.statusEffect('Stun',this.effect[1])
                             this.battle.updateTargetting()
                         }
@@ -45706,7 +45753,7 @@ class attack{
                     break
                     case 4596:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addSpecificEnergy(1,this.player,6)
                             this.battle.addSpecificEnergy(1,this.player,0)
                         }
@@ -47401,13 +47448,13 @@ class attack{
                     break
                     case 9094:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.battle.addEnergy(this.effect[1],this.player)
                         }
                     break
                     case 9102:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.elemental){
+                        if(this.elemental){
                             this.targetCombatant.statusEffect('Stun',this.effect[1])
                             this.battle.updateTargetting()
                             this.userCombatant.gainVision(this.effect[2])
@@ -48444,7 +48491,7 @@ class attack{
                         this.battle.combatantManager.areaAbstract(0,[this.effect[0]*this.userManager.hand.totalCost(),this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
                     break
                     case 2681:
-                        this.battle.combatantManager.areaAbstract(0,[this.effect[0]*(this.userCombatant.elemental?3:1),this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
+                        this.battle.combatantManager.areaAbstract(0,[this.effect[0]*(this.elemental?3:1),this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
                     break
                     case 2700:
                         this.battle.combatantManager.areaAbstract(0,[this.effect[0]+this.effect[1]*this.userCombatant.getStatus('Knowledge'),this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)

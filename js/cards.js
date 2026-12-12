@@ -2803,6 +2803,20 @@ types.card=[
                 {effect:[1],attack:12474,cost:[-1,-1,-1,-1],target:[0],spec:[1],class:11},
             ],
         },
+    },{
+        name:'Doom\nBlade',rarity:2,list:0,
+        levels:[
+            {effect:[10,30],attack:12502,cost:1,target:[2,1,3],spec:[],class:11},
+            {effect:[15,40],attack:12502,cost:1,target:[2,1,3],spec:[],class:11},
+            {effect:[18,50],attack:12502,cost:1,target:[2,1,3],spec:[],class:11},
+        ],mtg:{
+            rarity:2,list:0,color:[0],
+            levels:[
+                {effect:[15,40],attack:12502,cost:[-1,-1],target:[2,1,3],spec:[],class:11},
+                {effect:[24,50],attack:12502,cost:[-1,-1],target:[2,1,3],spec:[],class:11},
+                {effect:[30,60],attack:12502,cost:[-1,-1],target:[2,1,3],spec:[],class:11},
+            ],
+        },
     },
 
     //mark 0-2
@@ -9795,13 +9809,13 @@ types.card=[
             ],
         },
     },{
-        name:'Orchis',rarity:1,list:4,
+        name:'Orchis',rarity:0,list:4,
         levels:[
             {effect:[3,2],attack:2279,cost:2,target:[0],spec:[],class:11},
             {effect:[4,2],attack:2279,cost:2,target:[0],spec:[],class:11},
             {effect:[5,2],attack:2279,cost:2,target:[0],spec:[],class:11},
         ],mtg:{
-            rarity:1,list:4,color:[4,5],
+            rarity:0,list:4,color:[4,5],
             levels:[
                 {effect:[3,3],attack:2279,cost:[4,5,-1],target:[0],spec:[],class:11},
                 {effect:[4,3],attack:2279,cost:[16,-1,-1],target:[0],spec:[],class:11},
@@ -10394,20 +10408,6 @@ types.card=[
                 {effect:[2],attack:7125,cost:[16,-1],target:[0],spec:[],class:11},
                 {effect:[2],attack:7126,cost:[16,-1],target:[0],spec:[],class:11},
                 {effect:[2],attack:7127,cost:[16,-1],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
-        name:'Recursive\nKnife',rarity:2,list:4,
-        levels:[
-            {effect:[1,2],attack:7657,cost:1,target:[0],spec:[],class:11},
-            {effect:[1,3],attack:7657,cost:1,target:[0],spec:[],class:11},
-            {effect:[1,4],attack:7657,cost:1,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:2,list:4,color:[1],
-            levels:[
-                {effect:[1,2],attack:7657,cost:[1,-1],target:[0],spec:[],class:11},
-                {effect:[1,3],attack:7657,cost:[1,-1],target:[0],spec:[],class:11},
-                {effect:[1,4],attack:7657,cost:[1,-1],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -11517,20 +11517,6 @@ types.card=[
             ],
         },
     },{
-        name:'Frying\nPan',rarity:0,list:4,
-        levels:[
-            {effect:[10,20],attack:2580,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[15,30],attack:2580,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[18,40],attack:2580,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:0,list:4,color:[3,5],
-            levels:[
-                {effect:[8,16],attack:2580,cost:[15],target:[2,1,1],spec:[0],class:1},
-                {effect:[12,24],attack:2580,cost:[15],target:[2,1,1],spec:[0],class:1},
-                {effect:[14,32],attack:2580,cost:[15],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Lost\nPast',rarity:0,list:4,
         levels:[
             {effect:[8,1],attack:4108,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -11780,6 +11766,34 @@ types.card=[
                 {effect:[2,1,2],attack:12486,cost:[4,5],target:[0],spec:[1],class:2},
                 {effect:[3,1,3],attack:12486,cost:[4,5],target:[0],spec:[1],class:2},
                 {effect:[4,1,4],attack:12486,cost:[4,5],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Frying\nPan',rarity:1,list:4,
+        levels:[
+            {effect:[10,10],attack:12500,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[15,15],attack:12500,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[18,18],attack:12500,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:1,list:4,color:[3,5],
+            levels:[
+                {effect:[8,8],attack:12500,cost:[15],target:[2,1,1],spec:[0],class:1},
+                {effect:[12,12],attack:12500,cost:[15],target:[2,1,1],spec:[0],class:1},
+                {effect:[14,14],attack:12500,cost:[15],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Recursive\nKnife',rarity:2,list:4,
+        levels:[
+            {effect:[1,1],attack:12503,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,2],attack:12503,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,3],attack:12503,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:2,list:4,color:[1],
+            levels:[
+                {effect:[1,1],attack:12503,cost:[1,-1],target:[0],spec:[],class:11},
+                {effect:[1,2],attack:12503,cost:[1,-1],target:[0],spec:[],class:11},
+                {effect:[1,3],attack:12503,cost:[1,-1],target:[0],spec:[],class:11},
             ],
         },
     },
@@ -30705,13 +30719,13 @@ types.card=[
             ],
         },
     },{
-        name:'Time\nTax',rarity:1,list:13,
+        name:'Time\nTax',rarity:2,list:13,
         levels:[
             {effect:[1],attack:7029,cost:0,target:[0],spec:[1,64],class:11},
             {effect:[1],attack:12107,cost:0,target:[0],spec:[1,64],class:11},
             {effect:[1],attack:7030,cost:0,target:[0],spec:[1,64],class:11},
         ],mtg:{
-            rarity:1,list:13,color:[5],
+            rarity:2,list:13,color:[5],
             levels:[
                 {effect:[1],attack:7031,cost:[5],target:[0],spec:[1,64],class:11},
                 {effect:[1],attack:12108,cost:[],target:[0],spec:[1,64],class:11},
@@ -31055,13 +31069,13 @@ types.card=[
             ],
         },
     },{
-        name:'Time\nMagic',rarity:2,list:13,
+        name:'Time\nMagic',rarity:1,list:13,
         levels:[
             {effect:[1],attack:10285,cost:1,target:[0],spec:[],class:11},
             {effect:[1],attack:10285,cost:1,target:[0],spec:[],class:11},
             {effect:[1],attack:10285,cost:1,target:[0],spec:[],class:11},
         ],mtg:{
-            rarity:2,list:13,color:[3],
+            rarity:1,list:13,color:[3],
             levels:[
                 {effect:[1],attack:10285,cost:[3,-1],target:[0],spec:[],class:11},
                 {effect:[1],attack:10285,cost:[3,-1],target:[0],spec:[],class:11},
@@ -32004,6 +32018,20 @@ types.card=[
                 {effect:[4],attack:12470,cost:[1],target:[0],spec:[],class:11},
                 {effect:[6],attack:12470,cost:[1],target:[0],spec:[],class:11},
                 {effect:[8],attack:12470,cost:[1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Tectonics',rarity:1,list:13,
+        levels:[
+            {effect:[15,15],attack:12496,cost:1,target:[0],spec:[],class:11},
+            {effect:[22,22],attack:12496,cost:1,target:[0],spec:[],class:11},
+            {effect:[27,27],attack:12496,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:13,color:[1,4],
+            levels:[
+                {effect:[12,12],attack:12496,cost:[9],target:[0],spec:[],class:11},
+                {effect:[18,18],attack:12496,cost:[9],target:[0],spec:[],class:11},
+                {effect:[22,22],attack:12496,cost:[9],target:[0],spec:[],class:11},
             ],
         },
     },
@@ -34661,20 +34689,6 @@ types.card=[
             ],
         },
     },{
-        name:'Disperse',rarity:0,list:15,
-        levels:[
-            {effect:[1],attack:2759,cost:0,target:[1,1,1],spec:[0],class:3},
-            {effect:[1],attack:2759,cost:0,target:[1,1,1],spec:[],class:3},
-            {effect:[2],attack:2759,cost:0,target:[1,1,2],spec:[],class:3},
-        ],mtg:{
-            rarity:0,list:15,color:[5],
-            levels:[
-                {effect:[1],attack:2759,cost:[5],target:[1,1,1],spec:[0],class:3},
-                {effect:[1],attack:2759,cost:[],target:[1,1,1],spec:[0],class:3},
-                {effect:[1],attack:2759,cost:[],target:[1,1,1],spec:[],class:3},
-            ],
-        },
-    },{
         name:'Past\nBounce',rarity:0,list:15,
         levels:[
             {effect:[1,2],attack:2761,cost:1,target:[1,1,1],spec:[0],class:3},
@@ -35641,20 +35655,6 @@ types.card=[
             ],
         },
     },{
-        name:'Embodimental\nThunder',rarity:2,list:15,
-        levels:[
-            {effect:[40,1,12],attack:9102,cost:4,target:[5],spec:[0,1],class:1},
-            {effect:[60,1,12],attack:9102,cost:4,target:[5],spec:[0,1],class:1},
-            {effect:[72,1,12],attack:9102,cost:4,target:[5],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:2,list:15,color:[4],
-            levels:[
-                {effect:[48,1,12],attack:9102,cost:[4,4,-1,-1,-1,-1],target:[5],spec:[0,1],class:1},
-                {effect:[72,1,12],attack:9102,cost:[4,4,-1,-1,-1,-1],target:[5],spec:[0,1],class:1},
-                {effect:[90,1,12],attack:9102,cost:[4,4,-1,-1,-1,-1],target:[5],spec:[0,1],class:1},
-            ],
-        },
-    },{
         name:'Sapphire\nSunrise',rarity:1,list:15,
         levels:[
             {effect:[14],attack:9103,cost:2,target:[2,1,1],spec:[0],class:1},
@@ -35753,20 +35753,6 @@ types.card=[
             ],
         },
     },{
-        name:'Safe\nMoment',rarity:0,list:15,
-        levels:[
-            {effect:[5,2],attack:9114,cost:0,target:[0],spec:[1],class:2},
-            {effect:[8,3],attack:9114,cost:0,target:[0],spec:[1],class:2},
-            {effect:[10,4],attack:9114,cost:0,target:[0],spec:[1],class:2},
-        ],mtg:{
-            rarity:0,list:-1,color:[4],
-            levels:[
-                {effect:[11,2],attack:9114,cost:[4],target:[0],spec:[1],class:2},
-                {effect:[16,3],attack:9114,cost:[4],target:[0],spec:[1],class:2},
-                {effect:[20,4],attack:9114,cost:[4],target:[0],spec:[1],class:2},
-            ],
-        },
-    },{
         name:'Turquoise\nLake',rarity:1,list:15,
         levels:[
             {effect:[8,2],attack:9115,cost:1,target:[2,1,2],spec:[0],class:1},
@@ -35862,20 +35848,6 @@ types.card=[
                 {effect:[22,6],attack:9127,cost:[16,16,-1],target:[5],spec:[0],class:1},
                 {effect:[32,6],attack:9127,cost:[16,16,-1],target:[5],spec:[0],class:1},
                 {effect:[40,6],attack:9127,cost:[16,16,-1],target:[5],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Spiraling\nSight',rarity:1,list:15,
-        levels:[
-            {effect:[6,2,1],attack:9128,cost:1,target:[0],spec:[],class:11},
-            {effect:[8,3,1],attack:9128,cost:1,target:[0],spec:[],class:11},
-            {effect:[10,4,1],attack:9128,cost:1,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:1,list:15,color:[2,4],
-            levels:[
-                {effect:[6,1,1],attack:9128,cost:[12],target:[0],spec:[],class:11},
-                {effect:[8,2,1],attack:9128,cost:[12],target:[0],spec:[],class:11},
-                {effect:[10,3,1],attack:9128,cost:[12],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -36030,20 +36002,6 @@ types.card=[
                 {effect:[1,2],attack:10767,cost:[1],target:[0],spec:[1],class:11},
                 {effect:[1,3],attack:10767,cost:[1],target:[0],spec:[1],class:11},
                 {effect:[1,4],attack:10767,cost:[1],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
-        name:'Forgotten\nDays',rarity:1,list:15,
-        levels:[
-            {effect:[7,1],attack:10768,cost:0,target:[0],spec:[1],class:11},
-            {effect:[10,1],attack:10768,cost:0,target:[0],spec:[1],class:11},
-            {effect:[12,1],attack:10768,cost:0,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:1,list:15,color:[1,4],
-            levels:[
-                {effect:[7],attack:10769,cost:[],target:[0],spec:[1],class:11},
-                {effect:[10],attack:10769,cost:[],target:[0],spec:[1],class:11},
-                {effect:[12],attack:10769,cost:[],target:[0],spec:[1],class:11},
             ],
         },
     },{
@@ -36436,6 +36394,90 @@ types.card=[
                 {effect:[1,2,1],attack:12432,cost:[10],target:[0],spec:[1,2],class:11},
                 {effect:[1,3,1],attack:12432,cost:[10],target:[0],spec:[1,2],class:11},
                 {effect:[1,3,2],attack:12432,cost:[10],target:[0],spec:[1,2],class:11},
+            ],
+        },
+    },{
+        name:'Forgotten\nDays',rarity:1,list:15,
+        levels:[
+            {effect:[2,1],attack:10768,cost:0,target:[0],spec:[],class:11},
+            {effect:[4,1],attack:10768,cost:0,target:[0],spec:[],class:11},
+            {effect:[6,1],attack:10768,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:15,color:[1,4],
+            levels:[
+                {effect:[2],attack:10769,cost:[],target:[0],spec:[],class:11},
+                {effect:[4],attack:10769,cost:[],target:[0],spec:[],class:11},
+                {effect:[6],attack:10769,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Safe\nMoment',rarity:0,list:15,
+        levels:[
+            {effect:[5,2],attack:12492,cost:0,target:[0],spec:[],class:2},
+            {effect:[8,3],attack:12492,cost:0,target:[0],spec:[],class:2},
+            {effect:[10,4],attack:12492,cost:0,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:0,list:-1,color:[4],
+            levels:[
+                {effect:[11,2],attack:12492,cost:[4],target:[0],spec:[],class:2},
+                {effect:[16,3],attack:12492,cost:[4],target:[0],spec:[],class:2},
+                {effect:[20,4],attack:12492,cost:[4],target:[0],spec:[],class:2},
+            ],
+        },
+    },{
+        name:'Disperse',rarity:0,list:15,
+        levels:[
+            {effect:[1,2],attack:12493,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[1,3],attack:12493,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[1,4],attack:12493,cost:1,target:[1,1,1],spec:[0],class:3},
+        ],mtg:{
+            rarity:0,list:15,color:[5],
+            levels:[
+                {effect:[1,2],attack:12493,cost:[5,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,3],attack:12493,cost:[5,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,4],attack:12493,cost:[5,-1],target:[1,1,1],spec:[0],class:3},
+            ],
+        },
+    },{
+        name:'Spiraling\nSight',rarity:1,list:15,
+        levels:[
+            {effect:[6,2,1],attack:12494,cost:1,target:[0],spec:[],class:11},
+            {effect:[8,3,1],attack:12494,cost:1,target:[0],spec:[],class:11},
+            {effect:[10,4,1],attack:12494,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:15,color:[2,4],
+            levels:[
+                {effect:[6,1,1],attack:12494,cost:[12],target:[0],spec:[],class:11},
+                {effect:[8,2,1],attack:12494,cost:[12],target:[0],spec:[],class:11},
+                {effect:[10,3,1],attack:12494,cost:[12],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Elemental\nThunder',rarity:2,list:15,
+        levels:[
+            {effect:[18,1],attack:12495,cost:2,target:[5],spec:[0],class:1},
+            {effect:[26,1],attack:12495,cost:2,target:[5],spec:[0],class:1},
+            {effect:[32,1],attack:12495,cost:2,target:[5],spec:[0],class:1},
+        ],mtg:{
+            rarity:2,list:15,color:[2,5],
+            levels:[
+                {effect:[22,1],attack:12495,cost:[13,13,-1],target:[5],spec:[0],class:1},
+                {effect:[32,1],attack:12495,cost:[13,13,-1],target:[5],spec:[0],class:1},
+                {effect:[40,1],attack:12495,cost:[13,13,-1],target:[5],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Nightly\nLament',rarity:0,list:15,
+        levels:[
+            {effect:[3,1],attack:6418,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[4,1],attack:6418,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[5,1],attack:6418,cost:1,target:[2,1,1],spec:[],class:11},
+        ],mtg:{
+            rarity:0,list:-1,color:[3,4],
+            levels:[
+                {effect:[2,1],attack:6418,cost:[14],target:[2,1,1],spec:[],class:11},
+                {effect:[3,1],attack:6418,cost:[14],target:[2,1,1],spec:[],class:11},
+                {effect:[4,1],attack:6418,cost:[14],target:[2,1,1],spec:[],class:11},
             ],
         },
     },
@@ -37017,13 +37059,13 @@ types.card=[
             ],
         },
     },{
-        name:'Spread\nAmulet',rarity:1,list:16,
+        name:'Spread\nAmulet',rarity:0,list:16,
         levels:[
             {effect:[12],attack:9583,cost:2,target:[2,1,3],spec:[0],class:1},
             {effect:[18],attack:9583,cost:2,target:[2,1,3],spec:[0],class:1},
             {effect:[23],attack:9583,cost:2,target:[2,1,3],spec:[0],class:1},
         ],mtg:{
-            rarity:1,list:16,color:[2],
+            rarity:0,list:16,color:[2],
             levels:[
                 {effect:[16],attack:9583,cost:[2,-1,-1,-1],target:[2,1,3],spec:[0],class:1},
                 {effect:[18],attack:9583,cost:[2,-1,-1],target:[2,1,3],spec:[0],class:1},
@@ -38668,6 +38710,20 @@ types.card=[
                 {effect:[4,4,4],attack:12487,cost:[1,2,-1],target:[0],spec:[1],class:2},
             ],
         },
+    },{
+        name:'Winds\nAbove',rarity:1,list:16,
+        levels:[
+            {effect:[1],attack:12504,cost:1,target:[0],spec:[],class:11},
+            {effect:[1],attack:12504,cost:1,target:[0],spec:[],class:11},
+            {effect:[1],attack:12504,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:16,color:[3],
+            levels:[
+                {effect:[1],attack:12504,cost:[3,-1],target:[0],spec:[],class:11},
+                {effect:[1],attack:12504,cost:[3,-1],target:[0],spec:[],class:11},
+                {effect:[1],attack:12504,cost:[3,-1],target:[0],spec:[],class:11},
+            ],
+        },
     },
 
     //mark 16
@@ -39202,20 +39258,6 @@ types.card=[
                 {effect:[6,6,2],attack:4096,cost:[5],target:[2,1,1],spec:[0],class:1},
                 {effect:[9,9,2],attack:4096,cost:[5],target:[2,1,1],spec:[0],class:1},
                 {effect:[10,10,3],attack:4096,cost:[5],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Visions',rarity:1,list:17,
-        levels:[
-            {effect:[8,2,1],attack:4112,cost:1,target:[0],spec:[],class:2},
-            {effect:[12,3,1],attack:4112,cost:1,target:[0],spec:[],class:2},
-            {effect:[12,4,1],attack:4112,cost:1,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:1,list:17,color:[2,5],
-            levels:[
-                {effect:[8,4,1],attack:4112,cost:[13,-1],target:[0],spec:[],class:2},
-                {effect:[12,6,1],attack:4112,cost:[13,-1],target:[0],spec:[],class:2},
-                {effect:[12,8,1],attack:4112,cost:[13,-1],target:[0],spec:[],class:2},
             ],
         },
     },{
@@ -40910,6 +40952,20 @@ types.card=[
                 {effect:[1,3],attack:11999,cost:[5,5],target:[1,1,1],spec:[0],class:3},
                 {effect:[1,1],attack:11999,cost:[5,5],target:[1,1,1],spec:[0],class:3},
                 {effect:[1,1],attack:11999,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
+            ],
+        },
+    },{
+        name:'Visions',rarity:1,list:17,
+        levels:[
+            {effect:[8,2,1],attack:12491,cost:1,target:[0],spec:[],class:2},
+            {effect:[12,3,1],attack:12491,cost:1,target:[0],spec:[],class:2},
+            {effect:[12,4,1],attack:12491,cost:1,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:1,list:17,color:[2,5],
+            levels:[
+                {effect:[8,4,1],attack:12491,cost:[13,-1],target:[0],spec:[],class:2},
+                {effect:[12,6,1],attack:12491,cost:[13,-1],target:[0],spec:[],class:2},
+                {effect:[12,8,1],attack:12491,cost:[13,-1],target:[0],spec:[],class:2},
             ],
         },
     },
@@ -46833,20 +46889,6 @@ types.card=[
             ],
         },
     },{
-        name:'Dualic\nPhosphor',rarity:2,list:20,
-        levels:[
-            {effect:[],attack:9177,cost:5,target:[0],spec:[],class:4},
-            {effect:[],attack:9177,cost:4,target:[0],spec:[],class:4},
-            {effect:[],attack:9177,cost:3,target:[0],spec:[],class:4},
-        ],mtg:{
-            rarity:2,list:20,color:[2,3,5],
-            levels:[
-                {effect:[],attack:9177,cost:[2,3,5,-1,-1,-1,-1],target:[0],spec:[],class:4},
-                {effect:[],attack:9177,cost:[2,3,5,-1,-1,-1],target:[0],spec:[],class:4},
-                {effect:[],attack:9177,cost:[2,3,5,-1,-1],target:[0],spec:[],class:4},
-            ],
-        },
-    },{
         name:'Coronal\nComet',rarity:1,list:20,
         levels:[
             {effect:[12,7,1,1],attack:9180,cost:1,target:[0],spec:[],class:2},
@@ -47642,6 +47684,20 @@ types.card=[
                 {effect:[2,10,2],attack:12488,cost:[8,-1],target:[0],spec:[1],class:2},
                 {effect:[3,10,3],attack:12488,cost:[8,-1],target:[0],spec:[1],class:2},
                 {effect:[4,10,4],attack:12488,cost:[8,-1],target:[0],spec:[1],class:2},
+            ],
+        },
+    },{
+        name:'Bridge to\nResentment',rarity:2,list:20,
+        levels:[
+            {effect:[9,1],attack:12497,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[15,1],attack:12497,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[19,1],attack:12497,cost:0,target:[2,1,1],spec:[],class:1},
+        ],mtg:{
+            rarity:2,list:20,color:[0],
+            levels:[
+                {effect:[11],attack:12497,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[18],attack:12497,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[23],attack:12497,cost:[],target:[2,1,1],spec:[],class:1},
             ],
         },
     },
@@ -48897,15 +48953,15 @@ types.card=[
     },{
         name:'Spring\nCleaning',rarity:1,list:21,
         levels:[
-            {effect:[[1,1],[1]],attack:[680,8470],cost:1,target:[0],spec:[2,12],reality:[[2],[2]],class:11},
-            {effect:[[2,2],[2]],attack:[680,8470],cost:1,target:[0],spec:[2,12],reality:[[2],[2]],class:11},
-            {effect:[[3,3],[3]],attack:[680,8470],cost:1,target:[0],spec:[2,12],reality:[[2],[2]],class:11},
+            {effect:[[1,1],[1]],attack:[680,8470],cost:1,target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
+            {effect:[[2,2],[2]],attack:[680,8470],cost:1,target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
+            {effect:[[3,3],[3]],attack:[680,8470],cost:1,target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
         ],mtg:{
             rarity:1,list:21,color:[1],
             levels:[
-                {effect:[[1,1],[1]],attack:[680,8470],cost:[1,-1],target:[0],spec:[2,12],reality:[[2],[2]],class:11},
-                {effect:[[2,2],[2]],attack:[680,8470],cost:[1,-1],target:[0],spec:[2,12],reality:[[2],[2]],class:11},
-                {effect:[[3,3],[3]],attack:[680,8470],cost:[1,-1],target:[0],spec:[2,12],reality:[[2],[2]],class:11},
+                {effect:[[1,1],[1]],attack:[680,8470],cost:[1,-1],target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
+                {effect:[[2,2],[2]],attack:[680,8470],cost:[1,-1],target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
+                {effect:[[3,3],[3]],attack:[680,8470],cost:[1,-1],target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
             ],
         },
     },{
@@ -60969,20 +61025,6 @@ types.card=[
             ],
         },
     },{
-        name:'Careful\nTuning',rarity:1,list:26,
-        levels:[
-            {effect:[1],attack:11922,cost:1,target:[0],spec:[],class:11},
-            {effect:[1],attack:11922,cost:0,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:11923,cost:0,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:1,list:26,color:[1,2],
-            levels:[
-                {effect:[1],attack:11922,cost:[7],target:[0],spec:[],class:11},
-                {effect:[1],attack:11922,cost:[],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:11923,cost:[],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Expectation',rarity:0,list:26,
         levels:[
             {effect:[2,1],attack:11924,cost:0,target:[0],spec:[],class:11},
@@ -61108,6 +61150,20 @@ types.card=[
                 {effect:[36],attack:12310,cost:[8,-1,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
+    },{
+        name:'Careful\nTuning',rarity:1,list:26,
+        levels:[
+            {effect:[1],attack:12498,cost:1,target:[0],spec:[],class:11},
+            {effect:[1],attack:12498,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,1],attack:12499,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:26,color:[1,2],
+            levels:[
+                {effect:[1],attack:12498,cost:[7],target:[0],spec:[],class:11},
+                {effect:[1],attack:12498,cost:[],target:[0],spec:[],class:11},
+                {effect:[1,1],attack:12499,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
     },
 
     //mark 26
@@ -61166,20 +61222,6 @@ types.card=[
                 {effect:[12],attack:7768,cost:[],target:[0],spec:[1,3],class:2},
                 {effect:[15],attack:7769,cost:[],target:[0],spec:[1,3],class:2},
                 {effect:[15],attack:7770,cost:[],target:[0],spec:[1,3],class:2},
-            ],
-        },
-    },{
-        name:'Nightly\nLament',rarity:0,list:-9,
-        levels:[
-            {effect:[3,1],attack:6418,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[4,1],attack:6418,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[5,1],attack:6418,cost:1,target:[2,1,1],spec:[],class:11},
-        ],mtg:{
-            rarity:0,list:-1,color:[3,4],
-            levels:[
-                {effect:[2,1],attack:6418,cost:[14],target:[2,1,1],spec:[],class:11},
-                {effect:[3,1],attack:6418,cost:[14],target:[2,1,1],spec:[],class:11},
-                {effect:[4,1],attack:6418,cost:[14],target:[2,1,1],spec:[],class:11},
             ],
         },
     },{
@@ -61586,20 +61628,6 @@ types.card=[
                 {effect:[13,13],attack:9612,cost:[3,4,-1],target:[0],spec:[0],class:1},
                 {effect:[19,19],attack:9612,cost:[3,4,-1],target:[0],spec:[0],class:1},
                 {effect:[24,24],attack:9612,cost:[3,4,-1],target:[0],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Holder',rarity:0,list:-9,
-        levels:[
-            {effect:[],attack:9617,cost:1,target:[0],spec:[],class:11},
-            {effect:[1],attack:9618,cost:1,target:[0],spec:[],class:11},
-            {effect:[1],attack:9618,cost:0,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:0,list:-1,color:[3],
-            levels:[
-                {effect:[],attack:9617,cost:[3,-1],target:[0],spec:[],class:11},
-                {effect:[],attack:9617,cost:[-1],target:[0],spec:[],class:11},
-                {effect:[],attack:9617,cost:[],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -63322,6 +63350,62 @@ types.card=[
                 {effect:[19],attack:7992,cost:[2,2],target:[0],spec:[],class:2},
                 {effect:[28],attack:7992,cost:[2,2],target:[0],spec:[],class:2},
                 {effect:[35],attack:7992,cost:[2,2],target:[0],spec:[],class:2},
+            ],
+        },
+    },{
+        name:'Recruitment',rarity:1,list:-9,
+        levels:[
+            {effect:[2,1],attack:9967,cost:1,target:[0],spec:[],class:11},
+            {effect:[3,1],attack:9967,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,1],attack:9967,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:-9,color:[1],
+            levels:[
+                {effect:[1,1],attack:9967,cost:[1],target:[0],spec:[],class:11},
+                {effect:[2,1],attack:9967,cost:[1],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:9967,cost:[1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Cadre',rarity:1,list:-9,
+        levels:[
+            {effect:[2,1],attack:9968,cost:1,target:[0],spec:[],class:11},
+            {effect:[3,1],attack:9968,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,1],attack:9968,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:-9,color:[2],
+            levels:[
+                {effect:[1,1],attack:9968,cost:[2],target:[0],spec:[],class:11},
+                {effect:[2,1],attack:9968,cost:[2],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:9968,cost:[2],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Dualic\nPhosphor',rarity:2,list:-9,
+        levels:[
+            {effect:[],attack:9177,cost:5,target:[0],spec:[],class:4},
+            {effect:[],attack:9177,cost:4,target:[0],spec:[],class:4},
+            {effect:[],attack:9177,cost:3,target:[0],spec:[],class:4},
+        ],mtg:{
+            rarity:2,list:-9,color:[2,3,5],
+            levels:[
+                {effect:[],attack:9177,cost:[2,3,5,-1,-1,-1,-1],target:[0],spec:[],class:4},
+                {effect:[],attack:9177,cost:[2,3,5,-1,-1,-1],target:[0],spec:[],class:4},
+                {effect:[],attack:9177,cost:[2,3,5,-1,-1],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Pillage',rarity:0,list:-9,
+        levels:[
+            {effect:[7,1],attack:12501,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[11,1],attack:12501,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[14,1],attack:12501,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:0,list:-9,color:[2],
+            levels:[
+                {effect:[5,1],attack:12501,cost:[2],target:[2,1,1],spec:[0],class:1},
+                {effect:[8,1],attack:12501,cost:[2],target:[2,1,1],spec:[0],class:1},
+                {effect:[10,1],attack:12501,cost:[2],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },
@@ -66814,6 +66898,20 @@ types.card=[
                 {effect:[1],attack:3447,cost:[],target:[0],spec:[22],class:11},
             ],
         },
+    },{
+        name:'Void\nEmbrace',rarity:-8,list:0,
+        levels:[
+            {effect:[1,1],attack:12489,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,1,1],attack:12490,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,2,1],attack:12490,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-8,list:0,color:[3],
+            levels:[
+                {effect:[1,1],attack:12489,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,1,1],attack:12490,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,2,1],attack:12490,cost:[],target:[0],spec:[1],class:11},
+            ],
+        },
     },
 
     //mark e
@@ -67743,22 +67841,6 @@ types.card=[
     },
 
     //mark p
-
-    {
-        name:'Void\nEmbrace',rarity:-8,list:0,
-        levels:[
-            {effect:[1,1],attack:12489,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,1,1],attack:12490,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,2,1],attack:12490,cost:0,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-8,list:0,color:[3],
-            levels:[
-                {effect:[1,1],attack:12489,cost:[],target:[0],spec:[1],class:11},
-                {effect:[1,1,1],attack:12490,cost:[],target:[0],spec:[1],class:11},
-                {effect:[1,2,1],attack:12490,cost:[],target:[0],spec:[1],class:11},
-            ],
-        },
-    },
 
     //mark q
 

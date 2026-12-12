@@ -3172,7 +3172,7 @@ function checkExists(start=-1,end=-1){
 		1074,1095,1576,
 		2338,2435,2777,2783,2843,2879,2918,2967,2969,
 		3017,3030,3086,3091,3093,3117,3122,3133,3243,3310,3377,3443,3448,3450,3499,3537,3545,3546,3777,3808,3994,3982,
-		4043,4044,4051,4054,4055,4056,4057,4139,4184,4185,4274,4504,4505,4506,4551,4552,4553,4581,4582,4583,4587,4588,4589,4619,
+		4043,4044,4051,4054,4055,4056,4057,4139,4184,4185,4274,4504,4505,4506,4551,4552,4553,4581,4582,4583,4584,4587,4588,4589,4619,
 		5247,5327,5328,5329,5330,5368,5369,5370,5393,5433,5584,5647,5648,5724,5725,5860,5861,
 		6063,6192,6360,6388,6521,6560,6618,6649,6806,6858,6975,
 		7178,7236,7742,7743,8108,
@@ -3219,6 +3219,7 @@ function checkExists(start=-1,end=-1){
 		1250,//invalid magic switch
 		1266,//invalid dice blaster
 		1284,2583,3151,3152,//invalid lucky 7, edict, graphite, graphene
+		1304,3676,//lock 3 and 4, using invalid subcards
 		1307,//invalid boston bat
 		1331,1332,//blood hearts
 		1369,//invalid high vis jacket
@@ -3241,7 +3242,6 @@ function checkExists(start=-1,end=-1){
 		2023,//invalid burn roll
 		2024,//invalid shock roll
 		2121,//myopia, using a deprecated subcard
-		2286,//invalid pleonasm
 		2386,2387,//invalid rng
 		2431,2753,3476,//invalid concealed step, extending strike, extending step
 		2695,//invalid learn by example
@@ -3270,7 +3270,6 @@ function checkExists(start=-1,end=-1){
 		5999,6000,//macro beam, using a deprecated subcard
 		6032,//invalid seven hakus
 		6100,6333,//slash of future (now primed pulse)
-		6109,//invalid anaphel
 		6199,//invalid cleaver
 		6319,6320,//wine and miracle, using a deprecated subcard
 		6399,//invalid circle of silence
@@ -3416,6 +3415,9 @@ function checkExists(start=-1,end=-1){
 	for(let a=0,la=lookup.length;a<la;a++){
 		if(lookup[a]==0&&!invalid.includes(start+a)){
 			print(`${start+a} NOT FOUND`)
+			total++
+		}else if(lookup[a]>0&&invalid.includes(start+a)){
+			print(`${start+a} ACTUALLY VALID`)
 			total++
 		}
 	}

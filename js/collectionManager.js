@@ -202,7 +202,7 @@ class collectionManager{
                 (card.rarity<0||card.rarity>=3)&&this.query.rarity[3]
             )&&
             (
-                card.spec.includes(12)?card.class:[card.class].some(a=>{
+                (card.spec.includes(12)?card.class:[card.class]).some(a=>{
                     return a==1&&this.query.class[0]||
                         a==2&&this.query.class[1]||
                         a==3&&this.query.class[2]||

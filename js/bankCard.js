@@ -12208,8 +12208,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 11919: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nRetain Block\nFor ${effect[1]} Turn${pl(effect[1])}`; break
         case 11920: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nConstructs Face Target\nand Activate`; break
         case 11921: string+=`Put a Process\nCard in Discard\nPile in Your Hand`; break
-        case 11922: string+=`Gain ${effect[0]} Control\nIf Last Card Played\nWas a Skill,\nNext Card\nPlayed is Free`; break
-        case 11923: string+=`Gain ${effect[0]} Control\nDraw ${effect[1]} Card${pl(effect[1])}\nIf Last Card Played\nWas a Skill,\nNext Card\nPlayed is Free`; break
+        case 11922: string+=`Gain ${effect[0]} Control\nIf Last Card Played\nWas a Skill,\nNext Attack\nPlayed is Free`; break
+        case 11923: string+=`Gain ${effect[0]} Control\nDraw ${effect[1]} Card${pl(effect[1])}\nIf Last Card Played\nWas a Skill,\nNext Attack\nPlayed is Free`; break
         case 11924: string+=`Gain ${effect[0]} Temporary\nDexterity\nIf Last Card Played\nWas a Skill,\nDraw ${effect[1]} Card${pl(effect[1])}`; break
         case 11925: string+=`Ally's Next ${effect[0]} Card${pl(effect[0])}\nPlayed ${effect[0]!=1?`are`:`is`} Free`; break
         case 11926: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto Any Enemy\nIncreases by ${effect[1]}`; break
@@ -12775,6 +12775,20 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12488: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nLose ${effect[1]} Currency\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
         case 12489: string+=`All Cards in Hand\nCost ${effect[0]} Less Temporarily\nAdd ${effect[1]} Void${pl(effect[1])}\nto Discard Pile`; break
         case 12490: string+=`All Cards in Hand\nCost ${effect[0]} Less Temporarily\nDraw ${effect[1]} Card${pl(effect[1])}\nAdd ${effect[2]} Void${pl(effect[2])}\nto Discard Pile`; break
+        case 12491: string+=`Add ${this.calculateEffect(effect[0],1)}+${this.calculateEffect(effect[1],16)} Block\nWhere X = Influence\nWhen Exhausted,\nGain ${effect[2]} Buffer`; break
+        case 12492: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nElemental Form:\nGain ${effect[1]} Armor`; break
+        case 12493: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nRewound:\nDraw ${effect[1]} Card${pl(effect[1])}`; break
+        case 12494: string+=`Gain ${effect[0]} Vision\nDraw ${effect[1]} More\nCard${pl(effect[1])} Next Turn\nRetain History For ${effect[2]} Turn${pl(effect[2])}`; break
+        case 12495: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto Any Enemy\nElemental Form:\nApply ${effect[1]} Stun\nand Exhaust`; break
+        case 12496: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nNext Turn\nAdd ${this.calculateEffect(effect[1],1)} Block\nin 2 Turns`; break
+        case 12497: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${effect[1]} Dark Matter${pl(effect[1])}\nto Hand\nReturn on Shuffle`; break
+        case 12498: string+=`Gain ${effect[0]} Control\nIf Last Card Played\nWas a Skill,\nNext Skill\nPlayed is Free`; break
+        case 12499: string+=`Gain ${effect[0]} Control\nDraw ${effect[1]} Card${pl(effect[1])}\nIf Last Card Played\nWas a Skill,\nNext Skill\nPlayed is Free`; break
+        case 12500: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Exhausted,\nAdd ${this.calculateEffect(effect[1],1)} Block and\nAdd a Copy of This\nCard to Draw Pile`; break
+        case 12501: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDraw Cards Until\nYou Draw a Non-Attack`; break
+        case 12502: string+=`Target Loses ${effect[0]} Health\nIf Target Has\nLess Than ${effect[1]} Health,\nIt Dies`; break
+        case 12503: string+=`Add ${effect[0]} Shiv${pl(effect[0])} to Hand\n${effect[0]!=1?`They Gain`:`It Gains`} ${effect[1]}\nDamage For Each\nExhausted Card`; break
+        case 12504: string+=`Discover a Card\nIt Costs 0\nReturn on Invocation`; break
 
         //mark p
         //mark q

@@ -1,16 +1,8 @@
-CS 166 [ENDSIEG ULTIMATE]
+CS 167 [ENDSIEG ULTIMATE]
 
-12-shift daiyousei
-split disperse its stupid
-split visions to give buffer
-forgotten days nerfed but no longer exhausts
-spiraling sight is downright mess
-safe moment shouldn't force exhaust
-embodimental thunder should be reworked yet again, now just says 18 damage, elemental form: apply 1 stun and exhaust
+test daiyousei
 
 [screw powers build?]
-
-bridge to resentment [electromagnetic bridge] - 1 cost, damage, dark matter, return on shuffle
 
 sovereign serpent - block, damage in all directions equal to faith gained this combat
 miracle from nothing - discard your hand, get a miracle
@@ -26,19 +18,12 @@ tertiary circle replaced:
 avert calamity - get a miracle, remove fatigues
 perfect stratagem - damage in all directions, first time played: discover a [?] card
 
-wind above mount hiei - discover a card, return on invocation
 among flowers - if you have unspent energy on your turn, add a miracles
 chaotic time - take an extra turn, on that turn, you can only play the first card in your hand
-when frying pan is exhausted, shuffle a copy into draw pile
 (new?) frantic fall - dodge, temporary strength, lose 1 energy next turn
-purloin -> pillage (attacks)
 return of night sparrow?
 photon blade - 10 damage, draw 1, put a card in hand on draw pile
 stomp - 12 damage in all directions, 3 cost but costs 1 less per attack played
-
-[latte makes a defense free (unless some coffee card already does this)]
-doom blade - target loses 25 health, take damage equal to target's health
-spilt tectonics?
 
 maybe shops should be smaller in general, on both high and low diff
 
@@ -61,7 +46,6 @@ managerial statue - 20 or more money => add 20
 you can shop (enter a shop) at a rest site
 
 fernando overalls ugly
-a bit of clipping with lira on the event
 
 brand new courland
 
