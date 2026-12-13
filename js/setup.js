@@ -16,8 +16,8 @@ function setup(){
             /*stage.scene='tier'
             current.overlayManager=new overlayManager(current.layer,current,1)*/
 
-        current.menu.combatant=[1]
-        current.menu.deck=[-1]
+        current.menu.combatant=[26]
+        current.menu.deck=[0]
 
             //variants.mtg=true
 
@@ -90,8 +90,8 @@ function setup(){
             player(0).anim.direction=-30*/
 
             /*variants.mod=true
-            for(let a=0,la=1;a<la;a++){
-                current.modManager.addMod(280+a)
+            for(let a=0,la=3;a<la;a++){
+                current.modManager.addMod(281+a)
             }*/
 
             /*for(let a=0,la=4;a<la;a++){

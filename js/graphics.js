@@ -658,12 +658,17 @@ function displayTrianglesFrontMergeDown(layer,parts,direction,base,width,weight,
 						s[1]*(width/2+part.y[1]*slant),base+part.y[1],
 						s[2]*(width/2+part.y[2]*slant),base+part.y[2]
 					)
-					layer.rect(
-						0.5*(s[0]+s[1])*(width/2+part.y[0]*slant),
-						5,
-						abs(s[0]-s[1])*(width/2+part.y[0]*slant),
-						10,
-					)
+					//im not gonna lie, i have no idea what this does
+					//this if statement might screw some stuff up as well
+					//i feel though that after i remove this it will be somehow catastrophic
+					/*if(part.y[0]>0&&part.y[1]>0){
+						layer.rect(
+							0.5*(s[0]+s[1])*(width/2+part.y[0]*slant),
+							5,
+							abs(s[0]-s[1])*(width/2+part.y[0]*slant),
+							10,
+						)
+					}*/
 				}
 			}else{
 				if(c[2]>=0){
@@ -3600,23 +3605,26 @@ function generateSprite(layer,type,direction){
 			layer.fill(...data.color.hair.insideFront)
 			layer.stroke(...data.color.hair.insideFront)
 			layer.strokeWeight(1)
-			layer.arc(0,0,34,33,-180,0)
-			layer.line(-17,0,17,0)
-			controlSpin(data.parts.hair.inside,direction,0)
-			displayTrianglesFrontMerge(layer,data.parts.hair.inside,direction,0,34,0.5,0.0225,data.color.hair.insideFront,data.color.hair.insideFront,1)
+			layer.arc(0,0,33,33,-180,0)
+			layer.line(-16.5,0,16.5,0)
 			controlSpin(data.parts.hair.reverseInside,direction,0)
-			displayTrianglesFrontMergeDown(layer,data.parts.hair.reverseInside,direction,0.5,33.5,0.1,0.1,-1,-1,1)
-			layer.erase()
+			displayTrianglesFrontMergeDown(layer,data.parts.hair.reverseInside,direction,0.5,32.5,0.1,0.1,-1,-1,1)
+			layer.noErase()
+			controlSpin(data.parts.hair.inside,direction,0)
+			displayTrianglesFrontMerge(layer,data.parts.hair.inside,direction,0,33,0.5,0.0225,data.color.hair.insideFront,data.color.hair.insideFront,1)
+			/*controlSpin(data.parts.hair.reverseInside,direction,0)
+			displayTrianglesFrontMergeDown(layer,data.parts.hair.reverseInside,direction,0.5,33.5,0.1,0.1,-1,-1,1)*/
+			layer.erase(1,1)
 			layer.noFill()
 			layer.stroke(0)
 			layer.strokeWeight(3)
-			layer.line(-18.5,0,-19.5,20)
-			layer.line(18.5,0,19.5,20)
+			layer.line(-18,0,-19,20)
+			layer.line(18,0,19,20)
 			layer.strokeWeight(10)
-			layer.arc(0,0,44,44,-180,0)
+			layer.arc(0,0,43,43,-180,0)
 		break
 		case 78:
-			displayTrianglesBackMerge(layer,data.parts.hair.inside,direction,0,34,0.5,0.0225,data.color.hair.insideBack,data.color.hair.insideBack,1)
+			/*displayTrianglesBackMerge(layer,data.parts.hair.inside,direction,0,34,0.5,0.0225,data.color.hair.insideBack,data.color.hair.insideBack,1)
 			layer.erase()
 			layer.noFill()
 			layer.stroke(0)
@@ -3624,7 +3632,22 @@ function generateSprite(layer,type,direction){
 			layer.line(-18.5,0,-19.5,20)
 			layer.line(18.5,0,19.5,20)
 			layer.strokeWeight(10)
-			layer.arc(0,0,44,44,-180,0)
+			layer.arc(0,0,44,44,-180,0)*/
+			layer.fill(...data.color.hair.insideBack)
+			layer.stroke(...data.color.hair.insideBack)
+			layer.strokeWeight(1)
+			layer.arc(0,0,33,33,-180,0)
+			layer.line(-16.5,0,16.5,0)
+			displayTrianglesBackMerge(layer,data.parts.hair.inside,direction,0,33,0.5,0.025,data.color.hair.insideBack,data.color.hair.insideBack,1)
+			//controlSpin(data.parts.hair.reverseInside,direction,0)
+			displayTrianglesBackMerge(layer,data.parts.hair.reverseInside,direction,0.5,32.5,0.1,0.15,-1,-1,1)
+			layer.noFill()
+			layer.stroke(0)
+			layer.strokeWeight(3)
+			layer.line(-18,0,-19,20)
+			layer.line(18,0,19,20)
+			layer.strokeWeight(10)
+			layer.arc(0,0,43,43,-180,0)
 		break
 		case 79:
 			layer.fill(...data.color.hair.front)
@@ -3632,10 +3655,14 @@ function generateSprite(layer,type,direction){
 			layer.strokeWeight(1)
 			layer.arc(0,0,34,34,-180,0)
 			layer.line(-17,0,17,0)
-			controlSpin(data.parts.hair.main,direction,0)
-			displayTrianglesFrontMerge(layer,data.parts.hair.main,direction,0,34,0.5,0.025,data.color.hair.front,data.color.hair.front,1)
 			controlSpin(data.parts.hair.reverse,direction,0)
 			displayTrianglesFrontMergeDown(layer,data.parts.hair.reverse,direction,0.5,33.5,0.1,0.15,-1,-1,1)
+			layer.noErase()
+			controlSpin(data.parts.hair.main,direction,0)
+			displayTrianglesFrontMerge(layer,data.parts.hair.main,direction,0,34,0.5,0.025,data.color.hair.front,data.color.hair.front,1)
+			/*controlSpin(data.parts.hair.reverse,direction,0)
+			displayTrianglesFrontMergeDown(layer,data.parts.hair.reverse,direction,0.5,33.5,0.1,0.15,-1,-1,1)*/
+			layer.erase(1,1)
 			layer.noFill()
 			layer.stroke(0)
 			layer.strokeWeight(3)
@@ -3648,10 +3675,10 @@ function generateSprite(layer,type,direction){
 			layer.fill(...data.color.hair.back)
 			layer.stroke(...data.color.hair.back)
 			layer.strokeWeight(1)
-			layer.arc(0,0,35,34,-180,0)
-			layer.line(-17.5,0,17.5,0)
+			layer.arc(0,0,34,34,-180,0)
+			layer.line(-17,0,17,0)
 			displayTrianglesBackMerge(layer,data.parts.hair.main,direction,0,34,0.5,0.025,data.color.hair.back,data.color.hair.back,1)
-			controlSpin(data.parts.hair.reverse,direction,0)
+			//controlSpin(data.parts.hair.reverse,direction,0)
 			displayTrianglesBackMerge(layer,data.parts.hair.reverse,direction,0.5,33.5,0.1,0.15,-1,-1,1)
 			layer.noFill()
 			layer.stroke(0)
@@ -6147,6 +6174,7 @@ function setupCombatantGraphics(type){
 			}
 		break
 		case 12:
+			//mark menessa
 			graphics.combatant.push({
 				sprites:{detail:15,genAmount:0,animDirection:0},
 				parts:{},
@@ -6170,15 +6198,24 @@ function setupCombatantGraphics(type){
 
 			data.parts.hair={main:[],inside:[],reverse:[],reverseInside:[]}
 
-			for(let a=0,la=20;a<la;a++){
-				let zonal=[
+			/*for(let a=0,la=20;a<la;a++){
+				let scale=4.5+(lcos(a/la*360)>0.5?(-lcos(a/la*360)+0.5)*20:lcos(a/la*240+60)*-15)
+				let zonal=scale>0?[
 					[random(-180/la,0/la),random(-90/la,90/la)],
 					[random(-150/la,30/la),random(-90/la,90/la)]
+				]:[
+					[random(-180/la,-60/la),random(-90/la,90/la)],
+					[random(-150/la,-30/la),random(-90/la,90/la)]
 				]
-				zonal[0].push(zonal[0][0]+random(150,180)/la)
-				zonal[1].push(zonal[1][0]+random(90,120)/la)
-				let scale=4.5+(lcos(a/la*360)>0.5?(-lcos(a/la*360)+0.5)*20:lcos(a/la*240+60)*-15)
-				let bar=scale<0?[random(0.5,0.6),random(0.75,0.85)]:[random(0.4,0.5),random(0.6,0.7)]
+				if(scale>0){
+					zonal[0].push(zonal[0][0]+random(150,180)/la)
+					zonal[1].push(zonal[1][0]+random(90,120)/la)
+				}else{
+					zonal[0].push(zonal[0][0]+random(210,240)/la)
+					zonal[1].push(zonal[1][0]+random(150,180)/la)
+				}
+				//let bar=scale>0?[random(0.4,0.5),random(0.6,0.7)]:[random(0.5,0.6),random(0.75,0.85)]
+				let bar=[random(0.4,0.5),random(0.6,0.7)]
 				let init=(a+random(-0.1,0.1))/la*360
 				let width=random(180,240)+a%2*30
 				let mult=[
@@ -6212,14 +6249,23 @@ function setupCombatantGraphics(type){
 					)
 				}
 
-				zonal=[
-					[random(-180/la,-30/la),random(-60/la,60/la)],
-					[random(-150/la,0),random(-60/la,60/la)]
+				zonal=scale>0?[
+					[random(-180/la,-30/la),random(-90/la,90/la)],
+					[random(-150/la,0/la),random(-90/la,90/la)]
+				]:[
+					[random(-180/la,-90/la),random(-90/la,90/la)],
+					[random(-150/la,-60/la),random(-90/la,90/la)]
 				]
-				zonal[0].push(zonal[0][0]+random(180,210)/la)
-				zonal[1].push(zonal[1][0]+random(120,150)/la)
+				if(scale>0){
+					zonal[0].push(zonal[0][0]+random(180,210)/la)
+					zonal[1].push(zonal[1][0]+random(120,150)/la)
+				}else{
+					zonal[0].push(zonal[0][0]+random(240,270)/la)
+					zonal[1].push(zonal[1][0]+random(180,210)/la)
+				}
 				scale=1.5+(lcos(a/la*360)>0.5?(-lcos(a/la*360)+0.5)*20:lcos(a/la*240+60)*-15)
-				bar=scale<0?[random(0.5,0.6),random(0.75,0.85)]:[random(0.25,0.375),random(0.625,0.75)]
+				//bar=scale<0?[random(0.5,0.6),random(0.75,0.85)]:[random(0.25,0.375),random(0.625,0.75)]
+				bar=[random(0.4,0.5),random(0.6,0.7)]
 				init=(a+random(0.4,0.6))/la*360
 				width=random(180,240)+a%2*30
 				mult=[
@@ -6250,6 +6296,139 @@ function setupCombatantGraphics(type){
 						{spin:[init+zonal[1][0],init+zonal[1][2],init+zonal[0][0]*0.5+zonal[0][2]*0.5],y:[(scale-2)*bar[1],(scale-2)*bar[1],(scale-2)*bar[0]]},
 
 						{spin:[init+zonal[1][0],init+zonal[1][2],init+zonal[1][1]],y:[(scale-2)*bar[1],(scale-2)*bar[1],(scale-2)]}
+					)
+				}
+			}*/
+
+			let scale=[[],[]]
+			for(let a=0,la=20;a<la;a++){
+				scale[0].push(4+(lcos(a/la*360)>0.5?(-lcos(a/la*360)+0.5)*22:lcos(a/la*240+60)*-16))
+				scale[1].push(1+(lcos((a-0.5)/la*360)>0.5?(-lcos((a-0.5)/la*360)+0.5)*22:lcos((a-0.5)/la*240+60)*-16))
+			}
+			for(let a=0,la=20;a<la;a++){
+				if(scale[0][a]<0||scale[0][(a+1)%la]<0){
+					data.parts.hair.reverse.push({spin:[a/la*360,(a+1)/la*360,(a+0.5)/la*360],y:[scale[0][a],scale[0][(a+1)%la],0]})
+					/*data.parts.hair.reverse.push({spin:[a/la*360,(a+0.5)/la*360,a/la*360],y:[0,0,scale[0][a]]})
+					data.parts.hair.reverse.push({spin:[(a+1)/la*360,(a+0.5)/la*360,(a+1)/la*360],y:[0,0,scale[0][(a+1)%la]]})*/
+				}
+				if(scale[0][a]<0){
+					data.parts.hair.reverse.push({spin:[(a-0.5)/la*360,(a+0.5)/la*360,a/la*360],y:[0,0,scale[0][a]]})
+				}
+				if(scale[1][a]<0||scale[1][(a+1)%la]<0){
+					data.parts.hair.reverseInside.push({spin:[(a-0.5)/la*360,(a+0.5)/la*360,a/la*360],y:[scale[1][a],scale[1][(a+1)%la],0]})
+					/*data.parts.hair.reverseInside.push({spin:[a/la*360,(a+0.5)/la*360,a/la*360],y:[0,0,scale[1][a]]})
+					data.parts.hair.reverseInside.push({spin:[(a+1)/la*360,(a+0.5)/la*360,(a+1)/la*360],y:[0,0,scale[1][(a+1)%la]]})*/
+				}
+				if(scale[1][a]<0){
+					data.parts.hair.reverseInside.push({spin:[(a-1)/la*360,a/la*360,(a-0.5)/la*360],y:[0,0,scale[1][a]]})
+				}
+			}
+			for(let a=0,la=20;a<la;a++){
+				let scale=4+(lcos(a/la*360)>0.5?(-lcos(a/la*360)+0.5)*22:lcos(a/la*240+60)*-16)
+				let angle=scale>0?[
+					[random(-180/la,0/la),random(-90/la,90/la)],
+					[random(-150/la,30/la),random(-90/la,90/la)]
+				]:[
+					[random(-180/la,0/la),random(-90/la,90/la)],
+					[random(-120/la,30/la),random(-90/la,90/la)]
+				]
+				angle[0].push(angle[0][0]+random(150,180)/la)
+				if(scale>0){
+					angle[1].push(angle[1][0]+random(90,120)/la)
+				}else{
+					angle[1].push(angle[1][0]+random(60,90)/la)
+				}
+				let bar=scale>0?
+					[random(0.4,0.5),random(0.6,0.7)]:
+					[random(0.3,0.4),random(0.5,0.6),random(0.7,0.8)]
+				let init=(a+random(-0.1,0.1))/la*360
+				let width=random(180,240)+a%2*30
+				let mult=[
+					min(1,abs(scale)/(scale<0?5:10)+(scale<0?0.5:0.25)),
+					min(6/5,abs(scale)/(scale<0?5:10)+(scale<0?0.5:0.25))
+				]
+				angle=angle.map((set,index)=>set.map(num=>num*mult[index]))
+				if(scale>0){
+					data.parts.hair.main.push(
+						{spin:[a==3?45:(init-width/la),init,init+angle[0][0]],y:[0,0,scale*bar[0]]},
+						{spin:[init,a==17?-45:(init+width/la),init+angle[0][2]],y:[0,0,scale*bar[0]]},
+						{spin:[init+angle[0][0],init+angle[0][2],init],y:[scale*bar[0],scale*bar[0],0]},
+
+						{spin:[init+angle[0][0],init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[1][0]],y:[scale*bar[0],scale*bar[0],scale*bar[1]]},
+						{spin:[init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[0][2],init+angle[1][2]],y:[scale*bar[0],scale*bar[0],scale*bar[1]]},
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[0][0]*0.5+angle[0][2]*0.5],y:[scale*bar[1],scale*bar[1],scale*bar[0]]},
+
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[1][1]],y:[scale*bar[1],scale*bar[1],scale]}
+					)
+				}else if(scale<0){
+					scale=min(
+						4+(lcos((a-0.5)/la*360)>0.5?(-lcos((a-0.5)/la*360)+0.5)*22:lcos((a-0.5)/la*240+60)*-16),
+						4+(lcos((a+0.5)/la*360)>0.5?(-lcos((a+0.5)/la*360)+0.5)*22:lcos((a+0.5)/la*240+60)*-16)
+					)
+					data.parts.hair.main.push(
+						{spin:[init-width/la,init,init+angle[0][0]],y:[scale,scale,scale*(1-bar[0])]},
+						{spin:[init,init+width/la,init+angle[0][2]],y:[scale,scale,scale*(1-bar[0])]},
+						{spin:[init+angle[0][0],init+angle[0][2],init],y:[scale*(1-bar[0]),scale*(1-bar[0]),scale]},
+
+						{spin:[init+angle[0][0],init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[1][0]],y:[scale*(1-bar[0]),scale*(1-bar[0]),scale*(1-bar[1])]},
+						{spin:[init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[0][2],init+angle[1][2]],y:[scale*(1-bar[0]),scale*(1-bar[0]),scale*(1-bar[1])]},
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[0][0]*0.5+angle[0][2]*0.5],y:[scale*(1-bar[1]),scale*(1-bar[1]),scale*(1-bar[0])]},
+
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[1][1]],y:[scale*(1-bar[1]),scale*(1-bar[1]),scale*(1-bar[2])]}
+					)
+				}
+
+				scale=1+(lcos((a+0.5)/la*360)>0.5?(-lcos((a+0.5)/la*360)+0.5)*22:lcos((a+0.5)/la*240+60)*-16)
+				angle=scale>0?[
+					[random(-180/la,0/la),random(-90/la,90/la)],
+					[random(-150/la,30/la),random(-90/la,90/la)]
+				]:[
+					[random(-180/la,0/la),random(-90/la,90/la)],
+					[random(-120/la,30/la),random(-90/la,90/la)]
+				]
+				angle[0].push(angle[0][0]+random(150,180)/la)
+				if(scale>0){
+					angle[1].push(angle[1][0]+random(90,120)/la)
+				}else{
+					angle[1].push(angle[1][0]+random(60,90)/la)
+				}
+				bar=scale>0?
+					[random(0.4,0.5),random(0.6,0.7)]:
+					[random(0.3,0.4),random(0.5,0.6),random(0.7,0.8)]
+				init=(a+random(0.4,0.6))/la*360
+				width=random(180,240)+a%2*30
+				mult=[
+					min(1,abs(scale)/(scale<0?5:10)+(scale<0?0.5:0.25)),
+					min(6/5,abs(scale)/(scale<0?5:10)+(scale<0?0.5:0.25))
+				]
+				angle=angle.map((set,index)=>set.map(num=>num*mult[index]))
+				if(scale>0){
+					data.parts.hair.inside.push(
+						{spin:[a==3?54:(init-width/la),init,init+angle[0][0]],y:[0,0,scale*bar[0]]},
+						{spin:[init,a==16?-54:(init+width/la),init+angle[0][2]],y:[0,0,scale*bar[0]]},
+						{spin:[init+angle[0][0],init+angle[0][2],init],y:[scale*bar[0],scale*bar[0],0]},
+
+						{spin:[init+angle[0][0],init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[1][0]],y:[scale*bar[0],scale*bar[0],scale*bar[1]]},
+						{spin:[init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[0][2],init+angle[1][2]],y:[scale*bar[0],scale*bar[0],scale*bar[1]]},
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[0][0]*0.5+angle[0][2]*0.5],y:[scale*bar[1],scale*bar[1],scale*bar[0]]},
+
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[1][1]],y:[scale*bar[1],scale*bar[1],scale]}
+					)
+				}else if(scale<0){
+					scale=min(
+						1+(lcos(a/la*360)>0.5?(-lcos(a/la*360)+0.5)*22:lcos(a/la*240+60)*-16),
+						1+(lcos((a+1)/la*360)>0.5?(-lcos((a+1)/la*360)+0.5)*22:lcos((a+1)/la*240+60)*-16)
+					)
+					data.parts.hair.inside.push(
+						{spin:[init-width/la,init,init+angle[0][0]],y:[scale,scale,scale*(1-bar[0])]},
+						{spin:[init,init+width/la,init+angle[0][2]],y:[scale,scale,scale*(1-bar[0])]},
+						{spin:[init+angle[0][0],init+angle[0][2],init],y:[scale*(1-bar[0]),scale*(1-bar[0]),scale]},
+
+						{spin:[init+angle[0][0],init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[1][0]],y:[scale*(1-bar[0]),scale*(1-bar[0]),scale*(1-bar[1])]},
+						{spin:[init+angle[0][0]*0.5+angle[0][2]*0.5,init+angle[0][2],init+angle[1][2]],y:[scale*(1-bar[0]),scale*(1-bar[0]),scale*(1-bar[1])]},
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[0][0]*0.5+angle[0][2]*0.5],y:[scale*(1-bar[1]),scale*(1-bar[1]),scale*(1-bar[0])]},
+
+						{spin:[init+angle[1][0],init+angle[1][2],init+angle[1][1]],y:[scale*(1-bar[1]),scale*(1-bar[1]),scale*(1-bar[2])]}
 					)
 				}
 			}
@@ -8002,9 +8181,11 @@ function setupCombatantBackground(type,player,a,la,damage,layer){
 				break
 				case 'Menessa':
 					p1.position.y+=3-a*24
-					p1.parts.mouth++
-					p1.anim.mouth.y-=0.5
-					p1.spin.mouth-=3
+					p1.anim.mouth.y+=0.5
+					p1.spin.mouth+=3
+					//p1.parts.mouth++
+					//p1.anim.mouth.y-=0.5
+					//p1.spin.mouth-=3
 					p1.anim.legs=[
 						{top:9+a*15,bottom:18+a*24,length:{top:16.75,bottom:16.75}},
 						{top:12+a*15,bottom:18+a*6,length:{top:16.75,bottom:16.75}}
@@ -9348,6 +9529,8 @@ function setupBackground(type,layer){
                 layer.fill(200-50*a/la,225-50*a/la,250-50*a/la)
                 layer.rect(layer.width/2,a+0.5,layer.width,2)
             }
+			layer.fill(100,100,90)
+			layer.arc(layer.width*0.7,layer.height*0.825,1100,550,-180,0)
 			for(let a=0,la=400;a<la;a++){
 				b=random(0,180)
 				c=sqrt(random(0,600**2))
@@ -9358,9 +9541,12 @@ function setupBackground(type,layer){
 				layer.rect(0,0,random(60,80))
 				layer.pop()
 			}
-			for(let a=0,la=50;a<la;a++){
+			//for(let a=0,la=50;a<la;a++){
+			for(let a=0,la=80;a<la;a++){
 				layer.fill(random(100,120),120,120)
-				layer.ellipse(random(0,layer.width),layer.height*0.8+random(-5,5),random(20,40))
+				//layer.ellipse(random(0,layer.width),layer.height*0.8+random(-5,5),random(20,40))
+				let size=random(10,40)
+				layer.ellipse((a+random(0,3)-1)/la*layer.width,layer.height*0.8+random(-0.25,0.25)*size,size)
 			}
 			for(let a=0,la=layer.height/5;a<la;a++){
                 layer.fill(125-25*a/la,115-25*a/la,105-25*a/la)

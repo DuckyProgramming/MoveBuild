@@ -113,7 +113,7 @@ constants.status={
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
-        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail',
+        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn'
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -229,7 +229,7 @@ constants.status={
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
-        2,2,2,0,
+        2,2,2,0,2,0,
     ],
     /*
     0-none
@@ -354,7 +354,7 @@ constants.status={
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
-        2,2,3,2,
+        2,2,3,2,2,2,
     ]
     /*
     0-good
@@ -1125,6 +1125,10 @@ class combatant{
             break
             case 'Battle Dummy':
                 this.statusEffect('Currency',50)
+            break
+            case 'Mob Doctor':
+                this.statusEffect('Counter Poison Once Per Turn',2)
+                this.statusEffect('Counter Poison Once',2)
             break
         }
         //mark b
@@ -2411,7 +2415,7 @@ class combatant{
             case 212: case 229: case 242: case 246: case 247: case 251: case 252: case 270: case 271: case 274:
             case 282: case 295: case 305: case 309: case 332: case 341: case 355: case 369: case 370: case 371:
             case 372: case 373: case 377: case 378: case 399: case 412: case 424: case 426: case 434: case 437:
-            case 440: case 485: case 489: case 518: case 521: case 528:
+            case 440: case 485: case 489: case 518: case 521: case 528: case 548:
                 return this.battle.modded(57)?[
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2)
@@ -3225,7 +3229,7 @@ class combatant{
                         case 212: case 229: case 242: case 246: case 247: case 251: case 252: case 270: case 271: case 274:
                         case 282: case 295: case 304: case 305: case 309: case 332: case 341: case 355: case 369: case 370:
                         case 371: case 372: case 373: case 377: case 378: case 399: case 412: case 424: case 426: case 434:
-                        case 437: case 485: case 489: case 518: case 528:
+                        case 437: case 485: case 489: case 518: case 528: case 548:
                             if(this.battle.modded(57)){
                                 for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                     if(
@@ -3463,7 +3467,7 @@ class combatant{
                     case 270: case 271: case 274: case 282: case 295: case 304: case 305: case 309: case 331: case 332:
                     case 341: case 355: case 363: case 369: case 370: case 371: case 372: case 373: case 377: case 378:
                     case 399: case 412: case 424: case 426: case 434: case 437: case 440: case 485: case 489: case 518:
-                    case 521: case 528:
+                    case 521: case 528: case 548:
                         if(this.battle.modded(57)){
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(this.targetTile[b].tilePosition.x>=0){
@@ -4021,7 +4025,7 @@ class combatant{
                 if(this.battle.relicManager.hasRelic(486,userCombatant.id)){
                     this.clearDefenseBuff()
                 }
-                if(this.spec.includes(31)&&this.battle.modded(28)){
+                if(this.spec.includes(31)&&this.battle.modded(282)){
                     damage=max(min(damage,1),damage-4)
                 }
             }
@@ -4623,6 +4627,9 @@ class combatant{
                 if(this.battle.modded(9)&&this.team>0&&this.team<=this.battle.players&&damage>10){
                     this.battle.drop(this.id,findName('Concussion',types.card),0,constants.playerNumber+1)
                 }
+                if(this.battle.modded(283)&&this.team>0&&this.team<=this.battle.players&&damage>10){
+                    this.status.main[31]+=2
+                }
                 if(this.status.main[285]>0&&this.block<=0){
                     this.status.main[285]=0
                 }
@@ -4946,6 +4953,13 @@ class combatant{
                                     this.battle.turnManager.auxiliary=true
                                     this.battle.turnManager.turnsBack.push(new turn(0,this.battle,31,[this.status.main[1066]],this.id,false))
                                 }
+                                if(this.status.main[1134]>0&&distance>=0&&distance<=1){
+                                    this.battle.turnManager.turnsBack.push(new turn(3,this.battle,0,0,this.id,false))
+                                    this.battle.turnManager.turnsBack[this.battle.turnManager.turnsBack.length-1].target=[user]
+                                    this.battle.turnManager.auxiliary=true
+                                    this.battle.turnManager.turnsBack.push(new turn(0,this.battle,372,[this.status.main[1134]],this.id,false))
+                                    this.status.main[1134]=0
+                                }
                             }else{
                                 if(this.status.main[1]>0&&distance>=0&&distance<=1){
                                     this.battle.turnManager.turns.splice(1,0,new turn(3,this.battle,0,0,this.id,false))
@@ -5114,6 +5128,12 @@ class combatant{
                                     this.battle.turnManager.turns.splice(1,0,new turn(3,this.battle,0,0,this.id,false))
                                     this.battle.turnManager.turns[1].target=[user]
                                     this.battle.turnManager.turns.splice(2,0,new turn(0,this.battle,31,[this.status.main[1066]],this.id,false))
+                                }
+                                if(this.status.main[1134]>0&&distance>=0&&distance<=1){
+                                    this.battle.turnManager.turns.splice(1,0,new turn(3,this.battle,0,0,this.id,false))
+                                    this.battle.turnManager.turns[1].target=[user]
+                                    this.battle.turnManager.turns.splice(2,0,new turn(0,this.battle,372,[this.status.main[1134]],this.id,false))
+                                    this.status.main[1134]=0
                                 }
                             }
                         }
@@ -7610,6 +7630,7 @@ class combatant{
                     case 1129: this.statusEffect('Intangible',this.status.main[this.status.ticker[a]]);this.status.next[findList('Intangible Cycle 3 3',this.status.name)]+=this.status.main[this.status.ticker[a]]; break
                     case 1130: this.miniStatus('Intangible Cycle 3 1',this.status.main[this.status.ticker[a]]); break
                     case 1131: this.miniStatus('Intangible Cycle 3 2',this.status.main[this.status.ticker[a]]); break
+                    case 1135: this.miniStatus('Counter Poison Once',this.status.main[this.status.ticker[a]]); break
                 }
                 //mark tick
                 if(this.status.behavior[this.status.ticker[a]]==6

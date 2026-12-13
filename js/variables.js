@@ -300,6 +300,7 @@ types={
         {name:'Hunterbob',life:100,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:303,effect:[22,2]}],description:`8 years of shooting ducks`},
         {name:'Battle Dummy',life:80,behavior:28,spec:[],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Literally doesn't attack`},
         {name:'Elite Dummy',life:160,behavior:28,spec:[18],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`No proven training effect`},
+        {name:'Mob Doctor',life:72,behavior:1,spec:[1],move:{type:0,speed:1},attack:[{type:548,effect:[4]},{type:549,effect:[5,1]}],description:`Plague doctor`},
         //mark enemy
 
         {name:'Prisoner Informant',life:28,behavior:1,spec:[22],move:{type:0,speed:1},attack:[{type:96,effect:[5]},{type:97,effect:[5]},{type:4,effect:[10]}],description:`Whose side is he on?`},
@@ -1061,6 +1062,8 @@ types={
         {name:'2 Tile Strike / Safety',class:1},
         {name:'Titanite Toss',class:1},
         {name:'Statusing Shotgun',class:1},
+        {name:'Push / Mortal',class:1},
+        {name:'All Enemy Heal / Strengthen',class:4},
 
         //mark attack
     ],relic:[
@@ -2726,6 +2729,14 @@ types={
                 [{type:[]},{type:[]},{type:[]},{type:[]},{type:-1}],
                 [{type:[]},{type:[]},{type:[]},{type:[]},{type:[]}],
                 [{type:-1},{type:[]},{type:-1},{type:-1},{type:[]}],
+            ],
+        },{
+            name:'B 5',
+            map:[
+                [{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[]},{type:-1}],
+                [{type:[]},{type:[]},{type:[]},{type:[]},{type:[]}],
+                [{type:-1},{type:-1},{type:[]},{type:-1},{type:[]}],
             ],
         },{
             name:'Trapzoid 5',
@@ -4505,6 +4516,17 @@ types={
             player:{position:[[{x:3,y:3}],[{x:2,y:3},{x:3,y:2}]]},
             enemy:[
                 {position:{x:2,y:2},name:'Duck'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['B 5'],class:0,world:-1,
+            name:'Mob Doctor',
+            player:{position:[[{x:1,y:0}],[{x:0,y:1},{x:2,y:0}]]},
+            enemy:[
+                {position:{x:4,y:3},name:'Mob Doctor'},
+                {position:{x:2,y:3},name:'Slippery Gangster'},
             ],reinforce:[
             ],assaultReinforce:[
             ],ally:[
@@ -9775,6 +9797,7 @@ When they are hit, their armor decreases by 1.`,
         {name:'Battle Dummy',desc:'You Cannot Gain Strength'},//280
         {name:'Elite Dummy',desc:'You Cannot Gain Dexterity'},
         {name:'Hunterbob',desc:'Deal 4 Less Damage to Ducks'},
+        {name:'Mob Doctor',desc:'Taking More Than 10 Damage Gives You 2 Poison'},
 
         //mark mod
     ],deckmode:[

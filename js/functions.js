@@ -1459,6 +1459,8 @@ function intentDescription(attack,user,info){
 			case 544: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Smite${pl(attack.effect[1])} to Your Hand\nRange 1-2`
 			case 545: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nAdd ${info?attack.effect[1]:`?`} Safet${attack.effect[1]!=1?`ies`:`y`} to Your Hand\nRange 1-2`
 			case 547: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`}-${info?calculateIntent(attack.effect[1],user,14):`?`}*Range Damage\nAdd ${info?attack.effect[2]:'?'} ${info?attack.effect[3].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[2])}\nRange 1-6\nNo Movement`
+			case 548: return `Apply ${info?attack.effect[0]:`?`} Poison\nPush 1 Tile\nRange 1-1`
+			case 549: return `Heal ${info?calculateIntent(attack.effect[0],user,4):`?`} Health\nand Apply ${info?attack.effect[1]:`?`} Strength\nto All Enemies`
 
 			//mark desc
 			/*
@@ -3076,20 +3078,38 @@ function viewColors(){
 }
 //mark view
 function checkDupes(){
+	let setName=['Cards','Relics','Events']
+	let sets=[[],[],[]]
 	for(let a=0,la=types.card.length;a<la;a++){
 		for(let b=a+1,lb=types.card.length;b<lb;b++){
 			if(types.card[a].name==types.card[b].name&&types.card[a].name.length>0&&a!=b){
-				console.log(types.card[a].name)
+				sets[0].push(types.card[a].name)
 			}
 		}
 	}
 	for(let a=0,la=types.relic.length;a<la;a++){
 		for(let b=a+1,lb=types.relic.length;b<lb;b++){
 			if(types.relic[a].name==types.relic[b].name&&types.relic[a].name.length>0&&a!=b&&types.relic[a].mtg==types.relic[b].mtg){
-				console.log(types.relic[a].name)
+				sets[1].push(types.relic[a].name)
 			}
 		}
 	}
+	for(let a=0,la=types.event.length;a<la;a++){
+		for(let b=a+1,lb=types.event.length;b<lb;b++){
+			if(types.event[a].name==types.event[b].name){
+				sets[2].push(types.event[a].name)
+			}
+		}
+	}
+	let total=sets.filter(set=>set.length>0).length
+	sets.forEach((set,index)=>{
+		if(set.length>0){
+			if(total>=2){
+				print(`${setName[index]}:`)
+			}
+			set.forEach(item=>print(item))
+		}
+	})
 }
 function checkDupeBaseLevels(){
 	for(let a=0,la=types.card.length;a<la;a++){

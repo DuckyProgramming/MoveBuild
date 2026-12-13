@@ -69890,7 +69890,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Safe\nMoment',rarity:-1,list:-8,
+        name:'Dangerous\nMoment',rarity:-1,list:-8,
         levels:[
             {effect:[5,2],attack:9114,cost:0,target:[0],spec:[1],class:2},
             {effect:[8,3],attack:9114,cost:0,target:[0],spec:[1],class:2},
@@ -69974,7 +69974,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Frying\nPan',rarity:-1,list:-8,
+        name:'Frying\nBan',rarity:-1,list:-8,
         levels:[
             {effect:[10,20],attack:2580,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[15,30],attack:2580,cost:1,target:[2,1,1],spec:[0],class:1},

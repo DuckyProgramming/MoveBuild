@@ -311,6 +311,11 @@ class card{
                     this.spec.splice(this.spec.indexOf(5),1)
                 }
             }
+            if(this.additionalSpec.includes(-5)){
+                if(this.spec.includes(0)){
+                    this.spec.splice(this.spec.indexOf(0),1)
+                }
+            }
             if(doubles>0){
                 for(let a=0,la=doubles;a<la;a++){
                     this.doubleBoth()

@@ -566,7 +566,7 @@ combatant.prototype.display=function(){
                                     [-2.4,0.2],
                                     [-2.4,2],
                                     [-2,3.6],
-                                    [-1.5,5],
+                                    [-1.55,5],
                                     [-1.1,6],
                                     [-0.55,6.7],
                                     [0,6.7],
@@ -595,12 +595,19 @@ combatant.prototype.display=function(){
                                     [-2.1,3.2],
                                     [-0.8,6.7],
                                     [0,6.7],*/
-                                    [-2.1,0.2],
+                                    /*[-2.1,0.2],
                                     [-2.1,2],
                                     [-1.75,3.6],
                                     [-1.3,5],
                                     [-0.85,6],
                                     [-0.4,6.7],
+                                    [0,6.7],*/
+                                    [-2.1,0.2],
+                                    [-2.1,2],
+                                    [-1.75,3.6],
+                                    [-1.35,5],
+                                    [-0.95,6],
+                                    [-0.5,6.7],
                                     [0,6.7],
                                 ]
                                 for(let a=0,la=pos.length-1;a<la;a++){
@@ -17369,7 +17376,7 @@ combatant.prototype.display=function(){
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*3-lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*3+lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*9,-50)
                 }
-                if((this.name=='Trenchcoat'||this.name=='Trenchcoat Gunner'||this.name=='Corrupt Detective'||this.name=='PhD'||this.name=='Junkie'||this.name=='L'||this.name=='Archivist'||this.name=='Rebel Negotiator'||this.name=='Psychologist'||this.name==='Caporegime'||this.name=='Hunterbob')&&this.trigger.display.coat){
+                if((this.name=='Trenchcoat'||this.name=='Trenchcoat Gunner'||this.name=='Corrupt Detective'||this.name=='PhD'||this.name=='Junkie'||this.name=='L'||this.name=='Archivist'||this.name=='Rebel Negotiator'||this.name=='Psychologist'||this.name==='Caporegime'||this.name=='Hunterbob'||this.name=='Mob Doctor')&&this.trigger.display.coat){
                     this.layer.fill(...this.flashColor(this.color.coat),this.fade*this.fades.coat)
                     this.layer.noStroke()
                     if(lcos(this.anim.direction)<0.5){
@@ -17957,6 +17964,18 @@ combatant.prototype.display=function(){
                     this.layer.rect(lsin(this.anim.direction)*16+lcos(this.anim.direction)*-5,-77.25,4*lcos(this.anim.direction),1)
                     this.layer.rect(lsin(this.anim.direction)*16+lcos(this.anim.direction)*5,-77.25,4*lcos(this.anim.direction),1)
                 }
+                if(this.name=='Mob Doctor'&&this.trigger.display.glasses&&lcos(this.anim.direction)>0){
+                    this.layer.fill(this.color.glasses[1][0],this.color.glasses[1][1],this.color.glasses[1][2],this.fade*this.fades.glasses/5)
+                    this.layer.stroke(this.color.glasses[0][0],this.color.glasses[0][1],this.color.glasses[0][2],this.fade*this.fades.glasses)
+                    this.layer.strokeWeight(0.5)
+                    this.layer.rect(lsin(this.anim.direction)*15+lcos(this.anim.direction)*-4,-76,4*lcos(this.anim.direction),2,1)
+                    this.layer.rect(lsin(this.anim.direction)*15+lcos(this.anim.direction)*4,-76,4*lcos(this.anim.direction),2,1)
+                    this.layer.line(lsin(this.anim.direction)*15+lcos(this.anim.direction)*2,-76,lsin(this.anim.direction)*15-lcos(this.anim.direction)*2,-76)
+                    this.layer.line(lsin(this.anim.direction)*15-lcos(this.anim.direction)*6,-76,lsin(this.anim.direction)*15-lcos(this.anim.direction)*7,-76)
+                    this.layer.line(lsin(this.anim.direction)*15-lcos(this.anim.direction)*7,-76,lsin(this.anim.direction)*15-lcos(this.anim.direction)*9,-76.5)
+                    this.layer.line(lsin(this.anim.direction)*15+lcos(this.anim.direction)*6,-76,lsin(this.anim.direction)*15+lcos(this.anim.direction)*7,-76)
+                    this.layer.line(lsin(this.anim.direction)*15+lcos(this.anim.direction)*7,-76,lsin(this.anim.direction)*15+lcos(this.anim.direction)*9,-76.5)
+                }
                 if((this.name=='Gangster'||this.name=='Batter'||this.name=='Gangster Gunner'||this.name=='Sharpshot'||this.name=='Gangster Machinegunner'||this.name=='Gangster Machinegunner Informant')&&this.trigger.display.hat){
                     this.layer.stroke(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade)
                     this.layer.fill(this.color.hat[0],this.color.hat[1],this.color.hat[2],this.fade)
@@ -18391,8 +18410,17 @@ combatant.prototype.display=function(){
                 }
                 if(this.name=='Medic'&&this.trigger.display.mask&&lcos(this.anim.direction)>0){
                     this.layer.noStroke()
-                    this.layer.fill(this.flashColor(this.color.mask)[0],this.flashColor(this.color.mask)[1],this.flashColor(this.color.mask)[2],this.fade*this.fades.mask)
+                    //this.layer.fill(this.flashColor(this.color.mask)[0],this.flashColor(this.color.mask)[1],this.flashColor(this.color.mask)[2],this.fade*this.fades.mask)
+                    this.layer.fill(...this.flashColor(this.color.mask),this.fade*this.fades.mask)
                     this.layer.rect(lsin(this.anim.direction)*14,-72,12*lcos(this.anim.direction),6,2)
+                }
+                if(this.name=='Mob Doctor'&&this.trigger.display.mask&&lcos(this.anim.direction)>0){
+                    this.layer.noStroke()
+                    this.layer.fill(...this.flashColor(this.color.mask[0]),this.fade*this.fades.mask)
+                    this.layer.rect(lsin(this.anim.direction)*14,-72,12*lcos(this.anim.direction),5,2)
+                    this.layer.fill(...this.flashColor(this.color.mask[1]),this.fade*this.fades.mask)
+                    //this.layer.rect(lsin(this.anim.direction)*14,-72,12*lcos(this.anim.direction),2,2)
+                    this.layer.rect(lsin(this.anim.direction)*14,-72,12*lcos(this.anim.direction),2,1)
                 }
                 if(this.name=='Smith'&&this.trigger.display.apron&&lcos(this.anim.direction)>0){
                     this.layer.noStroke()
@@ -18487,12 +18515,15 @@ combatant.prototype.display=function(){
                     }
                 }
                 if(this.name=='Dimension Wanderer'&&this.trigger.display.circlet){
-                    this.layer.fill(0,this.fade)
+                    //this.layer.fill(0,this.fade)
+                    this.layer.fill(...this.flashColor(this.color.circlet[0]),this.fade*this.fades.circlet)
                     this.layer.rect(0,-92,24,2)
                     if(lcos(this.anim.direction)>0){
-                        this.layer.fill(220,220,210,this.fade)
+                        //this.layer.fill(220,220,210,this.fade)
+                        this.layer.fill(...this.flashColor(this.color.circlet[1]),this.fade*this.fades.circlet)
                         this.layer.quad(-3*lcos(this.anim.direction)+12*lsin(this.anim.direction),-95,12*lsin(this.anim.direction),-90,3*lcos(this.anim.direction)+12*lsin(this.anim.direction),-95,12*lsin(this.anim.direction),-100)
-                        this.layer.fill(0,this.fade)
+                        //this.layer.fill(0,this.fade)
+                        this.layer.fill(...this.flashColor(this.color.circlet[2]),this.fade*this.fades.circlet)
                         this.layer.quad(-2*lcos(this.anim.direction)+12*lsin(this.anim.direction),-95,12*lsin(this.anim.direction),-92,2*lcos(this.anim.direction)+12*lsin(this.anim.direction),-95,12*lsin(this.anim.direction),-98)
                     }
                 }
@@ -18508,6 +18539,18 @@ combatant.prototype.display=function(){
                             this.layer.fill(...this.flashColor(this.color.circlet[1]),this.fade*this.shocks[1][a][1])
                             this.layer.triangle(lsin(this.shocks[1][a][0])+12*lsin(this.anim.direction),lcos(this.shocks[1][a][0])-95,-lsin(this.shocks[1][a][0])+12*lsin(this.anim.direction),-lcos(this.shocks[1][a][0])-95,-lcos(this.shocks[1][a][0])*6+12*lsin(this.anim.direction),lsin(this.shocks[1][a][0])*6-95)
                         }
+                    }
+                }
+                if(this.name=='Mob Doctor'&&this.trigger.display.circlet){
+                    this.layer.fill(...this.flashColor(this.color.circlet[0]),this.fade*this.fades.circlet)
+                    this.layer.quad(-14,-87,14,-87,14.5,-85,-14.5,-85)
+                    if(lcos(this.anim.direction)>0){
+                        this.layer.fill(...this.flashColor(this.color.circlet[2]),this.fade*this.fades.circlet)
+                        this.layer.ellipse(14.25*lsin(this.anim.direction),-86,6*lcos(this.anim.direction),6)
+                        this.layer.fill(...this.flashColor(this.color.circlet[1]),this.fade*this.fades.circlet)
+                        this.layer.ellipse(14.25*lsin(this.anim.direction),-86,5*lcos(this.anim.direction),5)
+                        this.layer.fill(...this.flashColor(this.color.circlet[2]),this.fade*this.fades.circlet)
+                        this.layer.ellipse(14.25*lsin(this.anim.direction),-86,2*lcos(this.anim.direction),2)
                     }
                 }
                 if(this.name=='Mailman'&&this.trigger.display.hat){

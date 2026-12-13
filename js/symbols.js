@@ -12627,6 +12627,25 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.fill(150,175,200,fade)
             layer.triangle(0,6,-3,-3,3,-3)
         break
+        case 1134:
+            layer.fill(150,255,100,fade)
+            layer.arc(0,0,8,8,-30,210)
+            layer.quad(0,0,constants.sqrt3*2,-2,0,-2/(2-constants.sqrt3),-constants.sqrt3*2,-2)
+            layer.fill(255,50,50,fade)
+            layer.triangle(-5,-4,-5,-0.5,6,-2.25)
+            layer.triangle(5,4,5,-0.5,-6,2.25)
+            layer.quad(-9,0,-8,-2,-7,0,-8,2)
+        break
+        case 1135:
+            layer.fill(150,255,100,fade)
+            layer.arc(0,0,8,8,-30,210)
+            layer.quad(0,0,constants.sqrt3*2,-2,0,-2/(2-constants.sqrt3),-constants.sqrt3*2,-2)
+            layer.fill(255,50,50,fade)
+            layer.triangle(-5,-4,-5,-0.5,6,-2.25)
+            layer.triangle(5,4,5,-0.5,-6,2.25)
+            layer.quad(-9,0,-8,-2,-7,0,-8,2)
+            layer.triangle(-1,4.5,1,4.5,0,6)
+        break
 
     }
     //mark s
@@ -19601,6 +19620,26 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.triangle(0,-3.5,-3,-3.5,-3,-6.5)
             layer.triangle(0,3.5,-3,3.5,-3,6.5)
         break
+        case 548:
+            layer.fill(150,255,100,fade)
+            layer.arc(0,0,8,8,-30,210)
+            layer.quad(0,0,constants.sqrt3*2,-2,0,-2/(2-constants.sqrt3),-constants.sqrt3*2,-2)
+            layer.fill(0,fade)
+            layer.ellipse(-1.5,-0.5,1.5)
+            layer.ellipse(1.5,-0.5,1.5)
+            layer.fill(255,50,50,fade)
+            layer.rect(-3,0,4,3)
+            layer.triangle(6,0,-1,-4,-1,4)
+        break
+        case 549:
+            layer.fill(255,100,100,fade)
+            layer.rect(0,0,3,12)
+            layer.rect(0,0,12,3)
+            layer.fill(255,50,50,fade)
+            layer.triangle(0,-6,-3,3,3,3)
+            layer.rect(0,4,6,1)
+            layer.ellipse(0,9,3,3)
+        break
 
     }
     //mark i
@@ -19636,7 +19675,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             case 452: case 457: case 458: case 463: case 464: case 466: case 467: case 471: case 472: case 473:
             case 477: case 485: case 486: case 489: case 491: case 492: case 495: case 497: case 501: case 504:
             case 505: case 509: case 510: case 512: case 529: case 539: case 542: case 543: case 544: case 545:
-            case 546:
+            case 546: case 548:
                 layer.text(effect[0],0,0)
             break
             case 20: case 31: case 47: case 59: case 66: case 69: case 97: case 99: case 103: case 133:
@@ -19672,7 +19711,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             case 478: case 479: case 480: case 481: case 482: case 483: case 484: case 487: case 490: case 493:
             case 496: case 498: case 500: case 502: case 503: case 506: case 511: case 513: case 514: case 516:
             case 517: case 521: case 522: case 523: case 524: case 525: case 526: case 527: case 530: case 531:
-            case 533: case 541: case 547:
+            case 533: case 541: case 547: case 549:
                 layer.text(`${effect[0]}|${effect[1]}`,0,0)
             break
             case 21:

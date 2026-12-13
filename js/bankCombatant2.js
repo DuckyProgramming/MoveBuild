@@ -4338,7 +4338,8 @@ combatant.prototype.setupGraphics=function(direction){
                     this.color={skin:{head:[200,195,185],body:[15,20,15],legs:[10,15,10],arms:[190,185,175]},eye:{back:[255,250,225],front:[255,250,225],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
                     this.color.skin.upperBody=[195,190,180]
                     this.color.diamond=[255,255,250]
-                    this.color.circlet=[[40,35,30],[220,220,210],[0,0,0]]
+                    //this.color.circlet=[[40,35,30],[220,220,210],[0,0,0]]
+                    this.color.circlet=[[0,0,0],[220,220,210],[0,0,0]]
                     this.fades.diamond=1
                     this.fades.circlet=1
                     this.trigger.display.diamond=true
@@ -4886,6 +4887,21 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.hat=true
                     this.trigger.display.moustache=true
                     this.trigger.display.tie=true
+                break
+                case 'Mob Doctor':
+                    this.color={skin:{head:[240,220,180],body:[80,60,80],legs:[75,55,75],arms:[235,235,235]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.mask=[[120,100,120],[110,90,110]]
+                    this.color.circlet=[[15,10,15],[225,225,225],[5,5,5]]
+                    this.color.coat=[240,240,240]
+                    this.color.glasses=[[40,40,40],[255,255,255]]
+                    this.fades.mask=1
+                    this.fades.circlet=true
+                    this.fades.coat=1
+                    this.fades.glasses=1
+                    this.trigger.display.mask=true
+                    this.trigger.display.circlet=true
+                    this.trigger.display.coat=true
+                    this.trigger.display.glasses=true
                 break
                 default:
                     this.color={skin:{head:[240,220,180],body:[95,95,95],legs:[90,90,90],arms:[100,100,100]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}

@@ -268,7 +268,7 @@ turn.prototype.update=function(){
                         this.remove=true
                     }
                 break
-                case 3: case 7: case 35: case 98: case 196: case 252: case 399: case 485: case 486:
+                case 3: case 7: case 35: case 98: case 196: case 252: case 399: case 485: case 486: case 548:
                     if(this.timer==1&&this.targetDistance>1){
                         this.userCombatant.startAnimation(0)
                     }else if(this.timer==15*this.targetDistance-14){
@@ -294,6 +294,9 @@ turn.prototype.update=function(){
                             break
                             case 485: case 486:
                                 this.targetCombatant.statusEffect('Mortal',this.effect[0])
+                            break
+                            case 548:
+                                this.targetCombatant.statusEffect('Poison',this.effect[0])
                             break
                             default:
                                 this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -478,7 +481,7 @@ turn.prototype.update=function(){
                 case 18: case 25: case 26: case 43: case 46: case 63: case 70: case 109: case 159: case 167:
                 case 169: case 170: case 174: case 177: case 197: case 207: case 210: case 216: case 220: case 228:
                 case 281: case 289: case 294: case 296: case 300: case 345: case 349: case 356: case 413: case 421:
-                case 423: case 432: case 450: case 461: case 462: case 466: case 467: case 478: case 492:
+                case 423: case 432: case 450: case 461: case 462: case 466: case 467: case 478: case 492: case 549:
                     if(variants.nobasicanim){
                         this.selfCall(5)
                         this.remove=true

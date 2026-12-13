@@ -510,7 +510,7 @@ while you enjoy some well-earned rest.`,
 Looks like nobody's used it for a long time.
 Despite that, it appears to be in good condition.
 You might still be able to use it for its intended purpose.`,
-                option:['Use it','Take Tools','Leave'],
+                    option:['Use it','Take Tools','Leave'],
                 optionDesc:['','',''],
                 link:[1,2,3],
             },{
@@ -4039,7 +4039,7 @@ Taking the job is too risky.`,
             },
         ],
     },{
-        name:'Mount Hinokizuka',id:121,list:0,
+        name:'Hinokizuka',id:121,list:-1,
         pages:[
             {
                 desc:
@@ -5037,7 +5037,7 @@ Nothing much you'll remember, though.`,
             },
         ],
     },{
-        name:'Against the Machine',id:153,list:0,
+        name:'Inside the Machine',id:153,list:-1,
         pages:[
             {
                 desc:
@@ -5117,7 +5117,7 @@ After a few hours, you decide to part ways.`,
             },
         ],
     },{
-        name:'Pretentious Designer',id:156,list:0,
+        name:'Pretentious Pieces',id:156,list:-1,
         pages:[
             {
                 desc:
@@ -5348,7 +5348,7 @@ the radioactivity as possible.`,
             },
         ],
     },{
-        name:'Mob Doctor',id:163,list:0,
+        name:'Mobjustice',id:163,list:-1,
         pages:[
             {
                 desc:
@@ -5570,7 +5570,7 @@ The ducks return to carry more rocks.`,
             },
         ],
     },{
-        name:'Property Requirements',id:170,list:0,
+        name:'Property Requirements',id:170,list:-1,
         pages:[
             {
                 desc:
@@ -6120,7 +6120,7 @@ You capture him without incident.`,
             },
         ],
     },{
-        name:'Local Informants',id:184,list:0,
+        name:'Vocal Informants',id:184,list:-1,
         pages:[
             {
                 desc:
@@ -6367,7 +6367,7 @@ How do you intend to proceed?`,
             },
         ],
     },{
-        name:'Failed Siege',id:190,list:0,
+        name:'Prisoner Exchange',id:190,list:-1,
         pages:[
             {
                 desc:
@@ -6511,7 +6511,7 @@ Eventually you'll get to eating them.`,
             },
         ],
     },{
-        name:'Admiralic Visit',id:192,list:0,
+        name:'Admiralic Envoy',id:192,list:-1,
         pages:[
             {
                 desc:
@@ -7228,7 +7228,7 @@ of purification to assist you in controlling it?`,
             },
         ],
     },{
-        name:'Overdue Taxes',id:213,list:0,
+        name:'Tax Issues',id:213,list:-1,
         pages:[
             {
                 desc:
@@ -7488,7 +7488,7 @@ Taking the job is just too risky.`,
             },
         ],
     },{
-        name:'End of the Season',id:221,list:0,
+        name:'End of an Era',id:221,list:-1,
         pages:[
             {
                 desc:
@@ -8021,7 +8021,7 @@ each holding a shotgun. You're trapped.`,
             },
         ],
     },{
-        name:'Dying Duck',id:235,list:0,
+        name:'Dying Duck',id:235,list:-1,
         pages:[
             {
                 desc:
@@ -9991,7 +9991,7 @@ Taking a step inside, you barely stop yourself before
 stepping on a bed of nails. In fact, the inside seems to
 full of nothing but nails, haphazardly coating the floors.`,
                 option:['Wipe Away the Nails','Collect the Nails','Step Carefully','Leave'],
-                optionDesc:['Remove a Card, Become Cursed - Minor Injury','Fill All Item Slots With Nail Items','Add 3 Colorless Cards, Become Cursed - Injury',''],
+                optionDesc:['Remove a Card, Become Cursed - Minor Injury','Fill All Item Slots With Nails Items','Add 3 Colorless Cards, Become Cursed - Injury',''],
                 link:[1,2,3,4],
             },{
                 desc:
@@ -11418,7 +11418,7 @@ Not interested in using it, you toss it out.`,
             },
         ],
     },{
-        name:'Waste Dump',id:319,list:0,
+        name:'Waste Disposal System',id:319,list:-1,
         pages:[
             {
                 desc:
@@ -11493,6 +11493,562 @@ Still, it looks like you'll receive some punishment.`,
                 desc:
 `Your attempt to defend yourself goes poorly fast.
 You're found guilty on all charges.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Mob Offer',id:321,list:-1,
+        pages:[
+            {
+                desc:
+`You run into what seems to be a normal doctor,
+but it takes you only a few minutes to realize he's the
+one the gangsters rely on for treatment.
+He doesn't recognize you and asks what you're in for,
+but you can tell who he is, loud and clear.`,
+                option:['Treatment','Bioengineering','Kill Him'],
+                optionDesc:['Lose 25 Currency, Heal 15 Health','Lose 25 Currency, Gain 4 Max Health','Gain 25 Currency'],
+                link:[1,2,3],
+            },{
+                desc:`Despite working for the mob, the doctor knows his stuff.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The operation is quite advanced, but the doctor
+sticks by his word and finishes the job.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't want to risk treatment from this doctor,
+so you take him out when you get the chance.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Diseased Duck',id:322,list:0,
+        pages:[
+            {
+                desc:
+`You find a duck on the side of the road, rolling around.
+A friend of his is with him, trying to help him move.
+He has some pills with him, but they don't seem to be helping.
+With a raspy, weak voice, he asks you to help take him to a doctor.
+He's looks heavy and unsafe to touch, however.`,
+                option:['Get Him Medical Help','Steal His Medication','Attack Him'],
+                optionDesc:['Heal to Full, Gain 200 Currency, Become Cursed - Sickly','Fill All Item Slots With Duck Pills Items','Start Fight'],
+                link:[1,2,-2],
+            },{
+                desc:
+`You bring him to the hospital, and he thanks you with some money.
+But you think you might've caught something from him...`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Leaving him to suffer, you sneakily grab some pills.
+You don't feel great, but the mission won't wait.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Overdue Taxes',id:323,list:0,
+        pages:[
+            {
+                desc:
+`The collectors have finally caught up to you.
+When you return home, you find a deep stack of
+paperwork waiting, all of which is for your taxes.`,
+                option:['Pay Taxes','Evade Taxes','Declare Bankruptcy'],
+                optionDesc:['Lose 1000 Currency, Remove 3 Cards','Remove 3 Random Cards','Become Cursed - Disenfranchised'],
+                link:[1,2,3],
+            },{
+                desc:
+`You begrudgingly pay your taxes.
+That's a huge sum out of your pocket,
+but it's also a huge responsibility gone.`,
+                option:['Pay Up'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`After some hours of forging documents,
+you manage to fake your way around paying.`,
+                option:[`Don't Pay Up`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You throw out the papers and instead fill
+out a bankruptcy form, exempting you from taxes.
+But the legal consequences will soon catch up to you...`,
+                option:[`Don't Pay Up`],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Waste Dump',id:324,list:0,
+        pages:[
+            {
+                desc:
+`Arriving at a local waste plant, you're given the
+opportunity to try it out, or maybe to buy some of
+their equipment. You don't have much use for waste
+disposal equipment, but those items may have some
+value in the short-term if you have lots of trash.`,
+                option:['Throw Something Away','Buy a Trash Can','Buy a Dumpster','Decline'],
+                optionDesc:['Remove a Card','Lose 400 Currency, Remove 2 Cards','Lose 1200 Currency, Remove 3 Cards',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You throw something onto the assembly line and
+watch as it is chewed up by the machine, with its
+remnants deposited into the plant's many reservoirs.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`With a trash can in tow, you're able to dispose
+of a lot of your old items, freeing up some space
+and lightening your load. But you have to return
+the trash can - you can't afford their long-term
+waste disposal plans.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The dumpster you purchased is too heavy for you to move,
+but you're able to fill it with trash to your heart's content.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You'd rather just leave this strange place.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'End of the Season',id:325,list:0,
+        pages:[
+            {
+                desc:
+`You start to notice the ground changing. The snow is melting.
+Or, at least in the mountains, it is. The seasons over here aren't
+as pronounced. Thinking to yourself, you realize that you might be
+able to enjoy a little more winter just a bit further south.
+Or... maybe you could head somewhere warmer instead.`,
+                option:['Enjoy Spring','Go Toward Winter','Go Toward Summer','Find Autumn'],
+                optionDesc:['Add a 1 Cost Card to Deck, it Costs 0','Make 4 Cards Ethereal','Make a Fatigue Card No Longer Fatigue','Transform a Card'],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You decide to stick around. The weather elsewhere could be
+better, but you should remain focused on the task at hand.`,
+                option:[`It's Spring Here`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You head south, though you enter territory much more
+contested by the Management. You almost reach one end
+of the Minzi Bridge, though the patrols dissuade you from
+going any further. Either way, you can feel the climate change.`,
+                option:[`It's Winter Here`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You head north, and as you do, you feel just a little
+safer as you enter areas less touched by the conflict.
+If you continue, you might even reach the Paradigm Desert,
+but you stop before you enter that wasteland.`,
+                option:[`It's Summer Here`],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You decide that what you enjoy most about the climate is
+never the temperature, but the vibrant colors you can see.
+For that reason, you wander around until you find the perfect
+spot to watch the leaves. Even though they're the wrong color.`,
+                option:[`It's Autumn Here`],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Mount Hinokizuka',id:326,list:0,
+        pages:[
+            {
+                desc:
+`At the base of Mt. Hinokizuka, you see a girl preparing
+for the climb. You'd never make it up the mountain yourself,
+so you doubt how somebody like her could do it.`,
+                option:['Wish Her Luck','Sell Her Equipment','Leave'],
+                optionDesc:['Gain a Relic - Asagian Charm','Remove Card - $c, Gain 300 Currency',''],
+                link:[1,2,3],
+            },{
+                desc:
+`She thanks you and hands you a little trinket.
+"I have a bunch of these, and there's no use in carrying
+them up the mountain, so... I guess you can have one."`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Giving her some of your equipment, she gives you some money in return.
+"There's no reason to carry all this up the mountain...
+Guess I'll spend it all while I'm down here!"`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You pass by, leaving her to her task.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Against the Machine',id:327,list:0,
+        pages:[
+            {
+                desc:
+`At one Management laboratory you successfully infiltrate,
+you find an entry way toward the interior of a machine.
+You can't understand the instructions nearby, but you could
+still take a look inside, what can go wrong?`,
+                option:['Explore the Inside','Steal Something','Run'],
+                optionDesc:['Lose 13 Max Health, Upgrade and Duplicate a Card','Lose 7 Max Health, Transform and Upgrade a Card',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You search around the machinery for some time, finding little.
+But, something seems to change within you as you wander...
+You eventually make it out, having no idea how long you were in for.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Spending some time inside the machine, you grab the first
+thing that looks valuable and make your escape. You get lost on
+the way out, though, and it's been some time before you're free.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You're not going to mess with that thing.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Pretentious Designer',id:328,list:0,
+        pages:[
+            {
+                desc:
+`You find an expensive-looking, stylish shop on a
+corner and take a look inside. The owner is well-dressed
+and has a fancy haircut, and offers his services.
+"I only work with the best!" he says.`,
+                option:['Remaster','Remake','Buy Supplies','Leave'],
+                optionDesc:['Remove an Upgraded Card','Transform an Upgraded Card','Gain a Rare Item',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`"Now that's what I like to see, real quality stuff!"
+he says as he polishes up your things. This being your
+first visit to the shop, it's on the house.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"Now that's what I like to see, real quality stuff!"
+he says as he rebuilds your things. This being your
+first visit to the shop, it's on the house.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"Naturally, everything I keep around is only of
+the best quality!" he tells you. "But I suppose I
+don't need a few of these things anymore."`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`"I guess you can't please them all..." he laments
+as you turn and walk out the door, ignoring him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Mob Doctor',id:329,list:0,
+        pages:[
+            {
+                desc:
+`You run into what seems to be a normal doctor,
+but it takes you only a few minutes to realize he's the
+one the gangsters rely on for treatment.
+He doesn't recognize you and asks what you're in for,
+but you can tell who he is, loud and clear.`,
+                option:['Treatment','Bioengineering','Blackmail Him','Kill Him'],
+                optionDesc:['Lose 25 Currency, Heal 15 Health','Lose 25 Currency, Gain 4 Max Health','Gain 25 Currency','Start Fight'],
+                link:[1,2,3,-2],
+            },{
+                desc:`Despite working for the mob, the doctor knows his stuff.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The operation is quite advanced, but the doctor
+sticks by his word and finishes the job.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't want to risk treatment from this doctor,
+so you threaten him when you get the chance.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Local Informants',id:330,list:0,
+        pages:[
+            {
+                desc:
+`In some slums, you find that the people there know
+a lot more about local movements than they let on.
+Maybe if you pay them, they'll let you
+in on their observations.`,
+                option:['Enemy Intel','Local Intel','Decline'],
+                optionDesc:['Lose 150 Currency, Reveal All Combats This World','Lose 75 Currency, Reveal All Unknowns This World',''],
+                link:[1,2,3],
+            },{
+                desc:
+`They tell you about the local dispositions of everything
+that might come to endanger you in the future.`,
+                option:['Listen'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`They tell you a little about the local geography
+and the locations of several points of interest,
+filling out the empty areas on your maps.`,
+                option:['Listen'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You just aren't all that interested.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Admiralic Visit',id:331,list:0,
+        pages:[
+            {
+                desc:
+`A rarely seen ship touches down ahead of you.
+It's an SCT shuttle, which should've been phased out long ago.
+The door swings open, and from it appears a few officers.
+Their badges are distinctive: they're the Admiral-Manager's men.
+Seeing you're on their side, they offer you to take something.`,
+                option:['Take Some Iosis','Take Some Weapons','Decline'],
+                optionDesc:['Gain 16 Max Health, Become Cursed - Temporal','Lose 8 Health, Add an Uncommon Colorless Card',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You take the Iosis and drink the whole vial of fluid.
+While you feel stronger afterward, you somehow also feel weaker.
+At least you know this won't become a habit.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You take a look at the offerings in their arsenal.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You decline, and the group goes on their way.
+Maybe you'll encounter another group like this.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Failed Siege',id:332,list:0,
+        pages:[
+            {
+                desc:
+`A rebel commander meets you outside what look to be a
+strongly held Management fort, with towering walls, and
+backed by a series of redoubts defending every approach.\n
+He tells you that the fort is pointless to besiege. His men
+have already tried and failed, many of them getting captured.
+The enemy commander, however has offered to let them go.
+For a price, of course.`,
+                option:['Pay the Ransom','Besiege the Fort Anyway','Leave'],
+                optionDesc:['Lose 100 Currency, Add a Rare Character Card','',''],
+                link:[11,12,2],
+            },{
+                desc:
+`The redoubts are taken, but the walls remain.
+Until they're breached, no assault can go forward.
+Artillery would help with this, but unfortunately,
+the rebels don't have any with them. They do, however,
+have plenty of explosives.`,
+                option:['Try to Bomb the Walls','Pay Somebody Else','Wait for Artillery','Give Up'],
+                optionDesc:['Lose 5 Health','Lose 40 Currency','Lose 1 Max Health',''],
+                link:[4,4,4,3],
+            },{
+                desc:`Seems like too risky an enterprise for your liking.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You lose interest in completing the siege, it's hopeless.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`After your efforts, a breach has finally been opened in the walls.
+But even though an assault is possible, doesn't mean it will work.`,
+                option:['Into the Breach!','Pay Somebody Else','Wait and Starve the Defenders','Give Up'],
+                optionDesc:['Lose 5 Health','Lose 40 Currency','Lose 1 Max Health',''],
+                link:[6,6,6,3],
+            },{
+                desc:`You lose interest in completing the siege, it's hopeless.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The flag of surrender appears atop the fort.
+The siege has been a success. You capture numerous weapons
+and their stores of valuables.`,
+                option:['Victory!'],
+                optionDesc:['Gain a Rare Card, Rare Character Card, and a Rare Relic'],
+                link:[-1],
+            },{
+                desc:`The attempt fails, the defenders are still standing.`,
+                option:['Try Again'],
+                optionDesc:[''],
+                link:[4],
+            },{
+                desc:
+`You fail to break through the defenses.
+Worse, in the time that it took, they rebuilt the walls.`,
+                option:['Try Again'],
+                optionDesc:[''],
+                link:[10],
+            },{
+                desc:`You try your best, but the walls hold firm.`,
+                option:['Try Again'],
+                optionDesc:[''],
+                link:[10],
+            },{
+                desc:
+`The siege continues. The troops are restless.
+How do you intend to proceed?`,
+                option:['Try to Bomb the Walls','Pay Somebody Else','Wait for Artillery','Give Up'],
+                optionDesc:['Lose 5 Health','Lose 40 Currency','Lose 1 Max Health',''],
+                link:[4,4,4,3],
+            },{
+                desc:
+`The exchange is complete. You're a bit poorer,
+but at least those captured rebels are now free,
+and the fort can be once again ignored.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You set up camp outside the fort and join the besiegers.
+First, you need to sieze the redoubts guarding the main fort.`,
+                option:['Rush Them','Pay Somebody Else','Send in Everything','Give Up'],
+                optionDesc:['Lose 5 Health','Lose 40 Currency','Become Cursed - Minor Injury',''],
+                link:[1,1,1,3],
+            },{
+                desc:`The attack fails. The redoubts still stand.`,
+                option:['Try Again'],
+                optionDesc:[''],
+                link:[14],
+            },{
+                desc:`The redoubts guard the fort from direct attack.`,
+                option:['Rush Them','Pay Somebody Else','Send in Everything','Give Up'],
+                optionDesc:['Lose 5 Health','Lose 40 Currency','Become Cursed - Minor Injury',''],
+                link:[1,1,1,3],
+            },
+        ],
+    },{
+        name:'Strategy Meeting',id:333,list:0,
+        pages:[
+            {
+                desc:
+`The Operator has called you to a strategy meeting,
+although he himself won't be present. Instead, when you
+arrive, you meet a random rebel acting as his representative.
+The guy is clearly not very experienced, and all he talks
+about is attacking: what to attack, where to attack, when
+to attack, and most of all, how to attack.`,
+                option:['Join the Conversation','Walk Out'],
+                optionDesc:['',''],
+                link:[2,1],
+            },{
+                desc:
+`You decide that this meeting is just a waste.
+He won't say much of importance.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As he goes on about attacking, everybody at the
+meeting is soon poring over his hastily drawn attack plan.
+You consider taking the discussion toward your own attacking.`,
+                option:['Discuss Attack Coordination','Discuss Attack Timing','Discuss Novel Attacks'],
+                optionDesc:['Deluxe Upgrade an Attack','Make an Attack Innate','Add a Rare Attack'],
+                link:[3,3,3],
+            },{
+                desc:
+`You get in some good discussion on the intracacies
+of attacking. Sure, the Operator's presence might be
+missed, but the meeting isn't a waste of time.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],

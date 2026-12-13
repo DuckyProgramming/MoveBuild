@@ -217,6 +217,8 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[135,0,0])],//spec -> edition, no return
                     [new overlay(this.layer,this.battle,0,2,[136])],//smush together upgrade
                     [new overlay(this.layer,this.battle,0,2,[137,1,0])],//split/unupgrade upgraded card, no return
+                    [new overlay(this.layer,this.battle,0,2,[138,0])],//spec -> no spec, no return
+                    [new overlay(this.layer,this.battle,0,2,[139,1])],//deluxe upgrade attack, no return, 210
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()
