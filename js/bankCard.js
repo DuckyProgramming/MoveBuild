@@ -12789,6 +12789,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12502: string+=`Target Loses ${effect[0]} Health\nIf Target Has\nLess Than ${effect[1]} Health,\nIt Dies`; break
         case 12503: string+=`Add ${effect[0]} Shiv${pl(effect[0])} to Hand\n${effect[0]!=1?`They Gain`:`It Gains`} ${effect[1]}\nDamage For Each\nExhausted Card`; break
         case 12504: string+=`Discover a Card\nIt Costs 0\nReturn on Invocation`; break
+        case 12505: string+=`When Drawn or Created,\nRetains Until Played\nWhen Exhausted,\nAdd ${this.calculateEffect(effect[0],1)} Block`; break
 
         //mark p
         //mark q

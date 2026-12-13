@@ -1322,7 +1322,7 @@ types={
         {name:'Bad Legal Defense',internal:'Medic Death Remove',id:231,rarity:-1,list:0,mtg:0,world:[0,3],description:'Remove a Card When a Medic Dies'},
         {name:'Mining Light',internal:'More Boss Rewards',id:232,rarity:2,list:0,mtg:0,world:[0,2],description:'Boss Rewards Give 50% More Currency\nand 1 More Rare Card'},
         {name:'Card Buffer Advanced',internal:'Edition Deluxe Upgrades',id:233,rarity:2,list:0,mtg:0,world:[0,2],description:'Cards You Choose to Deluxe\nUpgrade Gain Editions'},
-        {name:'CSS',internal:'Energy/Visible Energy',id:234,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nYou Cannot See Your Energy'},
+        {name:'CSS',internal:'Energy/Visible Energy',id:234,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nYou Cannot See Your Energy'},
         {name:'Clownfish',internal:'Edition Block',id:235,rarity:0,list:0,mtg:0,world:[0,3],description:'Add 2 Block When You Play\na Card With an Edition'},
         {name:'Philosophical Duck',internal:'Sell Relic',id:236,rarity:0,list:0,mtg:0,world:[0,2],description:'When Sold, Gain a Relic'},
         {name:'MS Paint',internal:'Starting Draw Retain',id:237,rarity:1,list:0,mtg:0,world:[0,3],description:'Draw 1 Card on Turn 1\nand Retain it Until Played'},
@@ -1646,7 +1646,7 @@ types={
         {name:'Halved Mirror',internal:'Duplicate Movement',id:526,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken,\nDuplicate a Movement'},
         {name:'Foggy Mirror',internal:'Duplicate Power',id:527,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken,\nDuplicate a Power'},
         {name:'Tossed Mirror',internal:'Duplicate Skill',id:528,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken,\nDuplicate a Skill'},
-        {name:'Instant Voucher',internal:'Speed Discount',id:529,rarity:3,list:0,mtg:0,world:[0,1],description:'Everything Costs 50% Less\nDestroys Self on Purchase'},
+        {name:'Instant Voucher',internal:'Speed Discount',id:529,rarity:-1,list:0,mtg:0,world:[0,1],description:'Everything Costs 50% Less\nDestroys Self on Purchase'},
         
         {name:'Napkin Ring',internal:'Discover Colorless',id:530,rarity:3,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nDiscover a Common Colorless Card\nIt Costs 0'},
         {name:'Fava Bean',internal:'Rare Relic Party',id:531,rarity:3,list:0,mtg:0,world:[0,3],description:'When Taken, Restock All Shop\nRelics With Rare Relics'},
@@ -1761,7 +1761,7 @@ types={
         {name:'PVC Pipe',internal:'Weak Starting Block',id:630,rarity:-2,list:0,mtg:0,world:[0,3],description:'Add 4 Block\non Turn 1'},
         {name:'Apple Core',internal:'3 Max HP',id:631,rarity:-2,list:0,mtg:0,world:[0,3],description:'When Taken,\nGain 3 Max HP'},
         {name:'Balsa',internal:'Weak Base Block',id:632,rarity:-2,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith No Block, Add 3 Block'},
-        {name:'Survival Diary',internal:'Always Move and Block',id:633,rarity:-2,list:0,mtg:0,world:[0,3],description:`When You Can't Move,\nYou Can\mWhen You Can't Add Block,\nYou Can`},
+        {name:'Survival Diary',internal:'Always Move and Block',id:633,rarity:-2,list:0,mtg:0,world:[0,3],description:`When You Can't Move,\nYou Can\nWhen You Can't Add Block,\nYou Can`},
         {name:'Cracked Urn',internal:'6 Turn Intangible',id:634,rarity:-2,list:0,mtg:0,world:[0,3],description:'Every 6 Turns,\nGain 1 Intangible'},
         {name:'Debate Medal',internal:'Normal Dev Cards',id:635,rarity:-2,list:0,mtg:0,world:[0,3],description:'Developer Cards Have a Chance to\nAppear in Normal Card Rewards'},
         {name:'642 MCY Commemorative\nStamp No. 9',internal:'Innate Block',id:636,rarity:-2,list:0,mtg:0,world:[0,3],description:'When You Play an Innate Card,\nAdd 1 Block'},
@@ -1827,6 +1827,15 @@ types={
         {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:690,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Rest Site'},
         {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:691,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Shop'},
 
+        /*{name:'Full English Breakfast',internal:'Energy/Invincibility',id:692,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Start Combat With 1 Intangible'},
+        //234
+        {name:'Crystalline Pillow',internal:'Rest Heal Edition',id:693,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Heal at a Rest Site,\nMake a Random Card Shiny'},
+        //603
+        {name:'Lost Soul',internal:'Exhaust Damage Random',id:694,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhaust a Card,\nDeal 1 Damage to a Random Enemy'},
+        //481
+        {name:'Hard Bandage',internal:'Exhaust Block',id:695,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhuast a Card,\nAdd 1 Block'},*/
+        //227,197
+
         //mark mtg mark r
     ],item:[
         {name:'',internal:'',id:0,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:''},
@@ -1864,7 +1873,7 @@ types={
         {name:'Metal Plating',internal:'10 Armor',id:28,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Gain 10 Armor'},
         {name:'Rigged Die',internal:'Redraw',id:29,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Redraw Your Hand'},
 
-        {name:'Lifesprig',internal:'8 Regeneration',id:30,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Gain 8 Regeneration'},
+        {name:'Lifesprig',internal:'8 Regeneration',id:30,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 8 Regeneration'},
         {name:'Attack Powder',internal:'1 Strength Per Turn',id:31,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 1 Strength\nEvery Turn'},
         {name:'Defense Powder',internal:'1 Dexterity Per Turn',id:32,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 1 Dexterity\nEvery Turn'},
         {name:'Memory Pearl',internal:'Free Discard Pull',id:33,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Put a Card in Discard\nPile in Your Hand\nIt Costs 0 Temporarily'},
@@ -1981,6 +1990,7 @@ types={
         {name:'Thumbtack',internal:'12 Damage Per Turn',id:133,rarity:0,list:0,menu:false,temp:true,mtg:0,description:'Target Takes 12 Damage Per Turn\nRange 1-3'},
         {name:'Bread',internal:'Heal 10',id:134,rarity:0,list:0,menu:true,temp:false,mtg:0,description:'Heal [10H]'},
         {name:'Bus Ticket',internal:'Free Move',id:135,rarity:2,list:0,menu:true,temp:false,mtg:0,description:'Your Next Map Move is Free'},
+        {name:'Rusted Wheel',internal:'1 Anti-Control',id:136,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Apply 1 Anti-Control\nto All Enemies'},
 
         {name:'Starflame Prototype',internal:'5 Strength/Burn',id:1001,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Gain 5 Strength,\nShuffle 5 Burns into Draw'},
         {name:'Cola',internal:'15 Heal/No Block',id:1002,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Heal 15 HP\nCan No Longer Gain Block'},
@@ -9341,6 +9351,9 @@ trigger the assign effect.`,
         },{name:'Worker',mtg:0,basic:false,desc:
 `Subcard that costs 0, deals 4 damage and adds 4 block.
 Is considered classless.`,
+        },{name:'Supporter',mtg:0,basic:false,desc:
+`Subcard that costs 0, deals 4 damage and adds 4 block.
+Exhausts, retains and is considered classless.`,
         },{name:'Vigor',mtg:0,basic:false,desc:
 `Next attack deals more damage equal to your Vigor.
 Removes itself afterward.`,

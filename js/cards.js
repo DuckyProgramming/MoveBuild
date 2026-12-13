@@ -66422,14 +66422,14 @@ types.card=[
         name:'Immolate',rarity:3,list:constants.playerNumber+5,
         levels:[
             {effect:[1,5],attack:10981,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,6],attack:10981,cost:1,target:[0],spec:[15],limit:1,class:11},
             {effect:[1,7],attack:10981,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,9],attack:10981,cost:1,target:[0],spec:[15],limit:1,class:11},
         ],mtg:{
             rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
             levels:[
                 {effect:[1,5],attack:10981,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,6],attack:10981,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
                 {effect:[1,7],attack:10981,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,9],attack:10981,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
             ],
         },
     },{
@@ -67239,20 +67239,6 @@ types.card=[
             ],
         },
     },{
-        name:'Dark\nMatter',rarity:-6,list:0,
-        levels:[
-            {effect:[],attack:5447,cost:0,target:[0],spec:[1,62,69],class:8},
-            {effect:[],attack:5447,cost:0,target:[0],spec:[1,64,69],class:8},
-            {effect:[],attack:5448,cost:0,target:[0],spec:[1,64,69],class:8},
-        ],mtg:{
-            rarity:-6,list:0,color:[3],
-            levels:[
-                {effect:[],attack:5447,cost:[],target:[0],spec:[1,62,69],class:8},
-                {effect:[],attack:5447,cost:[],target:[0],spec:[1,64,69],class:8},
-                {effect:[],attack:5448,cost:[],target:[0],spec:[1,64,69],class:8},
-            ],
-        },
-    },{
         name:'Primed\nPulse',rarity:-6,list:0,
         levels:[
             {effect:[20],attack:1,cost:2,target:[2,1,1],spec:[0,1,2],class:1},
@@ -67474,6 +67460,20 @@ types.card=[
                 {effect:[15,15,1],attack:11960,cost:[4,-1],target:[0],spec:[4],class:2},
                 {effect:[22,22,1],attack:11960,cost:[4,-1],target:[0],spec:[4],class:2},
                 {effect:[27,27,1],attack:11960,cost:[-1,-1],target:[0],spec:[4],class:2},
+            ],
+        },
+    },{
+        name:'Dark\nMatter',rarity:-6,list:0,
+        levels:[
+            {effect:[],attack:5447,cost:0,target:[0],spec:[1,62,69],class:8},
+            {effect:[],attack:5448,cost:0,target:[0],spec:[1,62,69],class:8},
+            {effect:[2],attack:12505,cost:0,target:[0],spec:[1,62,69],class:8},
+        ],mtg:{
+            rarity:-6,list:0,color:[3],
+            levels:[
+                {effect:[],attack:5447,cost:[],target:[0],spec:[1,62,69],class:8},
+                {effect:[],attack:5448,cost:[],target:[0],spec:[1,62,69],class:8},
+                {effect:[2],attack:12505,cost:[],target:[0],spec:[1,62,69],class:8},
             ],
         },
     },

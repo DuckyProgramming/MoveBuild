@@ -1216,7 +1216,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.color={skin:{head:[222,192,122],body:[200,160,200],legs:[120,80,40],arms:[180,140,170]},overall:[125,85,45],hat:[15,30,45],glasses:[[55,45,55],[180,160,180]],button:[30,15,30],eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
             this.parts={eyeLevel:-63,mouth:-55,minor:15,
                 legs:[{top:{x:7.5,y:-26},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:7.5,y:-26},middle:{x:0,y:0},bottom:{x:0,y:0}}],
-                arms:[{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+                arms:[{top:{x:16,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:16,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+                //arms:[{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}

@@ -7102,6 +7102,9 @@ class combatant{
             if(stage.scene=='battle'&&this.position.x>0&&this.position.y>0&&this.position.x<this.layer.width&&this.position.y<this.layer.height){
                 this.battle.particleManager.createNumber(77,this.position.x,this.position.y,gain)
             }
+            if(this.id<this.battle.players){
+                this.battle.cardManagers[this.id].trueAllGroupEffectArgs(65,[[10763],min(gain,this.base.life-this.life)])
+            }
             this.life=min(this.life+ceil(gain),this.base.life)
         }
     }

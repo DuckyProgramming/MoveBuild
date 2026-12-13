@@ -3694,12 +3694,16 @@ class relic{
                     displaySymbol(this.layer,0,0,171,0,1.2,this.fade)
                 break
                 case 'Unupgraded Block':
-                    displaySymbol(this.layer,-8,0,8,0,0.8,this.fade)
+                    /*displaySymbol(this.layer,-8,0,8,0,0.8,this.fade)
                     displaySymbol(this.layer,-8,0,6,0,0.48,this.fade)
-                    displaySymbol(this.layer,8,0,27,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,27,0,0.8,this.fade)*/
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,6,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('1',8,0)
+                    //this.layer.text('1',8,0)
+                    this.layer.text('1',9,0)
                 break
                 case 'Starting Intangible':
                     displaySymbol(this.layer,-8,-2,48,0,1,this.fade)
@@ -4917,7 +4921,8 @@ class relic{
                     displaySymbol(this.layer,0,0,18,0,1,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('4',0,0)
+                    this.layer.text('6',0,0)
+                    //this.layer.text('4',0,0)
                 break
                 case 'Attack Respawn':
                     displaySymbol(this.layer,0,-4,8,0,1,this.fade)

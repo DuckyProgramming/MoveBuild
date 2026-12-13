@@ -258,6 +258,7 @@ class eventManager{
                 !(this.listing.event[a]==272&&(userCombatant.life<36||userCombatant.base.life<6))&&
                 !(this.listing.event[a]==273&&(this.battle.currency.money[this.player]<50||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==265&&(userCombatant.life<2||this.battle.nodeManager.world!=1))&&
+                !(this.listing.event[a]==274&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==275&&userManager.deck.numberAbstract(4,[[4]]).length<2)&&
                 !(this.listing.event[a]==276&&this.battle.itemManager.hasEmpty(this.player))&&
                 !(this.listing.event[a]==277&&(userCombatant.life<21||userCombatant.base.life<21))&&

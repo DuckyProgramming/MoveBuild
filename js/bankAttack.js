@@ -12618,7 +12618,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 5447: case 5448:
+        case 5447: case 5448: case 12505:
             if(this.userCombatant.getStatus('Dark Matter Radiation Trigger')>0){
                 for(let a=0,la=this.userCombatant.getStatus('Dark Matter Radiation Trigger');a<la;a++){
                     if(this.userCombatant.getStatus('Radiation')>0){

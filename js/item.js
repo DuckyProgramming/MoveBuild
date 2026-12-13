@@ -1029,6 +1029,12 @@ class item{
                 case 'Nails Tile':
                     displaySymbol(this.layer,0,0,202,0,0.8,this.fade)
                 break
+                case '1 Anti-Control':
+                    displaySymbol(this.layer,0,0,93,0,2.25,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,0)
+                break
 
                 //mark b
 

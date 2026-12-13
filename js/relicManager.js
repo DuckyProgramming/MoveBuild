@@ -3660,14 +3660,14 @@ class relicManager{
                         }
                         if(this.active[396][args[0]+1]>0){
                             for(let a=0,la=this.active[396][args[0]+1];a<la;a++){
-                                args[2].push({type:3,value:[]})
+                                args[2].push({type:3,value:[this.battle.itemManager.makeRandom()]})
                             }
                         }
                     break
                     case 1:
                         if(this.active[171][args[0]+1]>0){
                             for(let a=0,la=2*this.active[171][args[0]+1];a<la;a++){
-                                args[2].push({type:2,value:[1]})
+                                args[2].push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             }
                         }
                         if(this.active[391][args[0]+1]>0){
@@ -3677,7 +3677,7 @@ class relicManager{
                         }
                         if(this.active[426][args[0]+1]>0){
                             for(let a=0,la=this.active[426][args[0]+1];a<la;a++){
-                                args[2].push({type:2,value:[1]})
+                                args[2].push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             }
                         }
                         if(this.active[432][args[0]+1]>0){
@@ -3694,7 +3694,7 @@ class relicManager{
                     case 2:
                         if(this.active[342][args[0]+1]>0){
                             for(let a=0,la=this.active[342][args[0]+1];a<la;a++){
-                                args[2].push({type:2,value:[]})
+                                args[2].push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             }
                         }
                         if(this.active[176][args[0]+1]>0){

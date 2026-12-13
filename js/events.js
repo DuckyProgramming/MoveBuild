@@ -2940,7 +2940,7 @@ direction you wish, feeling slightly changed.`,
 "and all of us are too weak to power it manually!"
 Suddenly one of them notices you and pulls you over.
 "Mind helping us start this machine up?"`,
-                option:['Power it yourself','Reengineer it','Decline'],
+                option:['Power it Yourself','Reengineer it','Decline'],
                 optionDesc:['Remove 2 Random Attacks','Remove 2 Random Defenses',''],
                 link:[1,1,2],
             },{
@@ -7061,7 +7061,7 @@ books left in the corner that couldn't be in worse condition.
 "I'm throwing those out", she tells you.`,
                 option:['Buy a Book','Take From the Corner','Decline'],
                 optionDesc:['Lose 125 Currency','Lose 4 Health, Add a Card',''],
-                link:[1,2],
+                link:[1,2,3],
             },{
                 desc:'Paying her, you look to find a book you like.',
                 option:['Take a Book','Take a Book','Take a Book'],
@@ -7797,7 +7797,7 @@ the sentries spring up and attack you.`,
 "and all of us are too weak to power it manually!"
 Suddenly one of them notices you and pulls you over.
 "Mind helping us start this machine up?"`,
-                option:['Power it yourself','Reengineer it','Fumble Around','Decline'],
+                option:['Power it Yourself','Reengineer it','Fumble Around','Decline'],
                 optionDesc:['Remove 2 Random Attacks','Remove 2 Random Defenses','Remove 2 Random Cards',''],
                 link:[1,1,1,2],
             },{
@@ -9816,7 +9816,7 @@ the little bit of time together showing her Konai's sights.`,
         pages:[
             {
                 desc:
-`You're passing by some of relatively no-name villages
+`You're passing by some of the relatively no-name villages
 of West Konai when the normally-empty roads are suddenly
 bustling with activity. It's market time, and hundreds of
 local farmers and craftspeople have arrived in the town
@@ -10386,7 +10386,7 @@ you expect, filled to the brim with quality supplies..`,
 and the rock you're standing on collapses beneath your feet,
 sending you falling into a gap. You can see the bottom from
 where you are, but it is a long drop.`,
-                option:['Grab onto the Side','Try to Land on a Ledge','Hope for the Best'],
+                option:['Grab Onto the Side','Try to Land on a Ledge','Hope for the Best'],
                 optionDesc:['Lose All Items','Remove 2 Random Cards','Lose 13 Health'],
                 link:[1,2,3],
             },{
@@ -10897,7 +10897,7 @@ even as you tire out in real time.`,
                 desc:
 `You find your way to the waste disposal site.
 You notice several boxes and cans around you.
-While browing, an employee suddenly notices you.
+While browsing, an employee suddenly notices you.
 You might be able to grab something before you run.`,
                 option:['Grab a Can','Grab a Box','Grab Two Boxes','Run'],
                 optionDesc:['','','',''],

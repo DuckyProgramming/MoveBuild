@@ -155,7 +155,7 @@ class overlay{
                 if(args[0]==0){
                     this.rewards=[]
                 }else{
-                    this.rewards=this.rewards.filter(reawrd=>reward.usable)
+                    this.rewards=this.rewards.filter(reward=>reward.usable)
                 }
                 for(let a=0,la=args[1].length;a<la;a++){
                     let reward={type:args[1][a].type,value:args[1][a].value,fade:0,position:this.rewards.length*50,usable:true}
@@ -3994,14 +3994,15 @@ class overlay{
                 this.layer.textSize(30)
                 switch(this.args[0]){
                     case 0: case 1: this.layer.text('Add a Card',this.layer.width/2,this.layer.height/2-210); break
+                    case 2: this.layer.text('Order a Card',this.layer.width/2,this.layer.height/2-210); break
                 }
                 this.layer.textSize(20)
                 switch(this.args[0]){
-                    case 0: case 1: this.layer.text('Skip',this.layer.width/2,this.layer.height/2+225); break
+                    case 0: case 1: case 2: this.layer.text('Skip',this.layer.width/2,this.layer.height/2+225); break
                 }
                 this.layer.textSize(15)
                 switch(this.args[0]){
-                    case 0: case 1: this.layer.text(`Page ${this.page+1}/${this.marks[this.marks.length-1]+1}`,this.layer.width/2+300,this.layer.height/2-210); break
+                    case 0: case 1: case 2: this.layer.text(`Page ${this.page+1}/${this.marks[this.marks.length-1]+1}`,this.layer.width/2+300,this.layer.height/2-210); break
                 }
                 for(let a=0,la=this.cards.length;a<la;a++){
                     this.cards[a].fade=1

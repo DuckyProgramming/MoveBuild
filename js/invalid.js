@@ -10485,6 +10485,20 @@ types.invalid=[
                 {effect:[[24,1],[24,1]],attack:[134,135],cost:[4,-1,-1],target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
             ],
         },
+    },{
+        name:'Dank\nMatter',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:5447,cost:0,target:[0],spec:[1,62,69],class:8},
+            {effect:[],attack:5447,cost:0,target:[0],spec:[1,63,69],class:8},
+            {effect:[],attack:5448,cost:0,target:[0],spec:[1,63,69],class:8},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[],attack:5447,cost:[],target:[0],spec:[1,62,69],class:8},
+                {effect:[],attack:5447,cost:[],target:[0],spec:[1,63,69],class:8},
+                {effect:[],attack:5448,cost:[],target:[0],spec:[1,63,69],class:8},
+            ],
+        },
     },
 
     //mark er

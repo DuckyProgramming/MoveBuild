@@ -1921,7 +1921,7 @@ class card{
             case 6563:
                 this.battle.cardManagers[this.player].hand.duplicateSelect(this.effect[0])
             break
-            case 6705:
+            case 6705: case 12505:
                 userCombatant.addBlock(this.effect[0])
             break
             case 6886: case 12246:
@@ -2165,7 +2165,7 @@ class card{
     callPullEffect(){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         switch(this.attack){
-            case 5447: case 5448:
+            case 5447: case 5448: case 12505:
                 if(userCombatant.getStatus('Dark Matter Pull Fuel All')>0){
                     this.battle.cardManagers[this.player].allEffectArgs(2,50,[userCombatant.getStatus('Dark Matter Pull Fuel All')])
                 }
@@ -3014,7 +3014,7 @@ class card{
             case 5447:
                 this.retain=true
             break
-            case 5448:
+            case 5448: case 12505:
                 this.retain2=true
             break
         }

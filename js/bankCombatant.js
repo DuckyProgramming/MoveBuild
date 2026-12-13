@@ -7891,7 +7891,20 @@ combatant.prototype.display=function(){
                     for(let a=0,la=4;a<la;a++){
                         let direction=this.anim.direction+[-33,33,180-33,180+33][a]
                         if(lcos(direction)>0){
-                            this.layer.quad(lsin(direction)*19-lcos(direction),-39,lsin(direction)*19+lcos(direction),-39,lsin(direction)*5+lcos(direction),-57,lsin(direction)*5-lcos(direction),-57)
+                            //this.layer.quad(lsin(direction)*19-lcos(direction),-39,lsin(direction)*19+lcos(direction),-39,lsin(direction)*5+lcos(direction),-57,lsin(direction)*5-lcos(direction),-57)
+                            this.layer.beginShape()
+                            this.layer.vertex(lsin(direction)*18.5-lcos(direction)*2,-39)
+                            this.layer.bezierVertex(
+                                lsin(direction)*18-lcos(direction)*1.8,-45,
+                                lsin(direction)*15-lcos(direction)*1.4,-51,
+                                lsin(direction)*5-lcos(direction)*0.8,-53.5,
+                            )
+                            this.layer.bezierVertex(
+                                lsin(direction)*15+lcos(direction)*1.4,-51,
+                                lsin(direction)*18+lcos(direction)*1.8,-45,
+                                lsin(direction)*18.5+lcos(direction)*2,-39,
+                            )
+                            this.layer.endShape()
                         }
                     }
                 }

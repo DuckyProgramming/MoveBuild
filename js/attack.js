@@ -3315,7 +3315,7 @@ class attack{
                     case 273: case 2135: case 2378: case 2770: case 3519: case 3702: case 3754: case 4024: case 4122: case 4350:
                     case 4525: case 5045: case 5288: case 5606: case 6853: case 7116: case 7117: case 7208: case 7249: case 7456:
                     case 7492: case 7906: case 8450: case 9457: case 9458: case 9646: case 9647: case 9688: case 9827: case 10789:
-                    case 11400: case 12140:
+                    case 11101: case 11400: case 12140:
                         this.userCombatant.addBlock(this.effect[1])
                     break
                     case 274:
@@ -22878,7 +22878,7 @@ class attack{
                     case 9164:
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[0])
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            if(this.userManager.hand.randomEffect(67,[0,69])){
+                            if(this.userManager.hand.randomEffect(97,[0,69])){
                                 this.userManager.draw(this.effect[2])
                             }
                         }

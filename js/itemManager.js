@@ -811,6 +811,9 @@ class itemManager{
             case 135:
                 this.battle.nodeManager.freeMove[1]++
             break
+            case 136:
+                this.battle.combatantManager.allEffect(48,['Anti-Control',effectiveness])
+            break
 
             //mark p
 

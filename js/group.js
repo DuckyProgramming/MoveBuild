@@ -3867,6 +3867,23 @@ class group{
                     case 93: case 96:
                         this.cards[index].costDown(3,[1])
                     break
+                    case 97:
+                        if(massed&&this.id!=0){
+                            //userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+                            for(let a=0,la=1+userCombatant.getStatus('Mass Pull Boost');a<la;a++){
+                                this.cards[index].callPullEffect()
+                            }
+                            this.battle.cardManagers[this.player].reserve.parseDrawEffects(this.battle.cardManagers[this.player].hand)
+                            if(userCombatant.getStatus('Mass Pull Damage Random')>0){
+                                this.battle.combatantManager.randomEnemyEffect(3,[userCombatant.getStatus('Mass Pull Damage Random'),userCombatant.id])
+                            }
+                            if(options.massDrop){
+                                this.battle.cardManagers[this.player].drop.addDropCopy(this.cards[index])
+                            }
+                        }
+                        this.cards[index].deSize=true
+                        return this.cards[index].spec.includes(args[1])
+                    break
                     //mark random
                 }
                 if(massed&&this.id!=0&&
@@ -4518,7 +4535,7 @@ class group{
                     userCombatant.addBlock(userCombatant.getStatus('Dark Matter Draw Block'))
                 }
             break
-            case 5448:
+            case 5448: case 12505:
                 card.retain2=true
                 if(userCombatant.getStatus('Dark Matter Draw Block')>0){
                     userCombatant.addBlock(userCombatant.getStatus('Dark Matter Draw Block'))
