@@ -27,18 +27,6 @@ stomp - 12 damage in all directions, 3 cost but costs 1 less per attack played
 
 maybe shops should be smaller in general, on both high and low diff
 
-there's hella not the right number of relics rn (-10 or more)
-2 common
-2 rare
-4 shop
-
-[rare] lost wisp - 8 damage to all enemies when a power is played
-[rare] mighty wing - when you deal 25 or more damage, gain 1 strength
-? divide preserved insect into 3 relics that apply to both elites and bosses
-split frozen wisdom
-split enlightened duck
-you can shop (enter a shop) at a rest site
-
 brand new courland
 
 

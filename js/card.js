@@ -5191,6 +5191,32 @@ class card{
             }
         }
     }
+    tripleEffect(){
+        if(this.spec.includes(12)){
+            for(let a=0,la=this.effect.length;a<la;a++){
+                for(let b=0,lb=this.attack[a].length;b<lb;b++){
+                    this.effect[a][b]*=3
+                }
+            }
+        }else{
+            for(let a=0,la=this.effect.length;a<la;a++){
+                this.effect[a]*=3
+            }
+        }
+    }
+    unTripleEffect(){
+        if(this.spec.includes(12)){
+            for(let a=0,la=this.effect.length;a<la;a++){
+                for(let b=0,lb=this.attack[a].length;b<lb;b++){
+                    this.effect[a][b]/=3
+                }
+            }
+        }else{
+            for(let a=0,la=this.effect.length;a<la;a++){
+                this.effect[a]/=3
+            }
+        }
+    }
     confuse(){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         this.setCost(0,

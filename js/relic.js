@@ -1162,9 +1162,12 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('6',0,0)
                 break
-                case 'Difficulty Energy':
+                case 'Difficulty 2 Energy':
                     displaySymbol(this.layer,-8,0,9,0,1,this.fade)
                     displaySymbol(this.layer,9,0,34,0,0.4,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,0)
                 break
                 case 'Large Quick Heal':
                     displaySymbol(this.layer,-10,0,2,0,0.6,this.fade)
@@ -4050,26 +4053,24 @@ class relic{
                     this.layer.text('5',-8,0)
                 break
                 case '3 Attack Splash':
-                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
-                    displaySymbol(this.layer,-7,0,18,0,0.8,this.fade)
-                    displaySymbol(this.layer,8,0,164,0,0.4,this.fade)
+                    displaySymbol(this.layer,-9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-9,0,18,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,18,0,0.8,this.fade)
+                    //displaySymbol(this.layer,8,0,164,0,0.4,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('3',-7,0)
-                    this.layer.fill(0,this.fade)
-                    this.layer.textSize(10)
-                    this.layer.text('5',8,0)
+                    this.layer.text('3',-9,0)
+                    this.layer.text('5',10,0)
                 break
                 case '3 Defense Splash':
-                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
-                    displaySymbol(this.layer,-7,0,19,0,0.8,this.fade)
-                    displaySymbol(this.layer,8,0,164,0,0.4,this.fade)
+                    displaySymbol(this.layer,-9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-9,0,19,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,18,0,0.8,this.fade)
+                    //displaySymbol(this.layer,8,0,164,0,0.4,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('3',-7,0)
-                    this.layer.fill(0,this.fade)
-                    this.layer.textSize(10)
-                    this.layer.text('5',8,0)
+                    this.layer.text('3',-9,0)
+                    this.layer.text('5',10,0)
                 break
                 case 'Power Add Reward':
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
@@ -5253,6 +5254,172 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('1',8,-3)
                 break
+                case 'Starting Low Strength':
+                    displaySymbol(this.layer,-8,0,11,0,1,this.fade)
+                    displaySymbol(this.layer,8,3,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-6)
+                    this.layer.textSize(8)
+                    this.layer.text('<50%',0,12)
+                break
+                case 'Starting Low Dexterity':
+                    displaySymbol(this.layer,-8,0,12,0,1,this.fade)
+                    displaySymbol(this.layer,8,3,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-6)
+                    this.layer.textSize(8)
+                    this.layer.text('<50%',0,12)
+                break
+                case 'Power Damage All':
+                    displaySymbol(this.layer,-8,-4,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,-4,21,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,0,18,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('8',9,0)
+                break
+                case 'Difficulty Weak All':
+                    displaySymbol(this.layer,-8,0,35,0,0.2,this.fade)
+                    displaySymbol(this.layer,8,0,24,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,0)
+                break
+                case 'Difficulty Vulnerable All':
+                    displaySymbol(this.layer,-8,0,35,0,0.2,this.fade)
+                    displaySymbol(this.layer,8,0,26,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,0)
+                break
+                case 'Difficulty Frail All':
+                    displaySymbol(this.layer,-8,0,35,0,0.2,this.fade)
+                    displaySymbol(this.layer,8,0,25,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',8,0)
+                break
+                case 'Difficulty Energy':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,34,0,0.4,this.fade)
+                break
+                case 'Triple Card Effect':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,-5,18,0,0.5,this.fade)
+                    displaySymbol(this.layer,0,6,19,0,0.5,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('x3',0,0)
+                break
+                case 'Death Energy':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,0,9,0,0.9,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',9,0)
+                break
+                case 'Death Mana':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displayMtgManaSymbol(this.layer,9.5,0,5,0,0.7,this.fade,-1,[])
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',9.5,0)
+                break
+                case 'Death Draw':
+                    displaySymbol(this.layer,-8,0,22,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',9,0)
+                break
+                case '6 Skill Splash':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,123,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,18,0,0.8,this.fade)
+                    //displaySymbol(this.layer,8,0,164,0,0.4,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                    this.layer.text('5',10,0)
+                break
+                case '6 Skill Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,123,0,0.8,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                    this.layer.text('2',9,0)
+                break
+                case '6 Skill Block':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,123,0,0.8,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                    this.layer.text('6',9,0)
+                break
+                case '4 Starting Armor':
+                    displaySymbol(this.layer,-8,0,37,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case '6 Attack Strength':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-7,0,18,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,11,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-7,0)
+                    this.layer.text('1',10,0)
+                break
+                case '6 Attack Dexterity':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-7,0,18,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,12,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-7,0)
+                    this.layer.text('1',10,0)
+                break
+                case '3 Attack 6 Block':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-7,0,18,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-7,0)
+                    this.layer.text('6',10,0)
+                break
+                case 'First Defense':
+                    displaySymbol(this.layer,-8,0,205,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('12',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case '25 Damage Strength':
+                    displaySymbol(this.layer,-8,0,18,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,11,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('25',-8,0)
+                    this.layer.text('1',10,0)
+                break
 
                 //mark p
             }
@@ -5293,7 +5460,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%8}/8`,0,-16)
                     break
-                    case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash':
+                    case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash': case '3 Attack 6 Block':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%3}/3`,0,-16)
@@ -5363,7 +5530,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%12+1}/12`,0,-16)
                     break
-                    case '6 Defense Mana': case '6 Exhaust Draw':
+                    case '6 Defense Mana': case '6 Exhaust Draw': case '6 Skill Splash': case '6 Skill Draw': case '6 Skill Block': case '6 Attack Strength': case '6 Attack Dexterity':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6}/6`,0,-16)

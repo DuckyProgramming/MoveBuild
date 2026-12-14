@@ -17,7 +17,8 @@ class overlay{
             case 2:
                 this.page=0
                 switch(this.args[0]){
-                    case 3: case 17: case 43: case 75: case 77: case 91: case 116: case 117: case 122: case 130: case 139:
+                    case 3: case 17: case 43: case 75: case 77: case 91: case 116: case 117: case 122: case 130:
+                    case 139: case 140:
                         this.card=new card(this.layer,this.battle,this.player,-100,-100,0,0,variants.mtg?[]:0,0)
                         this.card.nonCalc=true
                     break
@@ -216,7 +217,7 @@ class overlay{
                     case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107:
                     case 108: case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 122: case 123:
                     case 125: case 126: case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138:
-                    case 139:
+                    case 139: case 140:
                         this.battle.cardManagers[this.player].deck.resetAnim()
                     break
                     case 12: case 97:
@@ -3672,6 +3673,7 @@ class overlay{
                     case 137: this.title='Unupgrade and Duplicate a Card'; break
                     case 138: this.title=`Make a Card Not ${[`Fatigue`,`Exhaust`,`Retain`,`Innate`,`Ethereal`][this.args[1]]}`; break
                     case 139: this.title='Deluxe Upgrade an Attack'; break
+                    case 140: this.title='Triple Effect of an Attack or Defense'; break
                     default: this.title=''; break
                 }
                 this.layer.fill(160,this.fade*0.8)
@@ -3710,7 +3712,7 @@ class overlay{
                     case 109: case 110: case 111: case 112: case 113: case 114: case 115: case 116: case 117: case 118:
                     case 119: case 120: case 121: case 122: case 123: case 124: case 125: case 126: case 127: case 128:
                     case 129: case 130: case 131: case 132: case 133: case 134: case 135: case 136: case 137: case 138:
-                    case 139:
+                    case 139: case 140:
                         this.layer.text('Skip',this.layer.width/2,this.layer.height/2+225); break
                 }
                 switch(this.args[0]){
@@ -3767,7 +3769,8 @@ class overlay{
                         this.battle.cardManagers[this.player].deck.display('overlay',[15,this.page,this.args[1]]); break
                     case 124: this.battle.cardManagers[this.player].reserve.display('overlay',[16,this.page]); break
                     case 128: this.battle.cardManagers[this.player].discard.display('overlay',[17,this.page,this.args[3]]); break
-                    case 130: this.battle.cardManagers[this.player].deck.display('overlay',[9,this.page,[1,2]]); break
+                    case 130: case 140:
+                        this.battle.cardManagers[this.player].deck.display('overlay',[9,this.page,[1,2]]); break
                     case 135: case 138:
                         this.battle.cardManagers[this.player].deck.display('overlay',[18,this.page,this.args[1]]); break
                     case 136: this.battle.cardManagers[this.player].deck.display('overlay',[19,this.page]); break
@@ -3775,7 +3778,7 @@ class overlay{
                 }
                 switch(this.args[0]){
                     case 3: case 17: case 43: case 75: case 77: case 89: case 91: case 100: case 101: case 116:
-                    case 117: case 122: case 130: case 139:
+                    case 117: case 122: case 130: case 139: case 140:
                         this.card.fade=1
                         this.card.anim.afford=1
                         this.card.display()
@@ -4693,10 +4696,10 @@ class overlay{
                         case 24:
                             this.page=constrain(this.page,0,ceil(this.battle.tierManager.tiers[this.args[1]].cards.length/15)-1)
                         break
-                        case 53: case 54: case 55: case 56: case 61: case 75: case 123: case 130: case 139:
+                        case 53: case 54: case 55: case 56: case 61: case 75: case 123: case 139:
                             this.page=constrain(this.page,0,ceil(this.battle.cardManagers[this.player].deck.sorted.length/15)-1)
                         break
-                        case 36: case 81: case 82: case 115: case 136:
+                        case 36: case 81: case 82: case 115: case 130: case 136: case 140:
                             this.page=constrain(this.page,0,ceil(this.battle.cardManagers[this.player].deck.finalPosition/15)-1)
                         break
                         case 121: case 128:
@@ -4723,6 +4726,7 @@ class overlay{
                         case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107:
                         case 108: case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125:
                         case 126: case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139:
+                        case 140:
                             this.battle.cardManagers[this.player].deck.update('overlay',[this.page])
                         break
                         case 12: case 97:
@@ -4759,6 +4763,7 @@ class overlay{
                         case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107:
                         case 108: case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125:
                         case 126: case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139:
+                        case 140:
                             for(let a=0,la=this.battle.cardManagers[this.player].deck.cards.length;a<la;a++){
                                 this.battle.cardManagers[this.player].deck.cards[a].size=constrain(this.battle.cardManagers[this.player].deck.cards[a].size,0,this.fade)
                             }
@@ -4781,7 +4786,7 @@ class overlay{
                     }
                     switch(this.args[0]){
                         case 3: case 17: case 43: case 75: case 77: case 89: case 91: case 100: case 101: case 116:
-                        case 117: case 122: case 130:
+                        case 117: case 122: case 130: case 140:
                             this.card.size=constrain(smoothAnim(this.card.size,this.card.page==this.page,0,this.fade,5),0,this.fade)
                         break
                     }
@@ -5132,7 +5137,8 @@ class overlay{
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].deck.finalPosition/15)-1&&(
                                 this.args[0]==36||this.args[0]==81||this.args[0]==82||this.args[0]==92||this.args[0]==93||
-                                this.args[0]==98||this.args[0]==115||this.args[0]==136||this.args[0]==137
+                                this.args[0]==98||this.args[0]==115||this.args[0]==130||this.args[0]==136||this.args[0]==137||
+                                this.args[0]==140
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].reserve.finalPosition/15)-1&&(
                                 this.args[0]==119
@@ -5172,9 +5178,10 @@ class overlay{
                         case 69: case 70: case 72: case 75: case 76: case 78: case 81: case 82: case 83: case 86:
                         case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107: case 108:
                         case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125: case 126:
-                        case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139:
+                        case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139: case 140:
                             switch(this.args[0]){
                                 case 3: case 17: case 43: case 75: case 89: case 91: case 116: case 117: case 130: case 139:
+                                case 140:
                                     this.card=new card(this.layer,this.battle,this.player,-100,-100,0,0,variants.mtg?[]:0,0)
                                 break
                             }
@@ -5631,6 +5638,11 @@ class overlay{
                                                 base.additionalSpec.splice(base.additionalSpec.indexOf(this.args[1]))
                                             }
                                         break
+                                        case 140:
+                                            base.tripleEffect()
+                                            base.spec.push(93)
+                                            base.additionalSpec.push(93)
+                                        break
 
                                     }
                                     this.active=!complete
@@ -5710,6 +5722,13 @@ class overlay{
                                             case 130:
                                                 this.card=copyCard(base)
                                                 this.card.doubleEffect()
+                                                this.card.nonCalc=true
+                                                this.card.page=this.page
+                                                this.card.size=1
+                                            break
+                                            case 140:
+                                                this.card=copyCard(base)
+                                                this.card.tripleEffect()
                                                 this.card.nonCalc=true
                                                 this.card.page=this.page
                                                 this.card.size=1
@@ -6944,7 +6963,8 @@ class overlay{
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].deck.finalPosition/15)-1&&(
                                 this.args[0]==36||this.args[0]==81||this.args[0]==82||this.args[0]==92||this.args[0]==93||
-                                this.args[0]==98||this.args[0]==115||this.args[0]==136||this.args[0]==137
+                                this.args[0]==98||this.args[0]==115||this.args[0]==130||this.args[0]==136||this.args[0]==137||
+                                this.args[0]==140
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].reserve.finalPosition/15)-1&&(
                                 this.args[0]==119
@@ -6984,9 +7004,10 @@ class overlay{
                         case 69: case 70: case 72: case 75: case 76: case 78: case 81: case 82: case 83: case 86:
                         case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107: case 108:
                         case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125: case 126:
-                        case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139:
+                        case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139: case 140:
                             switch(this.args[0]){
                                 case 3: case 17: case 43: case 75: case 89: case 91: case 116: case 117: case 130: case 139:
+                                case 140:
                                     this.card=new card(this.layer,this.battle,this.player,-100,-100,0,0,variants.mtg?[]:0,0)
                                 break
                             }
@@ -7433,6 +7454,11 @@ class overlay{
                                                 base.additionalSpec.splice(base.additionalSpec.indexOf(this.args[1]))
                                             }
                                         break
+                                        case 140:
+                                            base.tripleEffect()
+                                            base.spec.push(93)
+                                            base.additionalSpec.push(93)
+                                        break
 
                                     }
                                     this.active=!complete
@@ -7512,6 +7538,13 @@ class overlay{
                                             case 130:
                                                 this.card=copyCard(base)
                                                 this.card.doubleEffect()
+                                                this.card.nonCalc=true
+                                                this.card.page=this.page
+                                                this.card.size=1
+                                            break
+                                            case 140:
+                                                this.card=copyCard(base)
+                                                this.card.tripleEffect()
                                                 this.card.nonCalc=true
                                                 this.card.page=this.page
                                                 this.card.size=1

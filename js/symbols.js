@@ -21656,6 +21656,22 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.triangle(-1,-5,-1,5,-8,0)
             layer.triangle(1,-5,1,5,8,0)
         break
+        case 205:
+            layer.fill(150,175,200,fade)
+            layer.beginShape()
+            layer.vertex(-6,4.5)
+            layer.vertex(-10.5,1.125)
+            layer.vertex(-5.25,1.5)
+            layer.vertex(-4.125,-5.25)
+            layer.vertex(-1.875,-0.75)
+            layer.vertex(-0,-7.5)
+            layer.vertex(1.875,-0.25)
+            layer.vertex(4.125,-5.25)
+            layer.vertex(5.25,1.5)
+            layer.vertex(10.5,1.125)
+            layer.vertex(6,4.5)
+            layer.endShape()
+        break
         //mark g
     }
     layer.pop()
@@ -21862,4 +21878,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 202-Nails Tile
 203-Golden Paper Ball
 204-Pick
+205-Vigor
 */

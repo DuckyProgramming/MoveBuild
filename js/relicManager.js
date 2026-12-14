@@ -112,6 +112,7 @@ class relicManager{
                 case 473: case 497: case 508: case 521: case 523: case 544: case 545: case 546: case 550: case 553:
                 case 569: case 625: case 626: case 634: case 638: case 639: case 645: case 646: case 647: case 648:
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
+                case 712: case 713: case 714: case 716: case 717: case 718:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -1012,6 +1013,10 @@ class relicManager{
             case 700:
                 this.battle.optionManagers[player].addOption(15)
             break
+            case 708:
+                this.battle.overlayManager.overlays[211][player].active=true
+                this.battle.overlayManager.overlays[211][player].activate([0,0])
+            break
 
             //mark a
         }
@@ -1516,6 +1521,9 @@ class relicManager{
             case 700:
                 this.battle.optionManagers[player].removeOption(15)
             break
+            case 708:
+                this.battle.cardManagers[player].deck.unTripleEffect(1)
+            break
 
             //mark l
         }
@@ -1812,6 +1820,18 @@ class relicManager{
                             if(this.active[686][a+1]>0){
                                 this.getPlayer(a).statusEffect('Lasting Single Counter',5*this.active[686][a+1])
                             }
+                            if(this.active[701][a+1]>0&&this.getPlayer(a).life<this.getPlayer(a).base.life/2){
+                                this.getPlayer(a).statusEffect('Strength',3*this.active[701][a+1])
+                            }
+                            if(this.active[702][a+1]>0&&this.getPlayer(a).life<this.getPlayer(a).base.life/2){
+                                this.getPlayer(a).statusEffect('Dexterity',3*this.active[702][a+1])
+                            }
+                            if(this.active[715][a+1]>0){
+                                this.getPlayer(a).statusEffect('Armor',4*this.active[715][a+1])
+                            }
+                            if(this.active[719][a+1]>0){
+                                this.getPlayer(a).statusEffect('Vigil',12*this.active[719][a+1])
+                            }
                         }
                         if(this.active[96][0]>0&&args[1]==1){
                             this.battle.combatantManager.allEffect(1,[1-this.active[96][0]*0.2])
@@ -1892,6 +1912,15 @@ class relicManager{
                         }
                         if(this.active[692][0]>0){
                             this.battle.combatantManager.allEffect(48,['Intangible',this.active[692][0]])
+                        }
+                        if(this.active[704][0]>0&&(args[1]==1||args[1]==2)){
+                            this.battle.combatantManager.allEffect(48,['Weak',2*this.active[704][0]])
+                        }
+                        if(this.active[705][0]>0&&(args[1]==1||args[1]==2)){
+                            this.battle.combatantManager.allEffect(48,['Vulnerable',2*this.active[705][0]])
+                        }
+                        if(this.active[706][0]>0&&(args[1]==1||args[1]==2)){
+                            this.battle.combatantManager.allEffect(48,['Frail',2*this.active[706][0]])
                         }
                         if(this.battle.modded(11)){
                             this.battle.combatantManager.fullAllEffect(3,[3])
@@ -2816,6 +2845,9 @@ class relicManager{
                         this.battle.cardManagers[args[1]].draw(3*this.active[671][args[1]+1])
                     }
                 }
+                if(this.active[707][args[1]+1]>0&&(this.battle.encounter.class==1||this.battle.encounter.class==2)){
+                    this.battle.addSpecificEnergy(this.active[707][args[1]+1],args[1],6)
+                }
                 if(this.battle.modded(143)){
                     this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)
                 }
@@ -2862,6 +2894,15 @@ class relicManager{
                     }
                     if(this.active[669][a+1]>0&&this.getPlayer(a).getStatus('Intangible')==0){
                         this.getPlayer(a).statusEffect('Intangible',this.active[669][a+1])
+                    }
+                    if(this.active[709][a+1]>0){
+                        this.battle.addSpecificEnergy(this.active[709][a+1],a,6)
+                    }
+                    if(this.active[710][a+1]>0){
+                        this.battle.addSpecificEnergy(this.active[710][a+1]*2,a,5)
+                    }
+                    if(this.active[711][a+1]>0){
+                        this.battle.cardManagers[a].draw(this.active[711][a+1])
                     }
                 }
                 if(this.active[514][0]>0){
@@ -3058,7 +3099,7 @@ class relicManager{
                         }
                         if(this.active[44][args[1]+1]>0){
                             this.detail[44][args[1]]++
-                            if(this.detail[44]%3==2){
+                            if(this.detail[44][args[1]]%3==0){
                                 pl.addBlock(4*this.active[44][args[1]+1])
                             }
                         }
@@ -3118,10 +3159,10 @@ class relicManager{
                             if(this.detail[545]%3==0){
                                 let userCombatant=pl
                                 this.battle.combatantManager.areaAbstract(0,[5*this.active[545][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
-                                current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,0,0]))
+                                /*current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,0,0]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,20,5]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,10,10]))
-                                current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,30,15]))
+                                current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,30,15]))*/
                             }
                         }
                         if(this.active[550][args[1]+1]>0&&this.detail[550][args[1]]==0){
@@ -3144,6 +3185,24 @@ class relicManager{
                             if(this.detail[677]%3==0){
                                 let userCombatant=pl
                                 this.battle.combatantManager.areaAbstract(0,[this.active[677][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
+                            }
+                        }
+                        if(this.active[716][args[1]+1]>0){
+                            this.detail[716][args[1]]++
+                            if(this.detail[716][args[1]]%6==0){
+                                pl.statusEffect('Strength',this.active[716][args[1]+1])
+                            }
+                        }
+                        if(this.active[717][args[1]+1]>0){
+                            this.detail[717][args[1]]++
+                            if(this.detail[717][args[1]]%6==0){
+                                pl.statusEffect('Dexterity',this.active[717][args[1]+1])
+                            }
+                        }
+                        if(this.active[718][args[1]+1]>0){
+                            this.detail[718][args[1]]++
+                            if(this.detail[718][args[1]]%3==0){
+                                pl.addBlock(6*this.active[718][args[1]+1])
                             }
                         }
                     break
@@ -3186,10 +3245,10 @@ class relicManager{
                             if(this.detail[546]%3==0){
                                 let userCombatant=pl
                                 this.battle.combatantManager.areaAbstract(0,[5*this.active[546][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
-                                current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,0,0]))
+                                /*current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,0,0]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,20,5]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,10,10]))
-                                current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,30,15]))
+                                current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,30,15]))*/
                             }
                         }
                         if(this.active[557][args[1]+1]>0){
@@ -3263,6 +3322,9 @@ class relicManager{
                         if(this.active[565][0]>0){
                             this.battle.combatantManager.allEffect(48,['Weak',this.active[565][0]])
                         }
+                        if(this.active[703][args[1]+1]>0){
+                            this.battle.combatantManager.allEffect(43,[8*this.active[703][args[1]+1]],pl.id)
+                        }
                         if(this.battle.modded(84)){
                             pl.loseHealth(3)
                         }
@@ -3285,6 +3347,24 @@ class relicManager{
                         }
                         if(this.active[588][args[1]+1]>0){
                             pl.statusEffect('Temporary Dexterity',this.active[588][args[1]+1])
+                        }
+                        if(this.active[712][args[1]+1]>0){
+                            this.detail[712][args[1]]++
+                            if(this.detail[712]%6==0){
+                                this.battle.combatantManager.areaAbstract(0,[5*this.active[712][args[1]+1]],pl.tilePosition,[7],[0,1],false,0)
+                            }
+                        }
+                        if(this.active[713][args[1]+1]>0){
+                            this.detail[713][args[1]]++
+                            if(this.detail[713][args[1]]%6==0){
+                                this.battle.cardManagers[args[1]].draw(2*this.active[713][args[1]+1])
+                            }
+                        }
+                        if(this.active[714][args[1]+1]>0){
+                            this.detail[714][args[1]]++
+                            if(this.detail[714][args[1]]%6==0){
+                                pl.addBlock(6*this.active[714][args[1]+1])
+                            }
                         }
                     break
                 }

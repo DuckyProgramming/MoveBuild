@@ -4711,6 +4711,9 @@ class combatant{
                     if(this.battle.relicManager.hasRelic(246,user)&&damage>=25){
                         this.battle.cardManagers[user].draw(this.battle.relicManager.active[246][user+1])
                     }
+                    if(this.battle.relicManager.hasRelic(720,user)&&damage>=25){
+                        userCombatant.statusEffect('Strength',this.battle.relicManager.active[720][user+1])
+                    }
                     if(this.battle.relicManager.hasRelic(475,user)&&damage>=25){
                         this.statusEffect('Weak',this.battle.relicManager.active[475][user+1])
                     }

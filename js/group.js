@@ -5671,6 +5671,15 @@ class group{
             }
         }
     }
+    unTripleEffect(){
+        for(let a=0,la=this.cards.length;a<la;a++){
+            if(this.cards[a].spec.includes(93)){
+                this.cards[a].spec.splice(this.cards[a].spec.indexOf(93),1)
+                this.cards[a].additionalSpec.splice(this.cards[a].additionalSpec.indexOf(93),1)
+                this.cards[a].unTripleEffect()
+            }
+        }
+    }
     cost(cost,cardClass,spec,target,card){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         if(!card.spec.includes(55)&&!card.spec.includes(59)){
