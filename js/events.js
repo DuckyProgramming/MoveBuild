@@ -7858,7 +7858,7 @@ but also a lot of pain....`,
             },
         ],
     },{
-        name:'Abandoned Cabin',id:231,list:0,
+        name:'Bomb Cabin',id:231,list:-1,
         pages:[
             {
                 desc:
@@ -12064,6 +12064,37 @@ atlas out to look at where the paths lead.`,
                 option:['Go Left','Go Right'],
                 optionDesc:['',''],
                 link:[-1,-1],
+            },
+        ],
+    },{
+        name:'Abandoned Cabin',id:335,list:0,
+        pages:[
+            {
+                desc:
+`In a remote area, you discover an empty house
+that's been turned practically upside down, with
+everything gone that's not nailed down.
+However, when you enter the basemenet, you find
+that most of the inside remains intact. In one
+closet, you find shelves of books and notes. There's
+space for one large book in the center, but it's gone.`,
+                option:['Take the Stuff','Destroy the Evidence'],
+                optionDesc:['Gain a Relic - Survival Diary','Gain 110 Currency'],
+                link:[1,2],
+            },{
+                desc:
+`You grab the book that looks the most
+useful and leave the house with it in hand.`,
+                option:['Keep Them'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You burn the house to the ground,
+along with anything of value inside.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
             },
         ],
     },

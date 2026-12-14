@@ -3262,6 +3262,7 @@ function checkExists(start=-1,end=-1){
 		2023,//invalid burn roll
 		2024,//invalid shock roll
 		2121,//myopia, using a deprecated subcard
+		2318,12172,12173,12174,//2-11 nothings cards (deprecated subcard)
 		2386,2387,//invalid rng
 		2431,2753,3476,//invalid concealed step, extending strike, extending step
 		2695,//invalid learn by example

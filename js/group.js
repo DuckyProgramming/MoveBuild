@@ -35,7 +35,7 @@ class group{
         this.costDownListing=[]
         this.finalPosition=0
         this.sendAmounts=[]
-        this.listKey=63
+        this.listKey=64
         this.listInput=[
             [0,4],
             [1,8],
@@ -94,6 +94,7 @@ class group{
             [60,69],
             [61,70],
             [62,71],
+            [63,72],
         ]
 
         this.reset()
@@ -3342,6 +3343,7 @@ class group{
                         &&!((effect==2||effect==60||effect==67||effect==77)&&(this.cards[b].level>=1||this.cards[b].class!=args[0]&&args[0]!=0||this.cards[b].spec.includes(37)))
                         &&!(effect==3&&(this.cards[b].level==0||this.cards[b].class!=args[0]&&args[0]!=0||this.cards[b].spec.includes(37)))
                         &&!(effect==8&&this.cards[b].spec.includes(8))
+                        &&!(effect==9&&this.cards[b].specialCost)
                         &&!(effect==10&&this.cards[b].spec.includes(9))
                         &&!(effect==11&&this.cards[b].spec.includes(10))
                         &&!((effect==13||effect==50||effect==56||effect==74)&&this.cards[b].attack==5612)
@@ -4700,6 +4702,9 @@ class group{
             case 12479:
                 this.drawEffects.push([9,[card.effect[0],-1,12,[4]]])
             break
+            case 12513:
+                userCombatant.statusEffect('Temporary Draw',-card.effect[2])
+            break
 
         }
         card.drawMark=false
@@ -5985,7 +5990,7 @@ class group{
                     this.anim[10],this.anim[11],this.anim[12],this.anim[14],this.anim[15],this.anim[16],this.anim[18],this.anim[19],this.anim[20],this.anim[21],
                     this.anim[22],this.anim[23],this.anim[25],this.anim[27],this.anim[28],max(this.anim[31],this.anim[34]),this.anim[32],this.anim[33],this.anim[26],max(this.anim[35],this.anim[36],this.anim[49]),
                     this.anim[37],this.anim[38],this.anim[39],max(this.anim[40],this.anim[53]),this.anim[41],this.anim[42],this.anim[45],this.anim[46],this.anim[47],this.anim[48],
-                    this.anim[50],this.anim[51],this.anim[52],this.anim[54],this.anim[55],this.anim[56],this.anim[57],this.anim[61],this.anim[62],
+                    this.anim[50],this.anim[51],this.anim[52],this.anim[54],this.anim[55],this.anim[56],this.anim[57],this.anim[61],this.anim[62],this.anim[63],
                 ]
                 for(let a=0,la=this.cards.length;a<la;a++){
                     if(this.cards[a].size<=1){
@@ -7585,6 +7590,13 @@ class group{
                 }
                 this.status[62]=0
             break
+            case 72:
+                this.cards[a].deSize=true
+                this.cards[a].discardEffect.push(25)
+                if(this.status[63]>0){
+                    this.status[63]--
+                }
+            break
         }
     }
     generalUpgrade(card){
@@ -7943,6 +7955,11 @@ class group{
                                 }else{
                                     this.send(this.battle.cardManagers[this.player].discard.cards,a,a+1,7)
                                 }
+                                a--
+                                la--
+                            }else if(this.cards[a].discardEffect.includes(25)){
+                                this.cards[a].discardEffect=[]
+                                this.send(this.battle.cardManagers[this.player].reserve.cards,a,a+1,11)
                                 a--
                                 la--
                             }else{

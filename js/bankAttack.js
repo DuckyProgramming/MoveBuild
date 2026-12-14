@@ -136,7 +136,7 @@ attack.prototype.update=function(){
         case 11929: case 11930: case 11934: case 11950: case 11964: case 11965: case 11991: case 11992: case 12006: case 12054: case 12071: case 12072: case 12079: case 12080: case 12083: case 12100: case 12101: case 12104: case 12114:
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
-        case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501:
+        case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -313,7 +313,7 @@ attack.prototype.update=function(){
         case 11803: case 11804: case 11816: case 11817: case 11847: case 11877: case 11893: case 11901: case 11902: case 11931: case 11932: case 11933: case 11951: case 11955: case 11956: case 11960: case 11967: case 11968: case 11996:
         case 12000: case 12013: case 12016: case 12017: case 12018: case 12021: case 12028: case 12042: case 12073: case 12074: case 12102: case 12105: case 12111: case 12129: case 12130: case 12134: case 12137: case 12148: case 12171:
         case 12215: case 12243: case 12244: case 12245: case 12247: case 12248: case 12249: case 12282: case 12319: case 12322: case 12323: case 12338: case 12346: case 12347: case 12371: case 12380: case 12381: case 12382: case 12383:
-        case 12396: case 12403: case 12409: case 12416: case 12419: case 12425: case 12450: case 12456: case 12483: case 12484: case 12485: case 12486: case 12487: case 12488: case 12491: case 12492: case 12496:
+        case 12396: case 12403: case 12409: case 12416: case 12419: case 12425: case 12450: case 12456: case 12483: case 12484: case 12485: case 12486: case 12487: case 12488: case 12491: case 12492: case 12496: case 12506: case 12515:
             //mark 2
             if(
                 this.timer==1&&(
@@ -748,6 +748,7 @@ attack.prototype.update=function(){
         case 12143: case 12144: case 12145: case 12146: case 12150: case 12175: case 12179: case 12193: case 12194: case 12195: case 12196: case 12220: case 12228: case 12230: case 12258: case 12260: case 12263: case 12268: case 12269:
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
+        case 12524: case 12528: case 12529: case 12531: case 12535:
             //mark 4
             if(
                 this.timer==1&&(
@@ -887,7 +888,7 @@ attack.prototype.update=function(){
         case 12124: case 12125: case 12133: case 12147: case 12152: case 12153: case 12154: case 12155: case 12162: case 12163: case 12164: case 12165: case 12170: case 12172: case 12173: case 12174: case 12176: case 12181: case 12182: case 12183:
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
         case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428: case 12464: case 12469: case 12470: case 12471: case 12476: case 12480: case 12489: case 12490:
-        case 12494: case 12504:
+        case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1061,7 +1062,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case -13: case -21: case -33: case -36: case -41: case -62: case -77: case -137: case -138:
+        case -13: case -21: case -33: case -36: case -41: case -62: case -77: case -137: case -138: case -179:
         case 10: case 64: case 72: case 73: case 74: case 164: case 166: case 167: case 168: case 169:
         case 170: case 171: case 180: case 195: case 202: case 224: case 283: case 349: case 360: case 369:
         case 380: case 391: case 442: case 456: case 470: case 608: case 641: case 642: case 643: case 659:
@@ -1483,7 +1484,7 @@ attack.prototype.update=function(){
         case 9292: case 9359: case 9413: case 9445: case 9488: case 9491: case 9612: case 9669: case 9934: case 10276:
         case 10315: case 10338: case 10340: case 10561: case 10746: case 11045: case 11073: case 11074: case 11085: case 11185:
         case 11202: case 11275: case 11323: case 11337: case 11367: case 11484: case 11485: case 11696: case 11937: case 12135:
-        case 12465:
+        case 12465: case 12507: case 12508: case 12517: case 12534:
             //mark 7
             if(
                 this.timer==1&&(
@@ -1725,7 +1726,7 @@ attack.prototype.update=function(){
         case 25: case 1246: case 1274: case 1367: case 1524: case 1610: case 2048: case 2142: case 2143: case 2496:
         case 2505: case 2943: case 3270: case 3605: case 3701: case 3844: case 3944: case 4426: case 5057: case 5637:
         case 7890: case 7891: case 7921: case 8276: case 8277: case 8278: case 8279: case 8280: case 8281: case 8290:
-        case 8430: case 8431: case 8973: case 9619: case 9705:
+        case 8430: case 8431: case 8973: case 9619: case 9705: case 12514:
             if(this.timer==1&&(
                 this.type==1524&&this.userCombatant.life<this.userCombatant.base.life/2||
                 this.type==9619&&this.userManager.hand.numberAbstract(4,[[2]])<=0
@@ -1902,6 +1903,9 @@ attack.prototype.update=function(){
                         case 9705:
                             this.battle.addSpecificEnergy(1,this.player,1)
                             this.battle.addSpecificEnergy(1,this.player,2)
+                        break
+                        case 12514:
+                            this.targetCombatant.statusEffect('Freeze',this.effect[1])
                         break
                     }
                 }else if(this.timer>=36){
@@ -2231,6 +2235,7 @@ attack.prototype.update=function(){
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
         case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482: case 12502:
+        case 12532: case 12533:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -3215,7 +3220,7 @@ attack.prototype.update=function(){
         case 12091: case 12092: case 12093: case 12096: case 12103: case 12141: case 12149: case 12212: case 12213: case 12216:
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
         case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432: case 12434: case 12435: case 12448:
-        case 12462: case 12473: case 12503:
+        case 12462: case 12473: case 12503: case 12518:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -5286,7 +5291,7 @@ attack.prototype.update=function(){
         case 11904: case 11906: case 11938: case 11940: case 11976: case 11977: case 11989: case 11990: case 12004: case 12011:
         case 12023: case 12024: case 12062: case 12166: case 12167: case 12168: case 12169: case 12214: case 12222: case 12234:
         case 12240: case 12256: case 12257: case 12278: case 12279: case 12358: case 12359: case 12365: case 12406: case 12429:
-        case 12441: case 12467: case 12475:
+        case 12441: case 12467: case 12475: case 12513: case 12516: case 12526:
             //mark 12
             if(this.type==2265&&this.userManager.exhaust.cards.length<5){
                 this.remove=true
@@ -14647,7 +14652,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 8623: case 9079: case 9134: case 9238:
+        case 8623: case 9079: case 9134: case 9238: case 12521:
             if(this.timer==1){
                 this.userCombatant.startAnimation(32)
                 this.selfCall(19)
@@ -14675,6 +14680,11 @@ attack.prototype.update=function(){
                         this.userManager.hand.add(findName('Discus of Mountain\nand Rain',types.card),0,0)
                         this.userManager.hand.add(findName('Discus of Moon\nand Sky',types.card),0,0)
                         this.userManager.hand.allEffectArgs(75,[this.effect[0],54])
+                    break
+                    case 12521:
+                        this.userManager.hand.allEffectArgs(75,[this.effect[0],54])
+                        this.battle.overlayManager.overlays[10][this.player].active=true
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[24],57,[],[]])
                     break
                 }
             }else if(this.timer>=20){
@@ -15527,7 +15537,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 9232: case 9233: case 9234: case 9235: case 9236: case 9945:
+        case 9232: case 9233: case 9234: case 9235: case 9236: case 9945: case 12522: case 12523:
             if(this.timer==1){
                 this.userCombatant.startAnimation(17)
             }
@@ -15538,7 +15548,7 @@ attack.prototype.update=function(){
                 this.battle.particleManager.particles.push(new particle(this.battle.layer,
                     this.userCombatant.position.x+this.userCombatant.graphics.arms[0].bottom.x/2+this.userCombatant.graphics.arms[1].bottom.x/2,
                     this.userCombatant.position.y+this.userCombatant.graphics.arms[0].bottom.y/2+this.userCombatant.graphics.arms[1].bottom.y/2,
-                    this.type==9945?278:this.type-8958,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+30),7*this.targetDistance]))
+                    this.type==12523?306:this.type==12522?305:this.type==9945?278:this.type-8958,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+30),7*this.targetDistance]))
             }else if(this.timer==21+this.targetDistance*3||this.timer==69-this.targetDistance*3){
                 this.targetCombatant.takeDamage(this.effect[0],this.user)
                 if(this.timer==69-this.targetDistance*3){
@@ -15570,6 +15580,12 @@ attack.prototype.update=function(){
                         break
                         case 9945:
                             this.userManager.hand.transform(this.effect[2])
+                        break
+                        case 12522:
+                            this.userCombatant.removeRandomStatus([1,3])
+                        break
+                        case 12523:
+                            this.userCombatant.statusEffect('Free Card',1)
                         break
                     }
                 }
@@ -15678,7 +15694,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 9355: case 9356: case 9358: case 12237:
+        case 9355: case 9356: case 9358: case 12237: case 12520:
             if(this.timer==1){
                 this.userCombatant.startAnimation(17)
             }
@@ -15709,6 +15725,10 @@ attack.prototype.update=function(){
                         break
                         case 12237:
                             this.userManager.hand.exhaust(this.effect[1])
+                        break
+                        case 12520:
+                            this.battle.overlayManager.overlays[10][this.player].active=true
+                            this.battle.overlayManager.overlays[10][this.player].activate([this.level,[24],57,[],[]])
                         break
                     }
                 }
@@ -17487,6 +17507,28 @@ attack.prototype.update=function(){
             }else if(this.timer==15*this.targetDistance+15){
                 this.targetCombatant.statusEffect('Take Per Turn',this.effect[0])
             }else if(this.timer>=30*this.targetDistance+15){
+                this.remove=true
+            }
+        break
+        case 12530:
+            if(this.timer==1){
+                this.userCombatant.startAnimation(32)
+            }
+            this.userCombatant.runAnimation(1/20,32)
+            if(this.timer==10){
+                for(let a=0,la=30;a<la;a++){
+                    this.battle.particleManager.particles.push(new particle(this.battle.layer,
+                        this.userCombatant.position.x+this.userCombatant.graphics.arms[1-this.userCombatant.animSet.hand].bottom.x,
+                        this.userCombatant.position.y+this.userCombatant.graphics.arms[1-this.userCombatant.animSet.hand].bottom.y,
+                        78,[a/la*360,24-a%6*3]))
+                    last(this.battle.particleManager.particles).speed*=1-a%6*0.1
+                }
+                this.battle.combatantManager.allEffect(71,[this.effect[0],this.user])
+                for(let a=0,la=this.effect[1];a<la;a++){
+                    this.battle.drop(this.player,findName('Moriya\nTalisman',types.card),0,0)
+                }
+                this.userCombatant.gainFaith(this.effect[2])
+            }else if(this.timer>=20){
                 this.remove=true
             }
         break

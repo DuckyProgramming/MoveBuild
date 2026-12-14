@@ -705,7 +705,7 @@ class battle{
         this.nodeManager.nextWorld()
     }
     addCombatant(position,type,team,direction,minion){
-        let target=this.combatantManager.combatants.length==0?{tilePosition:{x:0,y:0}}:this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(floor(random(0,this.players)))]
+        let target=this.combatantManager.combatants.length<this.players?{tilePosition:{x:0,y:0}}:this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(floor(random(0,this.players)))]
         let truePosition=this.tileManager.getTilePosition(position.x,position.y)
         let relativePosition=this.tileManager.getTileRelativePosition(position.x,position.y)
         let dir=types.combatant[type].name=='Admiral-Manager'||types.combatant[type].name=='Asshole'?30:
@@ -715,7 +715,7 @@ class battle{
         return this.combatantManager.addCombatant(truePosition.x,truePosition.y,relativePosition.x,relativePosition.y,position.x,position.y,type,team,dir,minion)
     }
     addCombatantAbstract(position,type,team,direction,minion,spec){
-        let target=this.combatantManager.combatants.length==0?{tilePosition:{x:0,y:0}}:this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(floor(random(0,this.players)))]
+        let target=this.combatantManager.combatants.length<this.players?{tilePosition:{x:0,y:0}}:this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(floor(random(0,this.players)))]
         let truePosition=this.tileManager.getTilePosition(position.x,position.y)
         let relativePosition=this.tileManager.getTileRelativePosition(position.x,position.y)
         let dir=types.combatant[type].name=='Admiral-Manager'||types.combatant[type].name=='Asshole'?30:
@@ -1900,15 +1900,15 @@ class battle{
                     this.particleManager.particlesBack.push(new particle(this.layer,userCombatant.position.x,userCombatant.position.y,93,[8]))
                 }
             break
-            case 'Tile':
-                if(userCombatant.getStatus('Tile Draw')>0){
-                    this.cardManagers[player].draw(userCombatant.getStatus('Tile Draw'))
+            case 'Token':
+                if(userCombatant.getStatus('Token Draw')>0){
+                    this.cardManagers[player].draw(userCombatant.getStatus('Token Draw'))
                 }
-                if(userCombatant.getStatus('Tile Exhaust')>0){
-                    this.cardManagers[player].hand.exhaust(userCombatant.getStatus('Tile Exhaust'))
+                if(userCombatant.getStatus('Token Exhaust')>0){
+                    this.cardManagers[player].hand.exhaust(userCombatant.getStatus('Token Exhaust'))
                 }
-                if(userCombatant.getStatus('Tile Temporary Strength')>0){
-                    userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Tile Temporary Strength'))
+                if(userCombatant.getStatus('Token Temporary Strength')>0){
+                    userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Token Temporary Strength'))
                 }
             break
             case 'Dark\nMatter':

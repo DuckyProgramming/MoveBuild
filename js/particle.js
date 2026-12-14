@@ -185,7 +185,7 @@ class particle{
             break
             case 61: case 62: case 63: case 64: case 96: case 100: case 171: case 172: case 179: case 180:
             case 181: case 182: case 198: case 248: case 253: case 258: case 274: case 275: case 276: case 277:
-            case 278: case 279: case 280: case 281:
+            case 278: case 279: case 280: case 281: case 305: case 306:
                 this.direction=args[0]
                 this.speed=args[1]
                 this.baseSpeed=args[1]
@@ -4527,7 +4527,7 @@ class particle{
                     }
                     this.layer.strokeCap(ROUND)
                 break
-                case 274: case 275: case 276: case 277: case 278:
+                case 274: case 275: case 276: case 277: case 278: case 305: case 306:
                     let colors274
                     switch(this.type){
                         case 274:
@@ -4541,6 +4541,12 @@ class particle{
                         break
                         case 277:
                             colors274=[[154,205,162],[239,217,182]]
+                        break
+                        case 305:
+                            colors274=[[254,218,182],[164,247,255]]
+                        break
+                        case 306:
+                            colors274=[[12,23,97],[239,217,182]]
                         break
                         case 278:
                             colors274=[HSVtoRGB(this.time*6%360,1,255),HSVtoRGB((this.time*6+60)%360,1,255)]
@@ -4999,7 +5005,7 @@ class particle{
             break
             case 61: case 62: case 63: case 64: case 96: case 100: case 171: case 172: case 179: case 180:
             case 181: case 182: case 198: case 248: case 258: case 274: case 275: case 276: case 277: case 278:
-            case 279: case 281:
+            case 279: case 281: case 305: case 306:
                 this.position.x+=lsin(this.direction)*this.speed
                 this.position.y-=lcos(this.direction)*this.speed
                 this.speed-=this.baseSpeed/30

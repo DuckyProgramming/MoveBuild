@@ -51,7 +51,8 @@ class perkManager{
                 this.complete=true
                 //this.battle.relicManager.addSetRelic(floor(random(0,2)),this.player)
                 this.battle.overlayManager.overlays[185][this.player].active=true
-                this.battle.overlayManager.overlays[185][this.player].activate([floor(random(0,2)),floor(random(0,2)),floor(random(0,2))])
+                //this.battle.overlayManager.overlays[185][this.player].activate([floor(random(0,2)),floor(random(0,2)),floor(random(0,2))])
+                this.battle.overlayManager.overlays[185][this.player].activate([0,0,0])
             break
             case 3:
                 this.complete=true

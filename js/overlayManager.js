@@ -220,6 +220,9 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[138,0])],//spec -> no spec, no return
                     [new overlay(this.layer,this.battle,0,2,[139,1])],//deluxe upgrade attack, no return, 210
                     [new overlay(this.layer,this.battle,0,2,[140])],//triple attack or defense
+                    [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
+                    [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
+                    [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

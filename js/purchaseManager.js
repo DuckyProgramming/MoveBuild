@@ -48,9 +48,9 @@ class purchaseManager{
             case 0:
                 this.purchases=[]
                 if(this.battle.tutorialManager.active){
-                    sale=floor(random(0,[10,9,7][shopVersion]))
+                    sale=floor(random(0,[10,9,7,5][shopVersion]))
                     //antisale=game.diff>=22?randin([...range(0,10),9].filter(a=>a!=sale)):-1
-                    antisale=game.diff>=22?randin(range(0,[10,9,7][shopVersion]).filter(a=>a!=sale)):-1
+                    antisale=game.diff>=22?randin(range(0,[12,10,8,6][shopVersion]).filter(a=>a!=sale)):-1
                     group=this.battle.modded(153)?[0,0,0,0,0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,0,0,0,1,1,2]:[0,0,0,0,0,0,1,1,1,1,2,2]
                     cost=this.generalizedListing(0)
                     for(let a=0,la=group.length;a<la;a++){
@@ -96,14 +96,15 @@ class purchaseManager{
                     }
                 }else if(this.battle.players==1){
                     if(this.battle.currency.money[0]>=100){
-                        sale=floor(random(0,[10,9,7][shopVersion]))
+                        sale=floor(random(0,[10,9,7,5][shopVersion]))
                         //antisale=game.diff>=22?randin([...range(0,10),9].filter(a=>a!=sale)):-1
-                        antisale=game.diff>=22?randin(range(0,[10,9,7][shopVersion]).filter(a=>a!=sale)):-1
+                        antisale=game.diff>=22?randin(range(0,[12,10,8,6][shopVersion]).filter(a=>a!=sale)):-1
                         list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[0].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[0].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[0].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[0].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[0].listing.card[this.battle.player[0]])
                         group=[
                             (this.battle.modded(153)?[0,0,0,0,0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,0,0,0,1,1,2]:[0,0,0,0,0,0,1,1,1,1,2,2]),
                             (this.battle.modded(153)?[0,0,0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,0,0,1,2]:[0,0,0,0,0,1,1,1,1,2]),
                             (this.battle.modded(153)?[0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,1,2]:[0,0,0,0,1,1,1,2]),
+                            (this.battle.modded(153)?[0,0,0,0,0,0]:variants.commoners?[0,0,0,0,1,2]:[0,0,0,1,1,2]),
                         ][shopVersion]
                         cost=this.generalizedListing(0)
                         if(variants.mtg){
@@ -117,11 +118,14 @@ class purchaseManager{
                                 }
                             }
                         }
-                        let column=[6,5,4][shopVersion]
+                        let column=[6,5,4,3][shopVersion]
                         for(let a=0,la=group.length;a<la;a++){
                             if(list[group[a]].length>0){
                                 let index=floor(random(0,list[group[a]].length))
-                                this.purchases.push(new purchase(this.layer,this.battle,0,[95+a%column*130,95+a%column*130,160+a%column*130][shopVersion],130+floor(a/column)*170,1,
+                                this.purchases.push(new purchase(this.layer,this.battle,0,
+                                    [95+a%column*130,95+a%column*130,160+a%column*130,260+a%column*130][shopVersion],
+                                    130+floor(a/column)*170,
+                                    1,
                                     [this.battle.relicManager.hasRelic([216,267,268][group[a]],0)?0:round(random(cost[group[a]][0],cost[group[a]][1])*(this.battle.relicManager.hasRelic([605,606,607][group[a]],0)?0.5:1)*(sale==a?(this.battle.modded(234)?0.8:0.5):1)*(antisale==a?2:1))],
                                     [list[group[a]][index],0,this.battle.standardColorize(list[group[a]][index]),sale==a,antisale==a],
                                     group[a]+1
@@ -147,17 +151,21 @@ class purchaseManager{
                             }
                         }
                         list=variants.ultraprism?copyArrayStack(this.battle.cardManagers[0].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[0].listing.allPlayerCard):variants.mtg?copyArrayStack(this.battle.cardManagers[0].listing.mtg[1][0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[0].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[0].listing.card[0])
-                        bar=[floor(random(0,2)),floor(random(0,3)),floor(random(0,1.5))][shopVersion]
+                        bar=[floor(random(0,2)),floor(random(0,3)),floor(random(0,1.5)),floor(random(0,1.5))][shopVersion]
                         group=[
                             (this.battle.modded(153)?[0,0,0,0,0]:variants.commoners?[0,0,0,0,bar+1]:[0,0,bar,1,2]),
                             (this.battle.modded(153)?[0,0,0,0]:variants.commoners?[0,0,0,bar]:[0,0,1,2]),
-                            (this.battle.modded(153)?[0,0,0]:variants.commoners?[0,0,0,bar]:[0,bar,bar+1]),
+                            (this.battle.modded(153)?[0,0,0]:variants.commoners?[0,0,bar]:[0,bar,bar+1]),
+                            (this.battle.modded(153)?[0,0]:variants.commoners?[0,0,bar]:[0,bar]),
                         ][shopVersion]
                         cost=this.generalizedListing(1)
                         for(let a=0,la=group.length;a<la;a++){
                             if(list[group[a]].length>0){
                                 let index=floor(random(0,list[group[a]].length))
-                                this.purchases.push(new purchase(this.layer,this.battle,0,[95+a*130,95+a*130,160+a*130][shopVersion],470,1,
+                                this.purchases.push(new purchase(this.layer,this.battle,0,
+                                    [95+a*130,95+a*130,160+a*130,260+a*130][shopVersion],
+                                    470,
+                                    1,
                                     [round((this.battle.relicManager.hasRelic([269,300,301][group[a]],0)?0.5:1)*random(cost[group[a]][0],cost[group[a]][1]))],
                                     [list[group[a]][index],0,this.battle.standardColorize(list[group[a]][index])],
                                     group[a]+4
@@ -165,34 +173,43 @@ class purchaseManager{
                                 list[group[a]].splice(index,1)
                             }
                         }
-                        this.purchases.push(new purchase(this.layer,this.battle,0,[745,615,550][shopVersion],470,2,
+                        this.purchases.push(new purchase(this.layer,this.battle,0,[745,615,550,520][shopVersion],470,2,
                             [(this.battle.relicManager.hasRelic(97,0)?125:250)*(game.diff>=14?1.2:1)],
                             [],
                             0
                         ))
-                        for(let a=0,la=[3,2,2][shopVersion];a<la;a++){
+                        for(let a=0,la=[3,2,2,1][shopVersion];a<la;a++){
                             let type=[0,0,1,2,3][floor(random(0,5))]
-                            this.purchases.push(new purchase(this.layer,this.battle,0,[1040,725+a*90,660+a*90][shopVersion],[160+a*140,480+a*20,450+a*20][shopVersion],5,
+                            this.purchases.push(new purchase(this.layer,this.battle,0,
+                                [1040,725+a*90,660+a*90,640][shopVersion],
+                                [160+a*140,480+a*20,450+a*20,480][shopVersion],
+                                5,
                                 [(this.battle.relicManager.hasRelic([270,271,272,273][type],0)?0.5:1)*[100,160,200,80][type]],
                                 [type],
                                 type+10
                             ))
                         }
+                        bar=floor(random(0,2))
                         group=this.battle.relicManager.hasRelic(721,-1)?[
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,2,2,3,3]),
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,3,3]),
-                            (this.battle.modded(152)?[0,0,0,0,0,0,0,0]:[0,floor(random(0,2)),1,2,2,3]),
+                            (this.battle.modded(152)?[0,0,0,0,0,0]:[0,floor(random(0,2)),1,2,2,3]),
+                            (this.battle.modded(152)?[0,0,0,0]:[0,1,2,3]),
                         ][shopVersion]:[
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,1,1,2,2,3,3]),
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0]:[0,0,0,1,1,2,3,3]),
-                            (this.battle.modded(152)?[0,0,0,0,0,0,0,0]:[0,0,floor(random(0,2)),1,2,3]),
+                            (this.battle.modded(152)?[0,0,0,0,0,0]:[0,0,floor(random(0,2)),1,2,3]),
+                            (this.battle.modded(152)?[0,0,0,0]:[0,bar,1+bar,3]),
                         ][shopVersion]
                         cost=this.generalizedListing(2)
                         list=this.battle.relicManager.makeRelicSelection(group)
                         let index=floor(random(0,group.length))
                         for(let a=0,la=group.length;a<la;a++){
                             let price=list[a]==516?0:round(random(cost[group[a]][0],cost[group[a]][1]))
-                            this.purchases.push(new purchase(this.layer,this.battle,0,[855+(a%2)*90,725+(a%2)*90,660+(a%2)*90][shopVersion],[100+floor(a/2)*100,100+floor(a/2)*90,130+floor(a/2)*100][shopVersion],3,
+                            this.purchases.push(new purchase(this.layer,this.battle,0,
+                                [855+(a%2)*90,725+(a%2)*90,660+(a%2)*90,640][shopVersion],
+                                [100+floor(a/2)*100,100+floor(a/2)*90,130+floor(a/2)*100,100+a*90][shopVersion],
+                                3,
                                 [this.battle.relicManager.hasRelic(85,-1)&&a==index?0:price*(this.battle.relicManager.hasRelic([302,303,304,305][group[a]],0)?0.5:1)*(this.battle.relicManager.hasRelic(345,0)?2:1)],
                                 [list[a],a==index],
                                 group[a]+14
@@ -224,14 +241,16 @@ class purchaseManager{
                 }else{
                     if(this.battle.currency.money[0]>=100&&this.battle.currency.money[1]>=100){
                         for(let a=0,la=this.battle.players;a<la;a++){
-                            sale=floor(random(0,8))
+                            //sale=floor(random(0,8))
+                            sale=floor(random(0,[10,9,7,5][shopVersion]))
                             //antisale=game.diff>=22?randin([...range(0,10),9].filter(a=>a!=sale)):-1
-                            antisale=game.diff>=22?randin(range(0,10).filter(a=>a!=sale)):-1
+                            antisale=game.diff>=22?randin(range(0,[12,10,8,6][shopVersion]).filter(a=>a!=sale)):-1
                             list=variants.mtg?copyArrayStack(this.battle.cardManagers[a].listing.mtg[0]):variants.junk?quadroArray(copyArray(this.battle.cardManagers[a].listing.junk[constants.playerNumber+1])):variants.ultraprism?copyArrayStack(this.battle.cardManagers[a].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[a].listing.allPlayerCard):copyArrayStack(this.battle.cardManagers[a].listing.card[this.battle.player[a]])
                             group=[
                                 (this.battle.modded(153)?[0,0,0,0,0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,0,0,0,1,1,2]:[0,0,0,0,0,0,1,1,1,1,2,2]),
                                 (this.battle.modded(153)?[0,0,0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,0,0,1,2]:[0,0,0,0,0,1,1,1,1,2]),
                                 (this.battle.modded(153)?[0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,0,0,0,1,2]:[0,0,0,0,1,1,1,2]),
+                                (this.battle.modded(153)?[0,0,0,0,0,0]:variants.commoners?[0,0,0,0,1,2]:[0,0,0,1,1,2]),
                             ][shopVersion]
                             cost=this.generalizedListing(0)
                             if(variants.mtg){
@@ -250,8 +269,8 @@ class purchaseManager{
                                     let index=floor(random(0,list[group[b]].length))
                                     let price=round(random(cost[group[b]][0],cost[group[b]][1])*(this.battle.relicManager.hasRelic([605,606,607][group[b]],a)?0.5:1)*(sale==b?(this.battle.modded(234)?0.8:0.5):1)*(antisale==b?2:1))
                                     this.purchases.push(new purchase(this.layer,this.battle,a,
-                                        [450+(905-b%4*130)*(a*2-1),450+(725-floor(b/3)*130)*(a*2-1),450+(595-floor(b/3)*130)*(a*2-1)][shopVersion],
-                                        [130+floor(b/4)*170,130+b%3*170,130+b%3*170][shopVersion],
+                                        [450+(905-b%4*130)*(a*2-1),450+(725-floor(b/3)*130)*(a*2-1),450+(595-floor(b/3)*130)*(a*2-1),450+(380-floor(b/3)*115)*(a*2-1)][shopVersion],
+                                        [130+floor(b/4)*170,130+b%3*170,130+b%3*170,130+b%3*170][shopVersion],
                                         1,
                                         [this.battle.relicManager.hasRelic([216,267,268][group[b]],a)?0:price,group[b]==0&&this.battle.relicManager.hasRelic(216,1)?0:price],
                                         [list[group[b]][index],0,this.battle.standardColorize(list[group[b]][index]),sale==b,antisale==b],
@@ -279,11 +298,12 @@ class purchaseManager{
                             }
                         }
                         list=variants.mtg?copyArrayStack(this.battle.cardManagers[0].listing.mtg[1][0]):variants.ultraprism?copyArrayStack(this.battle.cardManagers[0].listing.all):variants.prism?copyArrayStack(this.battle.cardManagers[0].listing.allPlayerCard):variants.junk?quadroArray(copyArray(this.battle.cardManagers[0].listing.junk[constants.playerNumber+1])):copyArrayStack(this.battle.cardManagers[0].listing.card[0])
-                        bar=[floor(random(0,2)),floor(random(0,2)),floor(random(0,2.5))][shopVersion]
+                        bar=[floor(random(0,2)),floor(random(0,2)),floor(random(0,2.5)),floor(random(0,1.5))][shopVersion]
                         group=[
                             (this.battle.modded(153)?[0,0,0,0,0,0,0,0]:variants.commoners?[0,0,0,bar,1-bar,1+bar,2-bar,0]:[0,0,0,0,1,2,2,1]),
                             (this.battle.modded(153)?[0,0,0,0,0,0]:variants.commoners?[0,0,0,0,1+bar,2-bar]:[0,0,bar,1-bar,1+bar,2-bar]),
                             (this.battle.modded(153)?[0,0,0,0]:variants.commoners?[0,0,1+bar,2-bar]:[0,0,bar==0?2:1,bar==1?2:1]),
+                            (this.battle.modded(153)?[0,0]:variants.commoners?[0,0,bar]:[0,bar]),
                         ][shopVersion]
                         cost=this.generalizedListing(1)
                         for(let a=0,la=group.length;a<la;a++){
@@ -291,8 +311,8 @@ class purchaseManager{
                                 let index=floor(random(0,list[group[a]].length))
                                 let price=random(cost[group[a]][0],cost[group[a]][1])
                                 this.purchases.push(new purchase(this.layer,this.battle,-1,
-                                    [[65,195,705,835][a%4],245+a%2*410,245+a%2*410][shopVersion],
-                                    [130+floor(a/4)*170,130+floor(a/2)*170,130+floor(a/2)*170][shopVersion],1,
+                                    [[65,195,705,835][a%4],245+a%2*410,245+a%2*410,300+a%2*300][shopVersion],
+                                    [130+floor(a/4)*170,130+floor(a/2)*170,130+floor(a/2)*170,130+floor(a/2)*170][shopVersion],1,
                                     [round((this.battle.relicManager.hasRelic([269,300,301][group[a]],0)?0.5:1)*price),round((this.battle.relicManager.hasRelic([269,300,301][group[a]],1)?0.5:1)*price)],
                                     [list[group[a]][index],0,this.battle.standardColorize(list[group[a]][index])],
                                     group[a]+4
@@ -304,17 +324,22 @@ class purchaseManager{
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,2,2,3,3]),
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,2,2,3,3]),
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0]:[0,1,2,2,2,2,3,3]),
+                            (this.battle.modded(152)?[0,0,0,0,0,0]:[0,1,2,2,2,3]),
                         ][shopVersion]:[
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,1,1,2,2,3,3]),
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,1,1,2,2,3,3]),
                             (this.battle.modded(152)?[0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,3,3]),
+                            (this.battle.modded(152)?[0,0,0,0,0,0]:[0,0,1,1,2,3]),
                         ][shopVersion]
                         cost=this.generalizedListing(2)
                         list=this.battle.relicManager.makeRelicSelection(group)
                         let index=floor(random(0,group.length))
                         for(let a=0,la=group.length;a<la;a++){
                             let price=list[a]==516?0:round(random(cost[group[a]][0],cost[group[a]][1]))
-                            this.purchases.push(new purchase(this.layer,this.battle,-1,[305+a%2*290,355+a%2*190,355+a%2*190][shopVersion],[100+floor(a/2)*100,100+floor(a/2)*100,150+floor(a/2)*100][shopVersion],3,
+                            this.purchases.push(new purchase(this.layer,this.battle,-1,
+                                [305+a%2*290,355+a%2*190,355+a%2*190,405+a%2*90][shopVersion],
+                                [100+floor(a/2)*100,100+floor(a/2)*100,150+floor(a/2)*100,130+floor(a/2)*100][shopVersion],
+                                3,
                             //this.purchases.push(new purchase(this.layer,this.battle,-1,game.diff>=7?355+a%2*190:305+a%2*290,100+floor(a/2)*100+(game.diff>=7?100:0),3,
                             //this.purchases.push(new purchase(this.layer,this.battle,-1,game.diff>=7?350+a%3*100:305+a%2*290,game.diff>=7?100+floor(a/3)*100:100+floor(a/2)*100,3,
                                 [
@@ -326,7 +351,10 @@ class purchaseManager{
                             ))
                         }
                         for(let a=0,la=this.battle.players;a<la;a++){
-                            this.purchases.push(new purchase(this.layer,this.battle,-1,[65+a*770,115+a*670,115+a*670][shopVersion],470,2,
+                            this.purchases.push(new purchase(this.layer,this.battle,-1,
+                                [65+a*770,115+a*670,115+a*670,300+a*300][shopVersion],
+                                470,
+                                2,
                                 [
                                     (this.battle.relicManager.hasRelic(97,0)?125:250)*(game.diff>=14?1.2:1),
                                     (this.battle.relicManager.hasRelic(97,1)?125:250)*(game.diff>=14?1.2:1)],
@@ -334,9 +362,12 @@ class purchaseManager{
                                 0
                             ))
                         }
-                        for(let a=0,la=[6,3,3][shopVersion];a<la;a++){
+                        for(let a=0,la=[6,3,3,2][shopVersion];a<la;a++){
                             let type=[0,0,1,2,3][floor(random(0,5))]
-                            this.purchases.push(new purchase(this.layer,this.battle,-1,[400+a%2*100,450,450][shopVersion],[160+floor(a/2)*140,160+a*140,160+a*140][shopVersion],5,
+                            this.purchases.push(new purchase(this.layer,this.battle,-1,
+                                [400+a%2*100,450,450,405+a*90][shopVersion],
+                                [160+floor(a/2)*140,160+a*140,160+a*140,455][shopVersion],
+                                5,
                             //this.purchases.push(new purchase(this.layer,this.battle,-1,game.diff>=7?350+a*100:400+a%2*100,game.diff>=7?320:160+floor(a/2)*140,5,
                                 [
                                     (this.battle.relicManager.hasRelic([270,271,272,273][type],0)?0.5:1)*[100,160,200,80][type],
@@ -357,7 +388,10 @@ class purchaseManager{
                             if(list[group[a]].length>0){
                                 let index=floor(random(0,list[group[a]].length))
                                 let price=round(random(cost[group[a]][0],cost[group[a]][1]))
-                                this.purchases.push(new purchase(this.layer,this.battle,-1,[195+a*510,115+a*670,245+a*410][shopVersion],[470,300,470][shopVersion],1,
+                                this.purchases.push(new purchase(this.layer,this.battle,-1,
+                                    [195+a*510,115+a*670,245+a*410,300+a*300][shopVersion],
+                                    [470,300,470,300][shopVersion],
+                                    1,
                                     [price,price],
                                     [list[group[a]][index],0,constants.playerNumber+3],
                                     group[a]+7
@@ -402,7 +436,9 @@ class purchaseManager{
                 this.purchases=[]
                 if(this.battle.players==1){
                     //group=this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,0,1,1,1,1,1,2,2,2,2,3,3,3,3]
-                    group=this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,1,1,2,2,3,3,3,3]
+                    group=this.battle.relicManager.hasRelic(721,-1)?
+                        this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,2,2,3,3,3,3]:
+                        this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,1,1,2,2,3,3,3,3]
                     cost=this.generalizedListing(3)
                     list=this.battle.relicManager.makeRelicSelection(group)
                     let index=floor(random(0,group.length))
@@ -416,7 +452,9 @@ class purchaseManager{
                         ))
                     }
                 }else{
-                    group=this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,0,1,1,1,1,1,2,2,2,2,3,3,3,3]
+                    group=this.battle.relicManager.hasRelic(721,-1)?
+                        this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,1,1,1,2,2,2,2,2,2,3,3,3,3,3,3]:
+                        this.battle.modded(152)?[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,0,0,1,1,1,2,2,2,3,3,3,3,3,3]
                     cost=this.generalizedListing(3)
                     list=this.battle.relicManager.makeRelicSelection(group)
                     let index=floor(random(0,group.length))

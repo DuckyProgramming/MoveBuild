@@ -16,6 +16,8 @@ class tutorialManager{
         this.tutorial=tutorial
         this.active=true
         this.page=0
+        game.ascend=0
+        game.diff=0
         transition.trigger=true
         for(let a=0,la=variants.map.length;a<la;a++){
             variants[variants.map[a]]=false
@@ -184,7 +186,8 @@ Drawing cards usually have this effect in their card text,
 so Quickdraw is used only as an attribute added by upgrade.`,*/
 `Replenish cards don't cost any of your draw space.
 This is because when you draw them, you immediately draw another card.
-Play the Tile, it will draw 2 cards instead of 1 because of Replenish.`,
+Play the Token, it will draw 2 cards instead of 1 because of Replenish.`,
+//Play the Tile, it will draw 2 cards instead of 1 because of Replenish.`,
 `Unplayable cards can't be played from your hand.
 Sometimes, they have passive effects, other times, they do nothing.`,
 /*`Unplayable cards aren't the same as cards known as "bricks",
@@ -1253,9 +1256,10 @@ If you gain many foil cards, it can deal plenty of damage.`,
 /*`Ducopo's token card is Tile, which draws 1 card and exhausts
 1 card. While useful generally for exhausting and being draw-neutral,
 almost all sources of Tiles make them foil on creation.`,*/
-`Ducopo's token card is Tile, which draws 1 card on play.
+//`Ducopo's token card is Tile, which draws 1 card on play.
+`Ducopo's can generate the card Token, which draws 1 card on play.
 While useful generally for exhausting and being a cantrip,
-almost all sources of Tiles make them foil on creation.`,
+almost all sources of Tokens make them foil on creation.`,
 `Quests are cards that require a series of tasks to be completed,
 but reward the player with a free effect afterward.`,
 `The "-1:" indicator indicates what must be done to reduce
@@ -1636,23 +1640,28 @@ while staying aware of when they can feed a quick combo.`,
                 switch(this.page){
                     case 1:
                         this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[0]])
                         this.battle.cardManagers[0].hand.add(findName('Fatigue',types.card),0,constants.playerNumber+1)
                     break
                     case 2:
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Strike But\nExhaust',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[1]])
                     break
                     case 4:
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Strike But\nRetain',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[2]])
                     break
                     case 5:
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Strike But\nInnate',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[3]])
                     break
                     case 6:
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Strike But\nEthereal',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[4]])
                     break
                     /*case 7:
                         this.battle.cardManagers[0].allEffect(2,2)
@@ -1661,13 +1670,16 @@ while staying aware of when they can feed a quick combo.`,
                     case 7:
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].reserve.cards=[]
-                        this.battle.cardManagers[0].hand.add(findName('Tile',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Tile',types.card),0,0)
+                        this.battle.cardManagers[0].hand.add(findName('Token',types.card),0,0)
                         this.battle.cardManagers[0].reserve.add(findName('Strike But\nReplenish',types.card),0,0)
+                        //this.battle.cardManagers[0].reserve.addAbstract(findName('',types.card),0,0,0,[4],[[62]])
                         this.battle.cardManagers[0].reserve.add(findName('Strike',types.card),0,0)
                     break
                     case 8:
                         this.battle.cardManagers[0].allEffect(2,2)
                         this.battle.cardManagers[0].hand.add(findName('Placeholder\nUnplayable',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[5]])
                     break
                     /*case 9:
                         this.battle.cardManagers[0].allEffect(2,2)
@@ -1711,12 +1723,12 @@ while staying aware of when they can feed a quick combo.`,
                     break
                     case 4:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Get\nStrength',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Get\nStrength',types.card),0,0)
                         this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,0)
                     break
                     case 5:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Get\nDexterity',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Get\nDexterity',types.card),0,0)
                         this.battle.cardManagers[0].hand.add(findName('Defend',types.card),0,0)
                     break
                 }
@@ -2617,7 +2629,8 @@ while staying aware of when they can feed a quick combo.`,
                         this.battle.cardManagers[0].hand.add(findName('Nod\nOff',types.card),0,19,2)
                     break
                     case 3:
-                        this.battle.cardManagers[0].hand.add(findName('Tile',types.card),0,0,2)
+                        //this.battle.cardManagers[0].hand.add(findName('Tile',types.card),0,0,2)
+                        this.battle.cardManagers[0].hand.add(findName('Token',types.card),0,0,2)
                     break
                     case 4:
                         this.battle.combatantManager.resetCombatants()

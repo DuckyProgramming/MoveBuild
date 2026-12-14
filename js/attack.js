@@ -355,7 +355,7 @@ class attack{
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
-            case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502:
+            case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -6172,7 +6172,7 @@ class attack{
                     break
                     case 5394:
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 5405:
@@ -7777,7 +7777,7 @@ class attack{
                     case 8378:
                         let result8378=this.userManager.drawReturn(this.effect[1])
                         for(let a=0,la=result8378.length;a<la;a++){
-                            if(result8378[a].name=='Tile'){
+                            if(result8378[a].name=='Token'){
                                 this.userManager.draw(this.effect[2])
                                 break
                             }
@@ -8286,7 +8286,7 @@ class attack{
                         let result9555=this.userManager.drawReturn(this.effect[1])
                         let total9555=0
                         for(let a=0,la=result9555.length;a<la;a++){
-                            if(result9555[a].name=='Tile'){
+                            if(result9555[a].name=='Token'){
                                 total9555++
                                 break
                             }
@@ -9545,6 +9545,20 @@ class attack{
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
                         }
                     break
+                    case 12519:
+                        this.userManager.draw(this.effect[1])
+                        this.userManager.hand.generalStatus(63,1)
+                    break
+                    case 12536:
+                        this.userCombatant.gainFaith(this.effect[2])
+                    break
+                    case 12537:
+                        if(this.targetCombatant.getStatus('Weak')>0){
+                            for(let a=0,la=this.effect[1];a<la;a++){
+                                this.userManager.hand.add(findName('Shiv',types.card),0,0)
+                            }
+                        }
+                    break
 
                 }
                 //mark 1s
@@ -10494,6 +10508,9 @@ class attack{
                         this.userCombatant.statusEffect('Block Next Turn',this.effect[0])
                         this.userCombatant.statusEffect('Block in 2 Turns',this.effect[1])
                     break
+                    case 12515:
+                        this.userCombatant.addBlock(this.effect[0]*(this.userManager.hand.turnPlayed[2]-1))
+                    break
                     default:
                         this.userCombatant.addBlock(this.effect[0])
                     break
@@ -10510,7 +10527,7 @@ class attack{
                     case 11786: case 12105: case 12244:
                         this.userManager.draw(this.effect[1])
                     break
-                    case 50: case 6991: case 7725: case 9147:
+                    case 50: case 6991: case 7725: case 9147: case 12515:
                         this.userCombatant.statusEffect('Retain Block',this.effect[1])
                     break
                     case 65: case 12456:
@@ -11973,7 +11990,7 @@ class attack{
                     break
                     case 5395:
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 5403:
@@ -12030,7 +12047,7 @@ class attack{
                     break
                     case 5465:
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.userManager.hand.add(findName('Tile',types.card),0,0,2)
+                            this.userManager.hand.add(findName('Token',types.card),0,0,2)
                         }
                     break
                     case 5486:
@@ -14580,6 +14597,12 @@ class attack{
                             this.userCombatant.statusEffect('Armor',this.effect[1])
                         }
                     break
+                    case 12506:
+                        if(this.userManager.hand.cards.length>this.relPos[0]){
+                            this.userManager.hand.cards[this.relPos[0]].deSize=true
+                            this.userManager.hand.cards[this.relPos[0]].exhaust=true
+                        }
+                    break
 
                 }
                 //mark 2s
@@ -16110,7 +16133,7 @@ class attack{
                     break
                     case 5396:
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 5458:
@@ -23142,8 +23165,8 @@ class attack{
                         this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[0],[[1,3]]])
                     break
                     case 9629:
-                        this.battle.overlayManager.overlays[186][this.player].active=true
-                        this.battle.overlayManager.overlays[186][this.player].activate([this.level,[2,3],57,[],[[1,2]]])
+                        this.battle.overlayManager.overlays[212][this.player].active=true
+                        this.battle.overlayManager.overlays[212][this.player].activate([this.level,[2,3],57,[],[[1,2]]])
                     break
                     case 9649:
                         this.userCombatant.statusEffect('Damage Up',this.effect[0])
@@ -25232,6 +25255,29 @@ class attack{
                     case 12461:
                         this.userManager.hand.generalStatus(62,this.effect[0])
                     break
+                    case 12524:
+                        this.userCombatant.statusEffect('Extra Turn',1)
+                        this.battle.overlayManager.overlays[58][this.player].active=true
+                        this.battle.overlayManager.overlays[58][this.player].activate([this.effect[0],0])
+                    break
+                    case 12528:
+                        this.battle.overlayManager.overlays[213][this.player].active=true
+                        this.battle.overlayManager.overlays[213][this.player].activate([this.level,[2,3],57,[],[[1,3]]])
+                    break
+                    case 12529:
+                        this.battle.overlayManager.overlays[214][this.player].active=true
+                        this.battle.overlayManager.overlays[214][this.player].activate([this.level,[2,3],57,[],[[1,11]]])
+                    break
+                    case 12531:
+                        this.userManager.allEffect(2,2)
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.add(findName('Miracle',types.card),0,0)
+                        }
+                    break
+                    case 12535:
+                        this.userCombatant.statusEffect('Extra Turn',1)
+                        this.userCombatant.statusEffect('Cannot Move Next Turn',1)
+                    break
 
                 }
                 //mark 4
@@ -25242,7 +25288,7 @@ class attack{
                     case 6046: case 6114: case 6268: case 6324: case 6798: case 6875: case 6886: case 6925: case 6959: case 6960:
                     case 6961: case 6962: case 7006: case 7007: case 7008: case 7009: case 7010: case 7011: case 7055: case 7505:
                     case 7631: case 7646: case 7728: case 8473: case 8522: case 8582: case 9251: case 9471: case 9562: case 10153:
-                    case 11117: case 12133: case 12246:
+                    case 11117: case 12133: case 12246: case 12525:
                         this.userManager.draw(this.effect[0])
                     break
                     case 28: case 5319: case 5765: case 9479: case 9483: case 11466:
@@ -27680,7 +27726,7 @@ class attack{
                         this.battle.overlayManager.overlays[8][this.player].active=true
                         this.battle.overlayManager.overlays[8][this.player].activate()
                         for(let a=0,la=this.effect[0];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 5440:
@@ -27835,11 +27881,11 @@ class attack{
                         this.userCombatant.statusEffect('Quest Chain',this.effect[0])
                     break
                     case 5589:
-                        this.userCombatant.statusEffect('Tile Draw',this.effect[0])
+                        this.userCombatant.statusEffect('Token Draw',this.effect[0])
                     break
                     case 5591:
                         for(let a=0,la=this.effect[0];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                         this.userManager.draw(this.effect[1])
                     break
@@ -30171,7 +30217,7 @@ class attack{
                         this.battle.overlayManager.overlays[10][this.player].activate([this.level,[10,[11,15],3],57,[0],[]])
                     break
                     case 8727:
-                        this.userCombatant.statusEffect('Tile Temporary Strength',this.effect[0])
+                        this.userCombatant.statusEffect('Token Temporary Strength',this.effect[0])
                     break
                     case 8752:
                         this.battle.overlayManager.overlays[10][this.player].active=true
@@ -30227,7 +30273,7 @@ class attack{
                     break
                     case 8848:
                         this.battle.overlayManager.overlays[181][this.player].active=true
-                        this.battle.overlayManager.overlays[181][this.player].activate(['Tile',0])
+                        this.battle.overlayManager.overlays[181][this.player].activate(['Token',0])
                     break
                     case 8853:
                         this.battle.overlayManager.overlays[188][this.player].active=true
@@ -30240,7 +30286,7 @@ class attack{
                     break
                     case 8861:
                         this.battle.overlayManager.overlays[181][this.player].active=true
-                        this.battle.overlayManager.overlays[181][this.player].activate(['Tile',2])
+                        this.battle.overlayManager.overlays[181][this.player].activate(['Token',2])
                     break
                     case 8871:
                         if(this.userCombatant.turnStatus[3]>0){
@@ -30585,7 +30631,7 @@ class attack{
                         this.userManager.drawAbstract(this.effect[0],18,26,[[0],2])
                     break
                     case 9531:
-                        this.userCombatant.statusEffect('Tile Exhaust',this.effect[0])
+                        this.userCombatant.statusEffect('Token Exhaust',this.effect[0])
                     break
                     case 9532:
                         this.userCombatant.statusEffect('Status Exhaust',this.effect[0])
@@ -32358,6 +32404,43 @@ class attack{
                         this.userCombatant.statusEffect('Temporary Draw',this.effect[1])
                         this.userCombatant.statusEffect('Retain History',this.effect[2])
                     break
+                    case 12509:
+                        this.userManager.hand.duplicateSelect(this.effect[0])
+                        this.battle.addEnergy(this.effect[1],this.player)
+                    break
+                    case 12510: case 12511: case 12512:
+                        this.userManager.hand.duplicateSelect(this.effect[0])
+                        this.battle.addSpecificEnergy(this.type-12509,this.player,6)
+                    break
+                    case 12527:
+                        this.userManager.draw(this.effect[0])
+                        this.userManager.hand.generalStatus(63,1)
+                    break
+                    case 12538:
+                        if(this.userCombatant.war()){
+                            this.userCombatant.statusEffect('Energy Next Turn',this.effect[0])
+                        }
+                    break
+                    case 12539:
+                        if(this.userCombatant.war()){
+                            this.userCombatant.statusEffect('(B) Next Turn',1)
+                            this.userCombatant.statusEffect('(K) Next Turn',1)
+                            this.userCombatant.statusEffect('(N) Next Turn',1)
+                        }
+                    break
+                    case 12540:
+                        if(this.userCombatant.war()){
+                            this.userCombatant.statusEffect('(E) Next Turn',1)
+                            this.userCombatant.statusEffect('(B) Next Turn',1)
+                            this.userCombatant.statusEffect('(K) Next Turn',1)
+                            this.userCombatant.statusEffect('(N) Next Turn',1)
+                        }
+                    break
+                    case 12541:
+                        if(this.userCombatant.war()){
+                            this.userCombatant.statusEffect('(E) Next Turn',4)
+                        }
+                    break
 
                 }
                 //mark 5
@@ -32392,6 +32475,9 @@ class attack{
                     case -138:
                         this.userManager.hand.costUp(this.effect[0])
                         this.userManager.draw(this.effect[1])
+                    break
+                    case -179:
+                        this.battle.combatantManager.areaAbstract(0,[this.effect[0],this.user,0],this.userCombatant.tilePosition,[0],[0,1],false,0)
                     break
                     case 10: case 1803: case 2598: case 3776: case 4048: case 4828: case 7514: case 9132: case 10609: case 10610:
                     case 11123: case 11375: case 11660:
@@ -34150,38 +34236,38 @@ class attack{
                     break
                     case 10949:
                         this.userManager.hand.add(findName('Shiv',types.card),0,0)
-                        this.userManager.hand.add(findName('Tile',types.card),0,0)
+                        this.userManager.hand.add(findName('Token',types.card),0,0)
                         this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
                     break
                     case 10950:
                         if(this.userCombatant.luckCheck()){
                             this.userManager.hand.add(findName('Shiv',types.card),1,0)
-                            this.userManager.hand.add(findName('Tile',types.card),1,0)
+                            this.userManager.hand.add(findName('Token',types.card),1,0)
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),1,0)
                         }else if(this.userCombatant.luckCheckFail()){
                             this.userManager.hand.add(findName('Shiv',types.card),0,0)
-                            this.userManager.hand.add(findName('Tile',types.card),0,0)
+                            this.userManager.hand.add(findName('Token',types.card),0,0)
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
                         }else{
                             let number=floor(random(0,3))
                             this.userManager.hand.add(findName('Shiv',types.card),number==0?1:0,0)
-                            this.userManager.hand.add(findName('Tile',types.card),number==1?1:0,0)
+                            this.userManager.hand.add(findName('Token',types.card),number==1?1:0,0)
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),number==2?1:0,0)
                         }
                     break
                     case 10951:
                         if(this.userCombatant.luckCheck()){
                             this.userManager.hand.add(findName('Shiv',types.card),1,0)
-                            this.userManager.hand.add(findName('Tile',types.card),1,0)
+                            this.userManager.hand.add(findName('Token',types.card),1,0)
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),1,0)
                         }else if(this.userCombatant.luckCheckFail()){
                             this.userManager.hand.add(findName('Shiv',types.card),0,0)
-                            this.userManager.hand.add(findName('Tile',types.card),0,0)
+                            this.userManager.hand.add(findName('Token',types.card),0,0)
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
                         }else{
                             let number=floor(random(0,3))
                             this.userManager.hand.add(findName('Shiv',types.card),number==0||number==1?1:0,0)
-                            this.userManager.hand.add(findName('Tile',types.card),number==0||number==2?1:0,0)
+                            this.userManager.hand.add(findName('Token',types.card),number==0||number==2?1:0,0)
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),number==1||number==2?1:0,0)
                         }
                     break
@@ -39351,6 +39437,24 @@ class attack{
                             this.targetCombatant.life=0
                         }
                     break
+                    case 12532:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        if(this.userManager.hand.numberAbstract(4,[[5,6]])>=this.effect[1]){
+                            this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
+                        }
+                        if(this.userManager.hand.numberAbstract(4,[[5,6]])>=this.effect[3]){
+                            this.battle.addEnergy(this.effect[4],this.player)
+                        }
+                    break
+                    case 12533:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        if(this.userManager.hand.numberAbstract(4,[[5,6]])>=this.effect[1]){
+                            this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
+                        }
+                        if(this.userManager.hand.numberAbstract(4,[[5,6]])>=this.effect[3]){
+                            this.battle.addSpecificEnergy(2,this.player,0)
+                        }
+                    break
 
                 }
                 //mark 8
@@ -41518,7 +41622,7 @@ class attack{
                     case 5413:
                         this.userCombatant.statusEffect('Chocolate Chip',this.effect[0])
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 5414:
@@ -41823,7 +41927,7 @@ class attack{
                     case 6665:
                         this.userCombatant.statusEffect('Frail',this.effect[0])
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 6777:
@@ -42519,7 +42623,7 @@ class attack{
                     case 9548:
                         this.targetCombatant.statusEffect('Frail',this.effect[0])
                         for(let a=0,la=this.effect[1];a<la;a++){
-                            this.battle.dropDrawShuffle(this.player,findName('Tile',types.card),0,0,2)
+                            this.battle.dropDrawShuffle(this.player,findName('Token',types.card),0,0,2)
                         }
                     break
                     case 9573:
@@ -43750,6 +43854,15 @@ class attack{
                     case 12503:
                         for(let a=0,la=this.effect[0];a<la;a++){
                             this.userManager.hand.addAbstract(findName('Shiv',types.card),this.level,0,0,[7],[0,this.effect[1]*this.userManager.exhaust.cards.length])
+                        }
+                    break
+                    case 12518:
+                        this.battle.combatantManager.allEffect(30,[this.effect[0]])
+                        this.userCombatant.wish+=this.effect[1]
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,132,[10,0,0]))
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,132,[10,0.5,10]))
+                        for(let a=0,la=this.effect[2];a<la;a++){
+                            this.battle.dropDrawShuffle(this.player,findName('Dazed',types.card),this.level,constants.playerNumber+1)
                         }
                     break
 
@@ -46428,7 +46541,7 @@ class attack{
                     case 6861:
                         this.userCombatant.heal(this.effect[0]*this.battle.tileManager.numberAbstract(0,[19]))
                     break
-                    case 6892: case 10286:
+                    case 6892: case 10286: case 12513:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
                         this.userCombatant.statusEffect('Dexterity',this.effect[1])
                     break
@@ -48465,6 +48578,15 @@ class attack{
                         this.userCombatant.statusEffect('Miracle in 2 Turns',this.effect[0])
                         this.userCombatant.statusEffect('Dexterity in 2 Turns',this.effect[1])
                     break
+                    case 12516:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.add(findName('Miracle',types.card),0,0)
+                        }
+                        this.userManager.deAbstract(1,this.effect[1],[])
+                    break
+                    case 12526:
+                        this.battle.combatantManager.allEffect(48,['Weak',this.effect[0],'Vulnerable',this.effect[1]])
+                    break
 
                 }
                 //mark 12
@@ -48700,7 +48822,7 @@ class attack{
                             this.battle.dropDrawShuffleAbstract(this.player,findName('Shiv',types.card),0,0,[4],[[62]])
                         }
                     break
-                    case 4028:
+                    case 4028: case 12508:
                         this.userManager.draw(this.effect[1])
                     break
                     case 4282:
@@ -49100,6 +49222,17 @@ class attack{
                     case 12465:
                         for(let a=0,la=this.effect[1]*this.energy;a<la;a++){
                             this.userManager.hand.add(findName('Dark\nMatter',types.card),0,0)
+                        }
+                    break
+                    case 12507:
+                        if((variants.mtg?this.cost.length:this.cost)==0){
+                            this.userManager.draw(this.effect[1])
+                        }
+                    break
+                    case 12534:
+                        if(this.debut){
+                            this.battle.overlayManager.overlays[10][this.player].active=true
+                            this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,2],57,[],[]])
                         }
                     break
 

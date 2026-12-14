@@ -562,8 +562,10 @@ class overlay{
                         break
                         case 5:
                             list=[]
-                            for(let a=0,la=11;a<la;a++){
-                                list.push(findName(`${a+1} of\nNothings`,types.card))
+                            //for(let a=0,la=11;a<la;a++){
+                            for(let a=0,la=3;a<la;a++){
+                                //list.push(findName(`${a+1} of\nNothings`,types.card))
+                                list.push(findName(`1 of\nNothings`,types.card))
                             }
                             for(let a=0,la=this.options;a<la;a++){
                                 if(list.length>0){
@@ -1362,7 +1364,9 @@ class overlay{
                                 case 11:
                                     list=[
                                         findName('1 of\nNothings',types.card),
-                                        findName('2 of\nNothings',types.card),
+                                        findName('1 of\nNothings',types.card),
+                                        findName('1 of\nNothings',types.card)
+                                        /*findName('2 of\nNothings',types.card),
                                         findName('3 of\nNothings',types.card),
                                         findName('4 of\nNothings',types.card),
                                         findName('5 of\nNothings',types.card),
@@ -1371,7 +1375,7 @@ class overlay{
                                         findName('8 of\nNothings',types.card),
                                         findName('9 of\nNothings',types.card),
                                         findName('10 of\nNothings',types.card),
-                                        findName('11 of\nNothings',types.card)
+                                        findName('11 of\nNothings',types.card)*/
                                     ]
                                 break
                                 case 12:
@@ -1478,6 +1482,13 @@ class overlay{
                                 break
                                 case 23:
                                     list=copyArray(this.battle.cardManagers[this.player].listing.dev)
+                                break
+                                case 24:
+                                    list=[
+                                        findName('Discus of Light\nand Dark',types.card),
+                                        findName('Discus of Sand\nand Sea',types.card),
+                                        findName('Discus of Moon\nand Sky',types.card),
+                                    ]
                                 break
                                 default:
                                     list=[]

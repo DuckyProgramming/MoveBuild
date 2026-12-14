@@ -1,31 +1,6 @@
-CS 167 [ENDSIEG ULTIMATE]
+CS 168 [ENDSIEG ULTIMATE]
 
-we're gonna need to bomb some more cards to the invalid
-
-[screw powers build?]
-
-sovereign serpent - block, damage in all directions equal to faith gained this combat
-miracle from nothing - discard your hand, get a miracle
-omikuji barrage could give faith maybe idk
-cobalt scatter - damage, increases, gain faith
-
-change the elemental discuses (also rename the set)
-also transfer attachments to the reserve
-split waterfowl dance to sagume
-
-extermination stab deals double damage if you just gained faith
-tertiary circle replaced:
-    all falls silent - scry 6, double your faith, take another turn
-(new) lake of great earth - gain block per defense played this turn, retain block for a turn
-avert calamity - get a miracle, remove fatigues
-perfect stratagem - damage in all directions, first time played: discover a [?] card
-
-among flowers - if you have unspent energy on your turn, add a miracles
-chaotic time - take an extra turn, on that turn, you can only play the first card in your hand
-(new?) frantic fall - dodge, temporary strength, lose 1 energy next turn
-return of night sparrow?
-photon blade - 10 damage, draw 1, put a card in hand on draw pile
-stomp - 12 damage in all directions, 3 cost but costs 1 less per attack played
+unnecessaries with spec 12
 
 brand new courland
 

@@ -4732,6 +4732,14 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             return
                         }
                     break
+                    case 335:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Always Move and Block',types.relic)]}]])
+                        }else if(this.page==0&&a==1){
+                            this.battle.addCurrency(110,this.player)
+                        }
+                    break
                     
                 }
                 if(!cut){

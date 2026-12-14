@@ -213,12 +213,14 @@ class node{
                         name=name.substr(2)
                     }
                     if(readable&&name.length>15){
-                        this.layer.rect(0,24.5,readable?name.length*4.2+13.5:30.5,15,3)
+                        //this.layer.rect(0,24.5,readable?name.length*4.2+13.5:30.5,15,3)
+                        this.layer.rect(0,24.5,textWidth(readable?name:'Battle')+6,15,3)
                         this.layer.fill(...color,this.fade*cap)
                         this.layer.textSize(9)
                         this.layer.text(readable?name:'Battle',0,25)
                     }else{
-                        this.layer.rect(0,24.5,readable?name.length*5.6+18:42,16,3)
+                        //this.layer.rect(0,24.5,readable?name.length*5.6+18:42,16,3)
+                        this.layer.rect(0,24.5,textWidth(readable?name:'Battle')+6,16,3)
                         this.layer.fill(...color,this.fade*cap)
                         this.layer.textSize(12)
                         this.layer.text(readable?name:'Battle',0,25)
@@ -248,12 +250,14 @@ class node{
                         name=name.substr(2)
                     }
                     if(readable&&name.length>15){
-                        this.layer.rect(0,24.5,readable?name.length*4.2+13.5:30.5,15,3)
+                        //this.layer.rect(0,24.5,readable?name.length*4.2+13.5:30.5,15,3)
+                        this.layer.rect(0,24.5,textWidth(readable?name:'Elite')+6,15,3)
                         this.layer.fill(...color,this.fade*cap)
                         this.layer.textSize(9)
                         this.layer.text(readable?name:'Elite',0,25)
                     }else{
-                        this.layer.rect(0,24.5,readable?name.length*5.6+18:35,16,3)
+                        //this.layer.rect(0,24.5,readable?name.length*5.6+18:35,16,3)
+                        this.layer.rect(0,24.5,textWidth(readable?name:'Elite')+6,16,3)
                         this.layer.fill(...color,this.fade*cap)
                         this.layer.textSize(12)
                         this.layer.text(readable?name:'Elite',0,25)
@@ -295,15 +299,21 @@ class node{
                     this.layer.stroke(...color,this.fade)
                     this.layer.strokeWeight(3)
                     this.layer.noFill()
-                    this.layer.line(-10,7,10,17)
-                    this.layer.line(10,7,-10,17)
-                    this.layer.line(14,12,-14,12)
                     this.layer.arc(0,-2,16,16,-24,204)
                     this.layer.line(-lcos(24)*8,-2-lsin(24)*8,0,lcos(24)/lsin(24)*-8-2)
                     this.layer.line(lcos(24)*8,-2-lsin(24)*8,0,lcos(24)/lsin(24)*-8-2)
                     this.layer.noStroke()
                     this.layer.fill(70,75,80,this.fade*cap)
                     this.layer.rect(0,24,28,14,3)
+                    this.layer.stroke(...color,this.fade)
+                    this.layer.strokeWeight(3)
+                    /*this.layer.line(-10,7,10,17)
+                    this.layer.line(10,7,-10,17)
+                    this.layer.line(14,12,-14,12)*/
+                    this.layer.line(-8,8,8,16)
+                    this.layer.line(8,8,-8,16)
+                    this.layer.line(12,12,-12,12)
+                    this.layer.noStroke()
                     this.layer.fill(...color,this.fade*cap)
                     this.layer.textSize(12)
                     this.layer.text('Rest',0,25)
@@ -336,13 +346,14 @@ class node{
                     this.layer.point(0,14)
                     this.layer.noStroke()
                     this.layer.fill(70,75,80,this.fade*cap)
-                    this.layer.rect(0,24,48,14,3)
+                    //this.layer.rect(0,24,48,14,3)
                     if(this.battle.relicManager.hasRelic(98,-1)||this.readable){
                         let term=this.reality>=0&&this.reality<=2?types.encounter[this.combat].name:
                             this.combat!=-1&&this.reality==5?types.event[this.combat].name:
                             ['','','','Rest','Shop','Event'][this.reality]
                         if(readable&&term.length>15){
-                            this.layer.rect(0,24.5,readable?term.length*4.2+13.5:30.5,15,3)
+                            //this.layer.rect(0,24.5,readable?term.length*4.2+13.5:30.5,15,3)
+                            this.layer.rect(0,24.5,textWidth(readable?term:'Unknown')+6,15,3)
                             this.layer.fill(...color,this.fade*cap)
                             this.layer.textSize(9)
                             this.layer.text(readable?term:'Unknown',0,25)
@@ -350,12 +361,14 @@ class node{
                             let term=this.reality>=0&&this.reality<=2?types.encounter[this.combat].name:
                                 this.combat!=-1&&this.reality==5?types.event[this.combat].name:
                                 ['','','','Rest','Shop','Event'][this.reality]
-                            this.layer.rect(0,24.5,readable?term.length*5.6+18:42,16,3)
+                            //this.layer.rect(0,24.5,readable?term.length*5.6+18:42,16,3)
+                            this.layer.rect(0,24.5,textWidth(readable?term:'Unknown')+6,16,3)
                             this.layer.fill(...color,this.fade*cap)
                             this.layer.textSize(12)
                             this.layer.text(readable?term:'Unknown',0,25)
                         }
                     }else{
+                        this.layer.rect(0,24,48,16,3)
                         this.layer.fill(...color,this.fade*cap)
                         this.layer.textSize(12)
                         this.layer.text('Unknown',0,25)
