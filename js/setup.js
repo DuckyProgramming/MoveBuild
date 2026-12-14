@@ -19,7 +19,7 @@ function setup(){
         current.menu.combatant=[26]
         current.menu.deck=[0]
 
-            //variants.mtg=true
+            variants.mtg=true
 
         if(variants.mtg){
             for(let a=0,la=current.menu.combatant.length;a<la;a++){
@@ -94,9 +94,9 @@ function setup(){
                 current.modManager.addMod(281+a)
             }*/
 
-            /*for(let a=0,la=4;a<la;a++){
+            /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(683+a,0)
+                quickRelic(701+a,0)
             }*/
             //current.overlayManager.closeAll()
 

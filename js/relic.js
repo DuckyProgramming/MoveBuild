@@ -5188,6 +5188,71 @@ class relic{
                     this.layer.textSize(10)
                     this.layer.text('2',-6,0)
                 break
+                case 'Energy/Intangible':
+                    displaySymbol(this.layer,-9,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,9,-2,48,0,1,this.fade)
+                break
+                case 'Rest Heal Edition':
+                    displaySymbol(this.layer,0,-6,88,0,1,this.fade)
+                    displaySymbol(this.layer,0,10,32,0,1,this.fade)
+                break
+                case 'Exhaust Damage Random':
+                    displaySymbol(this.layer,-8,0,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,-8,0,16,0,0.7,this.fade)
+                    displaySymbol(this.layer,10,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',10,0)
+                break
+                case 'Exhaust Block':
+                    displaySymbol(this.layer,-8,0,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,-8,0,16,0,0.7,this.fade)
+                    displaySymbol(this.layer,10,0,18,0,0.7,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',10,0)
+                break
+                case 'Unknown Currency':
+                    displaySymbol(this.layer,6,0,28,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('?',-10,0)
+                    this.layer.textSize(10)
+                    this.layer.text('20',6,0)
+                break
+                case 'Choose Events':
+                    displaySymbol(this.layer,0,0,204,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(20)
+                    this.layer.text('?',-10,0)
+                    this.layer.text('?',10,0)
+                break
+                case 'Premium 10':
+                    displaySymbol(this.layer,-9,0,28,0,0.6,this.fade)
+                    displaySymbol(this.layer,-9,0,17,0,0.3,this.fade)
+                    displaySymbol(this.layer,9,0,28,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('10',9,0)
+                break
+                case 'First Turn Charge':
+                    displaySymbol(this.layer,-8,-6,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,-6,8,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,8,32,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'First Turn Charge Mana':
+                    displayMtgManaSymbol(this.layer,-8,-6,6,0,0.6,this.fade,-1,[])
+                    displaySymbol(this.layer,-8,-6,8,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,7,32,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
 
                 //mark p
             }

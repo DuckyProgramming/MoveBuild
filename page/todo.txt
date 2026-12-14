@@ -9,6 +9,7 @@ cobalt scatter - damage, increases, gain faith
 
 change the elemental discuses (also rename the set)
 also transfer attachments to the reserve
+split waterfowl dance to sagume
 
 extermination stab deals double damage if you just gained faith
 tertiary circle replaced:
@@ -34,11 +35,8 @@ there's hella not the right number of relics rn (-10 or more)
 [rare] lost wisp - 8 damage to all enemies when a power is played
 [rare] mighty wing - when you deal 25 or more damage, gain 1 strength
 ? divide preserved insect into 3 relics that apply to both elites and bosses
-crystalline pillow - when you heal at a rest site, a random card becomes shiny
 split frozen wisdom
 split enlightened duck
-a relic that lets you choose one of 2 events when you enter unknown
-managerial statue - 20 or more money => add 20
 you can shop (enter a shop) at a rest site
 
 brand new courland

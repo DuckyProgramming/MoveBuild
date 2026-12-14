@@ -1198,7 +1198,7 @@ types={
         {name:'Bounty Hunter',internal:'Death Currency',id:116,rarity:2,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency\nWhen an Enemy Dies'},
         {name:'Sleep Powder',internal:'Double Rest',id:117,rarity:3,list:0,mtg:0,world:[0,2],description:'Can Pick 2 Different\nEffects When Resting'},
         {name:'Happy Hour',internal:'Buy One Get One',id:118,rarity:-1,list:0,mtg:0,world:[0,2],description:'After Purchasing a Card or a\nRelic (Cap 1 Relic Per Shop),\nAnother Becomes Free'},
-        {name:'Managerial Statue',internal:'Premium',id:119,rarity:2,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 20 More'},
+        {name:'Managerial Statue',internal:'Premium',id:119,rarity:-1,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 20 More'},
 
         {name:'Surprise Gun',internal:'Planned Attack',id:120,rarity:-1,list:0,mtg:1,world:[0,3],description:'Each Turn, If the First Card in Draw Pile\nis an Attack, Draw it, it Costs 1 Less'},
         {name:'Power Shell',internal:'X 2 Increase',id:121,rarity:-1,list:0,mtg:0,world:[0,3],description:'X Cost Cards\nGet +2 to X'},
@@ -1807,7 +1807,7 @@ types={
 
         {name:'Blade of the Rising',internal:'Boss Strength',id:670,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 2 Strength\non Boss Combats'},
         {name:'Spinelily Core',internal:'6 Turn Draw 3',id:671,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 3 Cards\nEvery 6 Turns'},
-        {name:'Valosian Bead',internal:'Foil Defense',id:672,rarity:-1,list:0,mtg:0,world:[0,3],description:'All Defenses Added\nWithout Editions Become Foil'},
+        {name:'Valosian Bead',internal:'Foil Defense',id:672,rarity:-1,list:0,mtg:0,world:[0,3],descriptions:'All Defenses Added\nWithout Editions Become Foil'},
         {name:'Valosian Star',internal:'Shiny Attack',id:673,rarity:-2,list:0,mtg:0,world:[0,3],description:'All Attacks Added\nWithout Editions Become Shiny'},
         {name:'Prybar',internal:'First Enemy Frail',id:674,rarity:-2,list:0,mtg:0,world:[0,3],description:'The First Enemy You Attack Each Combat\nGains 1 Frail'},
         {name:'Candy Bar',internal:'Weak Relic Heal',id:675,rarity:-2,list:0,mtg:0,world:[0,3],description:'Heal 2 Health When You Gain a Relic'},
@@ -1829,15 +1829,16 @@ types={
 
         {name:'Ducky Donka Ticket',internal:'Rest Max HP',id:690,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Rest Site'},
         {name:'Ducky McDuff Ticket',internal:'Shop Max HP',id:691,rarity:-2,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Shop'},
-
-        /*{name:'Full English Breakfast',internal:'Energy/Invincibility',id:692,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Start Combat With 1 Intangible'},
-        //234
+        {name:'Full English Breakfast',internal:'Energy/Intangible',id:692,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Start Combat With 1 Intangible'},
         {name:'Crystalline Pillow',internal:'Rest Heal Edition',id:693,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Heal at a Rest Site,\nMake a Random Card Shiny'},
-        //603
         {name:'Lost Soul',internal:'Exhaust Damage Random',id:694,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhaust a Card,\nDeal 1 Damage to a Random Enemy'},
-        //481
-        {name:'Hard Bandage',internal:'Exhaust Block',id:695,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhuast a Card,\nAdd 1 Block'},*/
-        //227,197
+        {name:'Hard Bandage',internal:'Exhaust Block',id:695,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhuast a Card,\nAdd 1 Block'},
+        {name:'Deluxe Dice',internal:'Unknown Currency',id:696,rarity:0,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency\nWhen You Enter an Unknown'},
+        {name:'Detailed Atlas',internal:'Choose Events',id:697,rarity:2,list:0,mtg:0,world:[0,2],description:'You Can Choose Events\nFrom 2 Options'},
+        {name:'Managerial Statue',internal:'Premium 10',id:698,rarity:2,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 10 More'},
+        {name:'Kerosene Lamp',internal:'First Turn Charge',id:699,rarity:2,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
+
+        {name:'Kerosene Lamp',internal:'First Turn Charge Mana',id:700,rarity:2,list:0,mtg:2,world:[0,3],description:'Gain (E) and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
 
         //mark mtg mark r
     ],item:[

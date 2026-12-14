@@ -13,7 +13,7 @@ class eventManager{
         this.primaryFade=0
         this.fade=[]
 
-        this.listing={event:[],complete:[],all:[]}
+        this.listing={event:[],complete:[],all:[],sublist:[]}
         this.posKey=this.layer.width/2+225*(this.player*2-this.battle.players+1)
 
         this.initial()
@@ -42,13 +42,13 @@ class eventManager{
     pickEvent(){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         let userManager=this.battle.cardManagers[this.player]
-        let sublist=[]
         let effectiveEnergy=variants.mtg?[0,0,0,0,0,0,0]:this.battle.energy.base[this.player]
         if(variants.mtg){
             for(let a=0,la=this.battle.energy.base[this.player].length;a<la;a++){
                 effectiveEnergy[this.battle.energy.base[this.player][a]]++
             }
         }
+        this.listing.sublist=[]
         for(let a=0,la=this.listing.event.length;a<la;a++){
             if(
                 !(this.listing.event[a]==1&&userCombatant.life<5)&&
@@ -331,17 +331,19 @@ class eventManager{
                     (this.listing.event[a]==316&&effectiveEnergy[3]<1)
                 ))
             ){
-                sublist.push(this.listing.event[a])
+                this.listing.sublist.push(this.listing.event[a])
             }
         }
         //mark split
-        if(sublist.length==0){
+        if(this.battle.relicManager.hasRelic(697,this.player)){
+            this.event=findName('Crossroads',types.event)
+        }else if(this.listing.sublist.length==0){
             this.event=findName('The Waste Land',types.event)
         }else{
-            let index=floor(random(0,sublist.length))
-            this.event=sublist[index]
+            let index=floor(random(0,this.listing.sublist.length))
+            this.event=this.listing.sublist[index]
             for(let a=0,la=this.listing.event.length;a<la;a++){
-                if(this.listing.event[a]==sublist[index]){
+                if(this.listing.event[a]==this.event){
                     this.listing.event.splice(a,1)
                     a--
                     la--
@@ -684,6 +686,17 @@ It's time to finish this.`
                 possible=range(0,this.battle.cardManagers[this.player].deck.cards.length).filter(a=>this.battle.cardManagers[this.player].deck.cards[a].colorless()&&!this.battle.cardManagers[this.player].deck.cards[a].spec.includes(7))
                 this.selection=possible.splice(floor(random(0,possible.length)))[0]
                 this.pages[0].optionDesc[1]=`Remove Card - ${this.battle.cardManagers[this.player].deck.cards[this.selection].name.replace('\n',' ')}, Gain 300 Currency`
+            break
+            case 334:
+                this.selection=[]
+                for(let a=0,la=2;a<la;a++){
+                    if(this.listing.sublist.length==0){
+                        this.selection.push(findName('The Waste Land',types.event))
+                    }else{
+                        this.selection.push(this.listing.sublist.splice(floor(random(0,this.listing.sublist.length)),1)[0])
+                    }
+                    this.pages[0].optionDesc[a]=`Encounter - ${types.event[this.selection[a]].name}`
+                }
             break
         }
     }
@@ -4701,6 +4714,21 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }else if(this.page==2&&a==2){
                             this.battle.overlayManager.overlays[3][this.player].active=true
                             this.battle.overlayManager.overlays[3][this.player].activate([0,2,31,-99,1])
+                        }
+                    break
+                    case 334:
+                        if(this.page==0&&a>=0&&a<=1){
+                            this.event=this.selection[a]
+                            for(let a=0,la=this.listing.event.length;a<la;a++){
+                                if(this.listing.event[a]==this.event){
+                                    this.listing.event.splice(a,1)
+                                    a--
+                                    la--
+                                }
+                            }
+                            this.listing.complete.push(this.event)
+                            this.setup()
+                            return
                         }
                     break
                     

@@ -102,6 +102,11 @@ class optionManager{
                 if(this.battle.relicManager.hasRelic(603,this.player)){
                     userCombatant.gainMaxHP(4*this.battle.relicManager.active[603][this.player+1])
                 }
+                if(this.battle.relicManager.hasRelic(693,this.player)){
+                    for(let a=0,la=this.battle.relicManager.active[693][this.player+1];a<la;a++){
+                        this.battle.cardManagers[this.player].randomEffect(0,30,[1])
+                    }
+                }
             break
             case 2:
                 this.battle.overlayManager.overlays[5][this.player].active=true
@@ -152,6 +157,14 @@ class optionManager{
             case 13:
                 this.battle.overlayManager.overlays[9][this.player].active=true
                 this.battle.overlayManager.overlays[9][this.player].activate()
+            break
+            case 14:
+                this.finishSelection()
+                this.battle.relicManager.detail[699][this.player]++
+            break
+            case 15:
+                this.finishSelection()
+                this.battle.relicManager.detail[700][this.player]++
             break
         }
     }

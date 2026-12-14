@@ -1803,7 +1803,7 @@ it quickly devours it and hands you a box.`,
             },
         ],
     },{
-        name:'Crossroads',id:47,list:-1,
+        name:'Operation Crossroads',id:47,list:-1,
         pages:[
             {
                 desc:
@@ -10284,7 +10284,7 @@ What do you declare?`,
                 link:[3,4,5],
             },{
                 desc:
-`You decide that the peasants deserve the swiftess justice.
+`You decide that the peasants deserve the swiftest justice.
 Hanyel is marched out of the room to his death, without a word.
 Did you make the right choice?`,
                 option:['Leave'],
@@ -12052,6 +12052,18 @@ missed, but the meeting isn't a waste of time.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
+            },
+        ],
+    },{
+        name:'Crossroads',id:334,list:-1,
+        pages:[
+            {
+                desc:
+`When you reach the crossroads, you take your
+atlas out to look at where the paths lead.`,
+                option:['Go Left','Go Right'],
+                optionDesc:['',''],
+                link:[-1,-1],
             },
         ],
     },

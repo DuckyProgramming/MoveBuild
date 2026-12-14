@@ -238,6 +238,33 @@ class option{
                 this.layer.textSize(24)
                 this.layer.text('Transform',0,60-this.player*120)
             break
+            case 14:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.quad(-40,0,0,-50,40,0,0,50)
+                this.layer.quad(-32,0,0,-40,32,0,0,40)
+                this.layer.rect(0,0,24,32,5)
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(24)
+                this.layer.text('Charge',0,60-this.player*120)
+            break
+            case 15:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.ellipse(0,0,72,72)
+                this.layer.ellipse(0,0,84,84)
+                this.layer.strokeJoin(ROUND)
+                this.layer.rect(-6,6,28)
+                this.layer.quad(-20,-8,-8,-20,20,-20,8,-8)
+                this.layer.quad(8,20,20,8,20,-20,8,-8)
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(24)
+                this.layer.text('Charge',0,60-this.player*120)
+            break
         }
         this.layer.pop()
     }

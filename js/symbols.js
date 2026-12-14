@@ -21651,6 +21651,11 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
                 //regPoly(layer,lsin(a*137)*sqrt(a)*2.4,lcos(a*137)*sqrt(a)*2.4,5,3.6,3.6,graphics.paperball[a][1])
             }
         break
+        case 204:
+            layer.fill(100,fade)
+            layer.triangle(-1,-5,-1,5,-8,0)
+            layer.triangle(1,-5,1,5,8,0)
+        break
         //mark g
     }
     layer.pop()
@@ -21856,4 +21861,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 201-Robot
 202-Nails Tile
 203-Golden Paper Ball
+204-Pick
 */

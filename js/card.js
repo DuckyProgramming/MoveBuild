@@ -8046,7 +8046,7 @@ class card{
             if(userCombatant.getStatus('Temporary All Cost Down')>0){
                 costChange-=userCombatant.getStatus('Temporary All Cost Down')
             }
-            if(variants.mtg&&!arrayCompareLoose(this.color,this.battle.player[this.player])||!variants.mtg&&this.color!=this.battle.player[this.player]){
+            if(variants.mtg&&!arrayCompareLoose(this.color,mtgPlayerColor(this.battle.player[this.player]))||!variants.mtg&&this.color!=this.battle.player[this.player]){
                 if(userCombatant.getStatus('Temporary Offcolor Cost Up')>0){
                     costChange+=userCombatant.getStatus('Temporary Offcolor Cost Up')
                 }
@@ -8287,7 +8287,7 @@ class card{
                     }
                 }
             }
-            if(this.battle.modded(87)&&!this.upped[0]&&(variants.mtg&&!arrayCompareLoose(this.color,this.battle.player[this.player])||!variants.mtg&&this.color!=this.battle.player[this.player])){
+            if(this.battle.modded(87)&&!this.upped[0]&&(variants.mtg&&!arrayCompareLoose(this.color,mtgPlayerColor(this.battle.player[this.player]))||!variants.mtg&&this.color!=this.battle.player[this.player])){
                 this.costUp(0,[1])
                 this.upped[0]=true
             }

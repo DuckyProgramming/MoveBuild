@@ -2700,7 +2700,7 @@ class battle{
     addCurrency(amount,player){
         if(amount>0&&player>=0&&player<this.players&&this.initializedConstants){
             let multi=(this.relicManager.hasRelic(135,player)?max(0,1-0.5*this.relicManager.active[135][player+1]):1)*(this.relicManager.hasRelic(165,player)?1+0.25*this.relicManager.active[165][player+1]:1)*(this.relicManager.hasRelic(415,player)?1+0.25*this.relicManager.active[415][player+1]:1)
-            let bonus=this.relicManager.active[119][player+1]*20
+            let bonus=this.relicManager.active[119][player+1]*20+this.relicManager.active[698][player+1]*10
             this.stats.earned[player]+=round((amount+bonus)*multi)
             if(this.cardManagers[player].deck.hasCard(findName('Social\nSecurity Card',types.card))){
                 this.currency.ss[player]+=round((amount+bonus)*multi/2)
