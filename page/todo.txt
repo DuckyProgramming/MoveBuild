@@ -1,5 +1,7 @@
 CS 167 [ENDSIEG ULTIMATE]
 
+we're gonna need to bomb some more cards to the invalid
+
 [screw powers build?]
 
 sovereign serpent - block, damage in all directions equal to faith gained this combat
@@ -24,8 +26,6 @@ chaotic time - take an extra turn, on that turn, you can only play the first car
 return of night sparrow?
 photon blade - 10 damage, draw 1, put a card in hand on draw pile
 stomp - 12 damage in all directions, 3 cost but costs 1 less per attack played
-
-maybe shops should be smaller in general, on both high and low diff
 
 brand new courland
 

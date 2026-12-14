@@ -5420,6 +5420,12 @@ class relic{
                     this.layer.text('25',-8,0)
                     this.layer.text('1',10,0)
                 break
+                case `Rare Relic Shop`:
+                    displaySymbol(this.layer,-8.5,0,1,0,0.6,this.fade)
+                    displaySymbol(this.layer,8.5,0,1,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8.5,0,85,0,0.48,this.fade)
+                    displaySymbol(this.layer,8.5,0,85,0,0.48,this.fade)
+                break
 
                 //mark p
             }

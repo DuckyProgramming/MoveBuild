@@ -10499,6 +10499,20 @@ types.invalid=[
                 {effect:[],attack:5448,cost:[],target:[0],spec:[1,63,69],class:8},
             ],
         },
+    },{
+        name:'Stellar\nSurprise',rarity:0,list:15,
+        levels:[
+            {effect:[1,2],attack:9110,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[1,4],attack:9110,cost:0,target:[1,1,1],spec:[0],class:3},
+            {effect:[1,6],attack:9110,cost:0,target:[1,1,1],spec:[],class:3},
+        ],mtg:{
+            rarity:0,list:-1,color:[1,2],
+            levels:[
+                {effect:[1,2],attack:9110,cost:[7,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,4],attack:9110,cost:[7,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,6],attack:9110,cost:[7,-1],target:[1,1,1],spec:[0],class:3},
+            ],
+        },
     },
 
     //mark er

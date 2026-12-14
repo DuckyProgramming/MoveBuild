@@ -3564,7 +3564,7 @@ class battle{
                             this.layer.rect(margin+(this.layer.width-margin*2)*(a+0.5)/la,margin+(this.layer.height-margin*2)*(1-prop)*0.5,60,(this.layer.height-margin*2)*(1-prop))*/
                             this.layer.fill(0)
                             let name=graphics.test==0?`${a*1000}s`:[`None`,`Attack`,`Defense`,`Movement`,`Power`,`Status`,`Curse`,`Blueprint`,`Condition`,`Ally`,`Classless`,`Skill`,`Wish`,`Quest`,`Grand Quest`][a]
-                            this.layer.textSize(graphics.test==0?20:barWidth/name.length+5)
+                            this.layer.textSize(graphics.test==0?(a>=10?18:20):barWidth/name.length+5)
                             this.layer.text(name,margin+(this.layer.width-margin*2)*(a+0.5)/la,this.layer.height-margin+25)
                             this.layer.textSize(20)
                             this.layer.text(round(total[a]),margin+(this.layer.width-margin*2)*(a+0.5)/la,margin-25)

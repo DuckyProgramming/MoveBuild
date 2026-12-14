@@ -1652,7 +1652,7 @@ types={
         {name:'Instant Voucher',internal:'Speed Discount',id:529,rarity:-1,list:0,mtg:0,world:[0,1],description:'Everything Costs 50% Less\nDestroys Self on Purchase'},
         
         {name:'Napkin Ring',internal:'Discover Colorless',id:530,rarity:3,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nDiscover a Common Colorless Card\nIt Costs 0'},
-        {name:'Fava Bean',internal:'Rare Relic Party',id:531,rarity:3,list:0,mtg:0,world:[0,3],description:'When Taken, Restock All Shop\nRelics With Rare Relics'},
+        {name:'Fava Bean',internal:'Rare Relic Party',id:531,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Restock All Shop\nRelics With Rare Relics'},
         {name:'Monterrey Jack',internal:'Triple Free Card',id:532,rarity:-1,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nAdd 3 Copies of a Random\nCard in Deck to Hand\nThey Cost 0 Temporarily'},
         {name:'Belt Buckle',internal:'No Item Block',id:533,rarity:0,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 4 Block'},
         {name:'Neutrinoball',internal:'Switching Buff',id:534,rarity:0,list:0,mtg:0,world:[0,3],description:'20% Chance to Oscillate Each Room'},
@@ -1861,6 +1861,7 @@ types={
         {name:'Stretchy Tube',internal:'First Defense',id:719,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 12 Vigil on Turn 1'},
 
         {name:'Edgar Win Button',internal:'25 Damage Strength',id:720,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength When You\nDeal 25 or More Damage'},
+        {name:'Fava Bean',internal:'Rare Relic Shop',id:721,rarity:3,list:0,mtg:0,world:[0,3],description:'The Shop Sells Rarer Relics'},
 
         //mark mtg mark r
     ],item:[

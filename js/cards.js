@@ -35728,8 +35728,8 @@ types.card=[
         name:'Stellation',rarity:0,list:15,
         levels:[
             {effect:[1,2],attack:9110,cost:1,target:[1,1,1],spec:[0],class:3},
-            {effect:[1,4],attack:9110,cost:0,target:[1,1,1],spec:[0],class:3},
-            {effect:[1,6],attack:9110,cost:0,target:[1,1,1],spec:[],class:3},
+            {effect:[1,4],attack:9110,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[1,6],attack:9110,cost:1,target:[1,1,1],spec:[0],class:3},
         ],mtg:{
             rarity:0,list:-1,color:[1,2],
             levels:[
