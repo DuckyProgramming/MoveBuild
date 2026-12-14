@@ -705,18 +705,22 @@ class battle{
         this.nodeManager.nextWorld()
     }
     addCombatant(position,type,team,direction,minion){
+        let target=this.combatantManager.combatants.length==0?{tilePosition:{x:0,y:0}}:this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(floor(random(0,this.players)))]
         let truePosition=this.tileManager.getTilePosition(position.x,position.y)
         let relativePosition=this.tileManager.getTileRelativePosition(position.x,position.y)
         let dir=types.combatant[type].name=='Admiral-Manager'||types.combatant[type].name=='Asshole'?30:
-            direction==0?(this.tileManager.getTileRelativeDirection(position.x,position.y,round((this.tileManager.width-1)/2),round((this.tileManager.height-1)/2))+random(-10,10)):
+            //direction==0?(this.tileManager.getTileRelativeDirection(position.x,position.y,round((this.tileManager.width-1)/2),round((this.tileManager.height-1)/2))+random(-10,10)):
+            direction==0?(this.tileManager.getTileRelativeDirection(position.x,position.y,target.tilePosition.x,target.tilePosition.y)+random(-10,10)):
             direction
         return this.combatantManager.addCombatant(truePosition.x,truePosition.y,relativePosition.x,relativePosition.y,position.x,position.y,type,team,dir,minion)
     }
     addCombatantAbstract(position,type,team,direction,minion,spec){
+        let target=this.combatantManager.combatants.length==0?{tilePosition:{x:0,y:0}}:this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(floor(random(0,this.players)))]
         let truePosition=this.tileManager.getTilePosition(position.x,position.y)
         let relativePosition=this.tileManager.getTileRelativePosition(position.x,position.y)
         let dir=types.combatant[type].name=='Admiral-Manager'||types.combatant[type].name=='Asshole'?30:
-            direction==0?(this.tileManager.getTileRelativeDirection(position.x,position.y,round((this.tileManager.width-1)/2),round((this.tileManager.height-1)/2))+random(-10,10)):
+            //direction==0?(this.tileManager.getTileRelativeDirection(position.x,position.y,round((this.tileManager.width-1)/2),round((this.tileManager.height-1)/2))+random(-10,10)):
+            direction==0?(this.tileManager.getTileRelativeDirection(position.x,position.y,target.tilePosition.x,target.tilePosition.y)+random(-10,10)):
             direction
         return this.combatantManager.addCombatantAbstract(truePosition.x,truePosition.y,relativePosition.x,relativePosition.y,position.x,position.y,type,team,dir,minion,spec)
     }

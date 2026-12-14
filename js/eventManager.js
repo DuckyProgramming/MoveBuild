@@ -669,7 +669,7 @@ It's time to finish this.`
                 for(let a=0,la=3;a<la;a++){
                     this.selection[1].push(this.selection[0].splice(floor(random(0,this.selection[0].length)),1)[0])
                     this.pages[0].option[a]=types.combatant[this.selection[1][a]].name
-                    this.pages[0].optionDesc[a]=`Lose 25 Currency, Add a ${types.combatant[this.selection[1][a]].name} Card`
+                    this.pages[0].optionDesc[a]=`Lose 50 Currency, Add a ${types.combatant[this.selection[1][a]].name} Card`
                     this.pages[0].link[a]=1
                 }
             break
@@ -4382,13 +4382,14 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                                     }else{
                                         this.selection[1][a]=this.selection[0].splice(floor(random(0,this.selection[0].length)),1)[0]
                                         this.pages[0].option[b]=types.combatant[this.selection[1][a]].name
-                                        this.pages[0].optionDesc[b]=`Lose 25 Currency, Add a ${types.combatant[this.selection[1][a]].name} Card`
+                                        this.pages[0].optionDesc[b]=`Lose 50 Currency, Add a ${types.combatant[this.selection[1][a]].name} Card`
                                     }
                                 }else{
                                     tempPage--
                                 }
                             }
                         }
+                        //if(this.page==1&&a==0&&this.battle.currency.money[this.player]<50){
                         if(this.page==1&&a==0&&this.battle.currency.money[this.player]<50){
                             tempPage+=3
                         }

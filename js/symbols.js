@@ -12646,6 +12646,36 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.quad(-9,0,-8,-2,-7,0,-8,2)
             layer.triangle(-1,4.5,1,4.5,0,6)
         break
+        case 1136:
+            layer.fill(150,175,200,fade)
+            layer.rect(0,0,8,8)
+            layer.triangle(-1,-4,1,-4,0,-7)
+            layer.triangle(-4,-1,-4,1,-7,0)
+            layer.triangle(-1,4,1,4,0,7)
+            layer.triangle(4,-1,4,1,7,0)
+            layer.triangle(0,7,-1,10,1,10)
+        break
+        case 1137:
+            layer.fill(150,175,200,fade)
+            layer.rect(0,0,8,8)
+            layer.triangle(-1,-4,1,-4,0,-7)
+            layer.triangle(-4,-1,-4,1,-7,0)
+            layer.triangle(-1,4,1,4,0,7)
+            layer.triangle(4,-1,4,1,7,0)
+            layer.triangle(0,7,-1,10,1,10)
+            layer.triangle(0,10.5,-1,13.5,1,13.5)
+        break
+        case 1138:
+            layer.fill(150,175,200,fade)
+            layer.rect(0,0,8,8)
+            layer.triangle(-1,-4,1,-4,0,-7)
+            layer.triangle(-4,-1,-4,1,-7,0)
+            layer.triangle(-1,4,1,4,0,7)
+            layer.triangle(4,-1,4,1,7,0)
+            layer.triangle(0,7,-1,10,1,10)
+            layer.triangle(0,10.5,-1,13.5,1,13.5)
+            layer.triangle(0,14,-1,17,1,17)
+        break
 
     }
     //mark s
@@ -19777,7 +19807,8 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
                 layer.text(`${effect[0]}x2(x2)`,0,0)
             break
             case 426:
-                layer.text(`${effect[0]}xA`,0,0)
+                //layer.text(`${effect[0]}xA`,0,0)
+                layer.text(effect[0]==1?`A`:`${effect[0]}xA`,0,0)
             break
             case 535:
                 layer.text(`${effect[0]}x8`,0,0)
@@ -21700,7 +21731,6 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 24-Weak
 25-Frail
 26-Vulnerable
-27-Block
 28-Currency
 29-Vigor
 30-Item

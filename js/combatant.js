@@ -113,7 +113,7 @@ constants.status={
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
-        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn'
+        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn','Armor Next Turn','Armor in 2 Turns','Armor in 3 Turns',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -229,7 +229,7 @@ constants.status={
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
-        2,2,2,0,2,0,
+        2,2,2,0,2,0,2,2,2,
     ],
     /*
     0-none
@@ -354,7 +354,7 @@ constants.status={
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
-        2,2,3,2,2,2,
+        2,2,3,2,2,2,0,0,0,
     ]
     /*
     0-good
@@ -1059,7 +1059,8 @@ class combatant{
             case 'Graphite Block':
                 //this.statusEffect('Armor',diffUnfair?16:8)
                 this.statusEffect('Armor',diffUnfair?12:8)
-                this.statusEffect('Armor Per Turn',1)
+                this.statusEffect('Armor in 3 Turns',diffUnfair?6:4)
+                //this.statusEffect('Armor Per Turn',1)
             break
             case 'Spirit of Elegance':
                 this.statusEffect('Max Health Gift',1)
@@ -3254,7 +3255,7 @@ class combatant{
                         case 224: case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276:
                         case 277: case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 342: case 343:
                         case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 433: case 435: case 475:
-                        case 488: case 495: case 508: case 511: case 519: case 543: case 545: case 545:
+                        case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545:
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(
                                     this.battle.combatantManager.combatants[a].tilePosition.x==this.targetTile[b].tilePosition.x&&
@@ -7634,6 +7635,9 @@ class combatant{
                     case 1130: this.miniStatus('Intangible Cycle 3 1',this.status.main[this.status.ticker[a]]); break
                     case 1131: this.miniStatus('Intangible Cycle 3 2',this.status.main[this.status.ticker[a]]); break
                     case 1135: this.miniStatus('Counter Poison Once',this.status.main[this.status.ticker[a]]); break
+                    case 1136: this.miniStatus('Armor',this.status.main[this.status.ticker[a]]); break
+                    case 1137: this.miniStatus('Armor Next Turn',this.status.main[this.status.ticker[a]]); break
+                    case 1138: this.miniStatus('Armor in 2 Turns',this.status.main[this.status.ticker[a]]); break
                 }
                 //mark tick
                 if(this.status.behavior[this.status.ticker[a]]==6
