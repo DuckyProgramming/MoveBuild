@@ -355,7 +355,8 @@ class attack{
             case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
-            case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537:
+            case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
+            case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -5304,6 +5305,7 @@ class attack{
                         if(this.targetCombatant.life<=0){
                             switch(this.targetCombatant.name){
                                 case 'Trenchcoat Gunner': case 'Gangster Gunner': case 'Management Officer': case 'Executive': case 'Corrupt Detective': case 'Voidglass': case 'Chief Engineering Officer': case 'Pistol Biker': case 'HVM Contractor': case 'Pistol Duck':
+                                case 'General Zaroff': case 'HVM Corporal':
                                     this.userManager.hand.add(findName('Pistol',types.card),0,this.color)
                                     this.userCombatant.ammo+=this.effect[1]
                                 break
@@ -5319,7 +5321,7 @@ class attack{
                                     this.userManager.hand.add(findName('Reserve\nRocket',types.card),0,this.color)
                                     this.userCombatant.ammo+=this.effect[1]
                                 break
-                                case 'Management Shotgunner': case 'Prison Guard Gunner': case 'Shotgun Robot':
+                                case 'Management Shotgunner': case 'Prison Guard Gunner': case 'Shotgun Robot': case 'Hunterbob':
                                     this.userManager.hand.add(findName('Shotgun',types.card),0,this.color)
                                     this.userCombatant.ammo+=this.effect[1]
                                 break
@@ -9558,6 +9560,16 @@ class attack{
                                 this.userManager.hand.add(findName('Shiv',types.card),0,0)
                             }
                         }
+                    break
+                    case 12543:
+                        this.targetCombatant.statusEffect('Poison',this.effect[1])
+                        this.targetCombatant.statusEffect('Shock',this.effect[2])
+                    break
+                    case 12547:
+                        this.userCombatant.ammo+=this.effect[1]*this.userCombatant.turnStatus[8]
+                    break
+                    case 12551:
+                        this.userManager.hand.allEffectArgs(30,[this.effect[1],[12]])
                     break
 
                 }
@@ -32441,6 +32453,10 @@ class attack{
                             this.userCombatant.statusEffect('(E) Next Turn',4)
                         }
                     break
+                    case 12550:
+                        this.userManager.draw(this.effect[0],5)
+                        this.userCombatant.statusEffect('Cycle Defense',1)
+                    break
 
                 }
                 //mark 5
@@ -48587,6 +48603,15 @@ class attack{
                     case 12526:
                         this.battle.combatantManager.allEffect(48,['Weak',this.effect[0],'Vulnerable',this.effect[1]])
                     break
+                    case 12542:
+                        for(let a=0,la=100;a<la;a++){
+                            if(this.userManager.reserve.cards.length>0&&this.userManager.reserve.cards[0].class==11){
+                                this.userManager.draw(1,5)
+                            }else{
+                                break
+                            }
+                        }
+                    break
 
                 }
                 //mark 12
@@ -50082,6 +50107,13 @@ class attack{
                     case 12368:
                         this.userManager.draw(this.effect[0])
                         this.userCombatant.statusEffect('Cycle Skill',1)
+                    break
+                    case 12545:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        let index12545=this.battle.tileManager.getTileIndex(this.targetCombatant.tilePosition.x,this.targetCombatant.tilePosition.y)
+                        if(index12545>=0){
+                            this.battle.tileManager.tiles[index12545].clearTypes()
+                        }
                     break
                     default:
                         if(this.type==7510){

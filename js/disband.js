@@ -36724,20 +36724,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Stiletto\nKick',rarity:-1,list:-8,
-        levels:[
-            {effect:[5,1],attack:8868,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[9,1],attack:8868,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[12,1],attack:8868,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2,3],
-            levels:[
-                {effect:[3,1],attack:8868,cost:[11],target:[2,1,1],spec:[0],class:1},
-                {effect:[6,1],attack:8868,cost:[11],target:[2,1,1],spec:[0],class:1},
-                {effect:[7,1],attack:8868,cost:[-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Saw\nKick',rarity:-1,list:-8,
         levels:[
             {effect:[3],attack:6720,cost:1,target:[2,1,1],spec:[],class:11},
@@ -47938,7 +47924,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Jag',rarity:-1,list:-8,
+        name:'Gunslinger',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:8710,cost:0,target:[0],spec:[84],class:11},
             {effect:[1,1],attack:8711,cost:0,target:[0],spec:[84],class:11},
@@ -48761,20 +48747,6 @@ types.disband=[
                 {effect:[14,1],attack:174,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
                 {effect:[22,1],attack:174,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
                 {effect:[28,1],attack:174,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-            ],
-        },
-    },{
-        name:'Tube\nCharge',rarity:-1,list:-8,
-        levels:[
-            {effect:[4],attack:8599,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[8],attack:8599,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[8],attack:8599,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[9],attack:8599,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[15],attack:8599,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[15],attack:8599,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
             ],
         },
     },{
@@ -50934,7 +50906,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Collection',rarity:-1,list:-8,
+        name:'Show\nOff',rarity:-1,list:-8,
         levels:[
             {effect:[12,3],attack:1286,cost:1,target:[2,1,1],spec:[0,1,6],class:1},
             {effect:[20,5],attack:1286,cost:1,target:[2,1,1],spec:[0,1,6],class:1},
@@ -51981,20 +51953,6 @@ types.disband=[
                 {effect:[1,8],attack:10559,cost:[1,1],target:[2,1,1],spec:[0],class:1},
                 {effect:[1,6],attack:10559,cost:[1,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[1,5],attack:10559,cost:[-1,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Stairstep',rarity:-1,list:-8,
-        levels:[
-            {effect:[[1,1],[1,1]],attack:[570,3930],cost:1,target:[66,1,1],spec:[12],reality:[[0,1],[0,1]],class:[3,3]},
-            {effect:[[2,1],[2,1]],attack:[570,3930],cost:1,target:[66,1,2],spec:[12],reality:[[0,1],[0,1]],class:[3,3]},
-            {effect:[[2,2],[2,2]],attack:[570,3930],cost:1,target:[66,1,2],spec:[12],reality:[[0,1],[0,1]],class:[3,3]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[5],
-            levels:[
-                {effect:[[1,1],[1,1]],attack:[570,3930],cost:[5,5],target:[66,1,1],spec:[12],reality:[[0,1],[0,1]],class:[3,3]},
-                {effect:[[1,1],[1,1]],attack:[570,3930],cost:[5,-1],target:[66,1,1],spec:[12],reality:[[0,1],[0,1]],class:[3,3]},
-                {effect:[[1,1],[1,1]],attack:[570,3930],cost:[5],target:[66,1,1],spec:[12],reality:[[0,1],[0,1]],class:[3,3]},
             ],
         },
     },{
@@ -55050,20 +55008,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Frame of\nReference',rarity:-1,list:-8,
-        levels:[
-            {effect:[[1],[1]],attack:[2071,2072],cost:0,target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
-            {effect:[[2],[2]],attack:[2071,2072],cost:0,target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
-            {effect:[[3],[3]],attack:[2071,2072],cost:0,target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2],
-            levels:[
-                {effect:[[1],[1]],attack:[2071,2072],cost:[],target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
-                {effect:[[2],[2]],attack:[2071,2072],cost:[],target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
-                {effect:[[3],[3]],attack:[2071,2072],cost:[],target:[0],spec:[2,12],reality:[[2],[2]],class:[11,11]},
-            ],
-        },
-    },{
         name:'Mixing\nHelix',rarity:-1,list:-8,
         levels:[
             {effect:[7,1],attack:10915,cost:1,target:[2,1,3],spec:[0,74],class:1},
@@ -55327,20 +55271,6 @@ types.disband=[
                 {effect:[2],attack:10670,cost:[2,5],target:[0],spec:[],class:11},
                 {effect:[3],attack:10670,cost:[2,5],target:[0],spec:[],class:11},
                 {effect:[4],attack:10670,cost:[2,5],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
-        name:'Terastar',rarity:-1,list:-8,
-        levels:[
-            {effect:[[6,2],[6,2]],attack:[888,1449],cost:1,target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
-            {effect:[[8,3],[8,3]],attack:[888,1449],cost:1,target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
-            {effect:[[9,4],[9,4]],attack:[888,1449],cost:1,target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,3],
-            levels:[
-                {effect:[[10,3],[10,3]],attack:[888,1449],cost:[8,-1],target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
-                {effect:[[15,4],[15,4]],attack:[888,1449],cost:[8,-1],target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
-                {effect:[[18,5],[18,5]],attack:[888,1449],cost:[8,-1],target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
             ],
         },
     },{
@@ -56730,20 +56660,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Modus\nPonens',rarity:-1,list:-8,
-        levels:[
-            {effect:[[],[]],attack:[11068,11069],cost:0,target:[0],spec:[12],reality:[[1],[1],],class:[11,11]},
-            {effect:[[],[]],attack:[11068,11069],cost:0,target:[0],spec:[12],reality:[[],[],],class:[11,11]},
-            {effect:[[],[]],attack:[11068,11069],cost:0,target:[0],spec:[12],reality:[[2],[2],],class:[11,11]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,2],
-            levels:[
-                {effect:[[],[]],attack:[11068,11069],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
-                {effect:[[],[]],attack:[11068,11069],cost:[],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
-                {effect:[[],[]],attack:[11068,11069],cost:[],target:[0],spec:[12],reality:[[2],[2]],class:[11,11]},
-            ],
-        },
-    },{
         name:'Tiny\nTool',rarity:-1,list:-8,
         levels:[
             {effect:[1,1],attack:11073,cost:0,target:[0],spec:[],class:1},
@@ -57161,20 +57077,6 @@ types.disband=[
                 {effect:[],attack:9005,cost:[1,4],target:[69],spec:[1],class:3},
                 {effect:[],attack:9005,cost:[9],target:[69],spec:[1],class:3},
                 {effect:[1],attack:9007,cost:[-1],target:[69],spec:[1],class:3},
-            ],
-        },
-    },{
-        name:'Shimmering\nSociety',rarity:-1,list:-8,
-        levels:[
-            {effect:[[1,1],[1,1]],attack:[7814,7815],cost:1,target:[66,1,1],spec:[12],reality:[[0],[0]],class:[3,3]},
-            {effect:[[1,2],[1,2]],attack:[7814,7815],cost:1,target:[66,1,1],spec:[12],reality:[[0],[0]],class:[3,3]},
-            {effect:[[1,3],[1,3]],attack:[7814,7815],cost:1,target:[66,1,1],spec:[12],reality:[[0],[0]],class:[3,3]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[4],
-            levels:[
-                {effect:[[1,1],[1,1]],attack:[7814,7815],cost:[4,-1],target:[66,1,1],spec:[12],reality:[[0],[0]],class:[3,3]},
-                {effect:[[1,1],[1,2]],attack:[7814,7815],cost:[4,-1],target:[66,1,1],spec:[12],reality:[[0],[0]],class:[3,3]},
-                {effect:[[1,1],[1,3]],attack:[7814,7815],cost:[4,-1],target:[66,1,1],spec:[12],reality:[[0],[0]],class:[3,3]},
             ],
         },
     },{
@@ -59821,20 +59723,6 @@ types.disband=[
                 {effect:[],attack:-44,cost:[],target:[0],spec:[5],class:6},
                 {effect:[],attack:-44,cost:[],target:[0],spec:[4,5],class:6},
                 {effect:[],attack:-44,cost:[],target:[0],spec:[4,5,23],class:6},
-            ],
-        },
-    },{
-        name:'Would You\nRather',rarity:-1,list:-8,
-        levels:[
-            {effect:[[1],[2]],attack:[637,637],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
-            {effect:[[2],[3]],attack:[637,637],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
-            {effect:[[3],[4]],attack:[637,637],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,3],
-            levels:[
-                {effect:[[1],[1]],attack:[637,637],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
-                {effect:[[2],[2]],attack:[637,637],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
-                {effect:[[3],[3]],attack:[637,637],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
             ],
         },
     },{
@@ -64586,14 +64474,14 @@ types.disband=[
     },{
         name:'Hepatolith',rarity:-1,list:-8,
         levels:[
-            {effect:[1],attack:8988,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[6,1],attack:11942,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[10,1],attack:11942,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[4,1],attack:11942,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[8,1],attack:11942,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[11,1],attack:11942,cost:1,target:[2,1,1],spec:[0],class:1},
         ],mtg:{
             rarity:-1,list:-8,color:[0],
             levels:[
-                {effect:[1],attack:8988,cost:[0],target:[2,1,1],spec:[],class:11},
-                {effect:[7,1],attack:11942,cost:[0],target:[2,1,1],spec:[0],class:1},
+                {effect:[5,1],attack:11942,cost:[0],target:[2,1,1],spec:[],class:11},
+                {effect:[9,1],attack:11942,cost:[0],target:[2,1,1],spec:[0],class:1},
                 {effect:[12,1],attack:11942,cost:[0],target:[2,1,1],spec:[0],class:1},
             ],
         },
@@ -65477,20 +65365,6 @@ types.disband=[
                 {effect:[16],attack:11475,cost:[1,4,-1],target:[2,1,3],spec:[0,25],class:1},
                 {effect:[25],attack:11475,cost:[1,4,-1],target:[2,1,3],spec:[0,25],class:1},
                 {effect:[32],attack:11475,cost:[1,4,-1],target:[2,1,3],spec:[0,25],class:1},
-            ],
-        },
-    },{
-        name:'Decision',rarity:-1,list:-8,
-        levels:[
-            {effect:[[3],[3]],attack:[4014,4015],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
-            {effect:[[4],[4]],attack:[4014,4015],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
-            {effect:[[5],[5]],attack:[4014,4015],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,2],
-            levels:[
-                {effect:[[2],[2]],attack:[4014,4015],cost:[7],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
-                {effect:[[3],[3]],attack:[4014,4015],cost:[7],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
-                {effect:[[4],[4]],attack:[4014,4015],cost:[7],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
             ],
         },
     },{
@@ -69722,20 +69596,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Option\nKick',rarity:-1,list:-8,
-        levels:[
-            {effect:[[10,1],[10,1]],attack:[10189,10190],cost:2,target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
-            {effect:[[16,1],[16,1]],attack:[10189,10190],cost:2,target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
-            {effect:[[20,1],[20,1]],attack:[10189,10190],cost:2,target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
-        ],mtg:{
-            rarity:-1,list:-8,color:[4],
-            levels:[
-                {effect:[[12,1],[12,1]],attack:[10189,10190],cost:[4,-1,-1],target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
-                {effect:[[19,1],[19,1]],attack:[10189,10190],cost:[4,-1,-1],target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
-                {effect:[[24,1],[24,1]],attack:[10189,10190],cost:[4,-1,-1],target:[63,1,1],spec:[12],reality:[[0],[0]],class:[1,1]},
-            ],
-        },
-    },{
         name:'Careful\nCalibration',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:11922,cost:1,target:[0],spec:[],class:11},
@@ -69806,7 +69666,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Final\nRegret',rarity:-1,list:-8,
+        name:'Regretful\nRuin',rarity:-1,list:-8,
         levels:[
             {effect:[1,1],attack:10286,cost:1,target:[0],spec:[2],class:11},
             {effect:[2,1],attack:10286,cost:1,target:[0],spec:[2],class:11},
@@ -69862,7 +69722,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Solo\nBloom',rarity:-1,list:-8,
+        name:'Solo\nGift',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:9238,cost:2,target:[0],spec:[1],class:11},
             {effect:[1],attack:9238,cost:1,target:[0],spec:[1],class:11},
@@ -69999,6 +69859,146 @@ types.disband=[
                 {effect:[],attack:11505,cost:[2,-1],target:[0],spec:[],class:4},
                 {effect:[],attack:11505,cost:[-1],target:[0],spec:[],class:4},
                 {effect:[],attack:11505,cost:[],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Modus\nPonens',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:12542,cost:0,target:[0],spec:[1],class:11},
+            {effect:[],attack:12542,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:12542,cost:0,target:[0],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,2],
+            levels:[
+                {effect:[],attack:12542,cost:[],target:[0],spec:[1],class:1},
+                {effect:[],attack:12542,cost:[],target:[0],spec:[],class:1},
+                {effect:[],attack:12542,cost:[],target:[0],spec:[2],class:1},
+            ],
+        },
+    },{
+        name:'Terastar',rarity:-1,list:-8,
+        levels:[
+            {effect:[[6,1,1],[6,1,1]],attack:[2466,12543],cost:1,target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
+            {effect:[[8,2,2],[8,2,2]],attack:[2466,12543],cost:1,target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
+            {effect:[[9,3,3],[9,3,3]],attack:[2466,12543],cost:1,target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[[10,2,2],[10,2,2]],attack:[2466,12543],cost:[8,-1],target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
+                {effect:[[15,3,3],[15,3,3]],attack:[2466,12543],cost:[8,-1],target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
+                {effect:[[18,4,4],[18,4,4]],attack:[2466,12543],cost:[8,-1],target:[63,1,2],spec:[12],reality:[[0],[0]],class:[1,1]},
+            ],
+        },
+    },{
+        name:'Caves of\nKoilos',rarity:-1,list:-8,
+        levels:[
+            {effect:[[1],[2,2]],attack:[41,22],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            {effect:[[2],[3,2]],attack:[41,22],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            {effect:[[3],[4,2]],attack:[41,22],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[[],[2]],attack:[6569,6572],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+                {effect:[[],[2]],attack:[6570,6573],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+                {effect:[[],[2]],attack:[6571,6574],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            ],
+        },
+    },{
+        name:'Tube\nCharge',rarity:-1,list:-8,
+        levels:[
+            {effect:[4],attack:12545,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[8],attack:12545,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[8],attack:12545,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[9],attack:12545,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[15],attack:12545,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[15],attack:12545,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
+            ],
+        },
+    },{
+        name:'Stiletto\nKick',rarity:-1,list:-8,
+        levels:[
+            {effect:[5,1],attack:12546,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[9,1],attack:12546,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[12,1],attack:12546,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,3],
+            levels:[
+                {effect:[3,1],attack:12546,cost:[11],target:[2,1,1],spec:[0],class:1},
+                {effect:[6,1],attack:12546,cost:[11],target:[2,1,1],spec:[0],class:1},
+                {effect:[7,1],attack:12546,cost:[-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Sheer\nEffort',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:8469,cost:2,target:[0],spec:[2],class:11},
+            {effect:[2],attack:8469,cost:2,target:[0],spec:[2],class:11},
+            {effect:[3],attack:8469,cost:2,target:[0],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,5],
+            levels:[
+                {effect:[2],attack:8469,cost:[1,5,-1,-1],target:[0],spec:[2],class:11},
+                {effect:[2],attack:8469,cost:[1,5,-1],target:[0],spec:[2],class:11},
+                {effect:[3],attack:8469,cost:[1,5,-1],target:[0],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Fillet',rarity:-1,list:-8,
+        levels:[
+            {effect:[5],attack:8008,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[8],attack:8008,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[10],attack:8008,cost:0,target:[2,1,1],spec:[],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4,5],
+            levels:[
+                {effect:[5],attack:8008,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[8],attack:8008,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[10],attack:8008,cost:[],target:[2,1,1],spec:[],class:1},
+            ],
+        },
+    },{
+        name:'Stilted',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,6],attack:8997,cost:1,target:[0],spec:[],class:2},
+            {effect:[1,10],attack:8997,cost:1,target:[0],spec:[],class:2},
+            {effect:[1,13],attack:8997,cost:1,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4,5],
+            levels:[
+                {effect:[2,8],attack:8997,cost:[16,16],target:[0],spec:[],class:2},
+                {effect:[3,12],attack:8997,cost:[16,16],target:[0],spec:[],class:2},
+                {effect:[4,14],attack:8997,cost:[16,16],target:[0],spec:[],class:2},
+            ],
+        },
+    },{
+        name:'Moon\nRay',rarity:-1,list:-8,
+        levels:[
+            {effect:[7,5],attack:10382,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[11,7],attack:10382,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[14,8],attack:10382,cost:1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,5],
+            levels:[
+                {effect:[6,3],attack:10382,cost:[10],target:[2,1,2],spec:[0],class:1},
+                {effect:[9,4],attack:10382,cost:[10],target:[2,1,2],spec:[0],class:1},
+                {effect:[11,5],attack:10382,cost:[10],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Aerowave',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,1],attack:10597,cost:0,target:[2,2,6],spec:[2],class:1},
+            {effect:[10,1],attack:10597,cost:0,target:[2,2,6],spec:[2],class:1},
+            {effect:[13,1],attack:10597,cost:0,target:[2,2,6],spec:[2],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[10,1],attack:10597,cost:[1],target:[2,2,6],spec:[0,2],class:1},
+                {effect:[16,1],attack:10597,cost:[1],target:[2,2,6],spec:[0,2],class:1},
+                {effect:[20,1],attack:10597,cost:[1],target:[2,2,6],spec:[0,2],class:1},
             ],
         },
     },

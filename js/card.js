@@ -1500,7 +1500,7 @@ class card{
                 userCombatant.statusEffect('Temporary Strength',this.effect[0])
                 this.exhaust=true
             break
-            case 8868: case 9675:
+            case 8868: case 9675: case 12546:
                 this.battle.cardManagers[this.player].drawAbstract(this.effect[1],0,0,[1])
             break
             case 9571: case 9572:
@@ -2066,7 +2066,7 @@ class card{
             case 12525:
                 this.battle.combatantManager.allEffect(43,[this.effect[1],this.battle.combatantManager.getPlayerCombatantIndex(this.player)])
             break
-
+            //mark exhaust
         }
     }
     callAnotherExhaustEffect(card){
@@ -4470,7 +4470,12 @@ class card{
                         this.deSize=true
                     }
                 break
-                
+                case 12548:
+                    if(cardClass==11){
+                        this.costDown(0,[1])
+                    }
+                break
+                //mark another
             }
         }
     }

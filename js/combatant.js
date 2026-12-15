@@ -494,8 +494,8 @@ class combatant{
             behavior:constants.status.behavior,
             class:constants.status.class,
         }
-        this.turnStatus=[0,0,0,0,0,0,0,0]
-        //dodges,taken,life lost,heal,highrolls,lowrolls,accurate,extra turns
+        this.turnStatus=[0,0,0,0,0,0,0,0,0]
+        //dodges,taken,life lost,heal,highrolls,lowrolls,accurate,extra turns,guns
         this.resetTempStatus()
         this.interiorStatus=[0,0,0,0,0]
         //repeat extra turn 1,has done damage,total faith,total mantra,life lost
@@ -595,7 +595,7 @@ class combatant{
         this.ringing=0
         this.caffeine=0
 
-        this.turnStatus=[0,0,0,0,0,0,0,0]
+        this.turnStatus=[0,0,0,0,0,0,0,0,0]
         this.status.misc=[0,0]
     }
     resetInfo(){
@@ -7235,7 +7235,7 @@ class combatant{
         }
     }
     endTurn(){
-        this.turnStatus=[0,0,0,0,0,0,0,0]
+        this.turnStatus=[0,0,0,0,0,0,0,0,0]
     }
     tick(sub){
         switch(this.name){

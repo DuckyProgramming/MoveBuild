@@ -3080,11 +3080,17 @@ function viewColors(){
 function checkDupes(){
 	let setName=['Cards','Relics','Events']
 	let sets=[[],[],[]]
-	for(let a=0,la=types.card.length;a<la;a++){
+	/*for(let a=0,la=types.card.length;a<la;a++){
 		for(let b=a+1,lb=types.card.length;b<lb;b++){
 			if(types.card[a].name==types.card[b].name&&types.card[a].name.length>0&&a!=b){
 				sets[0].push(types.card[a].name)
 			}
+		}
+	}*/
+	let names=types.card.map(card=>card.name).sort()
+	for(let a=0,la=types.card.length-1;a<la;a++){
+		if(names[a]==names[a+1]){
+			sets[0].push(names[a])
 		}
 	}
 	for(let a=0,la=types.relic.length;a<la;a++){
@@ -3204,9 +3210,9 @@ function checkExists(start=-1,end=-1){
 		2497,4756,4757,4758,12231,12234,//values
 		5,16,134,135,201,236,237,244,245,250,
 		447,465,466,467,468,487,974,986,987,1001,
-		1017,1281,2163,2186,2187,2664,2776,2837,3214,3333,
-		3368,4063,4066,4067,4550,4554,4812,5014,7411,7412,
-		8549,8550,8960,//invalid push
+		1017,1281,1386,2163,2186,2187,2664,2776,2837,3214,
+		3333,3368,4063,4066,4067,4550,4554,4812,5014,7411,
+		7412,8549,8550,8599,8868,8960,//invalid push
 		62,//invalid enlighten
 		116,665,4180,4181,//invalid false surrender
 		188,440,1239,1255,1841,2813,3201,3488,3579,//damage taken up/down
@@ -3866,7 +3872,24 @@ function checkUnnecessary(start=-99999,end=99999){
 	for(let a=0,la=types.card.length;a<la;a++){
 		let overlap=0
 		for(let b=0,lb=types.card[a].levels.length;b<lb;b++){
-			if(!types.card[a].mtg.levels[b].spec.includes(12)){
+			if(types.card[a].mtg.levels[b].spec.includes(12)){
+				if(
+					!ignore.includes(types.card[a].levels[b].attack[0])&&
+					types.card[a].levels[b].attack[0]>=start&&types.card[a].levels[b].attack[0]<end&&
+					lookup[types.card[a].levels[b].attack[0]-start]>(
+						types.card[a].levels.filter(level=>level.attack.includes(types.card[a].levels[b].attack)).length+
+						types.card[a].mtg.levels.filter(level=>level.attack.includes(types.card[a].levels[b].attack)).length
+					)&&
+					!ignore.includes(types.card[a].levels[b].attack[1])&&
+					types.card[a].levels[b].attack[1]>=start&&types.card[a].levels[b].attack[1]<end&&
+					lookup[types.card[a].levels[b].attack[1]-start]>(
+						types.card[a].levels.filter(level=>level.attack.includes(types.card[a].levels[b].attack)).length+
+						types.card[a].mtg.levels.filter(level=>level.attack.includes(types.card[a].levels[b].attack)).length
+					)
+				){
+					overlap++
+				}
+			}else{
 				//if(!ignore.includes(types.card[a].levels[b].attack)&&types.card[a].levels[b].attack>=start&&types.card[a].levels[b].attack<end&&lookup[types.card[a].levels[b].attack-start]>6){
 				if(
 					!ignore.includes(types.card[a].levels[b].attack)&&
@@ -3881,7 +3904,24 @@ function checkUnnecessary(start=-99999,end=99999){
 			}
 		}
 		for(let b=0,lb=types.card[a].mtg.levels.length;b<lb;b++){
-			if(!types.card[a].mtg.levels[b].spec.includes(12)){
+			if(types.card[a].mtg.levels[b].spec.includes(12)){
+				if(
+					!ignore.includes(types.card[a].mtg.levels[b].attack[0])&&
+					types.card[a].mtg.levels[b].attack[0]>=start&&types.card[a].mtg.levels[b].attack[0]<end&&
+					lookup[types.card[a].mtg.levels[b].attack[0]-start]>(
+						types.card[a].levels.filter(level=>level.attack.includes(types.card[a].mtg.levels[b].attack)).length+
+						types.card[a].mtg.levels.filter(level=>level.attack.includes(types.card[a].mtg.levels[b].attack)).length
+					)&&
+					!ignore.includes(types.card[a].mtg.levels[b].attack[1])&&
+					types.card[a].mtg.levels[b].attack[1]>=start&&types.card[a].mtg.levels[b].attack[1]<end&&
+					lookup[types.card[a].mtg.levels[b].attack[1]-start]>(
+						types.card[a].levels.filter(level=>level.attack.includes(types.card[a].mtg.levels[b].attack)).length+
+						types.card[a].mtg.levels.filter(level=>level.attack.includes(types.card[a].mtg.levels[b].attack)).length
+					)
+				){
+					overlap++
+				}
+			}else{
 				//if(!ignore.includes(types.card[a].mtg.levels[b].attack)&&types.card[a].mtg.levels[b].attack>=start&&types.card[a].mtg.levels[b].attack<end&&lookup[types.card[a].mtg.levels[b].attack-start]>6){
 				if(
 					!ignore.includes(types.card[a].mtg.levels[b].attack)&&

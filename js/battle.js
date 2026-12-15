@@ -1754,6 +1754,7 @@ class battle{
             userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Common Temporary Strength'))
         }
         if(card.spec.includes(25)){
+            userCombatant.turnStatus[8]++
             if(userCombatant.getStatus('Gun Temporary Strength')>0){
                 userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Gun Temporary Strength'))
             }

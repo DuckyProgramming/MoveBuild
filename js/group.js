@@ -4705,7 +4705,10 @@ class group{
             case 12513:
                 userCombatant.statusEffect('Temporary Draw',-card.effect[2])
             break
-
+            case 12549:
+                card.retain=true
+            break
+            //mark draw
         }
         card.drawMark=false
         return false

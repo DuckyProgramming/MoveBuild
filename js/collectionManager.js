@@ -238,6 +238,9 @@ class collectionManager{
             this.saveKey=false
         }
     }
+    see(){
+        this.cards.back.forEach(card=>card.blind=false)
+    }
     getData(){
         let result=getItem('DP_MOVEBUILD_COLLECTION_KNOWN')
         this.known=result==null?[]:JSON.parse(result)

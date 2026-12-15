@@ -136,7 +136,8 @@ attack.prototype.update=function(){
         case 11929: case 11930: case 11934: case 11950: case 11964: case 11965: case 11991: case 11992: case 12006: case 12054: case 12071: case 12072: case 12079: case 12080: case 12083: case 12100: case 12101: case 12104: case 12114:
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
-        case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537:
+        case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
+        case 12547: case 12549: case 12551:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -535,7 +536,7 @@ attack.prototype.update=function(){
         case 8960: case 8988: case 9029: case 9085: case 9173: case 9243: case 9244: case 9632: case 9689: case 9797:
         case 10047: case 10048: case 10049: case 10050: case 10051: case 10151: case 10152: case 10241: case 10531: case 10532:
         case 10533: case 11290: case 11632: case 11767: case 11777: case 11942: case 12051: case 12277: case 12288: case 12367:
-        case 12368: case 12442:
+        case 12368: case 12442: case 12545:
             if(
                 this.type==121&&this.userCombatant.armed||
                 (this.type==9689||this.type==11290)&&(variants.mtg?this.cost[0]:this.cost)!=0
@@ -888,7 +889,7 @@ attack.prototype.update=function(){
         case 12124: case 12125: case 12133: case 12147: case 12152: case 12153: case 12154: case 12155: case 12162: case 12163: case 12164: case 12165: case 12170: case 12172: case 12173: case 12174: case 12176: case 12181: case 12182: case 12183:
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
         case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428: case 12464: case 12469: case 12470: case 12471: case 12476: case 12480: case 12489: case 12490:
-        case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541:
+        case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541: case 12550:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1311,7 +1312,7 @@ attack.prototype.update=function(){
         break
         case 16: case 436: case 1001: case 1017: case 2443: case 2552: case 5352: case 5354: case 6720: case 8868:
         case 9674: case 9675: case 9676: case 9677: case 9745: case 9746: case 10802: case 11529: case 11561: case 11909:
-        case 11910: case 11911: case 11912:
+        case 11910: case 11911: case 11912: case 12546:
             if(this.timer==1){
                 let index=this.battle.tileManager.getTileIndex(this.targetCombatant.tilePosition.x*2-this.userCombatant.tilePosition.x,this.targetCombatant.tilePosition.y*2-this.userCombatant.tilePosition.y)
                 this.procedure[0]=this.targetCombatant.noPush()?2:index>=0&&this.battle.tileManager.tiles[index].occupied==0?0:1
@@ -1484,7 +1485,7 @@ attack.prototype.update=function(){
         case 9292: case 9359: case 9413: case 9445: case 9488: case 9491: case 9612: case 9669: case 9934: case 10276:
         case 10315: case 10338: case 10340: case 10561: case 10746: case 11045: case 11073: case 11074: case 11085: case 11185:
         case 11202: case 11275: case 11323: case 11337: case 11367: case 11484: case 11485: case 11696: case 11937: case 12135:
-        case 12465: case 12507: case 12508: case 12517: case 12534:
+        case 12465: case 12507: case 12508: case 12517: case 12534: case 12548:
             //mark 7
             if(
                 this.timer==1&&(
@@ -1726,7 +1727,7 @@ attack.prototype.update=function(){
         case 25: case 1246: case 1274: case 1367: case 1524: case 1610: case 2048: case 2142: case 2143: case 2496:
         case 2505: case 2943: case 3270: case 3605: case 3701: case 3844: case 3944: case 4426: case 5057: case 5637:
         case 7890: case 7891: case 7921: case 8276: case 8277: case 8278: case 8279: case 8280: case 8281: case 8290:
-        case 8430: case 8431: case 8973: case 9619: case 9705: case 12514:
+        case 8430: case 8431: case 8973: case 9619: case 9705: case 12514: case 12553:
             if(this.timer==1&&(
                 this.type==1524&&this.userCombatant.life<this.userCombatant.base.life/2||
                 this.type==9619&&this.userManager.hand.numberAbstract(4,[[2]])<=0
@@ -1906,6 +1907,18 @@ attack.prototype.update=function(){
                         break
                         case 12514:
                             this.targetCombatant.statusEffect('Freeze',this.effect[1])
+                        break
+                        case 12553:
+                            if(this.lastPlayed[0].class==11){
+                                let list12553=[this.userManager.discard.cards,this.userManager.reserve.cards,this.userManager.hand.cards,this.userManager.exhaust.cards]
+                                for(let a=0,la=list12553.length;a<la;a++){
+                                    for(let b=0,lb=list12553[a].length;b<lb;b++){
+                                        if(list12553[a][b].id==this.id){
+                                            list12553[a][b].effect[0]+=list12553[a][b].effect[1]
+                                        }
+                                    }
+                                }
+                            }
                         break
                     }
                 }else if(this.timer>=36){
@@ -5291,7 +5304,7 @@ attack.prototype.update=function(){
         case 11904: case 11906: case 11938: case 11940: case 11976: case 11977: case 11989: case 11990: case 12004: case 12011:
         case 12023: case 12024: case 12062: case 12166: case 12167: case 12168: case 12169: case 12214: case 12222: case 12234:
         case 12240: case 12256: case 12257: case 12278: case 12279: case 12358: case 12359: case 12365: case 12406: case 12429:
-        case 12441: case 12467: case 12475: case 12513: case 12516: case 12526:
+        case 12441: case 12467: case 12475: case 12513: case 12516: case 12526: case 12542:
             //mark 12
             if(this.type==2265&&this.userManager.exhaust.cards.length<5){
                 this.remove=true
@@ -7160,7 +7173,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 1386:
+        case 1386: case 12544:
             if(this.timer==1){
                 let index=this.battle.tileManager.getTileIndex(this.targetCombatant.tilePosition.x*2-this.userCombatant.tilePosition.x,this.targetCombatant.tilePosition.y*2-this.userCombatant.tilePosition.y)
                 this.procedure[0]=this.targetCombatant.noPush()?2:index>=0&&this.battle.tileManager.tiles[index].occupied==0?0:1
@@ -7168,7 +7181,11 @@ attack.prototype.update=function(){
                 this.procedure[1]=index>=0&&this.battle.tileManager.tiles[index].occupied==0?0:1
                 this.userCombatant.startAnimation(this.userCombatant.name=='Sakura'&&this.type==121?27:3)
             }else if(this.timer==10){
-                this.targetCombatant.takeDamage(this.effect[0],this.user)
+                switch(this.type){
+                    case 1386:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                    break
+                }
             }
             if(this.timer<=20){
                 this.userCombatant.runAnimation(1/10,this.userCombatant.name=='Sakura'&&this.type==121?27:3)
@@ -16581,7 +16598,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 10597:
+        case 10597: case 12552:
             if(this.timer==1){
                 let index=this.battle.tileManager.getTileIndex(this.targetCombatant.tilePosition.x*(this.targetDistance+1)/this.targetDistance-this.userCombatant.tilePosition.x/this.targetDistance,this.targetCombatant.tilePosition.y*(this.targetDistance+1)/this.targetDistance-this.userCombatant.tilePosition.y/this.targetDistance)
                 this.procedure[0]=this.targetCombatant.noPush()?2:index>=0&&this.battle.tileManager.tiles[index].occupied==0?0:1
@@ -16597,8 +16614,17 @@ attack.prototype.update=function(){
                     293,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+15),5*this.targetDistance-1]))
             }else if(this.timer>=10*this.targetDistance+15){
                 this.targetCombatant.takeDamage(this.effect[0],this.user)
-                if(this.targetDistance==2){
-                    this.userManager.hand.discard(this.effect[1])
+                switch(this.type){
+                    case 10597:
+                        if(this.targetDistance==2){
+                            this.userManager.hand.discard(this.effect[1])
+                        }
+                    break
+                    case 12552:
+                        if(this.userManager.hand.turnPlayed[0]<=1){
+                            this.userManager.hand.discard(this.effect[1])
+                        }
+                    break
                 }
                 this.remove=true
             }

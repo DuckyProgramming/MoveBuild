@@ -12827,6 +12827,20 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12539: string+=`Make a Random\nAttack in Hand\nCost 0 Temporarily:\nGain (B) (K) (N)`; break
         case 12540: string+=`Make a Random\nAttack in Hand\nCost 0 Temporarily:\nGain (E) (B) (K) (N)`; break
         case 12541: string+=`Make a Random\nAttack in Hand\nCost 0 Temporarily:\nGain (E) (E) (E) (N)`; break
+        case 12542: string+=`While the Top Card\nof Draw Pile\nis a Skill,\nDraw it, it Costs 0`; break
+        case 12543: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Poison\nApply ${effect[2]} Shock`; break
+        case 12544: string+=`Push 1 Tile\nMove 1 Tile Away`; break
+        case 12545: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile\nRemove Effects on\nTarget Tile`; break
+        case 12546: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile\nWhen Discarded From\nYour Hand,\nDraw ${effect[1]} Attack${pl(effect[1])}`; break
+        case 12547: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Ammo\nPer Gun Played\nThis Turn`; break
+        case 12548: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nCosts 1 Less Temporarily\nWhen a Skill is Played`; break
+        case 12549: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Drawn,\nRetains Once`; break
+        case 12550: string+=`Draw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 0 Temporarily\nCycle: Defense`; break
+        case 12551: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAll Wishes in Hand\nCost ${effect[1]} Less Temporarily`; break
+        case 12552: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Played First,\nDiscard ${effect[1]} Card${pl(effect[1])}`; break
+
+        case 12553: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Last Card Played\nWas a Skill,\nIncreases by ${effect[1]}`; break
+        //25
 
         //mark p
         //mark q
