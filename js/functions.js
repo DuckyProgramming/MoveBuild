@@ -3274,6 +3274,7 @@ function checkExists(start=-1,end=-1){
 		2695,//invalid learn by example
 		2703,//invalid evening
 		2826,4579,//invalid total internal reflection
+		2883,6389,7122,9239,9355,//old discus discover series
 		3018,//invalid lily of the valley
 		3080,//star, showering starlight proxy
 		3135,//minor contributor, using a deprecated subcard
@@ -3290,6 +3291,7 @@ function checkExists(start=-1,end=-1){
 		3943,4190,//invalid mtg mergers
 		3662,//invalid recycling
 		4298,//invalid shooting echo
+		5020,5021,//trying tojunkyard cards
 		5547,//invalid academia
 		5752,//invalid light it up
 		5781,//invalid omnipotence
@@ -3317,7 +3319,7 @@ function checkExists(start=-1,end=-1){
 		8540,//invalid luminescent pillar
 		8558,//invalid checkpoint charlie
 		8695,//invalid set sail
-		8942,8948,9232,9239,9240,//old discus animations
+		8942,8948,9232,9240,//old discus animations
 		9661,//invalid silverswivel
 		12101,//invalid fresh off the burner
 		12150,//invalid virtuous circle
@@ -3850,7 +3852,7 @@ function checkUnusedMod(){
 		}
 	})
 }
-function checkUnnecessary(start=-99999,end=99999){
+function checkUnnecessary(oracle=false,start=-99999,end=99999){
 	let lookup=range(0,end-start).map(a=>0)
 	for(let a=0,la=types.card.length;a<la;a++){
 		for(let b=0,lb=types.card[a].levels.length;b<lb;b++){
@@ -3869,6 +3871,7 @@ function checkUnnecessary(start=-99999,end=99999){
 		}
 	}
 	let ignore=[0]
+	let names=[]
 	for(let a=0,la=types.card.length;a<la;a++){
 		let overlap=0
 		for(let b=0,lb=types.card[a].levels.length;b<lb;b++){
@@ -3936,8 +3939,20 @@ function checkUnnecessary(start=-99999,end=99999){
 			}
 		}
 		if(overlap>=6){
-			print(types.card[a].name)
+			names.push(types.card[a].name)
 		}
+	}
+	if(oracle){
+		current.overlayManager.overlays[35][0].active=true
+		current.overlayManager.overlays[35][0].activate([0,-99])
+		current.overlayManager.overlays[35][0].cards=current.overlayManager.overlays[35][0].cards.filter(card=>names.includes(card.name))
+		current.overlayManager.overlays[35][0].activate([-99])
+		for(let a=0,la=current.overlayManager.overlays[35][0].cards.length;a<la;a++){
+			let cardData=current.overlayManager.overlays[35][0].cards[a]
+			cardData.display()
+		}
+	}else{
+		names.forEach(name=>print(name))
 	}
 }
 function checkUnnecessarySpec(spec,start=-99999,end=99999){

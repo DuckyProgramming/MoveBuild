@@ -113,7 +113,8 @@ constants.status={
         'Take Double Shiv','Play Evolve','Block Break Block Next Turn','Take Half Damage Next Turn','Turn Damage Cap','Turn Damage Cap Per Turn','War Block','Discus Draw','Dark Matter Pull Splash','Fatigue Mass',
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
-        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn','Armor Next Turn','Armor in 2 Turns','Armor in 3 Turns',
+        'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn','Armor Next Turn','Armor in 2 Turns','Armor in 3 Turns','Self Health Loss Skill Cost Down',
+        'Self Health Loss Double Damage',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -229,7 +230,8 @@ constants.status={
         1,0,2,2,2,0,0,0,0,0,//111
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
-        2,2,2,0,2,0,2,2,2,
+        2,2,2,0,2,0,2,2,2,0,//114
+        0,
     ],
     /*
     0-none
@@ -354,7 +356,8 @@ constants.status={
         3,2,0,0,2,2,2,2,2,2,//111
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
-        2,2,3,2,2,2,0,0,0,
+        2,2,3,2,2,2,0,0,0,2,//114
+        2,
     ]
     /*
     0-good
@@ -7186,35 +7189,43 @@ class combatant{
             if(this.status.main[1104]>0){
                 this.status.main[1104]-=amount
             }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[438]>0){
-                this.battle.combatantManager.areaAbstract(0,[this.status.main[438],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1020]>0){
-                this.addBlock(this.status.main[1020])
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1070]>0){
-                this.battle.addEnergy(this.status.main[1070],this.id)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1071]>0){
-                this.battle.addSpecificEnergy(this.status.main[1071],this.id,0)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1072]>0){
-                this.battle.addSpecificEnergy(this.status.main[1072],this.id,1)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1073]>0){
-                this.battle.addSpecificEnergy(this.status.main[1073],this.id,2)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1074]>0){
-                this.battle.addSpecificEnergy(this.status.main[1074],this.id,3)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1075]>0){
-                this.battle.addSpecificEnergy(this.status.main[1075],this.id,4)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1076]>0){
-                this.battle.addSpecificEnergy(this.status.main[1076],this.id,5)
-            }
-            if(this.id<this.battle.players&&this.id==this.battle.turn.main&&this.status.main[1077]>0){
-                this.battle.addSpecificEnergy(this.status.main[1077],this.id,6)
+            if(this.id<this.battle.players&&this.id==this.battle.turn.main){
+                if(this.status.main[438]>0){
+                    this.battle.combatantManager.areaAbstract(0,[this.status.main[438],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
+                }
+                if(this.status.main[1020]>0){
+                    this.addBlock(this.status.main[1020])
+                }
+                if(this.status.main[1070]>0){
+                    this.battle.addEnergy(this.status.main[1070],this.id)
+                }
+                if(this.status.main[1071]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1071],this.id,0)
+                }
+                if(this.status.main[1072]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1072],this.id,1)
+                }
+                if(this.status.main[1073]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1073],this.id,2)
+                }
+                if(this.status.main[1074]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1074],this.id,3)
+                }
+                if(this.status.main[1075]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1075],this.id,4)
+                }
+                if(this.status.main[1076]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1076],this.id,5)
+                }
+                if(this.status.main[1077]>0){
+                    this.battle.addSpecificEnergy(this.status.main[1077],this.id,6)
+                }
+                if(this.status.main[1139]>0){
+                    this.battle.cardManagers[this.id].hand.allEffectArgs(30,[this.status.main[1139],[11]])
+                }
+                if(this.status.main[1140]>0){
+                    this.statusEffect('Double Damage',this.status.main[1140])
+                }
             }
             if(this.id<this.battle.players){
                 this.battle.relicManager.activate(20,[amount,this.id])

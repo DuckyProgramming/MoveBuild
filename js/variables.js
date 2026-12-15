@@ -1833,7 +1833,7 @@ types={
         {name:'Full English Breakfast',internal:'Energy/Intangible',id:692,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Start Combat With 1 Intangible'},
         {name:'Crystalline Pillow',internal:'Rest Heal Edition',id:693,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Heal at a Rest Site,\nMake a Random Card Shiny'},
         {name:'Lost Soul',internal:'Exhaust Damage Random',id:694,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhaust a Card,\nDeal 1 Damage to a Random Enemy'},
-        {name:'Hard Bandage',internal:'Exhaust Block',id:695,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhuast a Card,\nAdd 1 Block'},
+        {name:'Hard Bandage',internal:'Exhaust Block',id:695,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhaust a Card,\nAdd 1 Block'},
         {name:'Deluxe Dice',internal:'Unknown Currency',id:696,rarity:0,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency\nWhen You Enter an Unknown'},
         {name:'Detailed Atlas',internal:'Choose Events',id:697,rarity:2,list:0,mtg:0,world:[0,2],description:'You Can Choose Events\nFrom 2 Options'},
         {name:'Managerial Statue',internal:'Premium 10',id:698,rarity:2,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 10 More'},

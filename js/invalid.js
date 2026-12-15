@@ -6244,6 +6244,48 @@ types.invalid=[
             ],
         },
     },{
+        name:'Manifest\nDiscus',rarity:-1,list:-8,
+        levels:[
+            {effect:[7],attack:2883,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[11],attack:2883,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[14],attack:2883,cost:2,target:[2,1,3],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[9],attack:2883,cost:[4,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[14],attack:2883,cost:[4,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[18],attack:2883,cost:[4,4,-1],target:[2,1,3],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Secluded\nDiscus',rarity:-1,list:-8,
+        levels:[
+            {effect:[7],attack:6389,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[11],attack:6389,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[14],attack:6389,cost:2,target:[2,1,3],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[9],attack:6389,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[14],attack:6389,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[18],attack:6389,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Shrouded\nDiscus',rarity:-1,list:-8,
+        levels:[
+            {effect:[7],attack:7122,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[11],attack:7122,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[14],attack:7122,cost:2,target:[2,1,3],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[9],attack:7122,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[14],attack:7122,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[18],attack:7122,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+            ],
+        },
+    },{
         name:'Classic\nDiscus',rarity:-1,list:-8,
         levels:[
             {effect:[7],attack:9239,cost:2,target:[2,1,3],spec:[0],class:1},
@@ -6255,6 +6297,20 @@ types.invalid=[
                 {effect:[9],attack:9239,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
                 {effect:[14],attack:9239,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
                 {effect:[18],attack:9239,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Dream\nDiscus',rarity:-1,list:-8,
+        levels:[
+            {effect:[7],attack:9355,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[11],attack:9355,cost:2,target:[2,1,3],spec:[0],class:1},
+            {effect:[14],attack:9355,cost:2,target:[2,1,3],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[9],attack:9355,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[14],attack:9355,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
+                {effect:[18],attack:9355,cost:[3,4,-1],target:[2,1,3],spec:[0],class:1},
             ],
         },
     },{
@@ -11281,6 +11337,104 @@ types.invalid=[
                 {effect:[[3],[3]],attack:[1719,5088],cost:[2,2],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
                 {effect:[[4],[4]],attack:[1719,5088],cost:[2,2],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
                 {effect:[[3],[5]],attack:[1719,5088],cost:[2,2],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+            ],
+        },
+    },{
+        name:'Instinctive\nPain',rarity:-1,list:-8,
+        levels:[
+            {effect:[20],attack:1,cost:2,target:[2,1,1],spec:[0,47,71],class:1},
+            {effect:[30],attack:1,cost:2,target:[2,1,1],spec:[0,47,71],class:1},
+            {effect:[37],attack:1,cost:2,target:[2,1,1],spec:[0,47,71],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[24],attack:1,cost:[3,-1,-1],target:[2,1,1],spec:[0,47,71],class:1},
+                {effect:[36],attack:1,cost:[3,-1,-1],target:[2,1,1],spec:[0,47,71],class:1},
+                {effect:[45],attack:1,cost:[3,-1,-1],target:[2,1,1],spec:[0,47,71],class:1},
+            ],
+        },
+    },{
+        name:'Bilinear',rarity:-1,list:-8,
+        levels:[
+            {effect:[[1],[1]],attack:[505,551],cost:1,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            {effect:[[1],[1]],attack:[505,551],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            {effect:[[1],[1]],attack:[505,551],cost:0,target:[0],spec:[12],reality:[[1,22],[1,22]],class:[11,11]},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[[1],[1]],attack:[505,551],cost:[1,3],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+                {effect:[[1],[1]],attack:[505,551],cost:[8],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+                {effect:[[1],[1]],attack:[505,551],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            ],
+        },
+    },{
+        name:'Cornerstone',rarity:-1,list:-8,
+        levels:[
+            {effect:[[1],[1]],attack:[490,492],cost:1,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            {effect:[[1],[1]],attack:[490,492],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            {effect:[[1],[1]],attack:[490,492],cost:0,target:[0],spec:[12],reality:[[1,22],[1,22]],class:[11,11]},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[[1],[1]],attack:[490,492],cost:[1,3],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+                {effect:[[1],[1]],attack:[490,492],cost:[8],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+                {effect:[[1],[1]],attack:[490,492],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[11,11]},
+            ],
+        },
+    },{
+        name:'Idyllic\nLand',rarity:-1,list:-8,
+        levels:[
+            {effect:[[4,1],[6,1]],attack:[5289,7979],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+            {effect:[[6,1],[9,1]],attack:[5289,7979],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+            {effect:[[8,1],[12,1]],attack:[5289,7979],cost:1,target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[[3,1],[4,1]],attack:[5289,7979],cost:[4],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+                {effect:[[5,1],[7,1]],attack:[5289,7979],cost:[4],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+                {effect:[[7,1],[10,1]],attack:[5289,7979],cost:[4],target:[0],spec:[12],reality:[[],[]],class:[11,11]},
+            ],
+        },
+    },{
+        name:'Dumpster\nBag',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:5020,cost:0,target:[0],spec:[],class:11},
+            {effect:[1],attack:5021,cost:0,target:[0],spec:[],class:11},
+            {effect:[2],attack:5021,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[],attack:5020,cost:[],target:[0],spec:[],class:11},
+                {effect:[1],attack:5021,cost:[],target:[0],spec:[],class:11},
+                {effect:[2],attack:5021,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Instant\nCoffee',rarity:-1,list:-8,
+        levels:[
+            {effect:[10],attack:18,cost:0,target:[0],spec:[74,84],class:1},
+            {effect:[15],attack:18,cost:0,target:[0],spec:[74,84],class:1},
+            {effect:[18],attack:18,cost:0,target:[0],spec:[74,84],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,5],
+            levels:[
+                {effect:[10],attack:18,cost:[],target:[0],spec:[74,84],class:1},
+                {effect:[15],attack:18,cost:[],target:[0],spec:[74,84],class:1},
+                {effect:[18],attack:18,cost:[],target:[0],spec:[74,84],class:1},
+            ],
+        },
+    },{
+        name:'Milky\nCoffee',rarity:-1,list:-8,
+        levels:[
+            {effect:[8,1,2],attack:875,cost:0,target:[0],spec:[84],class:2},
+            {effect:[13,1,3],attack:875,cost:0,target:[0],spec:[84],class:2},
+            {effect:[17,1,4],attack:875,cost:0,target:[0],spec:[84],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,5],
+            levels:[
+                {effect:[8,1,2],attack:875,cost:[],target:[0],spec:[84],class:2},
+                {effect:[13,1,3],attack:875,cost:[],target:[0],spec:[84],class:2},
+                {effect:[17,1,4],attack:875,cost:[],target:[0],spec:[84],class:2},
             ],
         },
     },

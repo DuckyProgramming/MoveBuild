@@ -843,17 +843,32 @@ class group{
     }
     shuffle(){
         let cards=[]
+        let float=[]
         for(let a=0,la=this.cards.length;a<la;a++){
             if(this.cards.length>0){
-                cards.push(copyCard(this.cards[0]))
+                if(this.cards[0].attack==12554){
+                    float.push(this.cards[0])
+                }else{
+                    //cards.push(copyCard(this.cards[0]))
+                    cards.push(this.cards[0])
+                }
                 this.cards.splice(0,1)
             }
         }
         for(let a=0,la=cards.length;a<la;a++){
             if(cards.length>0){
-                let index=floor(random(0,cards.length))
+                /*let index=floor(random(0,cards.length))
                 this.cards.push(copyCard(cards[index]))
-                cards.splice(index,1)
+                cards.splice(index,1)*/
+                this.cards.push(cards.splice(floor(random(0,cards.length)),1)[0])
+            }
+        }
+        for(let a=0,la=float.length;a<la;a++){
+            if(float.length>0){
+                /*let index=floor(random(0,float.length))
+                this.cards.push(copyCard(float[index]))
+                float.splice(index,1)*/
+                this.cards.push(float.splice(floor(random(0,float.length)),1)[0])
             }
         }
         this.shuffled()
@@ -862,15 +877,17 @@ class group{
         let cards=[]
         for(let a=0,la=this.cards.length;a<la;a++){
             if(this.cards.length>0){
-                cards.push(copyCard(this.cards[0]))
+                //cards.push(copyCard(this.cards[0]))
+                cards.push(this.cards[0])
                 this.cards.splice(0,1)
             }
         }
         for(let a=0,la=cards.length;a<la;a++){
             if(cards.length>0){
-                let index=floor(random(0,cards.length))
+                /*let index=floor(random(0,cards.length))
                 this.cards.push(copyCard(cards[index]))
-                cards.splice(index,1)
+                cards.splice(index,1)*/
+                this.cards.push(cards.splice(floor(random(0,cards.length)),1)[0])
             }
         }
     }

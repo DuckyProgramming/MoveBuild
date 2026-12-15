@@ -356,7 +356,7 @@ class attack{
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
-            case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553:
+            case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -464,7 +464,7 @@ class attack{
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
-            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493:
+            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -17865,6 +17865,16 @@ class attack{
                             this.userManager.hand.add(findName('Reversal',types.card),0,constants.playerNumber+1)
                         }
                     break
+                    case 12565:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.battle.drop(this.player,findName('Moriya\nTalisman',types.card),0,0)
+                        }
+                    break
+                    case 12566:
+                        if(this.debut){
+                            this.userCombatant.heal(this.effect[1])
+                        }
+                    break
 
                 }
                 //mark 3
@@ -25290,6 +25300,26 @@ class attack{
                         this.userCombatant.statusEffect('Extra Turn',1)
                         this.userCombatant.statusEffect('Cannot Move Next Turn',1)
                     break
+                    case 12557:
+                        this.battle.overlayManager.overlays[10][this.player].active=true
+                        this.battle.overlayManager.overlays[10][this.player].activate([0,constants.playerNumber+1,65])
+                    break
+                    case 12558:
+                        this.battle.overlayManager.overlays[10][this.player].active=true
+                        this.battle.overlayManager.overlays[10][this.player].activate([0,constants.playerNumber+1,65])
+                        this.userManager.draw(this.effect[0])
+                    break
+                    case 12561:
+                        this.userManager.draw(this.effect[0])
+                        if(this.userManager.hand.turnPlayed[0]<=1){
+                            this.battle.combatantManager.areaAbstract(0,[this.effect[1],this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
+                        }
+                    break
+                    case 12562:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Strength',this.effect[1])
+                        this.userCombatant.statusEffect('Block Next Turn',this.effect[2])
+                    break
 
                 }
                 //mark 4
@@ -32457,6 +32487,20 @@ class attack{
                         this.userManager.draw(this.effect[0],5)
                         this.userCombatant.statusEffect('Cycle Defense',1)
                     break
+                    case 12559:
+                        this.battle.overlayManager.overlays[8][this.player].active=true
+                        this.battle.overlayManager.overlays[8][this.player].activate()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.battle.drop(this.player,findName('Moriya\nTalisman',types.card),0,0)
+                        }
+                    break
+                    case 12560:
+                        this.battle.overlayManager.overlays[29][this.player].active=true
+                        this.battle.overlayManager.overlays[29][this.player].activate()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.battle.drop(this.player,findName('Moriya\nTalisman',types.card),0,0)
+                        }
+                    break
 
                 }
                 //mark 5
@@ -34523,6 +34567,10 @@ class attack{
                         if(this.lastPlayed[0].class==11){
                             this.userCombatant.statusEffect('Free Skill',1)
                         }
+                    break
+                    case 12556:
+                        this.userCombatant.heal(this.effect[0])
+                        this.userCombatant.evoke(0,this.user,[this.effect[1]])
                     break
 
                 }
@@ -48611,6 +48659,16 @@ class attack{
                                 break
                             }
                         }
+                    break
+                    case 12555:
+                        this.userCombatant.evoke(0,this.targetCombatant.id,[this.effect[0]])
+                        this.userCombatant.evoke(0,this.targetCombatant.id,[this.effect[1]])
+                    break
+                    case 12563:
+                        this.userCombatant.statusEffect('Self Health Loss Skill Cost Down',this.effect[0])
+                    break
+                    case 12564:
+                        this.userCombatant.statusEffect('Self Health Loss Double Damage',this.effect[0])
                     break
 
                 }
