@@ -751,6 +751,18 @@ class overlay{
                                     la--
                                 }
                             }
+                            if(list.length==0||list[args[1]].length==0){
+                                let res=copyArray(this.battle.cardManagers[this.player].listing.disband)
+                                list=[]
+                                list[args[1]]=res
+                                for(let a=0,la=list[args[1]].length;a<la;a++){
+                                    if(!types.card[list[args[1]][a]].levels[args[0]].spec.includes(args[3])){
+                                        list[args[1]].splice(a,1)
+                                        a--
+                                        la--
+                                    }
+                                }
+                            }
                             for(let a=0,la=this.options;a<la;a++){
                                 if(list[args[1]].length>0){
                                     let index=floor(random(0,list[args[1]].length))

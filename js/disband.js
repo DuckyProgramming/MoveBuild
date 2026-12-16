@@ -16312,34 +16312,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Official\nTask',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:1122,cost:0,target:[0],spec:[],class:11},
-            {effect:[],attack:1122,cost:0,target:[0],spec:[2],class:11},
-            {effect:[],attack:1122,cost:0,target:[0],spec:[2,22],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[constants.playerNumber+4],
-            levels:[
-                {effect:[],attack:1122,cost:[],target:[0],spec:[],class:11},
-                {effect:[],attack:1122,cost:[],target:[0],spec:[2],class:11},
-                {effect:[],attack:1122,cost:[],target:[0],spec:[2,22],class:11},
-            ],
-        },
-    },{
-        name:'The\nEstablishment',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:7187,cost:0,target:[0],spec:[1],class:11},
-            {effect:[],attack:7187,cost:0,target:[0],spec:[1],class:11},
-            {effect:[],attack:7187,cost:0,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[constants.playerNumber+4],
-            levels:[
-                {effect:[],attack:7187,cost:[],target:[0],spec:[1],class:11},
-                {effect:[],attack:7187,cost:[],target:[0],spec:[1],class:11},
-                {effect:[],attack:7187,cost:[],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
         name:'Ancestral\nWave',rarity:-1,list:-8,
         levels:[
             {effect:[36],attack:5837,cost:6,target:[2,1,1],spec:[0,1,2,35],class:1},
@@ -69999,6 +69971,34 @@ types.disband=[
                 {effect:[1,2],attack:5128,cost:[1,-1],target:[1,1,1],spec:[0,1],class:3},
                 {effect:[1,4],attack:5128,cost:[1,-1],target:[1,1,1],spec:[0,1],class:3},
                 {effect:[1,6],attack:5128,cost:[1,-1],target:[1,1,1],spec:[0,1],class:3},
+            ],
+        },
+    },{
+        name:'Joint\nFortification',rarity:-1,list:-8,
+        levels:[
+            {effect:[10,3],attack:2320,cost:0,target:[0],spec:[],class:2},
+            {effect:[15,4],attack:2320,cost:0,target:[0],spec:[],class:2},
+            {effect:[18,5],attack:2320,cost:0,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[18,3],attack:2320,cost:[4],target:[0],spec:[],class:2},
+                {effect:[26,4],attack:2320,cost:[4],target:[0],spec:[],class:2},
+                {effect:[32,5],attack:2320,cost:[4],target:[0],spec:[],class:2},
+            ],
+        },
+    },{
+        name:'Pizza\nSlicer',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,4,1],attack:9034,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[9,6,1],attack:9034,cost:1,target:[2,1,1],spec:[0,1],class:1},
+            {effect:[10,8,1],attack:9034,cost:1,target:[2,1,1],spec:[0,1],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,4],
+            levels:[
+                {effect:[10,8,1],attack:9034,cost:[1,4],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[14,12,1],attack:9034,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
+                {effect:[16,16,1],attack:9034,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
             ],
         },
     },

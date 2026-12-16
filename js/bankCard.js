@@ -12852,6 +12852,9 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12564: string+=`When You Lose\nHealth on Your Turn,\nNext ${effect[0]!=1?`${effect[0]} `:``}Attack${pl(effect[0])}\nDeal${effect[0]==1?`s`:``} Double Damage`; break
         case 12565: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nAdd ${effect[1]} Moriya Talisman${pl(effect[1])}\nto Discard Pile`; break
         case 12566: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[1],4)} Health`; break
+        case 12567: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n3 Tiles Wide\nAdd ${this.calculateEffect(effect[1],1)} Block\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[2],4)} Health`; break
+        case 12568: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nRepeat Per Gun\nPlayed This Turn`; break
+        case 12569: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Evolved,\nDuplicates Once`; break
 
         //mark p
         //mark q

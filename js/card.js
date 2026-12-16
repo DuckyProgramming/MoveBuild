@@ -3222,6 +3222,12 @@ class card{
             case 12415:
                 userCombatant.statusEffect(this.battle.turn.main==this.player&&userCombatant.turnStatus[7]<=0?'Temporary Dexterity':'Temporary Dexterity Next Turn',this.effect[1])
             break
+            case 12569:
+                if(!this.spec.includes(57)){
+                    this.spec.push(57)
+                    this.additionalSpec.push(57)
+                }
+            break
         }
     }
     callLeaderEffect(){

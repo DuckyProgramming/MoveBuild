@@ -137,7 +137,7 @@ attack.prototype.update=function(){
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
-        case 12547: case 12549: case 12551: case 12554:
+        case 12547: case 12549: case 12551: case 12554: case 12569:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -3604,6 +3604,7 @@ attack.prototype.update=function(){
         case 138: case 139: case 175: case 400: case 453: case 516: case 1436: case 1709: case 1781: case 1914:
         case 1974: case 1975: case 1976: case 1977: case 2044: case 2384: case 2654: case 3014: case 3573: case 3587:
         case 5900: case 6722: case 6731: case 7572: case 9034: case 9103: case 9667: case 10579: case 10580: case 10581:
+        case 12567:
             if(variants.nobasicanim){
                 this.selfCall(11)
                 this.remove=true
@@ -17555,6 +17556,23 @@ attack.prototype.update=function(){
                 }
                 this.userCombatant.gainFaith(this.effect[2])
             }else if(this.timer>=20){
+                this.remove=true
+            }
+        break
+        case 12568:
+            if(this.timer==1){
+                this.userCombatant.startAnimation(25)
+                this.procedure[0]=this.userCombatant.turnStatus[8]-1
+            }
+            if(this.timer<=10||this.timer>20+this.procedure[0]*10&&this.timer<=30+this.procedure[0]*10){
+                this.userCombatant.runAnimation(1/10,25)
+            }
+            if(this.timer>=15&&this.timer<25+this.procedure[0]*10&&this.timer%10==5){
+                this.battle.particleManager.particles.push(new particle(this.battle.layer,this.userCombatant.position.x+this.userCombatant.graphics.arms[1-this.userCombatant.animSet.hand].bottom.x,this.userCombatant.position.y+this.userCombatant.graphics.arms[1-this.userCombatant.animSet.hand].bottom.y,6,[atan2(this.targetCombatant.position.x-this.userCombatant.position.x,this.userCombatant.position.y-this.targetCombatant.position.y+30),this.distance/30-2]))
+            }
+            if(this.timer>=5*this.targetDistance+15&&this.timer<=5*this.targetDistance+15+this.procedure[0]*10&&this.timer%10==(this.targetDistance*5+5)%10){
+                this.selfCall(9)
+            }else if(this.timer>=max(30,5*this.targetDistance+25+this.procedure[0]*10)){
                 this.remove=true
             }
         break

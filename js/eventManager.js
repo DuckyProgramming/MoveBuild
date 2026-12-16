@@ -2997,7 +2997,8 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.overlayManager.overlays[200][this.player].active=true
                             this.battle.overlayManager.overlays[200][this.player].activate()
                         }else if(this.page==1&&a==0){
-                            for(let b=0,lb=3;b<lb;b++){
+                            //for(let b=0,lb=3;b<lb;b++){
+                            for(let b=0,lb=4;b<lb;b++){
                                 this.battle.cardManagers[this.player].deck.add(findName('Shade',types.card),0,0)
                             }
                         }

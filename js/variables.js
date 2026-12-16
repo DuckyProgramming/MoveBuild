@@ -244,7 +244,7 @@ types={
         {name:'Armored Biker',life:48,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[11]},{type:10,effect:[5]}],description:`That's a good helmet`},
         {name:'Prison Guard Gunner',life:32,behavior:0,spec:[],move:{type:2,speed:1},attack:[{type:400,effect:[10,2,'Dazed']}],description:`Average riot control measure`},
         {name:'Shield Prison Guard',life:62,behavior:0,spec:[7],move:{type:0,speed:1},attack:[{type:399,effect:[8,10]},{type:353,effect:[12,1]}],description:`Not as good as riot police`},
-        {name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:417,effect:[10]},{type:418,effect:[10]}],description:`Poor rotational alignment`},
+        {name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:418,effect:[10]},{type:417,effect:[10]}],description:`Poor rotational alignment`},
         {name:'Graphite Block',life:30,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:426,effect:[1]},{type:30,effect:[6,6]},{type:396,effect:[6,6]}],description:`Can be made into a packager`},
         {name:'Zombie Duck',life:10,behavior:0,spec:[31],move:{type:0,speed:1},attack:[{type:1,effect:[6]},{type:31,effect:[3]}],description:`You again?`},
         {name:'Pistol Duck',life:24,behavior:0,spec:[31],move:{type:1,speed:1},attack:[{type:236,effect:[3]}],description:`Brought a gun to... a gun fight?`},
@@ -416,6 +416,7 @@ types={
         //{name:'Duck Miner',life:18,behavior:0,spec:[31],move:{type:0,speed:1},attack:[{type:542,effect:[10,1]},{type:546,effect:[10]}],description:`Is this even legal?`},
         //{name:'Golden Duck',life:38,behavior:16,spec:[31],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
         //{name:'Goblin',life:8,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[1]},{type:1,effect:[2]},{type:1,effect:[3]},{type:1,effect:[4]},{type:31,effect:[1]},{type:31,effect:[2]},{type:13,effect:[1,1,'Light\nBleed']}],description:`Spammed`},
+        //{name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:417,effect:[10]},{type:418,effect:[10]}],description:`Poor rotational alignment`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -1660,7 +1661,7 @@ types={
         {name:'Tauball',internal:'Switching Strength',id:535,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Strength on Turn 1\n20% Chance to Oscillate Each Room'},
         {name:'Muonball',internal:'Switching Dexterity',id:536,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Dexterity on Turn 1\n20% Chance to Oscillate Each Room'},
         {name:'Crowbar',internal:'First Enemy No Block',id:537,rarity:0,list:0,mtg:0,world:[0,3],description:'The First Enemy You Attack Each Combat\nFails the First Time They Add Block'},
-        {name:'Snack Sack',internal:'Relic Heal',id:538,rarity:0,list:0,mtg:0,world:[0,3],description:'Heal 5 Health When You Gain a Relic'},
+        {name:'Snack Sack',internal:'Relic Heal',id:538,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 5 Health When You Gain a Relic'},
         {name:'Five Rings',internal:'Card Add Heal 5',id:539,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 5 Health\nWhen a Card is Added'},
 
         {name:'Bag of Sticks',internal:'Turn 1 Weak',id:540,rarity:0,list:0,mtg:0,world:[0,3],description:'All Enemies Gain 1 Weak\non Turn 1'},

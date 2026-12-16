@@ -4376,20 +4376,6 @@ types.card=[
             ],
         },
     },{
-        name:'Pizza\nCutter',rarity:1,list:1,
-        levels:[
-            {effect:[6,4,1],attack:9034,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[9,6,1],attack:9034,cost:1,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[10,8,1],attack:9034,cost:1,target:[2,1,1],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:1,list:-1,color:[1,4],
-            levels:[
-                {effect:[10,8,1],attack:9034,cost:[1,4],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[14,12,1],attack:9034,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[16,16,1],attack:9034,cost:[-1,-1],target:[2,1,1],spec:[0,1],class:1},
-            ],
-        },
-    },{
         name:'540\nKick',rarity:1,list:1,
         levels:[
             {effect:[6,1],attack:9035,cost:2,target:[2,1,1],spec:[0],class:1},
@@ -5059,6 +5045,20 @@ types.card=[
                 {effect:[[3],[3]],attack:[1,9745],cost:[1],target:[63,1,1],spec:[12],reality:[0,0],class:[1,1]},
                 {effect:[[6],[6]],attack:[1,9745],cost:[1],target:[63,1,1],spec:[12],reality:[0,0],class:[1,1]},
                 {effect:[[7],[7]],attack:[1,9745],cost:[-1],target:[63,1,1],spec:[12],reality:[0,0],class:[1,1]},
+            ],
+        },
+    },{
+        name:'Pizza\nCutter',rarity:1,list:1,
+        levels:[
+            {effect:[6,4,1],attack:12567,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[9,6,1],attack:12567,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[10,8,1],attack:12567,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:1,list:-1,color:[1,4],
+            levels:[
+                {effect:[10,8,1],attack:12567,cost:[1,4],target:[2,1,1],spec:[0],class:1},
+                {effect:[14,12,1],attack:12567,cost:[-1,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[16,16,1],attack:12567,cost:[-1,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },
@@ -21407,20 +21407,6 @@ types.card=[
             ],
         },
     },{
-        name:'Joint\nFortification',rarity:0,list:9,
-        levels:[
-            {effect:[20,5],attack:6818,cost:1,target:[0],spec:[],class:2},
-            {effect:[27,5],attack:6818,cost:1,target:[0],spec:[],class:2},
-            {effect:[32,5],attack:6818,cost:1,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:0,list:9,color:[1],
-            levels:[
-                {effect:[16,4],attack:6818,cost:[1],target:[0],spec:[],class:2},
-                {effect:[22,4],attack:6818,cost:[1],target:[0],spec:[],class:2},
-                {effect:[26,4],attack:6818,cost:[1],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
         name:'Sticker',rarity:0,list:9,
         levels:[
             {effect:[1,2],attack:6825,cost:1,target:[1,1,1],spec:[0],class:3},
@@ -23014,6 +23000,20 @@ types.card=[
                 {effect:[14,1],attack:12547,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[21,1],attack:12547,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[26,1],attack:12547,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Keep\nShooting',rarity:0,list:9,
+        levels:[
+            {effect:[8],attack:12568,cost:1,target:[2,1,3],spec:[0,25],class:1},
+            {effect:[12],attack:12568,cost:1,target:[2,1,3],spec:[0,25],class:1},
+            {effect:[15],attack:12568,cost:1,target:[2,1,3],spec:[0,25],class:1},
+        ],mtg:{
+            rarity:0,list:9,color:[3,4],
+            levels:[
+                {effect:[13],attack:12568,cost:[14,-1],target:[2,1,3],spec:[0,25],class:1},
+                {effect:[19],attack:12568,cost:[14,-1],target:[2,1,3],spec:[0,25],class:1},
+                {effect:[24],attack:12568,cost:[14,-1],target:[2,1,3],spec:[0,25],class:1},
             ],
         },
     },
@@ -30103,20 +30103,6 @@ types.card=[
             ],
         },
     },{
-        name:'Transcription',rarity:0,list:13,
-        levels:[
-            {effect:[3],attack:1,cost:0,target:[2,1,1],spec:[74],class:1},
-            {effect:[5],attack:1,cost:0,target:[2,1,1],spec:[74],class:1},
-            {effect:[7],attack:1,cost:0,target:[2,1,1],spec:[74],class:1},
-        ],mtg:{
-            rarity:0,list:13,color:[5],
-            levels:[
-                {effect:[3],attack:1,cost:[],target:[2,1,1],spec:[74],class:1},
-                {effect:[5],attack:1,cost:[],target:[2,1,1],spec:[74],class:1},
-                {effect:[7],attack:1,cost:[],target:[2,1,1],spec:[74],class:1},
-            ],
-        },
-    },{
         name:'Runaway\nEvolution',rarity:2,list:13,
         levels:[
             {effect:[],attack:7206,cost:3,target:[0],spec:[],class:4},
@@ -31992,6 +31978,20 @@ types.card=[
                 {effect:[],attack:12535,cost:[2,-1,-1],target:[0],spec:[1,64],class:11},
             ],
         },
+    },{
+        name:'Transcription',rarity:0,list:13,
+        levels:[
+            {effect:[4],attack:12569,cost:0,target:[2,1,1],spec:[79],class:1},
+            {effect:[6],attack:12569,cost:0,target:[2,1,1],spec:[79],class:1},
+            {effect:[8],attack:12569,cost:0,target:[2,1,1],spec:[79],class:1},
+        ],mtg:{
+            rarity:0,list:13,color:[5],
+            levels:[
+                {effect:[4],attack:12569,cost:[],target:[2,1,1],spec:[79],class:1},
+                {effect:[6],attack:12569,cost:[],target:[2,1,1],spec:[79],class:1},
+                {effect:[8],attack:12569,cost:[],target:[2,1,1],spec:[79],class:1},
+            ],
+        },
     },
 
     //mark 13
@@ -33595,15 +33595,15 @@ types.card=[
     },{
         name:'Aquamarine\nShard',rarity:0,list:14,
         levels:[
-            {effect:[10,3],attack:2320,cost:0,target:[0],spec:[],class:2},
-            {effect:[15,4],attack:2320,cost:0,target:[0],spec:[],class:2},
-            {effect:[18,5],attack:2320,cost:0,target:[0],spec:[],class:2},
+            {effect:[10,3],attack:6818,cost:0,target:[0],spec:[],class:2},
+            {effect:[15,4],attack:6818,cost:0,target:[0],spec:[],class:2},
+            {effect:[18,5],attack:6818,cost:0,target:[0],spec:[],class:2},
         ],mtg:{
-            rarity:0,list:14,color:[4],
+            rarity:0,list:14,color:[1],
             levels:[
-                {effect:[18,3],attack:2320,cost:[4],target:[0],spec:[],class:2},
-                {effect:[26,4],attack:2320,cost:[4],target:[0],spec:[],class:2},
-                {effect:[32,5],attack:2320,cost:[4],target:[0],spec:[],class:2},
+                {effect:[18,3],attack:6818,cost:[1],target:[0],spec:[],class:2},
+                {effect:[26,4],attack:6818,cost:[1],target:[0],spec:[],class:2},
+                {effect:[32,5],attack:6818,cost:[1],target:[0],spec:[],class:2},
             ],
         },
     },{
@@ -35615,15 +35615,15 @@ types.card=[
     },{
         name:'Time\nShuffle',rarity:1,list:15,
         levels:[
-            {effect:[1],attack:9104,cost:2,target:[0],spec:[1],class:11},
             {effect:[1],attack:9104,cost:2,target:[0],spec:[],class:11},
-            {effect:[1],attack:9104,cost:2,target:[0],spec:[2],class:11},
+            {effect:[1],attack:9104,cost:1,target:[0],spec:[],class:11},
+            {effect:[1],attack:9104,cost:1,target:[0],spec:[2],class:11},
         ],mtg:{
             rarity:1,list:15,color:[2,4],
             levels:[
-                {effect:[1],attack:9104,cost:[12,-1,-1],target:[0],spec:[1],class:11},
                 {effect:[1],attack:9104,cost:[12,-1,-1],target:[0],spec:[],class:11},
-                {effect:[1],attack:9104,cost:[12,-1,-1],target:[0],spec:[2],class:11},
+                {effect:[1],attack:9104,cost:[12,-1],target:[0],spec:[],class:11},
+                {effect:[1],attack:9104,cost:[12,-1],target:[0],spec:[2],class:11},
             ],
         },
     },{
