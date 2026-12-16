@@ -1,8 +1,5 @@
 CS 170 [ENDSIEG ULTIMATE]
 
-new perks
-full item slots -> item slot with full items
-
 relic numbers aren't right
 item numbers aren't right
 

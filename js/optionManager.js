@@ -199,7 +199,7 @@ class optionManager{
         }
     }
     display(){
-        if(this.battle.players>1){
+        if(this.battle.players>1&&options.playerSymbol){
             displayPlayerSymbol(this.layer,40,60+this.player*60,this.battle.player[this.player],0,1,1)
         }
         this.options.forEach(option=>option.display())

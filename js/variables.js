@@ -9924,6 +9924,7 @@ options={
     massDrop:true,//shows the player that cards were pulled
     moneyOutline:false,//draws outlines around money
     tooltip:false,//card rewards have tooltips
+    playerSymbol:false,//show player symbols on option screens
 
     oldDuplicate:false,//duplicate cards by copying them, rather than reusing them, DEPRECATED
     oldUnbuild:false,//multiple copies of unbuild, 1 per construct, DEPRECATED

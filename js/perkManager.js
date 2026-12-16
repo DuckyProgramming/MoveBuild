@@ -4,54 +4,82 @@ class perkManager{
         this.battle=battle
         this.player=player
         this.perks=[]
+        this.set=[]
 
         this.complete=false
         this.selected=-1
     }
     assemble(){
         this.getPosKey()
-        let set=[
-            [0,1,2,16,17,18][floor(random(0,6))],
-            /*
-            5 Max HP
-            200 Currency
-            Relic
-            Full Items
-            Weak Elite
-            Pick Boss
-            */
-            [4,6,7,12,19,28][floor(random(0,6))],
-            /*
-            Upgrade
-            Remove
-            Transform
-            Edition
-            Cheapen
-            Prism Card
-            */
-            [
-                8,9,10,11,14,20,
-                21,22,23,24,25,26,
-            ][floor(random(0,12))]
-            /*
-            Max HP /
-                400 Currency
-                Rare Relic
-                Rare Card
-                Colorless Card
-                Spectral Pack
-                Mosaic
-            Curse /
-                400 Currency
-                Rare Relic
-                Rare Card
-                Colorless Card
-                Spectral Pack
-                Mosaic
-            */
+        this.set=[]
+        let possible=[0,1,2,17,18,19]
+        if(this.player==1){
+            possible.splice(possible.indexOf(this.battle.perkManagers[0].set[0]),1)
+        }
+        this.set.push(randin(possible))
+        /*
+        5 Max HP
+        200 Currency
+        Relic
+        Weak Elite
+        Pick Boss
+        Capsule
+        */
+        possible=[4,6,7,12,19,30]
+        if(this.player==1){
+            possible.splice(possible.indexOf(this.battle.perkManagers[0].set[1]),1)
+        }
+        this.set.push(randin(possible))
+        /*
+        Upgrade
+        Remove
+        Transform
+        Edition
+        Cheapen
+        Colorless Card
+        */
+        possible=[
+            0,9,10,20,31,35,
+            21,22,23,26,33,36
         ]
+        /*
+        Max HP /
+            400 Currency
+            Rare Relic
+            Rare Card
+            Mosaic
+            Upgrade 2
+            Transform 2
+        Curse /
+            400 Currency
+            Rare Relic
+            Rare Card
+            Mosaic
+            Upgrade 2
+            Transform 2
+        */
+        if(this.set.includes(4)){
+            possible.splice(possible.indexOf(31),1)
+            possible.splice(possible.indexOf(33),1)
+        }
+        if(this.set.includes(7)){
+            possible.splice(possible.indexOf(35),1)
+            possible.splice(possible.indexOf(36),1)
+        }
+        if(this.player==1&&possible.includes(this.battle.perkManagers[0].set[2])){
+            possible.splice(possible.indexOf(this.battle.perkManagers[0].set[2]),1)
+        }
+        this.set.push(randin(possible))
+        //let set=[
+            //[0,1,2,17,18,29][floor(random(0,6))],
+            //[4,6,7,12,19,30][floor(random(0,6))],
+            /*[
+                8,9,10,20,31,35,
+                21,22,23,26,33,36,
+            ][floor(random(0,8))]*/
+        //]
         //set=[18,19,20]
-        set.forEach(item=>this.addPerk(item))
+        this.set.forEach(item=>this.addPerk(item))
         if(variants.mtg){
             let base=this.battle.energy.base[this.player]
             let active=[]
@@ -217,6 +245,51 @@ class perkManager{
                 this.battle.overlayManager.overlays[3][this.player].active=true
                 this.battle.overlayManager.overlays[3][this.player].activate([0,3,2])
             break
+            case 29:
+                this.complete=true
+                this.battle.itemManager.addItemSlots(1,this.player)
+                this.battle.itemManager.addSetItem(2,this.player)
+            break
+            case 30:
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,0,1])
+            break
+            case 31:
+                this.battle.combatantManager.combatants[this.player].loseMaxHP(5)
+                this.battle.overlayManager.overlays[103][this.player].active=true
+                this.battle.overlayManager.overlays[103][this.player].activate([])
+                this.battle.overlayManager.overlays[103][this.player].args[1]=2
+            break
+            case 32:
+                this.battle.combatantManager.combatants[this.player].loseMaxHP(5)
+                this.battle.overlayManager.overlays[15][this.player].active=true
+                this.battle.overlayManager.overlays[15][this.player].activate([])
+                this.battle.overlayManager.overlays[15][this.player].args[1]=2
+            break
+            case 33:
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[103][this.player].active=true
+                this.battle.overlayManager.overlays[103][this.player].activate([])
+                this.battle.overlayManager.overlays[103][this.player].args[1]=2
+            break
+            case 34:
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[15][this.player].active=true
+                this.battle.overlayManager.overlays[15][this.player].activate([])
+                this.battle.overlayManager.overlays[15][this.player].args[1]=2
+            break
+            case 35:
+                this.battle.combatantManager.combatants[this.player].loseMaxHP(5)
+                this.battle.overlayManager.overlays[119][this.player].active=true
+                this.battle.overlayManager.overlays[119][this.player].activate([])
+                this.battle.overlayManager.overlays[119][this.player].args[1]=2
+            break
+            case 36:
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[119][this.player].active=true
+                this.battle.overlayManager.overlays[119][this.player].activate([])
+                this.battle.overlayManager.overlays[119][this.player].args[1]=2
+            break
         }
     }
     reset(){
@@ -228,18 +301,23 @@ class perkManager{
         }
     }
     display(){
-        if(this.battle.players>1){
+        if(this.battle.players>1&&options.playerSymbol){
             displayPlayerSymbol(this.layer,40,40+this.player*60,this.battle.player[this.player],0,1,1)
         }
         this.perks.forEach(perk=>perk.display())
     }
     update(){
         this.perks.forEach(perk=>perk.update())
-        if(this.selected==4&&!this.battle.overlayManager.overlays[5][this.player].active||
-            (this.selected==5||this.selected==10||this.selected==11||this.selected==14||this.selected==24||this.selected==25||this.selected==27||this.selected==28)&&!this.battle.overlayManager.overlays[3][this.player].active||
+        if(
+            this.selected==4&&!this.battle.overlayManager.overlays[5][this.player].active||
+            (this.selected==5||this.selected==10||this.selected==11||this.selected==14||this.selected==24||this.selected==25||this.selected==27||this.selected==28||this.selected==30)&&!this.battle.overlayManager.overlays[3][this.player].active||
             this.selected==6&&!this.battle.overlayManager.overlays[6][this.player].active||
             this.selected==7&&!this.battle.overlayManager.overlays[9][this.player].active||
-            this.selected==12&&!this.battle.overlayManager.overlays[44][this.player].active){
+            this.selected==12&&!this.battle.overlayManager.overlays[44][this.player].active||
+            (this.selected==31||this.selected==33)&&!this.battle.overlayManager.overlays[103][this.player].active||
+            (this.selected==32||this.selected==34)&&!this.battle.overlayManager.overlays[15][this.player].active||
+            (this.selected==35||this.selected==36)&&!this.battle.overlayManager.overlays[119][this.player].active
+        ){
             this.complete=true
         }
     }

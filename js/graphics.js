@@ -9382,16 +9382,22 @@ function setupBackground(type,layer){
                 layer.rotate(-e)
                 layer.pop()
             }
-            for(a=0,la=layer.width/100+1;a<la;a++){
-                for(b=0,lb=layer.height/100+1;b<lb;b++){
+            for(let a=0,la=layer.width/100+1;a<la;a++){
+                //for(let b=0,lb=layer.height/100+1;b<lb;b++){
+				for(let b=0,lb=layer.height/100+1+a%2;b<lb;b++){
                     let c=random(0,2)
                     let d=a*100+random(20,80)
-                    let e=b*100+random(20,80)
+					let e=b*100+random(20,80)-a%2*50
+                    //let e=b*100+random(20,80)
                     let f=random(0,360)
                 	let g=random(c/4,c)
                     let h=random(10,15)
-                    layer.fill(125+c*70,190+g*65,190+g*95,0.25)
-                    layer.quad(d+lsin(f)*h,e+lcos(f)*h,d+lsin(f+90)*h*3,e+lcos(f+90)*h*3,d+lsin(f+180)*h,e+lcos(f+180)*h,d+lsin(f+270)*h*3,e+lcos(f+270)*h*3)
+					for(let i=0,li=10;i<li;i++){
+						let mul=h*(i+1)/li
+						//layer.fill(125+c*70,190+g*65,190+g*95,0.25)
+						layer.fill(125+c*70,190+g*65,190+g*95,0.05)
+						layer.quad(d+lsin(f)*mul,e+lcos(f)*mul,d+lsin(f+90)*mul*3,e+lcos(f+90)*mul*3,d+lsin(f+180)*mul,e+lcos(f+180)*mul,d+lsin(f+270)*mul*3,e+lcos(f+270)*mul*3)
+					}
                 }
             }
             for(let a=0,la=layer.height*2/25+30;a<la;a++){

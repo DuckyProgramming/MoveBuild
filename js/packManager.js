@@ -29,7 +29,7 @@ class packManager{
     display(level){
         switch(level){
             case 0:
-                if(this.battle.players>1){
+                if(this.battle.players>1&&options.playerSymbol){
                     displayPlayerSymbol(this.layer,40,40+this.player*60,this.battle.player[this.player],0,1,1)
                 }
             break
