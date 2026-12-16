@@ -1017,6 +1017,20 @@ class relicManager{
                 this.battle.overlayManager.overlays[211][player].active=true
                 this.battle.overlayManager.overlays[211][player].activate([0,0])
             break
+            case 726:
+                this.battle.addCurrency(1500,player)
+            break
+            case 729:
+                this.battle.cardManagers[player].drawAmount++
+                this.battle.overlayManager.overlays[25][player].active=true
+                this.battle.overlayManager.overlays[25][player].activate([0,[
+                    {type:1,value:[0,0,0]},
+                    {type:1,value:[0,0,0]},
+                    {type:1,value:[0,1,0]},
+                    {type:1,value:[0,1,0]},
+                    {type:1,value:[0,2,0]},
+                ]])
+            break
 
             //mark a
         }
@@ -1041,7 +1055,9 @@ class relicManager{
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(16)
             break
             case 30:
-                this.battle.currency.money[player]-=500
+                //this.battle.currency.money[player]-=500
+                //this.battle.currency.money[player]-=600
+                this.battle.loseCurrency(600,player)
             break
             case 32:
                 this.battle.cardManagers[player].randomEffect(0,3,[1])
@@ -1523,6 +1539,18 @@ class relicManager{
             break
             case 708:
                 this.battle.cardManagers[player].deck.unTripleEffect(1)
+            break
+            case 726:
+                this.battle.loseCurrency(1500,player)
+            break
+            case 729:
+                this.battle.cardManagers[player].drawAmount--
+                let point729=this.battle.cardManagers[player].deck.cards.length
+                for(let a=0,la=5;a<la;a++){
+                    if(point729-1-a>=0){
+                        this.battle.cardManagers[player].deck.remove(point729-1-a)
+                    }
+                }
             break
 
             //mark l
@@ -2162,6 +2190,12 @@ class relicManager{
                         if(this.detail[634][a]%6==5){
                             this.getPlayer(a).statusEffect('Intangible',this.active[634][a+1])
                         }
+                    }
+                    if(this.active[727][a+1]>0){
+                        this.getPlayer(a).addBlock(10*this.active[727][a+1])
+                    }
+                    if(this.active[728][a+1]>0&&args[0]>=2){
+                        this.getPlayer(a).addBlock(10*this.active[728][a+1])
                     }
                 }
                 if(this.active[450][a+1]>0){

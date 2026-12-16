@@ -1162,7 +1162,7 @@ types={
         {name:'Helix Fossil',internal:'Revive',id:81,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Die, Heal to 50% HP\nRemoves Self Afterward'},
         {name:'Waterwheel',internal:'Low Play Draw',id:82,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Play Less Than 4 Cards,\nDraw 2 More Cards Next Turn'},
         {name:'Dolphin Figurine',internal:'Item Collector',id:83,rarity:2,list:0,mtg:0,world:[0,2],description:'Fights Always\nDrop Items'},
-        {name:'Entrenching Tool',internal:'Block Collection',id:84,rarity:2,list:0,mtg:0,world:[0,3],description:'Gain 4 Block Each\nTurn After Turn 2'},
+        {name:'Equalizer',internal:'Block Collection',id:84,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 4 Block Each\nTurn After Turn 2'},
         {name:'Coupon',internal:'Free Shop Relic',id:85,rarity:3,list:0,mtg:0,world:[0,2],description:'Each Shop, A Random\nRelic Will be Free'},
         {name:'Art of War',internal:'First Attack Free',id:86,rarity:1,list:0,mtg:0,world:[0,3],description:'The First Attack\nEach Combat is Free'},
         {name:'DVD Player',internal:'First Card Double Play',id:87,rarity:-1,list:0,mtg:0,world:[0,3],description:'The First Card Per Combat\nMay be Played Twice'},
@@ -1868,6 +1868,10 @@ types={
         {name:'Conch',internal:'First Turn Difficulty',id:723,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Energy and Draw 2 More Cards\nAt the Start of Elite and Boss Combats'},
         {name:'Fishing Rod',internal:'6 Combat Upgrade',id:724,rarity:2,list:0,mtg:0,world:[0,2],description:'Every 6 Combats Completed,\nUpgrade a Card'},
         {name:'Ancient Tears',internal:'Extra Energy Refund',id:725,rarity:4,list:0,mtg:1,world:[0,3],description:'If You End Your Turn With Extra Energy,\nGain 2 Energy Next Turn'},
+        {name:'Suitcase',internal:'1500 Currency',id:726,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken,\nGain 1500 Currency'},
+        {name:'Sai',internal:'Turn Block',id:727,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 10 Block Every Turn'},
+        {name:'Entrenching Tool',internal:'10 Block Collection',id:728,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 10 Block Each\nTurn After Turn 2'},
+        {name:'Glass Eye',internal:'Draft 5',id:729,rarity:-1,list:0,mtg:1,world:[0,2],description:'When Taken, Receive 5 Card Rewards'},
 
         //mark mtg mark r
     ],item:[

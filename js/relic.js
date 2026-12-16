@@ -5457,6 +5457,39 @@ class relic{
                     this.layer.text('1',-10,-3)
                     this.layer.text('2',10,-3)
                 break
+                case '1500 Currency':
+                    displaySymbol(this.layer,0,0,28,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1500',0,0)
+                break
+                case 'Turn Block':
+                    displaySymbol(this.layer,-10,0,27,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,13,-1,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('10',-10,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',2,-1)
+                break
+                case '10 Block Collection':
+                    displaySymbol(this.layer,-10,0,27,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,13,-1,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('10',-10,0)
+                    this.layer.textSize(15)
+                    this.layer.text('2',2,-1)
+                break
+                case 'Draft 5':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,17,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('5',8,0)
+                break
 
                 //mark p
             }

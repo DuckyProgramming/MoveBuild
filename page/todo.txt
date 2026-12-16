@@ -1,5 +1,7 @@
 CS 170 [ENDSIEG ULTIMATE]
 
+2 player heal your teammate
+
 new perks
 max hp gain and loss are more
 full item slots -> item slot with full items
