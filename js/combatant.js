@@ -7106,6 +7106,9 @@ class combatant{
                 this.battle.cardManagers[this.id].reserve.allEffectArgs(24,[3198,4727])
                 this.battle.cardManagers[this.id].trueAllGroupEffectArgs(65,[[10763],min(gain,this.base.life-this.life)])
             }
+            if(stage.scene=='battle'&&this.battle.relicManager.hasRelic(722,this.id)){
+                this.addBlock(gain*3*this.battle.relicManager.active[722][this.id+1])
+            }
             this.life=min(this.life+ceil(gain),this.base.life)
         }
         this.midHeal=false

@@ -5420,11 +5420,42 @@ class relic{
                     this.layer.text('25',-8,0)
                     this.layer.text('1',10,0)
                 break
-                case `Rare Relic Shop`:
+                case 'Rare Relic Shop':
                     displaySymbol(this.layer,-8.5,0,1,0,0.6,this.fade)
                     displaySymbol(this.layer,8.5,0,1,0,0.6,this.fade)
                     displaySymbol(this.layer,-8.5,0,85,0,0.48,this.fade)
                     displaySymbol(this.layer,8.5,0,85,0,0.48,this.fade)
+                break
+                case 'Heal Block':
+                    displaySymbol(this.layer,0,0,2,0,1,this.fade)
+                    displaySymbol(this.layer,0,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'First Turn Difficulty':
+                    displaySymbol(this.layer,-8,0,35,0,0.2,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case '6 Combat Upgrade':
+                    displaySymbol(this.layer,-9,0,3,0,0.5,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,7,0,0.5,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-9,0)
+                break
+                case 'Extra Energy Refund':
+                    displaySymbol(this.layer,-10,-3,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,-3,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,8,4,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-10,-3)
+                    this.layer.text('2',10,-3)
                 break
 
                 //mark p
@@ -5536,7 +5567,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%12+1}/12`,0,-16)
                     break
-                    case '6 Defense Mana': case '6 Exhaust Draw': case '6 Skill Splash': case '6 Skill Draw': case '6 Skill Block': case '6 Attack Strength': case '6 Attack Dexterity':
+                    case '6 Defense Mana': case '6 Exhaust Draw': case '6 Skill Splash': case '6 Skill Draw': case '6 Skill Block': case '6 Attack Strength': case '6 Attack Dexterity': case '6 Combat Upgrade':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6}/6`,0,-16)

@@ -1228,7 +1228,7 @@ types={
         {name:'Rhombic Rock',internal:'Energy/Initiative',id:141,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nYou No Longer Start With Initiative'},
         {name:'Bipolar Dust',internal:'Energy/Fatigue',id:142,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nFatigue Costs 2'},
         {name:'Durian',internal:'Energy/Max HP',id:143,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nLose 10 Max HP'},
-        {name:'AAAA Battery',internal:'Energy/Electrocuted',id:144,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 1 Electrocuted\nInto Draw on Turn 1'},
+        {name:'AAAA Battery',internal:'Energy/Electrocuted',id:144,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 1 Electrocuted\nInto Draw on Turn 1'},
         {name:'Purple Cape',internal:'Energy/Range',id:145,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nYou Can Only Attack at Range 1'},
         {name:'Euphorbia',internal:'Energy/Counter',id:146,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAll Enemies Counter 1 All'},
         {name:'Magnifying Glass',internal:'Energy/Enemy Health',id:147,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Have 20% More Health'},
@@ -1545,7 +1545,7 @@ types={
 
         {name:'Pasta Bowl',internal:'X Cost Energy',id:430,rarity:-1,list:0,mtg:1,world:[0,3],description:'When You Play an X Cost Card,\nGain 1 Energy'},
         {name:'Pasta Bowl',internal:'X Cost Mana',id:431,rarity:-1,list:0,mtg:2,world:[0,3],description:'When You Play an X Cost Card,\nGain (N)'},
-        {name:'Gas Oven',internal:'Elite Upgrade',id:432,rarity:2,list:0,mtg:0,world:[0,2],description:'Upgrade a Card After Each Elite'},
+        {name:'Gas Oven',internal:'Elite Upgrade',id:432,rarity:-1,list:0,mtg:0,world:[0,2],description:'Upgrade a Card After Each Elite'},
         {name:'Radio Receiver',internal:'Emergency Push',id:433,rarity:0,list:0,mtg:0,world:[0,3],description:'Add 1 Emergency Push\non Turn 1'},
         {name:'Optimal Sneakers',internal:'Free Move',id:434,rarity:-1,list:0,mtg:1,world:[0,3],description:'Add a Free Move\nto Hand Every Turn'},
         {name:'Purified Nebula',internal:'Neutral Mana/Colorless Cost Clear',id:435,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (N) to Base Mana,\nReplace (N) Costs With (1) Costs',manaColor:0},
@@ -1639,7 +1639,7 @@ types={
         {name:'Taraxis',internal:'Extra Mana Temporary Dexterity',id:515,rarity:2,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto Temporary Dexterity'},
         {name:'Dry Tomato',internal:'Double or Half',id:516,rarity:5,list:0,mtg:0,world:[0,3],description:'When Taken, Randomly Double\nor Halve Your Currency'},
         {name:'Half Cent',internal:'Odd Turn Vigor',id:517,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 4 Vigor\non Odd Turns'},
-        {name:'Tri-Bagel',internal:'Enemy Block Life Loss',id:518,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Gains Block,\nIt Loses 3 Health'},
+        {name:'Tri-Bagel',internal:'Enemy Block Life Loss',id:518,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Enemy Gains Block,\nIt Loses 3 Health'},
         {name:'Glueball',internal:'Turn 3 Block Retain',id:519,rarity:-1,list:0,mtg:0,world:[0,3],description:'On Turn 3,\nRetain Block For 1 Turn'},
 
         {name:'Accusatory Arrow',internal:'Missing Health Vigor',id:520,rarity:1,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nGain Vigor Equal to Half\nof Your Missing Health'},
@@ -1671,7 +1671,7 @@ types={
         {name:'Melon Slice',internal:'5 Exhaust Draw',id:544,rarity:-1,list:0,mtg:0,world:[0,3],description:'When 5 Cards Are Exhausted,\nDraw a Card'},
         {name:'Kusarigama',internal:'3 Attack Splash',id:545,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Attacks Played,\nDeal 5 Splash Damage'},
         {name:'Saddle',internal:'3 Defense Splash',id:546,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Defenses Played,\nDeal 5 Splash Damage'},
-        {name:'Hard Candy',internal:'Power Add Reward',id:547,rarity:1,list:0,mtg:0,world:[0,2],description:'When You Add a Power to Deck,\nGain a Card Reward'},
+        {name:'Hard Candy',internal:'Power Add Reward',id:547,rarity:-1,list:0,mtg:0,world:[0,2],description:'When You Add a Power to Deck,\nGain a Card Reward'},
         {name:'Drug Bag',internal:'Skill Temporary Strength',id:548,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Play a Skill,\nGain 1 Temporary Strength'},
         {name:'Paper Shield',internal:'Bonus Existing Block',id:549,rarity:0,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith 20 or More Block,\nAdd 6 Block'},
 
@@ -1755,7 +1755,7 @@ types={
         {name:'Jacks',internal:'Triple Ethereal Free Card',id:620,rarity:3,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nAdd 3 Ethereal Copies of a\nRandom Card in Deck to Hand\nThey Cost 0 Temporarily'},
         {name:'Dissection Tools',internal:'Elite Money',id:621,rarity:1,list:0,mtg:0,world:[0,2],description:'Elites Give 50% More Currency'},
         {name:'Watermelon',internal:'40 Max HP',id:622,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nGain 40 Max HP'},
-        {name:'Tweezers',internal:'Block Break Vulnerable',id:623,rarity:0,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 1 Vulnerable`},
+        {name:'Tweezers',internal:'Block Break Vulnerable',id:623,rarity:1,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 1 Vulnerable`},
         {name:'Energized Jade',internal:'Energy Down/2 Cost Down Per Turn',id:624,rarity:-2,list:0,mtg:0,world:[0,3],description:'Lose 1 Base Energy\nEach Turn, 2 Random\nCards Cost 1 Less'},
         {name:'Sad Flower',internal:'9 Turn Energy',id:625,rarity:-2,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 9th Turn'},
         {name:'Sad Flower',internal:'9 Turn Mana',id:626,rarity:-2,list:0,mtg:2,world:[0,3],description:'Gain (N) (N) Every 9th Turn'},
@@ -1864,6 +1864,10 @@ types={
 
         {name:'Edgar Win Button',internal:'25 Damage Strength',id:720,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength When You\nDeal 25 or More Damage'},
         {name:'Fava Bean',internal:'Rare Relic Shop',id:721,rarity:3,list:0,mtg:0,world:[0,2],description:'The Shop Sells Rarer Relics'},
+        {name:'Tri-Bagel',internal:'Heal Block',id:722,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Heal in Combat,\nGain 3 Block Per Health Healed'},
+        {name:'Conch',internal:'First Turn Difficulty',id:723,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Energy and Draw 2 More Cards\nAt the Start of Elite and Boss Combats'},
+        {name:'Fishing Rod',internal:'6 Combat Upgrade',id:724,rarity:2,list:0,mtg:0,world:[0,2],description:'Every 6 Combats Completed,\nUpgrade a Card'},
+        {name:'Ancient Tears',internal:'Extra Energy Refund',id:725,rarity:4,list:0,mtg:1,world:[0,3],description:'If You End Your Turn With Extra Energy,\nGain 2 Energy Next Turn'},
 
         //mark mtg mark r
     ],item:[

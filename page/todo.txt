@@ -1,12 +1,5 @@
 CS 170 [ENDSIEG ULTIMATE]
 
-new relics
-
-fishing rod - every 6 combats, upgrade a card
-conch - gain 1 energy and draw 2 cards at the start of elite and boss combats
-rework tri-bagel
-[new] sea salt ice cream - when you kill the boss of this world, this relic becomes 2 common relics
-
 new perks
 max hp gain and loss are more
 full item slots -> item slot with full items

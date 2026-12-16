@@ -112,7 +112,7 @@ class relicManager{
                 case 473: case 497: case 508: case 521: case 523: case 544: case 545: case 546: case 550: case 553:
                 case 569: case 625: case 626: case 634: case 638: case 639: case 645: case 646: case 647: case 648:
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
-                case 712: case 713: case 714: case 716: case 717: case 718:
+                case 712: case 713: case 714: case 716: case 717: case 718: case 724:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -2492,6 +2492,10 @@ class relicManager{
                             this.battle.cardManagers[args[1]].draw(this.active[700][args[1]+1]*this.detail[700][args[1]])
                             this.battle.addSpecificEnergy(this.active[700][args[1]+1]*this.detail[700][args[1]],args[1],6)
                         }
+                        if(this.active[723][args[1]+1]>0&&(this.battle.encounter.class==1||this.battle.encounter.class==2)){
+                            this.battle.cardManagers[args[1]].draw(2*this.active[723][args[1]+1])
+                            this.battle.addSpecificEnergy(this.active[723][args[1]+1],args[1],6)
+                        }
                         if(this.battle.modded(62)){
                             for(let a=0,la=3;a<la;a++){
                                 this.battle.cardManagers[args[1]].fatigue()
@@ -3760,6 +3764,9 @@ class relicManager{
                     if(this.active[653][args[0]+1]>0){
                         this.getPlayer(args[0]).statusEffect('Temporary Dexterity Next Turn',2*this.active[653][args[0]+1]*args[1])
                     }
+                    if(this.active[725][args[0]+1]>0){
+                        this.getPlayer(args[0]).statusEffect('Energy Next Turn',2*this.active[725][args[0]+1])
+                    }
                 }
             break
             case 15://rewards [player,class,access,turn]
@@ -3773,6 +3780,14 @@ class relicManager{
                         if(this.active[396][args[0]+1]>0){
                             for(let a=0,la=this.active[396][args[0]+1];a<la;a++){
                                 args[2].push({type:3,value:[this.battle.itemManager.makeRandom()]})
+                            }
+                        }
+                        if(this.active[724][args[0]+1]>0){
+                            this.detail[724][args[0]]++
+                            if(this.detail[724][args[0]]%6==0){
+                                for(let a=0,la=this.active[724][args[0]+1];a<la;a++){
+                                    args[2].push({type:5,value:[1]})
+                                }
                             }
                         }
                     break
