@@ -349,7 +349,6 @@ class itemManager{
                 userCombatant.addBlock(20*effectiveness)
             break
             case 12:
-                //this.battle.cardManagers[player].hand.selfCall(6,[3595,[20*effectiveness],1,[2,1,3]])
                 this.battle.cardManagers[player].hand.selfCall(6,[12049,[20*effectiveness],1,[8,1,2]])
             break
             case 13:
@@ -397,7 +396,6 @@ class itemManager{
             break
             case 27:
                 this.battle.cardManagers[player].hand.selfCall(6,[12433,[],11,[8,1,1]])
-                //this.battle.tileManager.typeArea(1,userCombatant.tilePosition)
             break
             case 28:
                 userCombatant.statusEffect('Armor',10*effectiveness)
@@ -813,6 +811,51 @@ class itemManager{
             break
             case 136:
                 this.battle.combatantManager.allEffect(48,['Anti-Control',effectiveness])
+            break
+            case 137:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[1,0],57,[0],[]])
+                }
+            break
+            case 138:
+                this.battle.cardManagers[player].hand.selfCall(6,[3595,[20*effectiveness],1,[2,1,3]])
+            break
+            case 139:
+                this.battle.tileManager.typeArea(1,userCombatant.tilePosition)
+            break
+            case 140:
+                this.battle.cardManagers[player].hand.selfCall(6,[12437,[],11,[8,1,1]])
+            break
+            case 141:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[],[[1,1]]])
+                }
+            break
+            case 142:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[],[[1,2]]])
+                }
+            break
+            case 143:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[],[[1,3]]])
+                }
+            break
+            case 144:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[],[[1,4]]])
+                }
+            break
+            case 145:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[],[[1,11]]])
+                }
             break
 
             //mark p

@@ -1,12 +1,17 @@
 CS 170 [ENDSIEG ULTIMATE]
 
-2 player heal your teammate
-
 new perks
-max hp gain and loss are more
 full item slots -> item slot with full items
-add a card -> 3 card rewards
-transform
-get cursed
+
+relic numbers aren't right
+item numbers aren't right
+
+tin can -> aluminum can (event aluminum mine / diamond in the rough)
+merge the order slip relics
+
+ghostblade is just ass crowbar, instead make it anti-periwinkle veil
+
+boss relic rotations
+rainbow flame rework?
 
 

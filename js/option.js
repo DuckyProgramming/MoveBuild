@@ -265,6 +265,24 @@ class option{
                 this.layer.textSize(24)
                 this.layer.text('Charge',0,60-this.player*120)
             break
+            case 16:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.rect(0,0,50,40)
+                this.layer.arc(-25,0,45,40,90,270)
+                this.layer.arc(25,0,45,40,-90,90)
+                this.layer.strokeWeight(5)
+                this.layer.point(0,0)
+                this.layer.point(-10,-10)
+                this.layer.point(10,-10)
+                this.layer.point(-10,10)
+                this.layer.point(10,10)
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(24)
+                this.layer.text('Heal Ally',0,60-this.player*120)
+            break
         }
         this.layer.pop()
     }

@@ -12,8 +12,43 @@ class perkManager{
         this.getPosKey()
         let set=[
             [0,1,2,16,17,18][floor(random(0,6))],
-            [4,5,6,7,12,19][floor(random(0,6))],
-            [8,9,10,11,14,20][floor(random(0,6))]
+            /*
+            5 Max HP
+            200 Currency
+            Relic
+            Full Items
+            Weak Elite
+            Pick Boss
+            */
+            [4,6,7,12,19,28][floor(random(0,6))],
+            /*
+            Upgrade
+            Remove
+            Transform
+            Edition
+            Cheapen
+            Prism Card
+            */
+            [
+                8,9,10,11,14,20,
+                21,22,23,24,25,26,
+            ][floor(random(0,12))]
+            /*
+            Max HP /
+                400 Currency
+                Rare Relic
+                Rare Card
+                Colorless Card
+                Spectral Pack
+                Mosaic
+            Curse /
+                400 Currency
+                Rare Relic
+                Rare Card
+                Colorless Card
+                Spectral Pack
+                Mosaic
+            */
         ]
         //set=[18,19,20]
         set.forEach(item=>this.addPerk(item))
@@ -66,7 +101,7 @@ class perkManager{
             break
             case 5:
                 this.battle.overlayManager.overlays[3][this.player].active=true
-                this.battle.overlayManager.overlays[3][this.player].activate([0,3,2])
+                this.battle.overlayManager.overlays[3][this.player].activate([0,3,0])
                 //this.battle.overlayManager.overlays[3][this.player].activate([0,1,0])
             break
             case 6:
@@ -142,6 +177,46 @@ class perkManager{
                 this.battle.overlayManager.overlays[3][this.player].active=true
                 this.battle.overlayManager.overlays[3][this.player].activate([0,0,59,15,randin(range(1,constants.playerNumber+1).filter(num=>num!=this.battle.player[this.player]))])
             break
+            case 21:
+                this.complete=true
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.addCurrency(400,this.player)
+            break
+            case 22:
+                this.complete=true
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[185][this.player].active=true
+                this.battle.overlayManager.overlays[185][this.player].activate([2,2,2])
+            break
+            case 23:
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,2,0])
+            break
+            case 24:
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,1,1])
+            break
+            case 25:
+                this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,1,0,[],[constants.playerNumber+2,3])
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,3,16])
+            break
+            case 26:
+                this.complete=true
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,0,59,15,randin(range(1,constants.playerNumber+1).filter(num=>num!=this.battle.player[this.player]))])
+            break
+            case 27:
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,0,2])
+                this.battle.overlayManager.overlays[3][this.player].activate([0,0,2])
+            break
+            case 28:
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,3,2])
+            break
         }
     }
     reset(){
@@ -161,7 +236,7 @@ class perkManager{
     update(){
         this.perks.forEach(perk=>perk.update())
         if(this.selected==4&&!this.battle.overlayManager.overlays[5][this.player].active||
-            (this.selected==5||this.selected==10||this.selected==11||this.selected==14)&&!this.battle.overlayManager.overlays[3][this.player].active||
+            (this.selected==5||this.selected==10||this.selected==11||this.selected==14||this.selected==24||this.selected==25||this.selected==27||this.selected==28)&&!this.battle.overlayManager.overlays[3][this.player].active||
             this.selected==6&&!this.battle.overlayManager.overlays[6][this.player].active||
             this.selected==7&&!this.battle.overlayManager.overlays[9][this.player].active||
             this.selected==12&&!this.battle.overlayManager.overlays[44][this.player].active){

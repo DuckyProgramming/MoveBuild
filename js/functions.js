@@ -1586,7 +1586,8 @@ function multiplyString(base,multiply){
 }
 function relicSellValue(rarity){
 	switch(rarity){
-		case -3: return -1
+		case -4: return -1
+		case -3: return 60
 		case -2: return 40
 		case -1: return 20
 		case 0: return 80
@@ -4519,8 +4520,8 @@ Shop: ${manager.listing.relic[3].length}/${manager.listing.all[3].length}
 Boss: ${manager.listing.relic[4].length}/${manager.listing.all[4].length}
 Total: ${manager.listing.relic.reduce((a,c)=>a+c.length,0)}/${manager.listing.all.reduce((a,c)=>a+c.length,0)}
 
-Event: ${types.relic.filter(relic=>relic.rarity==-2&&relic.mtg!=2).length}`)
-//Event: ${types.relic.filter(relic=>(relic.rarity==-2||relic.rarity==-3)&&relic.mtg!=2).length}`)
+Event: ${types.relic.filter(relic=>(relic.rarity==-2||relic.rarity==-3)&&relic.mtg!=2).length}`)
+//Event: ${types.relic.filter(relic=>relic.rarity==-2&&relic.mtg!=2).length}`)
 }
 function outSpec(level=0){
 	let totals=[]

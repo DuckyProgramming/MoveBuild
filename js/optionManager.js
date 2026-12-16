@@ -25,6 +25,9 @@ class optionManager{
         this.getPosKey()
         this.addOption(0)
         this.addOption(1)
+        if(this.battle.players>=2){
+            this.addOption(16)
+        }
         this.addOption(variants.cursed?8:2)
     }
     getPosKey(){
@@ -165,6 +168,24 @@ class optionManager{
             case 15:
                 this.finishSelection()
                 this.battle.relicManager.detail[700][this.player]++
+            break
+            case 16:
+                this.finishSelection()
+                let player=this.battle.players-1-this.player
+                userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)]
+                userCombatant.healLifable(
+                    this.battle.relicManager.hasRelic(406,player)?round(userCombatant.base.life):
+                    this.battle.relicManager.active[65][player+1]*10+
+                    round(userCombatant.base.life)*0.4
+                )
+                if(this.battle.relicManager.hasRelic(603,player)){
+                    userCombatant.gainMaxHP(4*this.battle.relicManager.active[603][player+1])
+                }
+                if(this.battle.relicManager.hasRelic(693,player)){
+                    for(let a=0,la=this.battle.relicManager.active[693][player+1];a<la;a++){
+                        this.battle.cardManagers[player].randomEffect(0,30,[1])
+                    }
+                }
             break
         }
     }

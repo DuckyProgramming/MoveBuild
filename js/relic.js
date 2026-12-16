@@ -44,7 +44,7 @@ class relic{
     }
     unsellable(){
         //return variants.mtg&&this.rarity==4||this.rarity==-2
-        return variants.mtg&&this.rarity==4||this.rarity==-3
+        return variants.mtg&&this.rarity==4||this.rarity==-4
     }
     display(total,active=0,position=this.position,value=false,detail=-1){
         if(this.fade>0){
@@ -5647,10 +5647,10 @@ class relic{
             this.layer.text(this.description,100+pos*50,245)
             this.layer.textSize(10)
             switch(this.rarity){
-                case -3:
+                case -4:
                     this.layer.text('Pestilence',100+pos*50,290)
                 break
-                case -2:
+                case -2: case -3:
                     this.layer.text('Event',100+pos*50,290)
                 break
                 case -1:

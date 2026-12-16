@@ -213,9 +213,12 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('1',0,0)
                 break
-                case 'Colorless Card':
+                case 'Old Colorless Card':
                     displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
                     displaySymbol(this.layer,0,0,57,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,0)
                 break
                 case '3 Weak':
                     displaySymbol(this.layer,0,0,24,0,1.2,this.fade)
@@ -1034,6 +1037,62 @@ class item{
                     this.layer.fill(0)
                     this.layer.textSize(10)
                     this.layer.text('1',0,0)
+                break
+                case 'Colorless Card':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,57,0,1,this.fade)
+                break
+                case 'Old 20 Splash Damage':
+                    displaySymbol(this.layer,0,0,67,12,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('20',0,0)
+                break
+                case 'Spike Ring':
+                    displaySymbol(this.layer,-12,0,70,0,0.3,this.fade)
+                    displaySymbol(this.layer,12,0,70,0,0.3,this.fade)
+                    displaySymbol(this.layer,-7,-4*constants.sqrt3,70,0,0.3,this.fade)
+                    displaySymbol(this.layer,7,-4*constants.sqrt3,70,0,0.3,this.fade)
+                    displaySymbol(this.layer,-7,4*constants.sqrt3,70,0,0.3,this.fade)
+                    displaySymbol(this.layer,7,4*constants.sqrt3,70,0,0.3,this.fade)
+                break
+                case 'Spike Tile':
+                    displaySymbol(this.layer,0,0,70,0,0.6,this.fade)
+                break
+                case '3 Attacks':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,0.9,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case '3 Defenses':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,19,0,0.9,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case '3 Movements':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,13,0,1.5,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case '3 Powers':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,21,0,0.9,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case '3 Skills':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,123,0,0.9,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
                 break
 
                 //mark b

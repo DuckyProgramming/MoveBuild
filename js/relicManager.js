@@ -3195,8 +3195,8 @@ class relicManager{
                         if(this.active[545][args[1]+1]>0){
                             this.detail[545][args[1]]++
                             if(this.detail[545]%3==0){
-                                let userCombatant=pl
-                                this.battle.combatantManager.areaAbstract(0,[5*this.active[545][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
+                                //let userCombatant=pl
+                                this.battle.combatantManager.areaAbstract(0,[5*this.active[545][args[1]+1]],pl.tilePosition,[7],[0,1],false,0)
                                 /*current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,0,0]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,20,5]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,10,10]))
@@ -3221,8 +3221,8 @@ class relicManager{
                         if(this.active[677][args[1]+1]>0){
                             this.detail[677][args[1]]++
                             if(this.detail[677]%3==0){
-                                let userCombatant=pl
-                                this.battle.combatantManager.areaAbstract(0,[this.active[677][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
+                                //let userCombatant=pl
+                                this.battle.combatantManager.areaAbstract(0,[this.active[677][args[1]+1]],pl.tilePosition,[7],[0,1],false,0)
                             }
                         }
                         if(this.active[716][args[1]+1]>0){
@@ -3281,8 +3281,8 @@ class relicManager{
                         if(this.active[546][args[1]+1]>0){
                             this.detail[546][args[1]]++
                             if(this.detail[546]%3==0){
-                                let userCombatant=pl
-                                this.battle.combatantManager.areaAbstract(0,[5*this.active[546][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
+                                //let userCombatant=pl
+                                this.battle.combatantManager.areaAbstract(0,[5*this.active[546][args[1]+1]],pl.tilePosition,[7],[0,1],false,0)
                                 /*current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,0,0]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,20,5]))
                                 current.particleManager.particles.push(new particle(this.battle.layer,userCombatant.position.x,userCombatant.position.y-50,174,[5,10,10]))
@@ -3310,8 +3310,8 @@ class relicManager{
                         if(this.active[678][args[1]+1]>0){
                             this.detail[678][args[1]]++
                             if(this.detail[678]%3==0){
-                                let userCombatant=pl
-                                this.battle.combatantManager.areaAbstract(0,[this.active[678][args[1]+1]],userCombatant.tilePosition,[7],[0,1],false,0)
+                                //let userCombatant=pl
+                                this.battle.combatantManager.areaAbstract(0,[this.active[678][args[1]+1]],po.tilePosition,[7],[0,1],false,0)
                             }
                         }
                     break

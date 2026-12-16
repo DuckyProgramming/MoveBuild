@@ -34,8 +34,8 @@ function setup(){
             //current.nodeManager.world=0
 
         stage.scene='battle'
-        current.setupBattle(types.encounter[1])
-
+        current.setupBattle(types.encounter[findName('Testing',types.encounter)])
+        
             /*stage.scene='histogram'
             graphics.test=8*/
 
@@ -74,7 +74,7 @@ function setup(){
             //quickNode(3)
             
             /*transition.trigger=true
-            transition.scene='bossstash'*/
+            transition.scene='perk'*/
             
             /*player(0).size=5
             player(0).offset.position.y+=300
