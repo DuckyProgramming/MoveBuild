@@ -12700,6 +12700,12 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.triangle(-3,-6,-5,3,-1,3)
             layer.triangle(3,-6,5,3,1,3)
         break
+        case 1141:
+            layer.fill(150,0,0,fade)
+            regStar(layer,0,0,8,6,6,3.6,3.6,0)
+            layer.fill(0,150,255,fade)
+            layer.triangle(0,6,-3,-3,3,-3)
+        break
 
     }
     //mark s

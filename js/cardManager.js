@@ -818,7 +818,9 @@ class cardManager{
     }
     turnDraw(turn){
         this.tempDraw.active=true
-        let tempDrawAmount=this.drawAmount+this.tempDraw.main-(this.battle.turn.total==1&&(variants.cyclicDraw||game.ascend>=21)?1:0)
+        let tempDrawAmount=this.drawAmount+this.tempDraw.main
+            -(this.battle.turn.total==1&&(variants.cyclicDraw||game.ascend>=21)?1:0)
+            -(this.battle.turn.total==1&&this.battle.relicManager.hasRelic(731,this.player)?this.battle.relicManager.active[731][this.player+1]*4:0)
         if(turn==1){
             tempDrawAmount-=this.drawInnate()
         }

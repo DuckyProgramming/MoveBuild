@@ -343,7 +343,7 @@ class itemManager{
                 this.battle.cardManagers[player].hand.selfCall(6,[54,[],3,[6]])
             break
             case 10:
-                userCombatant.statusEffect('Counter All',10*effectiveness)
+                userCombatant.statusEffect('Counter All',5*effectiveness)
             break
             case 11:
                 userCombatant.addBlock(20*effectiveness)
@@ -856,6 +856,31 @@ class itemManager{
                 for(let a=0,la=3*effectiveness;a<la;a++){
                     this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[],[[1,11]]])
                 }
+            break
+            case 146:
+                for(let a=0,la=5;a<la;a++){
+                    this.battle.combatantManager.allEffect(43,[effectiveness,userCombatant.id])
+                }
+            break
+            case 147:
+                this.battle.cardManagers[player].hand.selfCall(6,[57,[20*effectiveness],1,[2,1,6]])
+            break
+            case 148:
+                this.battle.cardManagers[player].hand.selfCall(6,[342,[15*effectiveness],1,[5]])
+            break
+            case 149:
+                let amount149=this.battle.cardManagers[player].hand.cards.length
+                this.battle.cardManagers[player].allEffect(2,2)
+                userCombatant.addBlock(5*amount149*effectiveness)
+            break
+            case 150:
+                userCombatant.statusEffect('Temporary Strength',10*effectiveness)
+            break
+            case 151:
+                userCombatant.statusEffect('Temporary Dexterity',10*effectiveness)
+            break
+            case 152:
+                userCombatant.statusEffect('Counter All',10*effectiveness)
             break
 
             //mark p

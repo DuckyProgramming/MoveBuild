@@ -16,7 +16,7 @@ function setup(){
             /*stage.scene='tier'
             current.overlayManager=new overlayManager(current.layer,current,1)*/
 
-        current.menu.combatant=[26]
+        current.menu.combatant=[1]
         current.menu.deck=[0]
 
             //variants.mtg=true
@@ -35,7 +35,7 @@ function setup(){
 
         stage.scene='battle'
         current.setupBattle(types.encounter[findName('Testing',types.encounter)])
-        
+
             /*stage.scene='histogram'
             graphics.test=8*/
 
@@ -94,10 +94,10 @@ function setup(){
                 current.modManager.addMod(281+a)
             }*/
 
-            /*for(let a=0,la=1;a<la;a++){
+            for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(729+a,0)
-            }*/
+                quickRelic(739+a,0)
+            }
             //current.overlayManager.closeAll()
 
             /*current.itemManager.addItemSlots(5,0)

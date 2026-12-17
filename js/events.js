@@ -356,7 +356,7 @@ You don't have much time, as the building will collapse any minute,
 but there's still enough to grab something before you leave.`,
                 option:['Grab the briefcase','Grab the medical kit'],
                 optionDesc:['',''],
-                link:[1,2,3],
+                link:[1,2],
             },{
                 desc:
 `The building collapses as you carry the heavy case out,
@@ -6909,7 +6909,7 @@ away. You feel something or other spreading from the wound,
 but it doesn't make it far before dissipating.`,
                 option:['Exit'],
                 optionDesc:[''],
-                link:[-1,1],
+                link:[-1],
             },{
                 desc:
 `You move back and prepare your weapon.
@@ -6931,7 +6931,7 @@ a variety of sounds that seem to beckon for you to go
 over and investigate. But they pay no attention to you.`,
                 option:['Join Them','Watch Them','Run'],
                 optionDesc:['Lose 20 Health, Remove All Basic Defenses','Make a Card Delayed-Costing',''],
-                link:[1,2],
+                link:[1,2,3],
             },{
                 desc:
 `As you approach, the fairies disperse, before
@@ -7164,7 +7164,7 @@ He doesn't follow.`,
         pages:[
             {
                 desc:
-`You stumble upon a unique scene - an unknown man is travelling
+`You stumble upon a unique scene - an unknown man is travelli. ,ng
 and talking on his phone, followed by another man with a gun.
 The second man creeps up behind the first and raises his weapon...`,
                 option:['Help the Victim','Call Out the Murderer','Run'],
@@ -8885,7 +8885,7 @@ as the ball begins rolling toward you.`,
             },
         ],
     },{
-        name:'Diamond in the Rough',id:256,list:0,
+        name:'Diamond in the Tough',id:256,list:-1,
         pages:[
             {
                 desc:
@@ -10165,7 +10165,7 @@ It's a story everyone on Konai grows up hearing,
 and now you can see it for yourself.`,
                 option:['Bottle Some Water','Rob the Wreckage','Take a Star','Leave'],
                 optionDesc:['Gain an Item - Glowwater','Lose 6 Max Health, Gain an Item - Ambergris','Lose 12 Max Health, Gain a Relic - Valosian Star',''],
-                link:[1,2,3],
+                link:[1,2,3,-1],
             },{
                 desc:
 `The water seems mostly normal but contains a few sparks.
@@ -12093,6 +12093,50 @@ useful and leave the house with it in hand.`,
 `You burn the house to the ground,
 along with anything of value inside.`,
                 option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Diamond in the Rough',id:336,list:0,
+        pages:[
+            {
+                desc:
+`You find an aluminum mine nearby and go to investigate.
+Sneaking past security, you find that mining really isn't
+that interesting of a task. Still, you could steal some of
+their materials, at least as much as you can carry.`,
+                option:['Take Some Aluminum','Find a Souvenir','Search For a Geode',`Leave`],
+                optionDesc:['Make a Card Foil','Gain a Relic - Aluminum Can','Lose 6 Max Health, Duplicate a Card',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You grab some aluminum and return to the elevator.
+Back at the surface, you walk out without anyone noticing.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You progress down the assembly lines where pieces of ore
+travel down long conveyor belts, until at the end you are
+greeted by a locked office. Unable to break in, you
+take some of the aluminum cans piled outside it.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You find yourself disappointed by aluminum. Surely you
+can find something more valuable than that, right?
+Your search eventually results in success, though staying
+in the underground air for so long definitely wasn't healthy.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You've got places to be.`,
+                option:['Exit'],
                 optionDesc:[''],
                 link:[-1],
             },

@@ -592,7 +592,8 @@ class item{
                 break
                 case 'Retain Hand':
                     displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
-                    displaySymbol(this.layer,0,0,49,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,49,0,1,this.fade)
+                    //displaySymbol(this.layer,0,0,49,0,1.5,this.fade)
                 break
                 case 'Nothings':
                     displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
@@ -609,10 +610,12 @@ class item{
                     this.layer.text('5',0,11)
                 break
                 case 'Double Item':
-                    displaySymbol(this.layer,0,-6,30,0,0.8,this.fade)
+                    /*displaySymbol(this.layer,0,-6,30,0,0.8,this.fade)
+                    this.layer.text('2x',0,10)*/
+                    displaySymbol(this.layer,0,-4,30,0,0.8,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('2x',0,10)
+                    this.layer.text('2x',0,12)
                 break
                 case 'Tick':
                     displaySymbol(this.layer,0,0,135,0,1.5,this.fade)
@@ -1041,6 +1044,9 @@ class item{
                 case 'Colorless Card':
                     displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
                     displaySymbol(this.layer,0,0,57,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
                 break
                 case 'Old 20 Splash Damage':
                     displaySymbol(this.layer,0,0,67,12,1,this.fade)
@@ -1093,6 +1099,54 @@ class item{
                     this.layer.fill(0)
                     this.layer.textSize(10)
                     this.layer.text('3',0,0)
+                break
+                case '1 Damage All 5 Times':
+                    for(let a=0,la=6;a<la;a++){
+                        displaySymbol(this.layer,lsin(a*60)*12,lcos(a*60)*12,18,0,0.6,this.fade)
+                    }
+                    displaySymbol(this.layer,0,0,18,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1x5',0,0)
+                break
+                case '20 Damage':
+                    displaySymbol(this.layer,0,0,18,0,1.5,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('20',0,0)
+                break
+                case '15 Damage Any':
+                    displaySymbol(this.layer,0,0,18,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,120,0,2,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('15',0,0)
+                break
+                case 'Discard All Block':
+                    displaySymbol(this.layer,0,-8,8,0,0.9,this.fade)
+                    displaySymbol(this.layer,0,-8,6,0,0.54,this.fade)
+                    displaySymbol(this.layer,0,10,27,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('5',0,10)
+                break
+                case '10 Temporary Strength':
+                    displaySymbol(this.layer,0,0,41,0,1.2,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('10',0,0)
+                break
+                case '10 Temporary Dexterity':
+                    displaySymbol(this.layer,0,0,42,0,1.2,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('10',0,0)
+                break
+                case 'Counter 10 All':
+                    displaySymbol(this.layer,0,0,38,0,1.5,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('10',0,0)
                 break
 
                 //mark b

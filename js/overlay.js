@@ -3596,7 +3596,7 @@ class overlay{
                     case 4: case 87: case 92: case 98: this.title='Remove a Card'; break
                     case 5: case 121: case 128: case 131: this.title='Put a Card From Discard Pile in Hand'; break
                     case 6: case 25: case 105: case 119: this.title='Put a Card From Draw Pile in Hand'; break
-                    case 7: case 93: this.title='Transform a Card'; break
+                    case 7: case 93: this.title=`Transform${this.args[2]==1?' and Upgrade':''} a Card`; break
                     case 8: this.title='Duplicate a Card'; break
                     case 10: this.title='Make a Card Innate'; break
                     case 11: case 20: this.title='Put a Card From Discard Pile in Hand and Make it Cost 0'; break
@@ -6538,8 +6538,10 @@ class overlay{
                                     this.battle.cardManagers[this.player].hand.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
                                 break
                                 case 2:
-                                    this.battle.relicManager.addRelic(657,this.player)
-                                    this.battle.relicManager.detail[657][this.player].push([this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition])
+                                    /*this.battle.relicManager.addRelic(657,this.player)
+                                    this.battle.relicManager.detail[657][this.player].push([this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition])*/
+                                    this.battle.relicManager.addRelic(735,this.player)
+                                    this.battle.relicManager.detail[735][this.player].push([0,[this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition]])
                                 break
                             }
                             switch(this.args[2]){
@@ -6795,8 +6797,10 @@ class overlay{
                                 if(got>=1){
                                     this.active=false
                                     this.got=got
-                                    this.battle.relicManager.addRelic(658,this.player)
-                                    this.battle.relicManager.detail[658][this.player].push(got)
+                                    /*this.battle.relicManager.addRelic(658,this.player)
+                                    this.battle.relicManager.detail[658][this.player].push(got)*/
+                                    this.battle.relicManager.addRelic(735,this.player)
+                                    this.battle.relicManager.detail[735][this.player].push([1,got])
                                     this.battle.relicManager.delist(this.got)
                                 }
                             break
@@ -8372,8 +8376,10 @@ class overlay{
                                     this.battle.cardManagers[this.player].hand.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
                                 break
                                 case 2:
-                                    this.battle.relicManager.addRelic(657,this.player)
-                                    this.battle.relicManager.detail[657][this.player].push([this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition])
+                                    /*this.battle.relicManager.addRelic(657,this.player)
+                                    this.battle.relicManager.detail[657][this.player].push([this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition])*/
+                                    this.battle.relicManager.addRelic(735,this.player)
+                                    this.battle.relicManager.detail[735][this.player].push([0,[this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition]])
                                 break
                             }
                             switch(this.args[2]){

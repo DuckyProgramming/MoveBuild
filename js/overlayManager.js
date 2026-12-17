@@ -223,6 +223,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
                     [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
                     [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
+                    [new overlay(this.layer,this.battle,0,2,[7,1,1])],//transform and upgrade number cards, no return
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()
@@ -246,6 +247,7 @@ class overlayManager{
                 this.overlays.push(
                     [new overlay(this.layer,this.battle,0,27,[])],//movebuildle
                 )
+            break
         }
         for(let a=0,la=this.overlays.length;a<la;a++){
             for(let b=0,lb=this.overlays[a].length;b<lb;b++){

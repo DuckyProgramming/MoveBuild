@@ -311,6 +311,7 @@ class eventManager{
                 !(this.listing.event[a]==331&&(userCombatant.life<17||userCombatant.base.life<9||this.battle.nodeManager.world!=2))&&
                 !(this.listing.event[a]==332&&(this.battle.currency.money[this.player]<400||userCombatant.life<41))&&
                 !(this.listing.event[a]==333&(userManager.deck.numberAbstract(4,[[1]])<5))&&
+                !(this.listing.event[a]==336&&userCombatant.base.life<7)&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -3544,7 +3545,8 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`First Enemy Mortal`,types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.overlayManager.overlays[0][this.player].active=true
-                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`First Enemy Remove Block`,types.relic)]}]])
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`First Enemy Vulnerable`,types.relic)]}]])
+                            //this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal(`First Enemy Remove Block`,types.relic)]}]])
                         }else if(this.page==3&&a==0){
                             this.battle.cardManagers[this.player].deck.add(findName('Temptation of\nthe Next World',types.card),0,0)
                         }else if(this.page==4&&a==0){
@@ -4052,7 +4054,8 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }else if(this.page==0&&a==3){
                             this.harm(userCombatant,30)
                             this.battle.overlayManager.overlays[0][this.player].active=true
-                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('6 Turn Draw 3',types.relic)]}]])
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('3 Turn Counter',types.relic)]}]])
+                            //this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('6 Turn Draw 3',types.relic)]}]])
                         }
                     break
                     case 288:
@@ -4742,6 +4745,19 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Always Move and Block',types.relic)]}]])
                         }else if(this.page==0&&a==1){
                             this.battle.addCurrency(110,this.player)
+                        }
+                    break
+                    case 336:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[87][this.player].active=true
+                            this.battle.overlayManager.overlays[87][this.player].activate()
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('3 Turn Defense Draw',types.relic)]}]])
+                        }else if(this.page==0&&a==2){
+                            this.harmMax(userCombatant,6)
+                            this.battle.overlayManager.overlays[12][this.player].active=true
+                            this.battle.overlayManager.overlays[12][this.player].activate()
                         }
                     break
                     

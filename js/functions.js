@@ -4,6 +4,7 @@ FRONT-FACING FUNCTION LISTING
 checkDupes: finds cards that have the same exact name
 checkDupeBaseLevels: finds cards that have the same level 1 (other than spec, with some exceptions)
 checkDupeDoubleLevels: finds cards that have the same level 1 and 2 (other than spec, with some exceptions)
+checkEvent: find events that have invalid joints
 checkExists: finds unused attack ids
 checkMislabel: finds cards with weird properties for their class
 checkMtg: finds various bugs with the mtg versions of cards
@@ -3124,14 +3125,14 @@ function checkDupeBaseLevels(){
 	}
 	for(let a=0,la=types.card.length;a<la;a++){
 		//if(types.card[a].levels[0].attack!=0&&types.card[a].levels[0].attack!=1&&types.card[a].levels[0].attack!=2&&types.card[a].levels[0].attack!=3&&types.card[a].levels[0].attack!=41&&types.card[a].levels[0].attack!=1192){
-			for(let b=a+1,lb=types.card.length;b<lb;b++){
-				if(
-					types.card[a].levels[0].attack==types.card[b].levels[0].attack&&a!=b&&JSON.stringify(types.card[a].levels[0])==JSON.stringify(types.card[b].levels[0])&&
-					types.card[a].mtg.levels[0].attack==types.card[b].mtg.levels[0].attack&&a!=b&&JSON.stringify(types.card[a].mtg.levels[0])==JSON.stringify(types.card[b].mtg.levels[0])
-				){
-					console.log(`${types.card[a].name} = ${types.card[b].name}`)
-				}
+		for(let b=a+1,lb=types.card.length;b<lb;b++){
+			if(
+				types.card[a].levels[0].attack==types.card[b].levels[0].attack&&a!=b&&JSON.stringify(types.card[a].levels[0])==JSON.stringify(types.card[b].levels[0])&&
+				types.card[a].mtg.levels[0].attack==types.card[b].mtg.levels[0].attack&&a!=b&&JSON.stringify(types.card[a].mtg.levels[0])==JSON.stringify(types.card[b].mtg.levels[0])
+			){
+				console.log(`${types.card[a].name} = ${types.card[b].name}`)
 			}
+		}
 		//}
 	}
 }
@@ -3142,15 +3143,27 @@ function checkDupeDoubleLevels(){
 	}
 	for(let a=0,la=types.card.length;a<la;a++){
 		//if(types.card[a].levels[0].attack!=0&&types.card[a].levels[0].attack!=1&&types.card[a].levels[0].attack!=2&&types.card[a].levels[0].attack!=3&&types.card[a].levels[0].attack!=41&&types.card[a].levels[0].attack!=1192){
-			for(let b=a+1,lb=types.card.length;b<lb;b++){
-				if(
-					types.card[a].levels[0].attack==types.card[b].levels[0].attack&&a!=b&&JSON.stringify(types.card[a].levels[0])==JSON.stringify(types.card[b].levels[0])&&JSON.stringify(types.card[a].levels[1])==JSON.stringify(types.card[b].levels[1])&&
-					types.card[a].mtg.levels[0].attack==types.card[b].mtg.levels[0].attack&&a!=b&&JSON.stringify(types.card[a].mtg.levels[0])==JSON.stringify(types.card[b].mtg.levels[0])&&JSON.stringify(types.card[a].mtg.levels[1])==JSON.stringify(types.card[b].mtg.levels[1])
-				){
-					console.log(`${types.card[a].name} = ${types.card[b].name}`)
-				}
+		for(let b=a+1,lb=types.card.length;b<lb;b++){
+			if(
+				types.card[a].levels[0].attack==types.card[b].levels[0].attack&&a!=b&&JSON.stringify(types.card[a].levels[0])==JSON.stringify(types.card[b].levels[0])&&JSON.stringify(types.card[a].levels[1])==JSON.stringify(types.card[b].levels[1])&&
+				types.card[a].mtg.levels[0].attack==types.card[b].mtg.levels[0].attack&&a!=b&&JSON.stringify(types.card[a].mtg.levels[0])==JSON.stringify(types.card[b].mtg.levels[0])&&JSON.stringify(types.card[a].mtg.levels[1])==JSON.stringify(types.card[b].mtg.levels[1])
+			){
+				console.log(`${types.card[a].name} = ${types.card[b].name}`)
 			}
+		}
 		//}
+	}
+}
+function checkEvent(){
+	for(let a=0,la=types.event.length;a<la;a++){
+		for(let b=0,lb=types.event[a].pages.length;b<lb;b++){
+			if(
+				types.event[a].pages[b].option.length!=types.event[a].pages[b].optionDesc.length||
+				types.event[a].pages[b].option.length!=types.event[a].pages[b].link.length
+			){
+				print(types.event[a].name,b)
+			}
+		}
 	}
 }
 function checkExists(start=-1,end=-1){
