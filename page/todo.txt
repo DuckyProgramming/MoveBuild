@@ -10,8 +10,6 @@ new item - stun grenade - stun everybody
 
 update diseased duck - split duck pills, now there are 4 different pill types
 
-astrolabe - transform and upgrade 2 cards
-
 jail bartender behind an event
 new bart enemy, if he lives you get $5
 crook - can use highway robbery on you

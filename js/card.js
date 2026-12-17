@@ -2324,10 +2324,12 @@ class card{
             break
             case 8763:
                 userCombatant.statusEffect('Buffer',this.effect[1])
+                this.deSize=true
                 this.exhaust=true
             break
             case 8764: case 9186:
                 userCombatant.statusEffect('Buffer',this.effect[2])
+                this.deSize=true
                 this.exhaust=true
             break
             case 9148:
@@ -8247,7 +8249,7 @@ class card{
             this.upSize=true
         }
         if(this.player>=0&&this.player<this.battle.players){
-            let cost=this.editCost(this.falsed.trigger?this.falsed.cost:this.cost,0)
+            let cost=this.editCost(this.falsed==undefined?this.cost:this.falsed.trigger?this.falsed.cost:this.cost,0)
             let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
             let energyPay=false
             if(!(variants.mtg&&!this.specialCost)){

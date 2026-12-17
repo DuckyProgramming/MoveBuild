@@ -25320,6 +25320,14 @@ class attack{
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[1])
                         this.userCombatant.statusEffect('Block Next Turn',this.effect[2])
                     break
+                    case 12571:
+                        this.userManager.allEffect(2,4)
+                        this.userManager.draw(this.effect[0])
+                    break
+                    case 12573:
+                        this.userManager.hand.allEffectArgs(34,[11])
+                        this.userManager.drawAbstract(this.effect[0],0,0,[11])
+                    break
 
                 }
                 //mark 4
@@ -30804,6 +30812,7 @@ class attack{
                     case 9911:
                         this.userManager.hand.discard(this.effect[0])
                         this.userManager.hand.duplicate(this.effect[1])
+                        this.userCombatant.loseHealth(this.effect[2])
                     break
                     case 9912:
                         this.battle.addCurrency(this.effect[0],this.player)
@@ -32500,6 +32509,10 @@ class attack{
                         for(let a=0,la=this.effect[0];a<la;a++){
                             this.battle.drop(this.player,findName('Moriya\nTalisman',types.card),0,0)
                         }
+                    break
+                    case 12570:
+                        this.userManager.hand.upgrade(this.effect[0])
+                        this.userManager.hand.duplicate(this.effect[1])
                     break
 
                 }
@@ -34571,6 +34584,12 @@ class attack{
                     case 12556:
                         this.userCombatant.heal(this.effect[0])
                         this.userCombatant.evoke(0,this.user,[this.effect[1]])
+                    break
+                    case 12572:
+                        this.userManager.draw(this.effect[0])
+                        if(this.debut){
+                            this.userCombatant.heal(this.effect[1])
+                        }
                     break
 
                 }

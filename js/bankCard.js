@@ -2382,7 +2382,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 2150: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDeals Triple Damage\nIf Target Has Jinx`; break
         case 2151: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Miss\nIf Target Has Jinx`; break
         case 2152: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nDiscard ${effect[1]} Card${pl(effect[1])}\n12 or More Cards\nin Discard Pile:\nGain ${effect[2]} Energy`; break
-        case 2153: string+=`Discard ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
+        case 2153: string+=`Discard ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated\nLose ${effect[2]} Health`; break
         case 2154: string+=`Gain ${effect[0]} Strength\nWhen Discarded\nDuring Your Turn,\nAdd ${this.calculateEffect(effect[1],1)} Block`; break
         case 2155: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Temporary\nStrength\nLose ${effect[2]} Temporary\nStrength Next Turn`; break
         case 2156: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDeals Triple on Turn 0`; break
@@ -4414,7 +4414,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 4125: string+=`Add ${this.calculateEffect(effect[0],1)}+${this.calculateEffect(effect[1],16)} Block\nWhere X = Number of\nAdjacent Enemies`; break
         case 4126: string+=`Double the Effect\nof All Basic Cards`; break
         case 4127: string+=`Double and Increase\nby ${effect[0]} the Effect\nof All Basic Cards`; break
-        case 4128: string+=`Exhaust ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
+        case 4128: case 9412:
+            string+=`Exhaust ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
         case 4130: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIncreases by ${effect[1]} When\nAbsorbing Influence\nResets on Use`; break
         case 4131: string+=`Choose a Common\nCard to Add to Hand\nIt Costs 0\nGain ${effect[0]} Influence`; break
         case 4132: string+=`Apply ${effect[0]} Lock On\nDraw ${effect[1]} Attack${pl(effect[1])}`; break
@@ -9725,7 +9726,6 @@ card.prototype.description=function(attack,effect,spec,target){
         case 9409: string+=`Apply ${effect[0]} Vulnerable\nGain (N)`; break
         case 9410: string+=`Apply ${effect[0]} Shock\nA Random Card\nCosts ${effect[1]} Less`; break
         case 9411: string+=`Apply ${effect[0]} Shock\nGain (N)`; break
-        case 9412: string+=`Exhaust ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
         case 9413: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nReturns to Hand\nWhen You Gain Shock`; break
         case 9414: string+=`Draw ${effect[0]} Quest${pl(effect[0])}\nProgress it by ${effect[1]}`; break
         case 9415: string+=`Draw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 1 Less\nTemporarily\nDecreases by ${effect[1]}`; break
@@ -12855,6 +12855,10 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12567: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n3 Tiles Wide\nAdd ${this.calculateEffect(effect[1],1)} Block\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[2],4)} Health`; break
         case 12568: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nRepeat Per Gun\nPlayed This Turn`; break
         case 12569: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Evolved,\nDuplicates Once`; break
+        case 12570: string+=`Upgrade ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
+        case 12571: string+=`Upgrade Your Hand\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12572: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[1],4)} Health`; break
+        case 12573: string+=`Upgrade All\nSkills in Hand\nDraw ${effect[0]} Skill${pl(effect[0])}`; break
 
         //mark p
         //mark q

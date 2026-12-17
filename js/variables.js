@@ -270,7 +270,7 @@ types={
         {name:'Mini Puffball',life:1,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:16,effect:[5]},{type:4,effect:[6]}],description:`Apparently fluffy`},
         {name:'Inkblot',life:17,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:6,effect:[8]},{type:31,effect:[6]},{type:29,effect:[9]},{type:21,effect:[]}],description:`Not really his fault`},
         {name:'Snail',life:21,behavior:10,spec:[],move:{type:0,speed:1},attack:[{type:2,effect:[2]},{type:152,effect:[999]}],description:`He had one job`},
-        {name:'Globe Head',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:493,effect:[7,2]},{type:30,effect:[5,10]}],description:`Don't want to be around him`},
+        {name:'Globe Head',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:493,effect:[9,2]},{type:30,effect:[7,10]}],description:`Don't want to be around him`},
         {name:'Infested Prism',life:71,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:38,effect:[11]},{type:378,effect:[10,10]},{type:492,effect:[2]}],description:`What's going on in there`},
         {name:'Crow',life:13,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:31,effect:[4]}],description:`An IQ too high?`},
         {name:'Smoker',life:73,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:396,effect:[7,7]},{type:54,effect:[4,1,'Dazed']}],description:`Don't do this`},
@@ -418,6 +418,7 @@ types={
         //{name:'Goblin',life:8,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[1]},{type:1,effect:[2]},{type:1,effect:[3]},{type:1,effect:[4]},{type:31,effect:[1]},{type:31,effect:[2]},{type:13,effect:[1,1,'Light\nBleed']}],description:`Spammed`},
         //{name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:417,effect:[10]},{type:418,effect:[10]}],description:`Poor rotational alignment`},
         //{name:'Hexaghost Core',life:96,behavior:4,spec:[0,2],move:{type:0,speed:0},attack:[{type:71,effect:[10]},{type:72,effect:[12,1]},{type:39,effect:[2,'Flame']},{type:73,effect:[8,1,'Burn']},{type:74,effect:[1,'Burn']},{type:21,effect:[]}],description:`Controls the boss`},
+        //{name:'Globe Head',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:493,effect:[7,2]},{type:30,effect:[5,10]}],description:`Don't want to be around him`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 

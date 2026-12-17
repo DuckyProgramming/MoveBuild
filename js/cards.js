@@ -1582,20 +1582,6 @@ types.card=[
             ],
         },
     },{
-        name:'Galvanization',rarity:1,list:0,
-        levels:[
-            {effect:[],attack:3209,cost:1,target:[0],spec:[1],class:11},
-            {effect:[],attack:3209,cost:1,target:[0],spec:[1,2],class:11},
-            {effect:[],attack:3209,cost:0,target:[0],spec:[1,2],class:11},
-        ],mtg:{
-            rarity:1,list:0,color:[0],
-            levels:[
-                {effect:[],attack:3209,cost:[-1,-1],target:[0],spec:[1],class:11},
-                {effect:[],attack:3209,cost:[-1],target:[0],spec:[1],class:11},
-                {effect:[],attack:3209,cost:[],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
         name:'Completionist',rarity:1,list:0,
         levels:[
             {effect:[12,10],attack:3520,cost:1,target:[2,1,1],spec:[0,1],class:1},
@@ -2363,6 +2349,20 @@ types.card=[
                 {effect:[20,1],attack:12508,cost:[],target:[0],spec:[1,3],class:1},
                 {effect:[30,1],attack:12508,cost:[],target:[0],spec:[1,3],class:1},
                 {effect:[36,1],attack:12508,cost:[],target:[0],spec:[1,3],class:1},
+            ],
+        },
+    },{
+        name:'Galvanization',rarity:1,list:0,
+        levels:[
+            {effect:[],attack:3209,cost:1,target:[0],spec:[1],class:11},
+            {effect:[],attack:3209,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1],attack:12571,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:1,list:0,color:[0],
+            levels:[
+                {effect:[],attack:3209,cost:[-1,-1],target:[0],spec:[1],class:11},
+                {effect:[],attack:3209,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[],attack:3209,cost:[],target:[0],spec:[1],class:11},
             ],
         },
     },
@@ -11083,20 +11083,6 @@ types.card=[
             ],
         },
     },{
-        name:'Quadrature',rarity:0,list:4,
-        levels:[
-            {effect:[1,1],attack:9412,cost:1,target:[0],spec:[1],class:11},
-            {effect:[1,1],attack:9412,cost:1,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:9412,cost:0,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:0,list:4,color:[2],
-            levels:[
-                {effect:[1,1],attack:9412,cost:[2,2],target:[0],spec:[1],class:11},
-                {effect:[1,1],attack:9412,cost:[2,2],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:9412,cost:[2],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Above\nGround',rarity:0,list:4,
         levels:[
             {effect:[6,6,1,1],attack:9646,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -11794,6 +11780,20 @@ types.card=[
                 {effect:[1],attack:12510,cost:[],target:[0],spec:[1,3,4],class:11},
                 {effect:[1],attack:12511,cost:[],target:[0],spec:[1,3,4],class:11},
                 {effect:[1],attack:12512,cost:[],target:[0],spec:[1,3,4],class:11},
+            ],
+        },
+    },{
+        name:'Quadrature',rarity:0,list:4,
+        levels:[
+            {effect:[1,1],attack:9412,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,1],attack:9412,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,1],attack:9412,cost:0,target:[0],spec:[2],class:11},
+        ],mtg:{
+            rarity:0,list:4,color:[4],
+            levels:[
+                {effect:[1,1],attack:9412,cost:[4,4],target:[0],spec:[],class:11},
+                {effect:[1,1],attack:9412,cost:[4],target:[0],spec:[],class:11},
+                {effect:[1,1],attack:9412,cost:[],target:[0],spec:[],class:11},
             ],
         },
     },
@@ -16019,20 +16019,6 @@ types.card=[
             ],
         },
     },{
-        name:'Dumpster\nDive',rarity:1,list:6,
-        levels:[
-            {effect:[1],attack:11203,cost:0,target:[0],spec:[1],class:11},
-            {effect:[2],attack:11203,cost:0,target:[0],spec:[1],class:11},
-            {effect:[3],attack:11203,cost:0,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:1,list:6,color:[1],
-            levels:[
-                {effect:[1],attack:11203,cost:[],target:[0],spec:[1],class:11},
-                {effect:[2],attack:11203,cost:[],target:[0],spec:[1],class:11},
-                {effect:[3],attack:11203,cost:[],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
         name:'Install\nLinux',rarity:2,list:6,
         levels:[
             {effect:[18],attack:11468,cost:1,target:[29,1,1],spec:[2],class:11},
@@ -16282,6 +16268,20 @@ types.card=[
                 {effect:[],attack:12443,cost:[4,5],target:[8,1,1],spec:[],class:11},
                 {effect:[],attack:12443,cost:[16],target:[8,1,1],spec:[],class:11},
                 {effect:[],attack:12443,cost:[-1],target:[8,1,1],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Keyhole',rarity:1,list:6,
+        levels:[
+            {effect:[1,1],attack:12570,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,1],attack:12570,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,1],attack:12570,cost:0,target:[0],spec:[2],class:11},
+        ],mtg:{
+            rarity:1,list:6,color:[2],
+            levels:[
+                {effect:[1,1],attack:12570,cost:[1,1],target:[0],spec:[],class:11},
+                {effect:[1,1],attack:12570,cost:[1],target:[0],spec:[],class:11},
+                {effect:[1,1],attack:12570,cost:[],target:[0],spec:[],class:11},
             ],
         },
     },
@@ -25463,15 +25463,15 @@ types.card=[
     },{
         name:'Teardrop',rarity:0,list:11,
         levels:[
-            {effect:[1,1],attack:2153,cost:1,target:[0],spec:[1],class:11},
             {effect:[1,1],attack:2153,cost:1,target:[0],spec:[],class:11},
             {effect:[1,1],attack:2153,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,1],attack:2153,cost:0,target:[0],spec:[2],class:11},
         ],mtg:{
             rarity:0,list:11,color:[2],
             levels:[
-                {effect:[1,1],attack:2153,cost:[2,2],target:[0],spec:[1],class:11},
                 {effect:[1,1],attack:2153,cost:[2,2],target:[0],spec:[],class:11},
                 {effect:[1,1],attack:2153,cost:[2],target:[0],spec:[],class:11},
+                {effect:[1,1],attack:2153,cost:[],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -26791,20 +26791,6 @@ types.card=[
             ],
         },
     },{
-        name:'Keyhole',rarity:0,list:11,
-        levels:[
-            {effect:[1,1],attack:9911,cost:1,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:9911,cost:0,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:9911,cost:0,target:[0],spec:[2],class:11},
-        ],mtg:{
-            rarity:0,list:11,color:[2],
-            levels:[
-                {effect:[1,1],attack:9911,cost:[2],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:9911,cost:[],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:9911,cost:[],target:[0],spec:[2],class:11},
-            ],
-        },
-    },{
         name:'Audition',rarity:0,list:11,
         levels:[
             {effect:[1,2],attack:4042,cost:1,target:[0],spec:[],class:11},
@@ -27502,6 +27488,20 @@ types.card=[
                 {effect:[10,1],attack:12552,cost:[1],target:[2,2,6],spec:[0,2],class:1},
                 {effect:[16,1],attack:12552,cost:[1],target:[2,2,6],spec:[0,2],class:1},
                 {effect:[20,1],attack:12552,cost:[1],target:[2,2,6],spec:[0,2],class:1},
+            ],
+        },
+    },{
+        name:'Give\nPause',rarity:0,list:11,
+        levels:[
+            {effect:[13,1],attack:1030,cost:1,target:[0],spec:[4],class:2},
+            {effect:[19,1],attack:1030,cost:1,target:[0],spec:[4],class:2},
+            {effect:[23,1],attack:1030,cost:1,target:[0],spec:[4],class:2},
+        ],mtg:{
+            rarity:0,list:-1,color:[1],
+            levels:[
+                {effect:[10,1],attack:1030,cost:[1],target:[0],spec:[4],class:2},
+                {effect:[15,1],attack:1030,cost:[1],target:[0],spec:[4],class:2},
+                {effect:[18,1],attack:1030,cost:[1],target:[0],spec:[4],class:2},
             ],
         },
     },
@@ -60143,20 +60143,6 @@ types.card=[
             ],
         },
     },{
-        name:'Affogato',rarity:1,list:26,
-        levels:[
-            {effect:[4,1],attack:9936,cost:0,target:[0],spec:[84],class:11},
-            {effect:[4,2],attack:9936,cost:0,target:[0],spec:[84],class:11},
-            {effect:[6,2],attack:9936,cost:0,target:[0],spec:[84],class:11},
-        ],mtg:{
-            rarity:1,list:26,color:[1,3],
-            levels:[
-                {effect:[4,1],attack:9936,cost:[],target:[0],spec:[84],class:11},
-                {effect:[4,2],attack:9936,cost:[],target:[0],spec:[84],class:11},
-                {effect:[6,2],attack:9936,cost:[],target:[0],spec:[84],class:11},
-            ],
-        },
-    },{
         name:'Latte',rarity:1,list:26,
         levels:[
             {effect:[1,3],attack:9937,cost:0,target:[0],spec:[84],class:11},
@@ -60644,20 +60630,6 @@ types.card=[
                 {effect:[1],attack:11276,cost:[8],target:[0],spec:[2],class:11},
                 {effect:[1],attack:11276,cost:[8],target:[0],spec:[2],class:11},
                 {effect:[1],attack:11276,cost:[8],target:[0],spec:[2],class:11},
-            ],
-        },
-    },{
-        name:'Mocha',rarity:1,list:26,
-        levels:[
-            {effect:[1],attack:11277,cost:0,target:[0],spec:[84],class:11},
-            {effect:[2],attack:11277,cost:0,target:[0],spec:[84],class:11},
-            {effect:[3],attack:11277,cost:0,target:[0],spec:[84],class:11},
-        ],mtg:{
-            rarity:1,list:26,color:[1,3],
-            levels:[
-                {effect:[1],attack:11277,cost:[],target:[0],spec:[84],class:11},
-                {effect:[2],attack:11277,cost:[],target:[0],spec:[84],class:11},
-                {effect:[3],attack:11277,cost:[],target:[0],spec:[84],class:11},
             ],
         },
     },{
@@ -61164,6 +61136,34 @@ types.card=[
                 {effect:[1],attack:12564,cost:[4],target:[0],spec:[],class:4},
             ],
         },
+    },{
+        name:'Affogato',rarity:1,list:26,
+        levels:[
+            {effect:[2,2],attack:12572,cost:0,target:[0],spec:[84],class:11},
+            {effect:[3,3],attack:12572,cost:0,target:[0],spec:[84],class:11},
+            {effect:[4,4],attack:12572,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:1,list:26,color:[1,3],
+            levels:[
+                {effect:[2,2],attack:12572,cost:[],target:[0],spec:[84],class:11},
+                {effect:[3,3],attack:12572,cost:[],target:[0],spec:[84],class:11},
+                {effect:[4,4],attack:12572,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Mocha',rarity:1,list:26,
+        levels:[
+            {effect:[1],attack:12573,cost:0,target:[0],spec:[84],class:11},
+            {effect:[2],attack:12573,cost:0,target:[0],spec:[84],class:11},
+            {effect:[3],attack:12573,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:1,list:26,color:[1,3],
+            levels:[
+                {effect:[1],attack:12573,cost:[],target:[0],spec:[84],class:11},
+                {effect:[2],attack:12573,cost:[],target:[0],spec:[84],class:11},
+                {effect:[3],attack:12573,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
     },
 
     //mark 26
@@ -61558,20 +61558,6 @@ types.card=[
                 {effect:[3],attack:9626,cost:[1,-1],target:[0],spec:[],class:11},
                 {effect:[4],attack:9626,cost:[1,-1],target:[0],spec:[],class:11},
                 {effect:[5],attack:9626,cost:[1,-1],target:[0],spec:[],class:11},
-            ],
-        },
-    },{
-        name:'Give\nPause',rarity:0,list:-9,
-        levels:[
-            {effect:[13,1],attack:1030,cost:1,target:[0],spec:[4],class:2},
-            {effect:[19,1],attack:1030,cost:1,target:[0],spec:[4],class:2},
-            {effect:[23,1],attack:1030,cost:1,target:[0],spec:[4],class:2},
-        ],mtg:{
-            rarity:0,list:-1,color:[1],
-            levels:[
-                {effect:[10,1],attack:1030,cost:[1],target:[0],spec:[4],class:2},
-                {effect:[15,1],attack:1030,cost:[1],target:[0],spec:[4],class:2},
-                {effect:[18,1],attack:1030,cost:[1],target:[0],spec:[4],class:2},
             ],
         },
     },{
@@ -63406,6 +63392,20 @@ types.card=[
                 {effect:[5],attack:12549,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[8],attack:12549,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[10],attack:12549,cost:[],target:[2,1,1],spec:[],class:1},
+            ],
+        },
+    },{
+        name:'Dumpster\nDive',rarity:1,list:-9,
+        levels:[
+            {effect:[1],attack:11203,cost:0,target:[0],spec:[1],class:11},
+            {effect:[2],attack:11203,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3],attack:11203,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:1,list:-9,color:[1],
+            levels:[
+                {effect:[1],attack:11203,cost:[],target:[0],spec:[1],class:11},
+                {effect:[2],attack:11203,cost:[],target:[0],spec:[1],class:11},
+                {effect:[3],attack:11203,cost:[],target:[0],spec:[1],class:11},
             ],
         },
     },

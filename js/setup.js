@@ -17,7 +17,7 @@ function setup(){
             current.overlayManager=new overlayManager(current.layer,current,1)*/
 
         current.menu.combatant=[1]
-        current.menu.deck=[0]
+        current.menu.deck=[-1]
 
             //variants.mtg=true
 
@@ -94,10 +94,10 @@ function setup(){
                 current.modManager.addMod(281+a)
             }*/
 
-            for(let a=0,la=1;a<la;a++){
+            /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
                 quickRelic(739+a,0)
-            }
+            }*/
             //current.overlayManager.closeAll()
 
             /*current.itemManager.addItemSlots(5,0)

@@ -3313,6 +3313,7 @@ function checkExists(start=-1,end=-1){
 		5999,6000,//macro beam, using a deprecated subcard
 		6032,//invalid seven hakus
 		6100,6333,//slash of future (now primed pulse)
+		6178,//old verdict
 		6199,//invalid cleaver
 		6319,6320,//wine and miracle, using a deprecated subcard
 		6399,//invalid circle of silence
@@ -3335,6 +3336,7 @@ function checkExists(start=-1,end=-1){
 		8695,//invalid set sail
 		8942,8948,9232,9240,//old discus animations
 		9661,//invalid silverswivel
+		10960,10961,10962,10963,10964,10965,11793,11794,11795,//invalid spectrals
 		12101,//invalid fresh off the burner
 		12150,//invalid virtuous circle
 
