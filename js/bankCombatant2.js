@@ -2201,7 +2201,7 @@ combatant.prototype.setupGraphics=function(direction){
             }
             this.goal={anim:{direction:this.anim.direction}}
         break
-        case 'Fat Scrapper': case 'Lalex': case 'Fat Biker':
+        case 'Fat Scrapper': case 'Lalex': case 'Fat Biker': case 'Bart':
             this.anim={direction:direction,head:direction,mouth:{x:8,y:5,open:0},eye:[0,0],eyeStyle:[0,0],
                 legs:[{top:9,bottom:0,length:{top:13,bottom:13}},{top:9,bottom:0,length:{top:13,bottom:13}}],
                 arms:[{top:24,bottom:9,length:{top:13,bottom:13}},{top:24,bottom:9,length:{top:13,bottom:13}}]}
@@ -2245,6 +2245,15 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.hat=true
                     this.trigger.display.goggles=true
                     this.trigger.display.beard=true
+                break
+                case 'Bart':
+                    this.color={skin:{head:[240,220,180],body:[180,140,80],legs:[160,120,60],arms:[170,130,70]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.moustache=[130,100,80]
+                    this.color.tie=[230,210,170]
+                    this.fades.moustache=1
+                    this.fades.tie=1
+                    this.trigger.display.moustache=true
+                    this.trigger.display.tie=true
                 break
             }
         break
@@ -4902,6 +4911,15 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.circlet=true
                     this.trigger.display.coat=true
                     this.trigger.display.glasses=true
+                break
+                case 'Crook':
+                    this.color={skin:{head:[240,220,180],body:[60,60,50],legs:[75,75,65],arms:[80,80,70]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.headband=[[240,240,240],[40,40,40]]
+                    this.color.tie=[240,240,200]
+                    this.fades.headband=1
+                    this.fades.tie=1
+                    this.trigger.display.headband=true
+                    this.trigger.display.tie=true
                 break
                 default:
                     this.color={skin:{head:[240,220,180],body:[95,95,95],legs:[90,90,90],arms:[100,100,100]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}

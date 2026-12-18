@@ -1,5 +1,8 @@
 CS 170 [ENDSIEG ULTIMATE]
 
+-6 cards
+ascension kick as a kick
+
 item numbers aren't right
 
 20 event items
@@ -9,11 +12,5 @@ new item - merge 3 weak, 3 vulnerable, 3 frail
 new item - stun grenade - stun everybody
 
 update diseased duck - split duck pills, now there are 4 different pill types
-
-jail bartender behind an event
-new bart enemy, if he lives you get $5
-crook - can use highway robbery on you
-
-merge donut shop with friendly village
 
 

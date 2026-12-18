@@ -3275,7 +3275,7 @@ It'll be worth money at some point, right?`,
             },
         ],
     },{
-        name:'Destined Return',id:94,list:0,
+        name:'Destined Difficulties',id:94,list:-1,
         pages:[
             {
                 desc:
@@ -3564,7 +3564,7 @@ Nothing hard for you, right?"`,
             },
         ],
     },{
-        name:'Friendly Duck',id:105,list:0,
+        name:'Friendly Duck',id:105,list:-1,
         pages:[
             {
                 desc:
@@ -7813,7 +7813,7 @@ Suddenly one of them notices you and pulls you over.
             },
         ],
     },{
-        name:'Progressing Attack',id:229,list:0,
+        name:'Progressives',id:229,list:-1,
         pages:[
             {
                 desc:
@@ -7976,7 +7976,7 @@ before its battery runs out.`,
             },
         ],
     },{
-        name:'Prison Vents',id:234,list:0,
+        name:'Prison Mission',id:234,list:0,
         pages:[
             {
                 desc:
@@ -8479,7 +8479,7 @@ You're a little injured too, but graciously alive.`,
             },
         ],
     },{
-        name:`Helpful Village`,id:246,list:0,
+        name:`Helpful Village`,id:246,list:-1,
         pages:[
             {
                 desc:
@@ -10793,7 +10793,9 @@ When the bus reaches your stop, you get off, safe.`,
                 optionDesc:[''],
                 link:[-1],
             },{
-                desc:`A few minutes later, they jump you simultaneously.`,
+                desc:
+`A few minutes later, they attack you simultaneously,
+getting the jump on you before you can react.`,
                 option:['Fight Back'],
                 optionDesc:['Start Fight'],
                 link:[-2],
@@ -12137,6 +12139,338 @@ in the underground air for so long definitely wasn't healthy.`,
             },{
                 desc:`You've got places to be.`,
                 option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Destined Return',id:337,list:0,
+        pages:[
+            {
+                desc:
+`With an hour or so of free time, you stop at a
+nearby village, which feels familiar somehow. Asking a
+random local for directions, you learn that the village
+has both a navigator and smith residing in it, but you
+still feel like there's something more to the place.\n
+Walking the familiar pathsk you soon realize:
+this is where you first met the fortune teller.`,
+                option:['Return to the Fortune Teller','Go to the Navigator','Go to the Smith'],
+                optionDesc:['','',''],
+                link:[7,1,4],
+            },{
+                desc:
+`You find a navigator in his workplace, producing maps.
+Around in his shop are some completed products,
+for a price of course. Finding the one for the local
+area, you see a surprising amount of hidden passages
+and private roads revealed, but there's no way you're
+remembering all this information without buying it.`,
+                option:['Buy the Map','Decline'],
+                optionDesc:['Lose 50 Currency, Gain 2 Free Move',''],
+                link:[2,3],
+            },{
+                desc:'You pay the price and he hands the map over.',
+                option:['Take the Map'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You leave him to his work.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You find the smith still working at his forge,
+repairing some older weapons. When you arrive, he asks
+if you'd like his services in improving your tools.`,
+                option:['Purchase Upgrades','Decline'],
+                optionDesc:['Lose 125 Currency, Deluxe Upgrade a Card',''],
+                link:[5,6],
+            },{
+                desc:
+`He gets to work and returns your reforged items later.
+They look at least a little shinier and higher quality.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You'd rather not pay his hefty prices.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You approach a familiar tent and walk in.
+As you expected it's the fortune teller again.
+This time, though, the service will be paid...`,
+                option:['View','Decline'],
+                optionDesc:['Lose 200 Currency, Choose an Arcana to Add to Deck',''],
+                link:[-1,8],
+            },{
+                desc:`You can't spare such funds right now.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Bart',id:338,list:0,
+        pages:[
+            {
+                desc:
+`You are tasked by the Operator with meeting with one
+of his contacts. The man, a spy, goes only by "Bart",
+and he apparently only ever surfaces at bars.
+When you arrive, you find yourself not at all impressed
+by your decrepit surroundings, but remain focused.
+You soon find a man in a poorly illuminated corner and
+conclude it can only be him. Sure enough, you are able
+to confirm his identity.\n
+But then, out of the corner of your eye, you see the
+bartender approaching behind Bart. You realize everything...`,
+                option:['Stop Him','Try to Rob Bart','Get Out of There'],
+                optionDesc:['Start Fight','',''],
+                link:[-2,1,3],
+            },{
+                desc:
+`Out of the corner of you eye, you spot something in
+Bart's pocket. You move quickly and grab it, before
+bolting from your seat and running out of the room.\n
+Behind you, you hear the smashing of glass and a groan
+of pain, followed by silence. You keep running.`,
+                option:['Escape'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:
+`Out of the corner of you eye, you spot something in
+Bart's pocket. You move quickly and try to steal it,
+but Bart is just as quick, slipping out of the way.\n
+You attempt to make a second attempt, but then you
+hear the smashing of glass and a groan of pain,
+and run as Bart's lifeless body falls to the ground.`,
+                option:['Escape'],
+                optionDesc:['Lose 1 Max Health'],
+                link:[-1],
+            },{
+                desc:
+`You know what's about to happen and choose not to
+wait. You leap from your seat, with the door out of
+bar in your sights, and make it there in record time.
+Behind you, you hear the smashing of glass and a groan
+of pain, followed by silence. You keep running.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Hunterbob',id:339,list:-1,
+        pages:[
+            {
+                desc:
+`A hunter carrying a smoking rifle emerges out of a forest.
+Noticing you, he introduces himself as Hunterbob and asks if
+you'd like to go with him on a hunting trip -
+he's spotted a bunch of ducks at the nearby lake.\n
+Over there, you see the flock of ducks as expected.
+But behind the crowd, something shiny flashes by...`,
+                option:['Join Him','Follow the Flash','Join the Ducks Instead','Decline'],
+                optionDesc:['Start Fight','Start Fight','Start Fight',''],
+                link:[-2,-2,-2,1],
+            },{
+                desc:'You let them leave without you.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'This is it',id:340,list:-1,
+        pages:[
+            {
+                desc:
+`A man jumps at you from behind a tree and attempts to
+hold you at knifepoint, but you spot him and jump back.
+Ignoring the miss, he raises the knife and threatens you,
+while you raise your weapon in defiance.\n
+He announces, "If you want to pass, you'll have to pay!
+As for the price, all of your bits will do!"`,
+                option:['Resist','Pay Up'],
+                optionDesc:['Start Fight','Lose All Currency'],
+                link:[-2,1],
+            },{
+                desc:
+`You hand over your money. He laughs, taking it.
+"What a loser, haha!" he says in front of you.`,
+                option:['Attack Him','Leave'],
+                optionDesc:['Start Fight',''],
+                link:[-2,-1],
+            },
+        ],
+    },{
+        name:'Bowler Duck',id:341,list:0,
+        pages:[
+            {
+                desc:
+`You find a duck wearing a bowler hat sitting on the side of
+the road. He looks up at you as you arrive with excited eyes.
+"I'm saved! You there, would you be so kind as to help an old
+duck on his final journey? I ended up here on the way to a
+critical meeting in the city of Septar. Bring me there!"
+Little does he know, Septar is the capital of Executrix.
+You're never going to get there, but he might be a useful ally.`,
+                option:['Bring Him Along','Attack Him','Slap Him'],
+                optionDesc:['Bowler Duck Will Join Your Team','Become Cursed - Guilt, Start Fight',''],
+                link:[1,-2,2],
+            },{
+                desc:`He gets up and follows you. Who knows how long he'll survive?`,
+                option:['Go'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You slap him, sending him into the ground.
+You continue on without him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Prison Venting',id:342,list:-1,
+        pages:[
+            {
+                desc:
+`You're on your way to meet with a counterfeiter
+who could forge documents for the rebels.
+There's only one problem - he's in prison.
+Regardless, you get around the jail's outer
+defenses and are crawling through the vents when
+you spot a stack of cash in an office below you.`,
+                option:['Continue the Mission','Drop Down'],
+                optionDesc:['',''],
+                link:[1,4],
+            },{
+                desc:
+`You ignore the tempting money and find his cell.
+There, he hands you the rebel papers, but also offers
+his services for just a small fee. He claims to be capable
+of duplicating anything with the right materials,
+but he doesn't seem the most trustworthy.`,
+                option:['Accept','Decline'],
+                optionDesc:['Lose 25 Currency, Duplicate a Card, the Copy Costs 1 More',''],
+                link:[2,3],
+            },{
+                desc:`He takes your card and promises to return a "copy".`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`With something as shady as this, you decide not to take the offer.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You fall into the office and swipe up the money.
+You then hear clicking sounds all around you.
+Four guards, one from each direction, appear,
+each holding a shotgun. You're trapped.`,
+                option:['Fight Your Way Out'],
+                optionDesc:['Gain 100 Currency, Start Fight'],
+                link:[-2],
+            },{
+                desc:
+`You fall into the office, only to land on top
+of a guard. When you get up, you see three other
+guards all around you, just as disoriented. One
+grabs the money and runs. The other two open fire.`,
+                option:['Fight Your Way Out'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },
+        ],
+    },{
+        name:'Progressing Progress',id:343,list:-1,
+        pages:[
+            {
+                desc:
+`A small Management watchtower stands before you, with a
+couple weapons emplacements but clearly vulnerable to an attack.
+On one approach to it, the Management infantry have
+dug a series of trenches, securing their positions well.\n
+As a visitor to this battle, it's up to you if youwant to
+take part, and if so, which position you want to attack.`,
+                option:['Attack the Tower','Attack the Trench','Wait Around'],
+                optionDesc:['Start Fight','Start Fight',''],
+                link:[-2,-2,1],
+            },{
+                desc:
+`Some time later, you hear that the rebels have managed to
+take the trenches, with some casualties. The tower remains.
+Maybe now it's time to join?`,
+                option:['Attack the Tower','Wait Them Out','Do Nothing'],
+                optionDesc:['Start Fight','Gain 100 Currency, Lose 2 Max Health',''],
+                link:[-2,2,3],
+            },{
+                desc:
+`Some days later, the trapped soldiers surrender.
+You collect some prisoners, but lose time.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't think an assault on the tower can succeed.
+Better to preserve your life for elsewhere.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Progressing Attack',id:344,list:0,
+        pages:[
+            {
+                desc:
+`A small Management watchtower stands before you, with a
+couple weapons emplacements but clearly vulnerable to an attack.
+On one approach to it, the Management infantry have
+dug a series of trenches, securing their positions well.\n
+As a visitor to this battle, it's up to you if youwant to
+take part, and if so, which position you want to attack.`,
+                option:['Attack the Tower','Attack the Trench','Wait Around','Leave'],
+                optionDesc:['Start Fight','Start Fight','Lose 2 Max Health',''],
+                link:[-2,-2,2,1],
+            },{
+                desc:
+`It's not worth attacking such static fortifications.
+When you do so, you play right into their hands.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Some time later, you hear that the rebels have managed to
+take the trenches, with some casualties. The tower remains,
+but the men inside are low on supplies. Maybe now?`,
+                option:['Attack the Tower','Wait Them Out','Do Nothing'],
+                optionDesc:['Start Fight','Gain 200 Currency, Lose 2 Max Health',''],
+                link:[-2,3,4],
+            },{
+                desc:
+`Some days later, the trapped soldiers surrender.
+You collect some prisoners, but lose time.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't think an assault on the tower can succeed.
+Better to preserve your life for elsewhere.`,
+                option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
             },

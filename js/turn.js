@@ -137,7 +137,7 @@ class turn{
                                 case 212: case 226: case 227: case 229: case 242: case 246: case 247: case 251: case 252: case 270:
                                 case 271: case 274: case 282: case 295: case 304: case 305: case 309: case 341: case 355: case 369:
                                 case 370: case 371: case 372: case 373: case 377: case 378: case 399: case 412: case 424: case 426:
-                                case 434: case 437: case 485: case 489: case 518: case 528: case 548:
+                                case 434: case 437: case 485: case 489: case 518: case 528: case 548: case 550:
                                     this.target=this.battle.modded(57)?[
                                         [this.userCombatant.tilePosition.x+transformBase[0],this.userCombatant.tilePosition.y+transformBase[1]],
                                         [this.userCombatant.tilePosition.x+transformBase[0]*2,this.userCombatant.tilePosition.y+transformBase[1]*2]
@@ -151,6 +151,7 @@ class turn{
                                 case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 332: case 342: case 343:
                                 case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 403: case 429: case 430:
                                 case 433: case 435: case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545:
+                                case 551:
                                     this.target=[
                                         [this.userCombatant.tilePosition.x+transformBase[0],this.userCombatant.tilePosition.y+transformBase[1]],
                                         [this.userCombatant.tilePosition.x+transformBase[0]*2,this.userCombatant.tilePosition.y+transformBase[1]*2]
@@ -735,7 +736,7 @@ class turn{
                                             case 212: case 226: case 227: case 229: case 242: case 246: case 247: case 252: case 270: case 271:
                                             case 274: case 282: case 295: case 305: case 309: case 332: case 341: case 355: case 369: case 370:
                                             case 371: case 372: case 373: case 377: case 399: case 412: case 423: case 426: case 434: case 437:
-                                            case 485: case 489: case 518: case 528: case 548:
+                                            case 485: case 489: case 518: case 528: case 548: case 550:
                                                 if(a==1&&this.targetTile[0]<0){
                                                     fail=true
                                                 }
@@ -749,7 +750,7 @@ class turn{
                                         case 272: case 273: case 275: case 276: case 277: case 297: case 298: case 299: case 310: case 317:
                                         case 325: case 329: case 342: case 343: case 354: case 374: case 375: case 378: case 382: case 383:
                                         case 386: case 394: case 429: case 430: case 433: case 435: case 488: case 495: case 508: case 511:
-                                        case 519: case 543: case 544: case 545:
+                                        case 519: case 543: case 544: case 545: case 551:
                                             if(a==1&&this.targetTile[0]<0){
                                                 fail=true
                                             }
@@ -1742,6 +1743,10 @@ class turn{
                     break
                     case 489: case 495:
                         this.targetCombatant.takeDamage(((abs(this.direction-this.targetCombatant.goal.anim.direction)<30||abs(this.direction-this.targetCombatant.goal.anim.direction-360)<30||abs(this.direction-this.targetCombatant.goal.anim.direction+360)<30)?2:1)*this.effect[0],this.user)
+                    break
+                    case 550: case 551:
+                        this.targetCombatant.statusEffect('Weak Next Turn',this.effect[0])
+                        this.userCombatant.statusEffect('Strength',this.effect[1])
                     break
                     default:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)

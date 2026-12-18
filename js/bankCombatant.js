@@ -12382,7 +12382,7 @@ combatant.prototype.display=function(){
                     }
                 }
             break
-            case 'Fat Scrapper': case 'Lalex': case 'Fat Biker':
+            case 'Fat Scrapper': case 'Lalex': case 'Fat Biker': case 'Bart':
                 if(this.name=='Fat Scrapper'&&this.trigger.display.goggles&&lcos(this.anim.direction)<=0){
                     this.layer.fill(this.flashColor(this.color.goggles)[0],this.flashColor(this.color.goggles)[1],this.flashColor(this.color.goggles)[2],this.fade*this.fades.goggles)
                     this.layer.stroke(120,120,120,this.fade)
@@ -12446,6 +12446,11 @@ combatant.prototype.display=function(){
                     this.layer.arc(-1,0,6,8,-90,90)
                     this.layer.pop()
                 }
+                if(this.name=='Bart'&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
+                    this.layer.fill(...this.flashColor(this.color.tie),this.fade*this.fades.tie)
+                    this.layer.noStroke()
+                    this.layer.triangle(lsin(this.anim.direction)*6-lcos(this.anim.direction)*3,-54,lsin(this.anim.direction)*6+lcos(this.anim.direction)*3,-54,lsin(this.anim.direction)*10,-44)
+                }
                 for(let g=0;g<2;g++){
                     if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].top+this.anim.direction)>-0.4&&lcos(this.spin.arms[g].top+this.anim.direction)<0.6){
                         this.layer.stroke(...this.flashColor(this.color.skin.arms),this.fade*this.fades.skin.arms)
@@ -12500,6 +12505,12 @@ combatant.prototype.display=function(){
                     this.layer.fill(this.flashColor(this.color.beard)[0],this.flashColor(this.color.beard)[1],this.flashColor(this.color.beard)[2],this.fade*this.fades.beard)
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*11-lcos(this.anim.direction)*5,-56,lsin(this.anim.direction)*11+lcos(this.anim.direction)*5,-56,lsin(this.anim.direction)*10,-46)
+                }
+                if(this.name=='Bart'&&this.trigger.display.moustache&&lcos(this.anim.direction)>0){
+                    this.layer.stroke(...this.flashColor(this.color.moustache),this.fade*this.fades.moustache)
+                    this.layer.strokeWeight(1.5)
+                    this.layer.line(14*lsin(this.anim.direction),-59,14*lsin(this.anim.direction)-4*lcos(this.anim.direction),-58.5)
+                    this.layer.line(14*lsin(this.anim.direction),-59,14*lsin(this.anim.direction)+4*lcos(this.anim.direction),-58.5)
                 }
             break
             case 'Donu': case 'Deca':
@@ -17234,7 +17245,7 @@ combatant.prototype.display=function(){
                     this.layer.fill(...this.flashColor(this.color.tie[1]),this.fade*this.fades.tie)
                     this.layer.quad(lsin(this.anim.direction)*6-lcos(this.anim.direction)*1.5,-60,lsin(this.anim.direction)*3,-70,lsin(this.anim.direction)*6+lcos(this.anim.direction)*1.5,-60,lsin(this.anim.direction)*9,-50)
                 }
-                if((this.name=='L'||this.name=='Hunterbob')&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
+                if((this.name=='L'||this.name=='Hunterbob'||this.name=='Crook')&&this.trigger.display.tie&&lcos(this.anim.direction)>0.1){
                     this.layer.fill(...this.flashColor(this.color.tie),this.fade*this.fades.tie)
                     this.layer.noStroke()
                     this.layer.triangle(lsin(this.anim.direction)*3-lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*3+lcos(this.anim.direction)*3,-70,lsin(this.anim.direction)*9,-50)
@@ -18614,6 +18625,17 @@ combatant.prototype.display=function(){
                             this.layer.quad(-6,-5,0,-4,6,-5,0,-2)
                             this.layer.quad(-6,5,0,4,6,5,0,2)
                             this.layer.pop()
+                        }
+                    }
+                }
+                if(this.name=='Crook'&&this.trigger.display.headband){
+                    this.layer.noStroke()
+                    this.layer.fill(...this.flashColor(this.color.headband[0]),this.fade*this.fades.headband)
+                    this.layer.quad(-15,-84,15,-84,12,-90,-12,-90)
+                    this.layer.fill(...this.flashColor(this.color.headband[1]),this.fade*this.fades.headband)
+                    for(let a=0,la=12;a<la;a++){
+                        if(lcos(a/la*360)>0){
+                            this.layer.quad(15*lsin((a-0.25)/la*360),-84,12*lsin((a-0.25)/la*360),-90,12*lsin((a+0.25)/la*360),-90,15*lsin((a+0.25)/la*360),-84)
                         }
                     }
                 }

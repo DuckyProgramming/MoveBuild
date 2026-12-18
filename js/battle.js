@@ -4181,6 +4181,9 @@ class battle{
                                 if(this.combatantManager.combatants[b].spec.includes(30)){
                                     reward.push({type:4,value:[10]})
                                 }
+                                if(this.combatantManager.combatants[b].spec.includes(32)){
+                                    reward.push({type:2,value:[this.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
+                                }
                             }
                         }
                         if(!over&&this.encounter.name!='Battle Dummy'&&this.encounter.name!='Elite Dummy'){

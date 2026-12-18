@@ -312,6 +312,14 @@ class eventManager{
                 !(this.listing.event[a]==332&&(this.battle.currency.money[this.player]<400||userCombatant.life<41))&&
                 !(this.listing.event[a]==333&(userManager.deck.numberAbstract(4,[[1]])<5))&&
                 !(this.listing.event[a]==336&&userCombatant.base.life<7)&&
+                !(this.listing.event[a]==337&&(this.battle.currency.money[this.player]<200||this.battle.nodeManager.world!=2))&&
+                !(this.listing.event[a]==338&&(userCombatant.base.life<2||this.battle.nodeManager.world!=1))&&
+                !(this.listing.event[a]==339&&this.battle.nodeManager.world!=1)&&
+                !(this.listing.event[a]==340&&(this.battle.nodeManager.world!=0||this.battle.currency.money[this.player]<200))&&
+                !(this.listing.event[a]==341&&this.battle.nodeManager.world!=0)&&
+                !(this.listing.event[a]==342&&(this.battle.nodeManager.world!=1||this.battle.currency.money[this.player]<25))&&
+                !(this.listing.event[a]==343&&(this.battle.nodeManager.world!=2||userCombatant.base.life<3))&&
+                !(this.listing.event[a]==344&&(this.battle.nodeManager.world!=2||userCombatant.base.life<5))&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -811,7 +819,8 @@ It's time to finish this.`
                         }
                     break
                     case 5:
-                        if(this.page==0&&a<3&&floor(random(0,3))==0){
+                        //if(this.page==0&&a<3&&floor(random(0,3))==0){
+                        if(this.page==0&&a<3&&floor(random(0,2))==0){
                             tempPage++
                         }else if(this.page==1&&a==0){
                             this.battle.addCurrency(200,this.player)
@@ -3665,7 +3674,8 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     case 258:
                         if(this.page==0&&a==0){
                             transition.scene='battle'
-                            this.battle.setupBattle(types.encounter[findName('Duck Hunt',types.encounter)])
+                            //this.battle.setupBattle(types.encounter[findName('Duck Hunt',types.encounter)])
+                            this.battle.setupBattle(types.encounter[findName('Duck Hunt Joint',types.encounter)])
                         }else if(this.page==0&&a==1){
                             transition.scene='battle'
                             this.battle.setupBattle(types.encounter[findName('Duck Hunt Reverse',types.encounter)])
@@ -4264,7 +4274,10 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             tempPage=1
                         }else if(this.page==3&&a==0){
                             transition.scene='battle'
-                            this.battle.setupBattle(types.encounter[findName('Trenchcoat Surrounded',types.encounter)])
+                            this.battle.setupBattle(types.encounter[findName('Trenchcoat',types.encounter)])
+                            this.battle.turnManager.loadEnemyTurnsMove()
+                            this.battle.turnManager.loadEnemyTurnsMove()
+                            //this.battle.setupBattle(types.encounter[findName('Trenchcoat Surrounded',types.encounter)])
                         }
                     break
                     case 303:
@@ -4758,6 +4771,120 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.harmMax(userCombatant,6)
                             this.battle.overlayManager.overlays[12][this.player].active=true
                             this.battle.overlayManager.overlays[12][this.player].activate()
+                        }
+                    break
+                    case 337:
+                        if(this.page==1&&a==0){
+                            this.battle.loseCurrency(50,this.player)
+                            this.battle.nodeManager.freeMove[0]+=2
+                        }else if(this.page==4&&a==0){
+                            this.battle.loseCurrency(125,this.player)
+                            this.battle.overlayManager.overlays[28][this.player].active=true
+                            this.battle.overlayManager.overlays[28][this.player].activate()
+                        }else if(this.page==7&&a==0){
+                            this.battle.loseCurrency(200,this.player)
+                            this.battle.overlayManager.overlays[3][this.player].active=true
+                            this.battle.overlayManager.overlays[3][this.player].activate([0,3,6])
+                        }
+                    break
+                    case 338:
+                        if(this.page==0&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Bart',types.encounter)])
+                        }else if(this.page==0&&a==1&&floor(random(0,2))==0){
+                            tempPage++
+                        }else if(this.page==1&&a==0){
+                            this.battle.relicManager.addRandomRelic(this.player)
+                        }else if(this.page==2&&a==0){
+                            this.harmMax(userCombatant,1)
+                        }
+                    break
+                    case 339:
+                        if(this.page==0&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Duck Hunt Joint',types.encounter)])
+                        }else if(this.page==0&&a==1){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Duck Hunt',types.encounter)])
+                        }else if(this.page==0&&a==2){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Duck Hunt Reverse',types.encounter)])
+                        }
+                    break
+                    case 340:
+                        if(this.page==0&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Robbery',types.encounter)])
+                        }else if(this.page==0&&a==1){
+                            this.selection=this.battle.currency.money[this.player]
+                            this.battle.loseCurrency(this.battle.currency.money[this.player],this.player)
+                        }else if(this.page==1&&a==0){
+                            this.battle.setupBattle(types.encounter[findName('Robbery',types.encounter)])
+                            transition.scene='battle'
+                            //this.battle.setupBattle(types.encounter[findName('Robbery Revenge',types.encounter)])
+                            this.battle.combatantManager.combatants.forEach(combatant=>{
+                                if(combatant.name=='Romeo'){
+                                    combatant.statusEffect('Currency',this.selection)
+                                }
+                            })
+                        }
+                    break
+                    case 341:
+                        if(this.page==0&&a==0){
+                            this.battle.combatantManager.allies[this.player].push(findName('Bowler Duck',types.combatant))
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].deck.add(findName('Guilt',types.card),0,constants.playerNumber+2)
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Bowler Duck',types.encounter)])
+                        }
+                    break
+                    case 342:
+                        if(this.page==0&&a==1&&floor(random(0,2))==0){
+                            tempPage++
+                        }else if(this.page==1&&a==0){
+                            this.battle.loseCurrency(25,this.player)
+                            this.battle.overlayManager.overlays[105][this.player].active=true
+                            this.battle.overlayManager.overlays[105][this.player].activate()
+                        }else if(this.page==4&&a==0){
+                            this.battle.addCurrency(100,this.player)
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Prison Guard Gunner',types.encounter)])
+                        }else if(this.page==5&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Prison Guard Gunner Surrounded',types.encounter)])
+                        }
+                    break
+                    case 343:
+                        if(this.page==0&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Sniper Outpost',types.encounter)])
+                        }else if(this.page==0&&a==1){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Canyon',types.encounter)])
+                        }else if(this.page==1&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Sniper Outpost + Canyon',types.encounter)])
+                        }else if(this.page==1&&a==1){
+                            this.battle.addCurrency(100,this.player)
+                            this.harmMax(userCombatant,2)
+                        }
+                    break
+                    case 344:
+                        if(this.page==0&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Sniper Outpost',types.encounter)])
+                        }else if(this.page==0&&a==1){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Canyon',types.encounter)])
+                        }else if(this.page==0&&a==2){
+                            this.harmMax(userCombatant,2)
+                        }else if(this.page==2&&a==0){
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName('Sniper Outpost',types.encounter)])
+                            this.battle.combatantManager.allEffect(1,[0.6])
+                        }else if(this.page==2&&a==1){
+                            this.battle.addCurrency(200,this.player)
+                            this.harmMax(userCombatant,2)
                         }
                     break
                     

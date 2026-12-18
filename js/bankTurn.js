@@ -13,7 +13,7 @@ turn.prototype.update=function(){
                 case 385: case 386: case 389: case 390: case 397: case 398: case 402: case 412: case 419: case 420:
                 case 424: case 426: case 433: case 434: case 435: case 448: case 454: case 455: case 459: case 463:
                 case 465: case 475: case 477: case 489: case 493: case 495: case 503: case 505: case 506: case 512:
-                case 543: case 544: case 545:
+                case 543: case 544: case 545: case 550: case 551:
                     if(this.type==205&&this.timer==1){
                         this.userCombatant.goal.anim.direction=this.relativeDirection
                     }

@@ -851,16 +851,20 @@ class combatant{
         }
         //if(this.name.includes('Duck')){
         if(this.spec.includes(31)){
-            if(this.battle.modded(22)){
-                this.life*=2
-                this.base.life*=2
-                this.collect.life*=2
-            }
-            if(this.battle.modded(106)){
-                this.statusEffect('Double Damage Turn',999)
-            }
-            if(this.battle.modded(272)){
-                this.statusEffect('Regeneration',10)
+            if(this.team==0){
+                this.spec.splice(this.spec.indexOf(31),1)
+            }else{
+                if(this.battle.modded(22)){
+                    this.life*=2
+                    this.base.life*=2
+                    this.collect.life*=2
+                }
+                if(this.battle.modded(106)){
+                    this.statusEffect('Double Damage Turn',999)
+                }
+                if(this.battle.modded(272)){
+                    this.statusEffect('Regeneration',10)
+                }
             }
         }
         let diffUnfair=game.ascend>=31||game.diff>=24
@@ -1850,7 +1854,11 @@ class combatant{
                             case 'Hunterbob':
                                 this.subAttackTypeSwitch([[1,303,547,[2,'Hurt']]])
                             break
-
+                            case 'Crook':
+                                this.subAttackTypeSwitch([[0,3,7,[]]])
+                                this.subAttackTypeSwitch([[0,550,551,[]]])
+                            break
+                            //mark diff
                             //mark 24/31
                         }
                     }
@@ -2419,7 +2427,7 @@ class combatant{
             case 212: case 229: case 242: case 246: case 247: case 251: case 252: case 270: case 271: case 274:
             case 282: case 295: case 305: case 309: case 332: case 341: case 355: case 369: case 370: case 371:
             case 372: case 373: case 377: case 378: case 399: case 412: case 424: case 426: case 434: case 437:
-            case 440: case 485: case 489: case 518: case 521: case 528: case 548:
+            case 440: case 485: case 489: case 518: case 521: case 528: case 548: case 550:
                 return this.battle.modded(57)?[
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2)
@@ -2431,7 +2439,7 @@ class combatant{
             case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276: case 277:
             case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 342: case 343: case 354:
             case 374: case 375: case 382: case 383: case 386: case 394: case 403: case 429: case 430: case 433:
-            case 435: case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545:
+            case 435: case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545: case 551:
                 return [
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0],this.tilePosition.y+transformBase[1]),
                     this.battle.tileManager.getTileIndex(this.tilePosition.x+transformBase[0]*2,this.tilePosition.y+transformBase[1]*2)
@@ -3233,7 +3241,7 @@ class combatant{
                         case 212: case 229: case 242: case 246: case 247: case 251: case 252: case 270: case 271: case 274:
                         case 282: case 295: case 304: case 305: case 309: case 332: case 341: case 355: case 369: case 370:
                         case 371: case 372: case 373: case 377: case 378: case 399: case 412: case 424: case 426: case 434:
-                        case 437: case 485: case 489: case 518: case 528: case 548:
+                        case 437: case 485: case 489: case 518: case 528: case 548: case 550:
                             if(this.battle.modded(57)){
                                 for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                     if(
@@ -3258,7 +3266,7 @@ class combatant{
                         case 224: case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276:
                         case 277: case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 342: case 343:
                         case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 433: case 435: case 475:
-                        case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545:
+                        case 488: case 495: case 508: case 511: case 519: case 543: case 544: case 545: case 551:
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(
                                     this.battle.combatantManager.combatants[a].tilePosition.x==this.targetTile[b].tilePosition.x&&
@@ -3471,7 +3479,7 @@ class combatant{
                     case 270: case 271: case 274: case 282: case 295: case 304: case 305: case 309: case 331: case 332:
                     case 341: case 355: case 363: case 369: case 370: case 371: case 372: case 373: case 377: case 378:
                     case 399: case 412: case 424: case 426: case 434: case 437: case 440: case 485: case 489: case 518:
-                    case 521: case 528: case 548:
+                    case 521: case 528: case 548: case 550:
                         if(this.battle.modded(57)){
                             for(let b=0,lb=this.targetTile.length;b<lb;b++){
                                 if(this.targetTile[b].tilePosition.x>=0){
@@ -3494,7 +3502,7 @@ class combatant{
                     case 248: case 250: case 253: case 258: case 260: case 272: case 273: case 275: case 276: case 277:
                     case 297: case 298: case 299: case 310: case 317: case 325: case 329: case 335: case 342: case 343:
                     case 354: case 374: case 375: case 382: case 383: case 386: case 394: case 433: case 435: case 475:
-                    case 488: case 495: case 508: case 511: case 512: case 519: case 543: case 544: case 545:
+                    case 488: case 495: case 508: case 511: case 512: case 519: case 543: case 544: case 545: case 551:
                         for(let b=0,lb=this.targetTile.length;b<lb;b++){
                             if(this.targetTile[b].tilePosition.x>=0){
                                 if(b>=1&&(this.targetTile[0].tilePosition.x<0||this.targetTile[0].occupied>0)){
@@ -5229,7 +5237,8 @@ class combatant{
                         this.spec.includes(24)||
                         this.battle.relicManager.hasRelic(492,-1)&&(
                             this.spec.includes(13)||this.spec.includes(14)||this.spec.includes(15)||this.spec.includes(16)||this.spec.includes(21)||
-                            this.spec.includes(22)||this.spec.includes(25)||this.spec.includes(27)||this.spec.includes(28)||this.spec.includes(30)
+                            this.spec.includes(22)||this.spec.includes(25)||this.spec.includes(27)||this.spec.includes(28)||this.spec.includes(30)||
+                            this.spec.includes(32)
                         )
                     )&&this.life<=0&&user>=0&&user<this.battle.players
                 ){
@@ -5270,6 +5279,9 @@ class combatant{
                             }
                             if(this.spec.includes(30)){
                                 reward.push({type:4,value:[10]})
+                            }
+                            if(this.spec.includes(32)){
+                                reward.push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             }
                         }
                         if(reward.length>0){
@@ -6671,7 +6683,10 @@ class combatant{
                     this.addBlock(this.status.main[981])
                 }
                 let mult=1
-                if(this.status.name[status].includes('Counter')&&this.team==0&&this.battle.modded(19)){
+                if(
+                    this.status.name[status].includes('Counter')&&this.team==0&&this.battle.modded(19)||
+                    this.status.name[status]=='Strength'&&this.team==0&&this.battle.modded(284)
+                ){
                     mult*=2
                 }
                 if(
@@ -9407,6 +9422,7 @@ class combatant{
                                 case 29: this.layer.text('Gains Abilities Based on Current Intent:\nBlock, Dodge, Counter, Moves When You Move',40,308+ticker); break
                                 case 30: this.layer.text('On Survival, Heal 10 HP',40,305+ticker); break
                                 case 31: this.layer.text('Duck',40,305+ticker); break
+                                case 32: this.layer.text('On Survival, Gain a Relic',40,305+ticker); break
 
                             }
                             ticker+=this.spec[a]==19||this.spec[a]==31?0:this.spec[a]==29?16:10

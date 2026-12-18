@@ -1462,6 +1462,7 @@ function intentDescription(attack,user,info){
 			case 547: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`}-${info?calculateIntent(attack.effect[1],user,14):`?`}*Range Damage\nAdd ${info?attack.effect[2]:'?'} ${info?attack.effect[3].replace(/(\r\n|\n|\r)/gm,' '):'?'}${pl(attack.effect[2])}\nRange 1-6\nNo Movement`
 			case 548: return `Apply ${info?attack.effect[0]:`?`} Poison\nPush 1 Tile\nRange 1-1`
 			case 549: return `Heal ${info?calculateIntent(attack.effect[0],user,4):`?`} Health\nand Apply ${info?attack.effect[1]:`?`} Strength\nto All Enemies`
+			case 550: return `Apply ${info?attack.effect[0]:`?`} Weak\nGain ${info?attack.effect[1]:`?`} Strength\nRange 1-1`
 
 			//mark desc
 			/*
@@ -4185,7 +4186,9 @@ Elites: ${manager.listing.static[3][1].length}/${goal[3][1]}
 Bosses: ${manager.listing.static[3][2].length}/${goal[3][2]}
 Specials: 2/2
 Total: ${manager.listing.static[3].reduce((a,n)=>a+n.length,0)}/${goal[3].reduce((a,n)=>a+n,0)}
-	`)
+	
+Event: ${types.encounter.filter(enc=>enc.world==-2).length}
+`)
 	//this is scuffed, as -h rewriter and -h eternal judge are counted in total but not normally
 	//meanwhile, admiral-manager and asshole are 2 fights that i counted under specials above as an exception but aren't part of total
 	//Specials:${manager.listing.static[3][4].length}/${goal[3][4]}

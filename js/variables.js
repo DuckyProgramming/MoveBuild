@@ -220,7 +220,7 @@ types={
         {name:'Concentric',life:177,behavior:0,spec:[],move:{type:1,speed:1},attack:[{type:286,effect:[27]},{type:287,effect:[19,2]},{type:288,effect:[12,1]},{type:289,effect:[2]}],description:`Unacceptably low spawn rate`},
         {name:'Embodimental Destabilization',life:121,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:291,effect:[16]},{type:292,effect:[9]},{type:293,effect:[10,5]},{type:294,effect:[2,2]},{type:520,effect:[8,2,2]}],description:`This is getting out of hand!`},
         {name:'Dimension Wanderer',life:360,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:296,effect:[15]},{type:300,effect:[2]},{type:297,effect:[9,1]},{type:298,effect:[9,1]},{type:299,effect:[9,1]}],description:`Literally a copypaste of Chronos`},
-        {name:'Golden Duck',life:38,behavior:29,spec:[31],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
+        {name:'Golden Duck',life:38,behavior:29,spec:[31],move:{type:0,speed:1},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
         {name:'Management Shotgunner',life:146,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:364,effect:[24,3,1,'Electrocuted']},{type:365,effect:[7,2]}],description:`At least he doesn't OHKO`},
         {name:'Management Light Infantry',life:135,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:367,effect:[6]},{type:368,effect:[10,1]}],description:`How can he dodge with that armor?`},
         {name:'Gangster Assassin',life:72,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:369,effect:[22,1]}],description:`Good at stabbing`},
@@ -301,6 +301,7 @@ types={
         {name:'Battle Dummy',life:80,behavior:28,spec:[],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Literally doesn't attack`},
         {name:'Elite Dummy',life:160,behavior:28,spec:[18],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`No proven training effect`},
         {name:'Mob Doctor',life:72,behavior:1,spec:[1],move:{type:0,speed:1},attack:[{type:548,effect:[4]},{type:549,effect:[5,1]}],description:`Plague doctor`},
+        {name:'Crook',life:44,behavior:3,spec:[0],move:{type:0,speed:1},attack:[{type:3,effect:[9]},{type:32,effect:[6,1,'Hurt']},{type:550,effect:[1,1]}],description:`Got a little extra violent`},
         //mark enemy
 
         {name:'Prisoner Informant',life:28,behavior:1,spec:[22],move:{type:0,speed:1},attack:[{type:96,effect:[5]},{type:97,effect:[5]},{type:4,effect:[10]}],description:`Whose side is he on?`},
@@ -415,6 +416,7 @@ types={
         //{name:'Relic',life:108,behavior:0,spec:[0,18],move:{type:0,speed:1},attack:[{type:275,effect:[14]},{type:276,effect:[12]},{type:277,effect:[16]}],description:`Why do enemies award you now?`},
         //{name:'Duck Miner',life:18,behavior:0,spec:[31],move:{type:0,speed:1},attack:[{type:542,effect:[10,1]},{type:546,effect:[10]}],description:`Is this even legal?`},
         //{name:'Golden Duck',life:38,behavior:16,spec:[31],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
+        //{name:'Golden Duck',life:38,behavior:29,spec:[31],move:{type:0,speed:3},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`Why is this thing alive?`},
         //{name:'Goblin',life:8,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[1]},{type:1,effect:[2]},{type:1,effect:[3]},{type:1,effect:[4]},{type:31,effect:[1]},{type:31,effect:[2]},{type:13,effect:[1,1,'Light\nBleed']}],description:`Spammed`},
         //{name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:417,effect:[10]},{type:418,effect:[10]}],description:`Poor rotational alignment`},
         //{name:'Hexaghost Core',life:96,behavior:4,spec:[0,2],move:{type:0,speed:0},attack:[{type:71,effect:[10]},{type:72,effect:[12,1]},{type:39,effect:[2,'Flame']},{type:73,effect:[8,1,'Burn']},{type:74,effect:[1,'Burn']},{type:21,effect:[]}],description:`Controls the boss`},
@@ -508,6 +510,7 @@ types={
         {name:'Navigator',life:20,behavior:0,spec:[15],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Where we droppin' boys`},
         {name:'Rich Kid',life:20,behavior:0,spec:[25],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Still barely pays you`},
         {name:'Rebel Negotiator',life:20,behavior:0,spec:[21],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Comes in peace?`},
+        {name:'Bart',life:20,behavior:0,spec:[32],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`About to get ended`},
         
         {name:'NumberDummy',life:1,behavior:0,spec:[26],move:{type:0,speed:0},attack:[{type:21,effect:[]}],description:`Takes damage`},
         {name:'AttackDummy',life:1,behavior:0,spec:[26],move:{type:0,speed:0},attack:[{type:1,effect:[1]}],description:`Deals damage`},
@@ -1068,6 +1071,8 @@ types={
         {name:'Statusing Shotgun',class:1},
         {name:'Push / Mortal',class:1},
         {name:'All Enemy Heal / Strengthen',class:4},
+        {name:'Weaken / Strengthen',class:11},//550
+        {name:'2 Tile Weaken / Strengthen',class:11},//550
 
         //mark attack
     ],relic:[
@@ -3012,6 +3017,14 @@ types={
                 [{type:-1},{type:[]},{type:[]},{type:[]}],
             ],
         },{
+            name:'Side Induction 4',
+            map:[
+                [{type:-1},{type:[]},{type:-1},{type:-1}],
+                [{type:-1},{type:[]},{type:[]},{type:-1}],
+                [{type:-1},{type:[]},{type:[]},{type:[1]}],
+                [{type:-1},{type:[]},{type:[]},{type:[1]}],
+            ],
+        },{
             name:'Induction 7',
             map:[
                 [{type:-1},{type:-1},{type:[]},{type:[]},{type:[]},{type:-1},{type:-1}],
@@ -4587,7 +4600,40 @@ types={
             ],ally:[
             ],
         },{
-            level:['B 5'],class:0,world:-1,
+            level:['Basic 3'],class:0,world:-2,
+            name:'Bowler Duck',
+            player:{position:[[{x:0,y:0}],[{x:0,y:1},{x:1,y:0}]]},
+            enemy:[
+                {position:{x:2,y:2},name:'Bowler Duck'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Side Induction 4'],class:4,world:1,
+            name:'Crook',
+            player:{position:[[{x:2,y:2}],[{x:2,y:2},{x:1,y:3}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Crook'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Roomed 2 5'],class:0,world:-2,
+            name:'Bart',
+            player:{position:[[{x:4,y:2}],[{x:4,y:2},{x:3,y:4}]]},
+            enemy:[
+                {position:{x:1,y:0},name:'Bartender'},
+                {position:{x:1,y:3},name:'Bar Security'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:4,y:2},name:'Bar Security',turn:5},
+            ],ally:[
+                {position:{x:3,y:1},name:'Bart'},
+            ],
+        },{
+            level:['B 5'],class:0,world:-2,
             name:'Mob Doctor',
             player:{position:[[{x:1,y:0}],[{x:0,y:1},{x:2,y:0}]]},
             enemy:[
@@ -4602,10 +4648,10 @@ types={
             name:'Trenchcoat Surrounded',
             player:{position:[[{x:3,y:1}],[{x:3,y:1},{x:2,y:1}]]},
             enemy:[
-                {position:{x:0,y:1},name:'Trenchcoat Gunner'},
                 {position:{x:2,y:0},name:'Trenchcoat'},
                 {position:{x:4,y:1},name:'Trenchcoat'},
                 {position:{x:3,y:2},name:'Trenchcoat'},
+                {position:{x:0,y:1},name:'Trenchcoat Gunner'},
             ],reinforce:[
             ],assaultReinforce:[
                 {position:{x:0,y:0},name:'Trenchcoat',turn:6},
@@ -4614,7 +4660,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 3'],class:0,world:-1,
+            level:['Basic 3'],class:0,world:-2,
             name:'Elite Dummy',
             player:{position:[[{x:1,y:1}],[{x:2,y:1},{x:1,y:2}]]},
             enemy:[
@@ -4624,7 +4670,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 3'],class:0,world:-1,
+            level:['Basic 3'],class:0,world:-2,
             name:'Battle Dummy',
             player:{position:[[{x:1,y:1}],[{x:2,y:1},{x:1,y:2}]]},
             enemy:[
@@ -4634,7 +4680,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Dihole 5'],class:0,world:-1,
+            level:['Dihole 5'],class:0,world:-2,
             name:'Duck Hunt Reverse',
             player:{position:[[{x:4,y:4}],[{x:4,y:3},{x:3,y:4}]]},
             enemy:[
@@ -4649,7 +4695,28 @@ types={
                 {position:{x:4,y:2},name:'Duck'},
             ],
         },{
-            level:['Incornered 5'],class:0,world:-1,
+            level:['Dihole 5'],class:0,world:-2,
+            name:'Duck Hunt Joint',
+            player:{position:[[{x:4,y:4}],[{x:4,y:3},{x:3,y:4}]]},
+            enemy:[
+                {position:{x:2,y:0},name:'Duck'},
+                {position:{x:0,y:2},name:'Duck'},
+                {position:{x:2,y:4},name:'Duck'},
+                {position:{x:4,y:2},name:'Duck'},
+                {position:{x:0,y:0},name:'Golden Duck'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:1,y:0},name:'Duck',turn:1},
+                {position:{x:3,y:1},name:'Duck',turn:2},
+                {position:{x:4,y:3},name:'Duck',turn:3},
+                {position:{x:3,y:4},name:'Duck',turn:4},
+                {position:{x:1,y:3},name:'Duck',turn:5},
+                {position:{x:0,y:1},name:'Duck',turn:6},
+            ],ally:[
+                {position:{x:2,y:2},name:'Hunterbob'},
+            ],
+        },{
+            level:['Incornered 5'],class:0,world:-2,
             name:'Ducksquad',
             player:{position:[[{x:3,y:3}],[{x:4,y:3},{x:3,y:4}]]},
             enemy:[
@@ -4999,7 +5066,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Factory2E 7'],class:0,world:-1,
+            level:['Factory2E 7'],class:0,world:-2,
             name:'HVM Corporal',
             player:{position:[[{x:3,y:4}],[{x:3,y:4},{x:4,y:4}]]},
             enemy:[
@@ -5009,7 +5076,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Spiked Long 4'],class:0,world:-1,
+            level:['Spiked Long 4'],class:0,world:-2,
             name:'General Zaroff',
             player:{position:[[{x:3,y:5}],[{x:2,y:4},{x:4,y:5}]]},
             enemy:[
@@ -5019,7 +5086,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Broken Trapezoid 5'],class:0,world:-1,
+            level:['Broken Trapezoid 5'],class:0,world:-2,
             name:'Duck Miner',
             player:{position:[[{x:3,y:2}],[{x:3,y:2},{x:4,y:1}]]},
             enemy:[
@@ -5076,7 +5143,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Trapzoid 5'],class:0,world:-1,
+            level:['Trapzoid 5'],class:0,world:-2,
             name:'Fat Duck',
             player:{position:[[{x:3,y:2}],[{x:2,y:2},{x:4,y:2}]]},
             enemy:[
@@ -5346,7 +5413,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Supercornered 5'],class:0,world:-1,
+            level:['Supercornered 5'],class:0,world:-2,
             name:'Big Bush Thing',
             player:{position:[[{x:3,y:3}],[{x:4,y:3},{x:3,y:4}]]},
             enemy:[
@@ -5623,7 +5690,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Small Dump 5'],class:4,world:1,
+            level:['Small Dump 5'],class:0,world:1,
             name:'Smoker',
             player:{position:[[{x:3,y:3}],[{x:4,y:3},{x:3,y:4}]]},
             enemy:[
@@ -5717,7 +5784,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Road 5'],class:0,world:-1,
+            level:['Road 5'],class:0,world:-2,
             name:'Lost Management Officer',
             player:{position:[[{x:0,y:0}],[{x:0,y:0},{x:1,y:0}]]},
             enemy:[
@@ -6013,7 +6080,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Walkways 7'],class:0,world:-1,
+            level:['Walkways 7'],class:0,world:-2,
             name:'Prison Guard Gunner',
             player:{position:[[{x:3,y:2}],[{x:3,y:2},{x:3,y:3}]]},
             enemy:[
@@ -6026,7 +6093,19 @@ types={
             ],ally:[
             ],
         },{
-            level:['Chevron 4'],class:0,world:-1,
+            level:['Walkways 7'],class:0,world:-1,
+            name:'Prison Guard Gunner Surrounded',
+            player:{position:[[{x:3,y:2}],[{x:3,y:2},{x:3,y:3}]]},
+            enemy:[
+                {position:{x:4,y:5},name:'Prison Guard Gunner'},
+                {position:{x:5,y:5},name:'Prison Guard Gunner'},
+                {position:{x:2,y:2},name:'Prison Guard Gunner'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Chevron 4'],class:0,world:-2,
             name:'Shield Prison Guard',
             player:{position:[[{x:0,y:1}],[{x:0,y:0},{x:1,y:2}]]},
             enemy:[
@@ -6051,7 +6130,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Closed Hole 3'],class:0,world:-1,
+            level:['Closed Hole 3'],class:0,world:-2,
             name:'Easy Walker Driver Informant',
             player:{position:[[{x:2,y:1}],[{x:2,y:1},{x:3,y:3}]]},
             enemy:[
@@ -6062,7 +6141,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Central Spikes 5'],class:0,world:-1,
+            level:['Central Spikes 5'],class:0,world:-2,
             name:'Easy Gangster Machinegunner Informant',
             player:{position:[[{x:4,y:5}],[{x:3,y:5},{x:5,y:5}]]},
             enemy:[
@@ -6078,7 +6157,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Closed Hole 3'],class:0,world:-1,
+            level:['Closed Hole 3'],class:0,world:-2,
             name:'Walker Driver Informant',
             player:{position:[[{x:2,y:1}],[{x:2,y:1},{x:3,y:3}]]},
             enemy:[
@@ -6090,7 +6169,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Central Spikes 5'],class:0,world:-1,
+            level:['Central Spikes 5'],class:0,world:-2,
             name:'Gangster Machinegunner Informant',
             player:{position:[[{x:4,y:5}],[{x:3,y:5},{x:5,y:5}]]},
             enemy:[
@@ -6211,7 +6290,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Roomed 2 5'],class:0,world:1,
+            level:['Roomed 2 5'],class:0,world:-1,
             name:'Bartender',
             player:{position:[[{x:4,y:2}],[{x:4,y:2},{x:3,y:4}]]},
             enemy:[
@@ -6314,7 +6393,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Trapezius 5'],class:0,world:-1,
+            level:['Trapezius 5'],class:0,world:-2,
             name:'Sick Duck',
             player:{position:[[{x:3,y:2}],[{x:3,y:1},{x:1,y:2}]]},
             enemy:[
@@ -6326,7 +6405,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Traitor 5'],class:0,world:-1,
+            level:['Traitor 5'],class:0,world:-2,
             name:'Traitor Event',
             player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
             enemy:[
@@ -6339,7 +6418,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Uncrushed Hole 5'],class:0,world:-1,
+            level:['Uncrushed Hole 5'],class:0,world:-2,
             name:`Prison Informant`,
             player:{position:[[{x:2,y:2}],[{x:1,y:1},{x:2,y:3}]]},
             enemy:[
@@ -6356,7 +6435,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Uncrushed Hole 5'],class:0,world:-1,
+            level:['Uncrushed Hole 5'],class:0,world:-2,
             name:`Easy Prison Informant`,
             player:{position:[[{x:2,y:2}],[{x:1,y:1},{x:2,y:3}]]},
             enemy:[
@@ -6372,7 +6451,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Dual Induction 3'],class:0,world:-1,
+            level:['Dual Induction 3'],class:0,world:-2,
             name:`Ducky's Chocolate Experience (1)`,
             player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[
@@ -6383,7 +6462,7 @@ types={
                 {position:{x:5,y:2},name:'Ducky Donka'},
             ],
         },{
-            level:['Dual Induction 3'],class:0,world:-1,
+            level:['Dual Induction 3'],class:0,world:-2,
             name:`Ducky's Chocolate Experience (2)`,
             player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[
@@ -6394,7 +6473,7 @@ types={
                 {position:{x:1,y:2},name:'Ducky McDuff'},
             ],
         },{
-            level:['Dual Induction 3'],class:0,world:-1,
+            level:['Dual Induction 3'],class:0,world:-2,
             name:`Ducky's Chocolate Experience (3)`,
             player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[
@@ -6405,7 +6484,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Rooftop 5'],class:0,world:-1,
+            level:['Rooftop 5'],class:0,world:-2,
             name:'Negotiator',
             player:{position:[[{x:3,y:3}],[{x:3,y:3},{x:3,y:2}]]},
             enemy:[
@@ -6423,7 +6502,26 @@ types={
                 {position:{x:2,y:2},name:'Rebel Negotiator'},
             ],
         },{
-            level:['Canyon 4'],class:0,world:-1,
+            level:['Split Induction 7'],class:0,world:-1,
+            name:'Sniper Outpost + Canyon',
+            player:{position:[[{x:1,y:2}],[{x:1,y:1},{x:2,y:3}]]},
+            enemy:[
+                {position:{x:4,y:1},name:'Management Sniper'},
+                {position:{x:5,y:3},name:'Management Sniper'},
+                {position:{x:3,y:2},name:'Management Shotgunner'},
+                {position:{x:3,y:0},name:'Management Light Infantry'},
+                {position:{x:5,y:4},name:'Management Light Infantry'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:2},name:'Management Soldier',turn:3},
+                {position:{x:3,y:0},name:'Management Shotgunner',turn:6},
+                {position:{x:5,y:4},name:'Management Shotgunner',turn:6},
+                {position:{x:1,y:0},name:'Management Sniper',turn:10},
+                {position:{x:3,y:4},name:'Management Sniper',turn:10},
+            ],ally:[
+            ],
+        },{
+            level:['Canyon 4'],class:0,world:-2,
             name:'Canyon',
             player:{position:[[{x:0,y:1}],[{x:0,y:0},{x:1,y:2}]]},
             enemy:[
@@ -6437,7 +6535,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Split Induction 7'],class:0,world:-1,
+            level:['Split Induction 7'],class:0,world:-2,
             name:'Sniper Outpost',
             player:{position:[[{x:1,y:2}],[{x:1,y:1},{x:2,y:3}]]},
             enemy:[
@@ -6449,6 +6547,19 @@ types={
                 {position:{x:0,y:2},name:'Management Soldier',turn:3},
                 {position:{x:3,y:0},name:'Management Shotgunner',turn:6},
                 {position:{x:5,y:4},name:'Management Shotgunner',turn:6},
+                {position:{x:1,y:0},name:'Management Sniper',turn:10},
+                {position:{x:3,y:4},name:'Management Sniper',turn:10},
+            ],ally:[
+            ],
+        },{
+            level:['Split Induction 7'],class:0,world:-1,
+            name:'Sniper Outpost Weak',
+            player:{position:[[{x:1,y:2}],[{x:1,y:1},{x:2,y:3}]]},
+            enemy:[
+                {position:{x:4,y:1},name:'Management Sniper'},
+                {position:{x:5,y:3},name:'Management Sniper'},
+            ],reinforce:[
+            ],assaultReinforce:[
                 {position:{x:1,y:0},name:'Management Sniper',turn:10},
                 {position:{x:3,y:4},name:'Management Sniper',turn:10},
             ],ally:[
@@ -7195,7 +7306,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Outsliced 5'],class:0,world:-1,
+            level:['Outsliced 5'],class:0,world:-2,
             name:'PhD',
             player:{position:[[{x:2,y:2}],[{x:1,y:1},{x:2,y:3}]]},
             enemy:[
@@ -8345,7 +8456,7 @@ types={
             ],
         },{
             level:['Basic 5'],class:1,world:-1,
-            name:'-h Big Duck',
+            name:'Legacy Big Duck',
             player:{position:[[{x:2,y:2}],[{x:4,y:2},{x:0,y:2}]]},
             enemy:[
                 {position:{x:2,y:4},name:'Duck'},
@@ -8560,7 +8671,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 5'],class:0,world:-1,
+            level:['Basic 5'],class:0,world:-2,
             name:'Bar Fight',
             player:{position:[[{x:2,y:2}],[{x:2,y:1},{x:1,y:2}]]},
             enemy:[
@@ -8577,7 +8688,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Crushed 5'],class:0,world:-1,
+            level:['Crushed 5'],class:0,world:-2,
             name:'Monkey',
             player:{position:[[{x:2,y:1}],[{x:1,y:0},{x:2,y:0}]]},
             enemy:[
@@ -8596,13 +8707,13 @@ types={
             ],
         },{
             level:['2-Crushed 7'],class:0,world:-1,
-            name:'Trenchcoat',
+            name:'Trenchcoat Legacy',
             player:{position:[[{x:3,y:1}],[{x:3,y:1},{x:4,y:1}]]},
             enemy:[
+                {position:{x:2,y:0},name:'Trenchcoat'},
+                {position:{x:2,y:1},name:'Trenchcoat'},
+                {position:{x:3,y:2},name:'Trenchcoat'},
                 {position:{x:0,y:1},name:'Trenchcoat Gunner'},
-                {position:{x:0,y:0},name:'Trenchcoat'},
-                {position:{x:1,y:1},name:'Trenchcoat'},
-                {position:{x:1,y:2},name:'Trenchcoat'},
             ],reinforce:[
             ],assaultReinforce:[
                 {position:{x:0,y:0},name:'Trenchcoat',turn:6},
@@ -8611,7 +8722,23 @@ types={
             ],ally:[
             ],
         },{
-            level:['Bent 5'],class:0,world:-1,
+            level:['2-Crushed 7'],class:0,world:-2,
+            name:'Trenchcoat',
+            player:{position:[[{x:3,y:1}],[{x:3,y:1},{x:4,y:1}]]},
+            enemy:[
+                {position:{x:0,y:0},name:'Trenchcoat'},
+                {position:{x:1,y:1},name:'Trenchcoat'},
+                {position:{x:1,y:2},name:'Trenchcoat'},
+                {position:{x:0,y:1},name:'Trenchcoat Gunner'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:0,y:0},name:'Trenchcoat',turn:6},
+                {position:{x:1,y:2},name:'Trenchcoat',turn:6},
+                {position:{x:0,y:1},name:'Trenchcoat Gunner',turn:7},
+            ],ally:[
+            ],
+        },{
+            level:['Bent 5'],class:0,world:-2,
             name:'Goon',
             player:{position:[[{x:2,y:1}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[
@@ -8636,7 +8763,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Rectangular 5'],class:0,world:-1,
+            level:['Rectangular 5'],class:0,world:-2,
             name:'Fungal Duck',
             player:{position:[[{x:2,y:1}],[{x:1,y:0},{x:2,y:0}]]},
             enemy:[
@@ -8657,7 +8784,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Crushed 4'],class:0,world:-1,
+            level:['Crushed 4'],class:0,world:-2,
             name:'Orb Walker',
             player:{position:[[{x:3,y:1}],[{x:2,y:0},{x:3,y:2}]]},
             enemy:[
@@ -8671,6 +8798,17 @@ types={
             ],
         },{
             level:['Star 5'],class:0,world:-1,
+            name:'Robbery Revenge',
+            player:{position:[[{x:1,y:2}],[{x:0,y:1},{x:1,y:3}]]},
+            enemy:[
+                {position:{x:3,y:1},name:'Pointy'},
+                {position:{x:2,y:2},name:'Romeo'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
+            level:['Star 5'],class:0,world:-2,
             name:'Robbery',
             player:{position:[[{x:1,y:2}],[{x:0,y:1},{x:1,y:3}]]},
             enemy:[
@@ -8681,7 +8819,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 3'],class:0,world:-1,
+            level:['Basic 3'],class:0,world:-2,
             name:'Billy Beatup',
             player:{position:[[{x:0,y:0}],[{x:1,y:0},{x:0,y:1}]]},
             enemy:[
@@ -8691,7 +8829,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Crushed 7'],class:0,world:-1,
+            level:['Crushed 7'],class:0,world:-2,
             name:'Monkey Gangster',
             player:{position:[[{x:3,y:2}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[
@@ -9864,6 +10002,7 @@ When they are hit, their armor decreases by 1.`,
         {name:'Elite Dummy',desc:'You Cannot Gain Dexterity'},
         {name:'Hunterbob',desc:'Deal 4 Less Damage to Ducks'},
         {name:'Mob Doctor',desc:'Taking More Than 10 Damage Gives You 2 Poison'},
+        {name:'Crook',desc:'Enemies Gain Double Strength'},
 
         //mark mod
     ],deckmode:[
