@@ -320,6 +320,7 @@ class eventManager{
                 !(this.listing.event[a]==342&&(this.battle.nodeManager.world!=1||this.battle.currency.money[this.player]<25))&&
                 !(this.listing.event[a]==343&&(this.battle.nodeManager.world!=2||userCombatant.base.life<3))&&
                 !(this.listing.event[a]==344&&(this.battle.nodeManager.world!=2||userCombatant.base.life<5))&&
+                !(this.listing.event[a]==345&&this.battle.nodeManager.world!=0)&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -4274,10 +4275,10 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             tempPage=1
                         }else if(this.page==3&&a==0){
                             transition.scene='battle'
-                            this.battle.setupBattle(types.encounter[findName('Trenchcoat',types.encounter)])
+                            /*this.battle.setupBattle(types.encounter[findName('Trenchcoat',types.encounter)])
                             this.battle.turnManager.loadEnemyTurnsMove()
-                            this.battle.turnManager.loadEnemyTurnsMove()
-                            //this.battle.setupBattle(types.encounter[findName('Trenchcoat Surrounded',types.encounter)])
+                            this.battle.turnManager.loadEnemyTurnsMove()*/
+                            this.battle.setupBattle(types.encounter[findName('Trenchcoat Surrounded',types.encounter)])
                         }
                     break
                     case 303:
@@ -4880,11 +4881,27 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.harmMax(userCombatant,2)
                         }else if(this.page==2&&a==0){
                             transition.scene='battle'
-                            this.battle.setupBattle(types.encounter[findName('Sniper Outpost',types.encounter)])
-                            this.battle.combatantManager.allEffect(1,[0.6])
+                            this.battle.setupBattle(types.encounter[findName('Starved Sniper Outpost',types.encounter)])
+                            //this.battle.combatantManager.allEffect(1,[0.6])
                         }else if(this.page==2&&a==1){
                             this.battle.addCurrency(200,this.player)
                             this.harmMax(userCombatant,2)
+                        }
+                    break
+                    case 345:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Rest Max HP',types.relic)]}]])
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (1)`,types.encounter)])
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Shop Max HP',types.relic)]}]])
+                            transition.scene='battle'
+                            this.battle.setupBattle(types.encounter[findName(`Ducky's Chocolate Experience (2)`,types.encounter)])
+                        }else if(this.page==1&&a==0){
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Edition Add Currency',types.relic)]}]])
                         }
                     break
                     

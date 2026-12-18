@@ -3564,7 +3564,7 @@ Nothing hard for you, right?"`,
             },
         ],
     },{
-        name:'Friendly Duck',id:105,list:-1,
+        name:'Friendly Duck',id:105,list:0,
         pages:[
             {
                 desc:
@@ -10729,7 +10729,7 @@ As soon as you see the door, you don't look back.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Experience`,id:301,list:0,
+        name:`Ducky's Chocolate Crimes`,id:301,list:-1,
         pages:[
             {
                 desc:
@@ -12310,7 +12310,7 @@ As for the price, all of your bits will do!"`,
             },
         ],
     },{
-        name:'Bowler Duck',id:341,list:0,
+        name:'Bowler Duck',id:341,list:-1,
         pages:[
             {
                 desc:
@@ -12455,7 +12455,7 @@ When you do so, you play right into their hands.`,
                 desc:
 `Some time later, you hear that the rebels have managed to
 take the trenches, with some casualties. The tower remains,
-but the men inside are low on supplies. Maybe now?`,
+but the men inside are out of ammunition. Maybe now?`,
                 option:['Attack the Tower','Wait Them Out','Do Nothing'],
                 optionDesc:['Start Fight','Gain 200 Currency, Lose 2 Max Health',''],
                 link:[-2,3,4],
@@ -12470,6 +12470,43 @@ You collect some prisoners, but lose time.`,
                 desc:
 `You don't think an assault on the tower can succeed.
 Better to preserve your life for elsewhere.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:`Ducky's Chocolate Experience`,id:345,list:0,
+        pages:[
+            {
+                desc:
+`You see two ducks, each dressed in strange clothing,
+having an argument. Each claims he came up with some
+idea first, about a chocolate experience.`,
+                option:['Help Ducky Donka','Help Ducky McDuff',`Don't`],
+                optionDesc:['Start Fight, Gain a Relic - Ducky Donka Ticket','Start Fight, Gain a Relic - Ducky McDuff Ticket',''],
+                link:[-2,-2,1],
+            },{
+                desc:
+`You choose not to take a side in so frivolous
+a dispute as the one the ducks are having.
+Before you leave, though, you notice that
+Ducky Donka is a little distracted...`,
+                option:['Steal a Ticket','Leave'],
+                optionDesc:['Gain a Relic - Golden Ticket',''],
+                link:[2,3],
+            },{
+                desc:
+`Your thoughts get the better of you, and as
+the ducks keep arguing and square off to fight,
+you grab a golden ticket from Donka's pocket.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You have enough decency to leave him be.
+Those ducks can figure their dispute out.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],

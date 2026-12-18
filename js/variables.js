@@ -302,6 +302,8 @@ types={
         {name:'Elite Dummy',life:160,behavior:28,spec:[18],move:{type:0,speed:0},attack:[{type:21,effect:[]},{type:68,effect:[]}],description:`No proven training effect`},
         {name:'Mob Doctor',life:72,behavior:1,spec:[1],move:{type:0,speed:1},attack:[{type:548,effect:[4]},{type:549,effect:[5,1]}],description:`Plague doctor`},
         {name:'Crook',life:44,behavior:3,spec:[0],move:{type:0,speed:1},attack:[{type:3,effect:[9]},{type:32,effect:[6,1,'Hurt']},{type:550,effect:[1,1]}],description:`Got a little extra violent`},
+        {name:'Starved Sniper',life:99,behavior:10,spec:[0],move:{type:0,speed:1},attack:[{type:1,effect:[7]},{type:10,effect:[8]},{type:21,effect:[]}],description:`You can't help but feel bad`},
+        {name:'Starved Shotgunner',life:131,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:1,effect:[10]},{type:365,effect:[7,2]}],description:`Years of academy training wasted`},
         //mark enemy
 
         {name:'Prisoner Informant',life:28,behavior:1,spec:[22],move:{type:0,speed:1},attack:[{type:96,effect:[5]},{type:97,effect:[5]},{type:4,effect:[10]}],description:`Whose side is he on?`},
@@ -4590,6 +4592,22 @@ types={
             ],ally:[
             ],
         },{
+            level:['Split Induction 7'],class:0,world:-2,
+            name:'Starved Sniper Outpost',
+            player:{position:[[{x:1,y:2}],[{x:1,y:1},{x:2,y:3}]]},
+            enemy:[
+                {position:{x:4,y:1},name:'Starved Sniper'},
+                {position:{x:5,y:3},name:'Starved Sniper'},
+                {position:{x:3,y:2},name:'Starved Shotgunner'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:3,y:0},name:'Starved Shotgunner',turn:6},
+                {position:{x:5,y:4},name:'Starved Shotgunner',turn:6},
+                {position:{x:1,y:0},name:'Starved Sniper',turn:10},
+                {position:{x:3,y:4},name:'Starved Sniper',turn:10},
+            ],ally:[
+            ],
+        },{
             level:['Basic 7'],class:0,world:-1,
             name:'Testing',
             player:{position:[[{x:3,y:3}],[{x:2,y:3},{x:3,y:2}]]},
@@ -4600,7 +4618,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 3'],class:0,world:-2,
+            level:['Basic 3'],class:0,world:-1,
             name:'Bowler Duck',
             player:{position:[[{x:0,y:0}],[{x:0,y:1},{x:1,y:0}]]},
             enemy:[
@@ -4644,7 +4662,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['2-Crushed 7'],class:0,world:-1,
+            level:['2-Crushed 7'],class:0,world:-2,
             name:'Trenchcoat Surrounded',
             player:{position:[[{x:3,y:1}],[{x:3,y:1},{x:2,y:1}]]},
             enemy:[
@@ -6473,7 +6491,7 @@ types={
                 {position:{x:1,y:2},name:'Ducky McDuff'},
             ],
         },{
-            level:['Dual Induction 3'],class:0,world:-2,
+            level:['Dual Induction 3'],class:0,world:-1,
             name:`Ducky's Chocolate Experience (3)`,
             player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[
@@ -10003,6 +10021,8 @@ When they are hit, their armor decreases by 1.`,
         {name:'Hunterbob',desc:'Deal 4 Less Damage to Ducks'},
         {name:'Mob Doctor',desc:'Taking More Than 10 Damage Gives You 2 Poison'},
         {name:'Crook',desc:'Enemies Gain Double Strength'},
+        {name:'Starved Sniper',desc:'Enemies Never Do Nothing'},
+        {name:'Starved Shotgunner',desc:'Enemies With a N in Their Name Get 3 Dexterity'},
 
         //mark mod
     ],deckmode:[

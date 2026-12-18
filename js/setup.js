@@ -91,8 +91,8 @@ function setup(){
             player(0).anim.direction=-30*/
 
             /*variants.mod=true
-            for(let a=0,la=1;a<la;a++){
-                current.modManager.addMod(284+a)
+            for(let a=0,la=2;a<la;a++){
+                current.modManager.addMod(285+a)
             }*/
 
             /*for(let a=0,la=1;a<la;a++){

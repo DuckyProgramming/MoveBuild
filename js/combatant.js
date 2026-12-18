@@ -848,6 +848,9 @@ class combatant{
             if(this.battle.modded(276)){
                 this.statusEffect('Control',1)
             }
+            if(this.battle.modded(286)&&(this.name.includes('N')||this.name.includes('n'))){
+                this.statusEffect('Dexterity',3)
+            }
         }
         //if(this.name.includes('Duck')){
         if(this.spec.includes(31)){
@@ -1625,7 +1628,7 @@ class combatant{
                             case 'Dimension Wanderer':
                                 this.subAttackTypeSwitch([[2,300,300,[1.5]],[2,297,297,[1,2]],[2,298,298,[1,2]],[2,299,299,[1,2]]])
                             break
-                            case 'Management Shotgunner':
+                            case 'Management Shotgunner': case 'Starved Shotgunner':
                                 this.spec.push(7)
                                 this.statusEffect('Armor',10)
                             break
@@ -1858,6 +1861,10 @@ class combatant{
                                 this.subAttackTypeSwitch([[0,3,7,[]]])
                                 this.subAttackTypeSwitch([[0,550,551,[]]])
                             break
+                            case 'Starved Sniper':
+                                this.behavior=0
+                                this.removeAttack(21)
+                            break
                             //mark diff
                             //mark 24/31
                         }
@@ -1945,6 +1952,9 @@ class combatant{
                     }
                 }
             }
+        }
+        if(this.battle.modded(285)&&this.team==0&&this.attack.some(attack=>attack.type==21)&&this.attack.some(attack=>attack.type!=21)){
+            this.attack=this.attack.filter(attack=>attack.type!=21)
         }
     /*}
     alwaysBuff(){*/

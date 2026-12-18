@@ -16354,7 +16354,7 @@ combatant.prototype.display=function(){
                     this.layer.ellipse(0,-48,16,42)
                     this.layer.ellipse(0,-81,33,33)
                 }
-                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Riot Police'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='MMIS Agent'||this.name=='HVM Contractor')&&this.trigger.display.visor&&lcos(this.anim.direction)<=0){
+                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Riot Police'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='MMIS Agent'||this.name=='HVM Contractor'||this.name=='Starved Sniper'||this.name=='Starved Shotgunner')&&this.trigger.display.visor&&lcos(this.anim.direction)<=0){
                     this.layer.noStroke()
                     this.layer.fill(...this.color.visor,this.fade*this.fades.visor/2)
                     this.layer.rect(lsin(this.anim.direction)*18,-78,20*lcos(this.anim.direction),6)
@@ -16605,7 +16605,7 @@ combatant.prototype.display=function(){
                                 this.graphics.arms[g].middle.x*0.7+this.graphics.arms[g].bottom.x*0.3,this.graphics.arms[g].middle.y*0.7+this.graphics.arms[g].bottom.y*0.3,
                                 this.graphics.arms[g].middle.x*0.3+this.graphics.arms[g].bottom.x*0.7,this.graphics.arms[g].middle.y*0.3+this.graphics.arms[g].bottom.y*0.7)
                         }
-                        if(this.name=='Management Shotgunner'&&this.trigger.display.armor){
+                        if((this.name=='Management Shotgunner'||this.name=='Starved Shotgunner')&&this.trigger.display.armor){
                             this.layer.stroke(this.flashColor(this.color.armor)[0],this.flashColor(this.color.armor)[1],this.flashColor(this.color.armor)[2],this.fade*this.fades.armor)
                             this.layer.strokeWeight(4)
                             this.layer.line(
@@ -16846,7 +16846,7 @@ combatant.prototype.display=function(){
                     this.layer.fill(this.flashColor(this.color.badge)[0],this.flashColor(this.color.badge)[1],this.flashColor(this.color.badge)[2],this.fade*this.fades.badge)
                     this.layer.ellipse(lsin(this.anim.direction-36)*6,-57,4*lcos(this.anim.direction-36),4)
                 }
-                if(this.name=='Management Shotgunner'&&this.trigger.display.badge&&lcos(this.anim.direction+36)>0){
+                if((this.name=='Management Shotgunner'||this.name=='Starved Shotgunner')&&this.trigger.display.badge&&lcos(this.anim.direction+36)>0){
                     this.layer.noStroke()
                     this.layer.fill(this.flashColor(this.color.badge[0])[0],this.flashColor(this.color.badge[0])[1],this.flashColor(this.color.badge[0])[2],this.fade*this.fades.badge)
                     this.layer.ellipse(lsin(this.anim.direction+36)*6,-57,5*lcos(this.anim.direction+36),5)
@@ -16914,7 +16914,7 @@ combatant.prototype.display=function(){
                         }
                     }
                 }
-                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Riot Police'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant')&&this.trigger.display.belt){
+                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Riot Police'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='Starved Sniper'||this.name=='Starved Shotgunner')&&this.trigger.display.belt){
                     this.layer.noStroke()
                     this.layer.fill(...this.flashColor(this.color.belt),this.fade*this.fades.belt)
                     for(let a=0,la=8;a<la;a++){
@@ -17187,7 +17187,7 @@ combatant.prototype.display=function(){
                                 this.graphics.arms[g].middle.x*0.7+this.graphics.arms[g].bottom.x*0.3,this.graphics.arms[g].middle.y*0.7+this.graphics.arms[g].bottom.y*0.3,
                                 this.graphics.arms[g].middle.x*0.3+this.graphics.arms[g].bottom.x*0.7,this.graphics.arms[g].middle.y*0.3+this.graphics.arms[g].bottom.y*0.7)
                         }
-                        if(this.name=='Management Shotgunner'&&this.trigger.display.armor){
+                        if((this.name=='Management Shotgunner'||this.name=='Starved Shotgunner')&&this.trigger.display.armor){
                             this.layer.stroke(this.flashColor(this.color.armor)[0],this.flashColor(this.color.armor)[1],this.flashColor(this.color.armor)[2],this.fade*this.fades.armor)
                             this.layer.strokeWeight(4)
                             this.layer.line(
@@ -17463,7 +17463,7 @@ combatant.prototype.display=function(){
                                 this.graphics.arms[g].middle.x*0.7+this.graphics.arms[g].bottom.x*0.3,this.graphics.arms[g].middle.y*0.7+this.graphics.arms[g].bottom.y*0.3,
                                 this.graphics.arms[g].middle.x*0.3+this.graphics.arms[g].bottom.x*0.7,this.graphics.arms[g].middle.y*0.3+this.graphics.arms[g].bottom.y*0.7)
                         }
-                        if(this.name=='Management Shotgunner'&&this.trigger.display.armor){
+                        if((this.name=='Management Shotgunner'||this.name=='Starved Shotgunner')&&this.trigger.display.armor){
                             this.layer.stroke(this.flashColor(this.color.armor)[0],this.flashColor(this.color.armor)[1],this.flashColor(this.color.armor)[2],this.fade*this.fades.armor)
                             this.layer.strokeWeight(4)
                             this.layer.line(
@@ -17769,7 +17769,7 @@ combatant.prototype.display=function(){
                                     this.graphics.arms[g].middle.x*0.7+this.graphics.arms[g].bottom.x*0.3,this.graphics.arms[g].middle.y*0.7+this.graphics.arms[g].bottom.y*0.3,
                                     this.graphics.arms[g].middle.x*0.3+this.graphics.arms[g].bottom.x*0.7,this.graphics.arms[g].middle.y*0.3+this.graphics.arms[g].bottom.y*0.7)
                             }
-                            if(this.name=='Management Shotgunner'&&this.trigger.display.armor){
+                            if((this.name=='Management Shotgunner'||this.name=='Starved Shotgunner')&&this.trigger.display.armor){
                                 this.layer.stroke(this.flashColor(this.color.armor)[0],this.flashColor(this.color.armor)[1],this.flashColor(this.color.armor)[2],this.fade*this.fades.armor)
                                 this.layer.strokeWeight(4)
                                 this.layer.line(
@@ -17809,7 +17809,7 @@ combatant.prototype.display=function(){
                                     this.graphics.arms[g].middle.x*0.7+this.graphics.arms[g].bottom.x*0.3,this.graphics.arms[g].middle.y*0.7+this.graphics.arms[g].bottom.y*0.3,
                                     this.graphics.arms[g].middle.x*0.3+this.graphics.arms[g].bottom.x*0.7,this.graphics.arms[g].middle.y*0.3+this.graphics.arms[g].bottom.y*0.7)
                             }
-                            if(this.name=='Management Shotgunner'&&this.trigger.display.armor){
+                            if((this.name=='Management Shotgunner'||this.name=='Starved Shotgunner')&&this.trigger.display.armor){
                                 this.layer.stroke(this.flashColor(this.color.armor)[0],this.flashColor(this.color.armor)[1],this.flashColor(this.color.armor)[2],this.fade*this.fades.armor)
                                 this.layer.strokeWeight(4)
                                 this.layer.line(
@@ -17834,7 +17834,20 @@ combatant.prototype.display=function(){
                                 this.layer.line(lsin(this.spin.eye[g]+this.anim.head)*14-(g*2-1)*lcos(this.spin.eye[g]+this.anim.head)*this.anim.eye[g]*2,this.parts.eyeLevel-0.5,lsin(this.spin.eye[g]+this.anim.head)*14+(g*2-1)*lcos(this.spin.eye[g]+this.anim.head)*this.anim.eye[g]*2,this.parts.eyeLevel+this.anim.eye[g]*2-0.5)
                             }
                         }
-                        if(this.name!='Councilman'&&this.name!='Nil'&&this.name!='Vengeful'&&this.name!='Avant Guard'&&this.name!='Dimension Wanderer'&&this.trigger.display.eye[g]){
+                        if(this.name=='Starved Sniper'||this.name=='Starved Shotgunner'){
+                            this.layer.noStroke()
+                            this.layer.fill(...this.color.eye.back,this.fade*this.fades.eye[g])
+                            this.layer.arc(
+                                lsin(this.spin.eye[g]+this.anim.direction)*13-(g*2-1)*lcos(this.spin.eye[g]+this.anim.direction)*this.anim.eye[g]*2,this.parts.eyeLevel,
+                                (2.5-this.anim.eye[g]*1.5)*constrain(lcos(this.spin.eye[g]+this.anim.direction)*5,0,1),(2.5-this.anim.eye[g]*1.5)*constrain(lcos(this.spin.eye[g]+this.anim.direction)*5,0,1),
+                                -45+g*90,135+g*90
+                            )
+                            this.layer.arc(
+                                lsin(this.spin.eye[g]+this.anim.direction)*13-(g*2-1)*lcos(this.spin.eye[g]+this.anim.direction)*this.anim.eye[g]*2,this.parts.eyeLevel,
+                                (2.5-this.anim.eye[g]*1.5)*constrain(lcos(this.spin.eye[g]+this.anim.direction)*5,0,1),(2.5-this.anim.eye[g]*1.5)*constrain(lcos(this.spin.eye[g]+this.anim.direction)*5,0,1),
+                                -45+g*90,135+g*90
+                            )
+                        }else if(this.name!='Councilman'&&this.name!='Nil'&&this.name!='Vengeful'&&this.name!='Avant Guard'&&this.name!='Dimension Wanderer'&&this.trigger.display.eye[g]){
                             this.minorDisplayGeneral(3,g)
                         }
                         if(this.name=='Legacy'&&g==0){
@@ -18110,12 +18123,12 @@ combatant.prototype.display=function(){
                     this.layer.line(-15,-90,15,-90)
                     this.layer.rect(0,-97,16,14,1)
                 }
-                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Gas Man'||this.name=='Riot Police'||this.name=='Coffee Commander'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='MMIS Agent'||this.name=='HVM Contractor')&&this.trigger.display.helmet){
+                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Gas Man'||this.name=='Riot Police'||this.name=='Coffee Commander'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='MMIS Agent'||this.name=='HVM Contractor'||this.name=='Starved Sniper'||this.name=='Starved Shotgunner')&&this.trigger.display.helmet){
                     this.layer.noStroke()
                     this.layer.fill(this.color.helmet[0],this.color.helmet[1],this.color.helmet[2],this.fade*this.fades.helmet)
                     this.layer.arc(0,-81,36,36,-180,0)
                 }
-                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Gas Man'||this.name=='Riot Police'||this.name=='Coffee Commander'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='MMIS Agent'||this.name=='HVM Contractor')&&this.trigger.display.visor&&lcos(this.anim.direction)>0){
+                if((this.name=='Management Soldier'||this.name=='Management Special Forces'||this.name=='Management Sniper'||this.name=='Walker Driver'||this.name=='Gas Man'||this.name=='Riot Police'||this.name=='Coffee Commander'||this.name=='Management Shotgunner'||this.name=='Walker Driver Informant'||this.name=='MMIS Agent'||this.name=='HVM Contractor'||this.name=='Starved Sniper'||this.name=='Starved Shotgunner')&&this.trigger.display.visor&&lcos(this.anim.direction)>0){
                     this.layer.noStroke()
                     this.layer.fill(...this.color.visor,this.fade*this.fades.visor/2)
                     this.layer.rect(lsin(this.anim.direction)*18,-78,20*lcos(this.anim.direction),6)
@@ -18141,7 +18154,7 @@ combatant.prototype.display=function(){
                         this.layer.rect(lsin(this.anim.direction)*18,-80,18*lcos(this.anim.direction),3)
                     }
                 }
-                if(this.name=='Management Sniper'&&this.trigger.display.monocle&&lcos(this.anim.direction-18)>0){
+                if((this.name=='Management Sniper'||this.name=='Starved Sniper')&&this.trigger.display.monocle&&lcos(this.anim.direction-18)>0){
                     this.layer.noStroke()
                     this.layer.fill(this.color.monocle[0],this.color.monocle[1],this.color.monocle[2],this.fade*this.fades.monocle/2)
                     this.layer.ellipse(lsin(this.anim.direction-18)*18,-78,8*lcos(this.anim.direction-18),8)

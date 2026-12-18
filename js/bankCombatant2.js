@@ -4921,6 +4921,39 @@ combatant.prototype.setupGraphics=function(direction){
                     this.trigger.display.headband=true
                     this.trigger.display.tie=true
                 break
+                case 'Starved Sniper':
+                    this.color={skin:{head:[230,230,180],body:[125,140,135],legs:[95,115,115],arms:[115,225,165]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.belt=[30,25,0]
+                    this.color.helmet=[80,90,95]
+                    this.color.visor=[240,230,65]
+                    this.color.monocle=[150,255,150]
+                    this.fades.belt=1
+                    this.fades.helmet=1
+                    this.fades.visor=1
+                    this.fades.monocle=1
+                    this.trigger.display.belt=true
+                    this.trigger.display.helmet=true
+                    this.trigger.display.visor=true
+                    this.trigger.display.monocle=true
+                break
+                case 'Starved Shotgunner':
+                    this.color={skin:{head:[230,230,180],body:[95,105,95],legs:[65,85,65],arms:[85,135,85]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
+                    this.color.belt=[30,25,0]
+                    this.color.helmet=[80,85,90]
+                    this.color.visor=[45,85,45]
+                    this.color.armor=[40,50,40]
+                    this.color.badge=[[180,190,220],[60,150,60]]
+                    this.fades.belt=1
+                    this.fades.helmet=1
+                    this.fades.visor=1
+                    this.fades.armor=1
+                    this.fades.badge=1
+                    this.trigger.display.belt=true
+                    this.trigger.display.helmet=true
+                    this.trigger.display.visor=true
+                    this.trigger.display.armor=true
+                    this.trigger.display.badge=true
+                break
                 default:
                     this.color={skin:{head:[240,220,180],body:[95,95,95],legs:[90,90,90],arms:[100,100,100]},eye:{back:[0,0,0],front:[0,0,0],glow:[255,255,255]},mouth:{in:[200,100,100],out:[0,0,0]}}
                 break
