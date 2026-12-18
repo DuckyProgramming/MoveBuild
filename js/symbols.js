@@ -12724,6 +12724,18 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.strokeWeight(1)
             layer.rect(0,0,3.75,5,1)
         break
+        case 1143:
+            layer.fill(125,fade)
+            layer.stroke(100,fade)
+            layer.strokeWeight(1)
+            layer.rect(0,0,4.5,6,1)
+            layer.noStroke()
+            layer.fill(75,fade)
+            layer.rect(-5,0,2)
+            layer.rect(-8,0,2)
+            layer.rect(-11,0,2)
+            layer.rect(-14,0,2)
+        break
 
     }
     //mark s
@@ -21767,6 +21779,18 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.vertex(6,4.5)
             layer.endShape()
         break
+        case 206:
+            layer.stroke(100,255,100,fade)
+            layer.strokeWeight(1)
+            layer.beginShape()
+            for(let a=0,la=16;a<la;a++){
+                layer.vertex(lsin(360*a/la)*(10-a%2*5),lcos(360*a/la)*(10-a%2*5))
+            }
+            for(let a=0,la=16;a<la;a++){
+                layer.vertex(lsin(360*a/la)*(16-a%2*9),lcos(360*a/la)*(16-a%2*9))
+            }
+            layer.endShape(CLOSE)
+        break
         //mark g
     }
     layer.pop()
@@ -21973,4 +21997,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 203-Golden Paper Ball
 204-Pick
 205-Vigor
+206-Stun Explosion
 */

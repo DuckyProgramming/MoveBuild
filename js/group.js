@@ -5233,6 +5233,10 @@ class group{
                                 list[list.length-1].additionalSpec.push(4)
                             }
                         break
+                        case 4:
+                            list[list.length-1].setCost(2,[0])
+                            list[list.length-1].nonCalc=false
+                        break
                     }
                 }
             }
@@ -5255,6 +5259,10 @@ class group{
                                 list[list.length-1].spec.push(4)
                                 list[list.length-1].additionalSpec.push(4)
                             }
+                        break
+                        case 4:
+                            list[list.length-1].setCost(2,[0])
+                            list[list.length-1].nonCalc=false
                         break
                     }
                 }

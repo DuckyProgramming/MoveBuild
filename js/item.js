@@ -1018,23 +1018,6 @@ class item{
                     displaySymbol(this.layer,0,8,6,0,0.8,this.fade)
                     displaySymbol(this.layer,0,-8,7,0,0.8,this.fade)
                 break
-                case 'Rare Discover':
-                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
-                    displaySymbol(this.layer,0,-5,114,0,0.8,this.fade)
-                    displaySymbol(this.layer,0,5,85,0,0.6,this.fade)
-                break
-                case 'Pain Discard Pull':
-                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
-                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
-                    displaySymbol(this.layer,-8,0,125,0,0.8,this.fade)
-                    displaySymbol(this.layer,8,0,2,0,0.6,this.fade)
-                    this.layer.fill(0)
-                    this.layer.textSize(10)
-                    this.layer.text('-4',8,0)
-                break
-                case 'Nails Tile':
-                    displaySymbol(this.layer,0,0,202,0,0.8,this.fade)
-                break
                 case '1 Anti-Control':
                     displaySymbol(this.layer,0,0,93,0,2.25,this.fade)
                     this.layer.fill(0)
@@ -1147,6 +1130,222 @@ class item{
                     this.layer.fill(0)
                     this.layer.textSize(10)
                     this.layer.text('10',0,0)
+                break
+                case '1 Splash Stun':
+                    displaySymbol(this.layer,0,0,206,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,0)
+                break
+                case '3 Weak/3 Vulnerable/3 Frail':
+                    displaySymbol(this.layer,-12,0,24,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,0,26,0,0.8,this.fade)
+                    displaySymbol(this.layer,12,0,25,0,0.8,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-12,0)
+                    this.layer.text('3',0,0)
+                    this.layer.text('3',12,0)
+                break
+                case 'Free Deck Pull':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,124,0,0.8,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,9,0,-1,0,0.8,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,8,0,9,0,1,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('0',variants.mtg?9:8,0)
+                break
+                case 'Move 6':
+                    displaySymbol(this.layer,-6,0,20,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('6',11,0)
+                break
+                case 'Exhaust Any':
+                    displaySymbol(this.layer,0,-4,8,0,1,this.fade)
+                    displaySymbol(this.layer,0,-4,16,0,0.4,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('?',0,12)
+                break
+                case 'Discover 3 Colorless':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,57,0,2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Discover 3 Attacks':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,1.2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Discover 3 Defenses':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,19,0,1.2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Discover 3 Movements':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,20,-90,1.2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Discover 3 Powers':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,21,0,1.2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Discover 3 Skills':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,123,0,1.2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Draw 1 For 5 Turns':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,6,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.text('5',8,-2)
+                break
+                case '3 Energy/3 Cards':
+                    displaySymbol(this.layer,-8,0,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,0.8,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('3',8,0)
+                break
+                case '3 Mana/3 Cards':
+                    displayMtgManaSymbol(this.layer,-8,0,6,0,0.64,this.fade,-1,[])
+                    displaySymbol(this.layer,8,0,8,0,0.8,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('3',8,0)
+                break
+                case 'Retain Hand 2':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,49,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('2',0,0)
+                break
+                case '9 Mortal':
+                    displaySymbol(this.layer,0,0,177,0,2,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('9',0,0)
+                break
+                case '1 Energy For 5 Turns':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,8,6,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.text('5',8,-2)
+                break
+                case '1 Mana For 5 Turns':
+                    displayMtgManaSymbol(this.layer,-8,0,6,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,8,6,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.text('5',8,-2)
+                break
+                case 'Discard to Draw 5':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,6,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('5',8,0)
+                break
+                case 'Triple Damage':
+                    displaySymbol(this.layer,0,2,157,0,1.5,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,0)
+                break
+                case 'Discover 3 Rares':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,85,0,0.9,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case '15 Block For 2 Turns':
+                    displaySymbol(this.layer,-9,0,27,0,0.8,this.fade)
+                    displaySymbol(this.layer,9,0,74,0,0.8,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('15',-9,0)
+                    this.layer.text('15',9,0)
+                break
+                case 'Strength Per Attack':
+                    displaySymbol(this.layer,0,0,11,0,1.2,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,1,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,0)
+                break
+                case '4 Strength in 3 Turns/4 Dexterity in 3 Turns':
+                    displaySymbol(this.layer,-7,-3,145,0,1.75,this.fade)
+                    displaySymbol(this.layer,7,-3,146,0,1.75,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-7,-3)
+                    this.layer.text('4',7,-3)
                 break
 
                 //mark b
@@ -1336,6 +1535,50 @@ class item{
                 case 'Heal All':
                     displaySymbol(this.layer,-8,0,2,0,0.6,this.fade)
                     displaySymbol(this.layer,8,0,10,0,0.4,this.fade)
+                break
+                case 'Rare Discover':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,-5,114,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,5,85,0,0.6,this.fade)
+                break
+                case 'Pain Discard Pull':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,125,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,2,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('-4',8,0)
+                break
+                case 'Nails Tile':
+                    displaySymbol(this.layer,0,0,202,0,0.8,this.fade)
+                break
+                case 'Pain Draw Pull':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,126,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,2,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('-4',8,0)
+                break
+                case 'Pain Exhaust Pull':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,127,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,2,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('-4',8,0)
+                break
+                case 'Pain Deck Pull':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,124,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,0,2,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('-4',8,0)
                 break
 
                 //mark p

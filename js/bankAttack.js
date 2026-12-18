@@ -2252,7 +2252,7 @@ attack.prototype.update=function(){
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
         case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482: case 12502:
-        case 12532: case 12533:
+        case 12532: case 12533: case 12583:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -2817,6 +2817,7 @@ attack.prototype.update=function(){
         case 9036: case 9184: case 9622: case 9665: case 9858: case 10293: case 10308: case 11024: case 11026:
         case 11048: case 11059: case 11091: case 11113: case 11133: case 11156: case 11241: case 11773: case 11878:
         case 11969: case 11970: case 12003: case 12055: case 12066: case 12089: case 12407: case 12455: case 12457:
+        case 12584:
             //mark 9
             if(
                 this.type==1288&&this.relPos[1]!=0||
@@ -15200,7 +15201,7 @@ attack.prototype.update=function(){
             }
         break
         case 9037: case 9038: case 9039: case 9041: case 9042: case 9043: case 9044: case 9045: case 9046: case 9047:
-        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344:
+        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344: case 12582:
             if(this.timer==1){
                 this.userCombatant.startAnimation(15)
             }
@@ -15266,6 +15267,10 @@ attack.prototype.update=function(){
                         this.battle.particleManager.particles.push(new particle(this.battle.layer,this.targetTile.position.x,this.targetTile.position.y,10,[10]))
                         this.battle.combatantManager.areaAbstract(0,[this.effect[0],this.user,0],this.targetTile.tilePosition,[0],[0,1],false,0)
                         this.battle.combatantManager.areaAbstract(2,['Shock',this.effect[1]],this.targetTile.tilePosition,[0],[0,1],false,0)
+                    break
+                    case 12582:
+                        this.battle.particleManager.particles.push(new particle(this.battle.layer,this.targetTile.position.x,this.targetTile.position.y,307,[10]))
+                        this.battle.combatantManager.areaAbstract(2,['Stun',this.effect[0]],this.targetTile.tilePosition,[0],[0,1],false,0)
                     break
                     default:
                         this.battle.particleManager.particles.push(new particle(this.battle.layer,this.targetTile.position.x,this.targetTile.position.y,10,[10]))

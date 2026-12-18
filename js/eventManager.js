@@ -4534,7 +4534,8 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.cardManagers[this.player].deck.add(findName('Sickly',types.card),0,constants.playerNumber+2)
                         }else if(this.page==0&&a==1){
                             for(let b=0,lb=this.battle.itemManager.items[this.player].length;b<lb;b++){
-                                this.battle.itemManager.addItem(findName('Duck Pills',types.item),this.player)
+                                //this.battle.itemManager.addItem(findName('Duck Pills',types.item),this.player)
+                                this.battle.itemManager.addItem(findName(['Red Duck Pill','Blue Duck Pill','Anaglyph Duck Pill','Purple Duck Pill'][floor(random(0,4))],types.item),this.player)
                             }
                         }else if(this.page==0&&a==2){
                             transition.scene='battle'

@@ -224,6 +224,8 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
                     [new overlay(this.layer,this.battle,0,3,[3])],//new card to hand, savelast
                     [new overlay(this.layer,this.battle,0,2,[7,1,1])],//transform and upgrade number cards, no return
+                    [new overlay(this.layer,this.battle,0,2,[141])],//bring in deck card as free, no return
+                    //11,27
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

@@ -1,16 +1,5 @@
 CS 171 [ENDSIEG ULTIMATE]
 
-lasting candy
-split cartomancer
-
-item numbers aren't right
-
 20 event items
-down other items as well
-
-new item - merge 3 weak, 3 vulnerable, 3 frail
-new item - stun grenade - stun everybody
-
-update diseased duck - split duck pills, now there are 4 different pill types
 
 

@@ -356,7 +356,7 @@ class attack{
             case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
-            case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577:
+            case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -464,7 +464,7 @@ class attack{
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
-            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566:
+            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566: case 12582:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -39562,6 +39562,11 @@ class attack{
                             this.battle.addSpecificEnergy(2,this.player,0)
                         }
                     break
+                    case 12583:
+                        this.targetCombatant.statusEffect('Weak',this.effect[0])
+                        this.targetCombatant.statusEffect('Vulnerable',this.effect[1])
+                        this.targetCombatant.statusEffect('Frail',this.effect[2])
+                    break
 
                 }
                 //mark 8
@@ -40062,6 +40067,9 @@ class attack{
                     case 12457:
                         this.targetCombatant.statusEffect('No Damage Turn',this.effect[0])
                         this.userManager.draw(this.effect[1])
+                    break
+                    case 12584:
+                        this.targetCombatant.statusEffect('Mortal',this.effect[0])
                     break
 
                 }

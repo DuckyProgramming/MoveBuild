@@ -12867,6 +12867,9 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12579: string+=`Gain ${effect[0]!=1?effect[0]:``}X Vigil`; break
         case 12580: string+=`Gain ${effect[0]} Temporary\nDexterity\nDraw ${effect[1]} Card${pl(effect[1])}\nGain ${effect[2]} Metal`; break
         case 12581: string+=`Gain ${effect[0]} Dexterity\nDraw ${effect[1]} Card${pl(effect[1])}\nPut a Card in Hand\nOn Top of Draw Pile`; break
+        case 12582: string+=`Apply ${effect[0]} Splash Stun\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
+        case 12583: string+=`Apply ${effect[0]} Weak\nApply ${effect[1]} Vulnerable\nApply ${effect[2]} Frail`; break
+        case 12584: string+=`Apply ${effect[0]} Mortal`; break
 
         //mark p
         //mark q

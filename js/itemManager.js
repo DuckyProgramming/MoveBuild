@@ -815,7 +815,7 @@ class itemManager{
             case 137:
                 this.battle.overlayManager.overlays[10][player].active=true
                 for(let a=0,la=3*effectiveness;a<la;a++){
-                    this.battle.overlayManager.overlays[10][player].activate([0,[1,0],57,[0],[]])
+                    this.battle.overlayManager.overlays[10][player].activate([0,[1,0],57,[],[]])
                 }
             break
             case 138:
@@ -881,6 +881,117 @@ class itemManager{
             break
             case 152:
                 userCombatant.statusEffect('Counter All',10*effectiveness)
+            break
+            case 153:
+                this.battle.cardManagers[player].hand.selfCall(6,[12582,[effectiveness],1,[8,1,2]])
+            break
+            case 154:
+                this.battle.cardManagers[player].hand.selfCall(6,[12583,[3*effectiveness,3*effectiveness,3*effectiveness],11,[2,1,3]])
+            break
+            case 155:
+                this.battle.overlayManager.overlays[216][player].active=true
+                this.battle.overlayManager.overlays[216][player].activate()
+            break
+            case 156:
+                this.battle.cardManagers[player].hand.selfCall(6,[3,[1],3,[1,1,6]])
+            break
+            case 157:
+                this.battle.cardManagers[player].hand.exhaustAny()
+            break
+            case 158:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[1,0],57,[0],[]])
+                }
+            break
+            case 159:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[0],[[1,1]]])
+                }
+            break
+            case 160:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[0],[[1,2]]])
+                }
+            break
+            case 161:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[0],[[1,3]]])
+                }
+            break
+            case 162:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[0],[[1,4]]])
+                }
+            break
+            case 163:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[0],[[1,11]]])
+                }
+            break
+            case 164:
+                this.battle.cardManagers[player].draw(effectiveness)
+                userCombatant.statusEffect('Temporary Draw',effectiveness)
+                userCombatant.statusEffect('Temporary Draw Next Turn',effectiveness)
+                userCombatant.statusEffect('Temporary Draw in 2 Turns',effectiveness)
+                userCombatant.statusEffect('Temporary Draw in 3 Turns',effectiveness)
+            break
+            case 165:
+                this.battle.addEnergy(3*effectiveness,player)
+                this.battle.cardManagers[player].draw(3*effectiveness)
+            break
+            case 166:
+                this.battle.addSpecificEnergy(3*effectiveness,player,6)
+                this.battle.cardManagers[player].draw(3*effectiveness)
+            break
+            case 167:
+                userCombatant.statusEffect('Retain Hand',2*effectiveness)
+            break
+            case 168:
+                this.battle.cardManagers[player].hand.selfCall(6,[12584,[9*effectiveness],11,[2,1,3]])
+            break
+            case 169:
+                this.battle.addSpecificEnergy(effectiveness,player,6)
+                userCombatant.statusEffect('Energy Next Turn',effectiveness)
+                userCombatant.statusEffect('Energy in 2 Turns',effectiveness)
+                userCombatant.statusEffect('Energy in 3 Turns',effectiveness)
+                userCombatant.statusEffect('Energy in 4 Turns',effectiveness)
+            break
+            case 170:
+                this.battle.addSpecificEnergy(effectiveness,player,6)
+                userCombatant.statusEffect('(E) Next Turn',effectiveness)
+                userCombatant.statusEffect('(E) in 2 Turns',effectiveness)
+                userCombatant.statusEffect('(E) in 3 Turns',effectiveness)
+                userCombatant.statusEffect('(E) in 4 Turns',effectiveness)
+            break
+            case 171:
+                this.battle.cardManagers[player].discard.send(this.battle.cardManagers[player].reserve.cards,0,-1,15)
+                this.battle.cardManagers[player].draw(5*effectiveness)
+            break
+            case 172:
+                userCombatant.statusEffect('Triple Damage',effectiveness)
+            break
+            case 173:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,2],57,[0],[]])
+                }
+            break
+            case 174:
+                userCombatant.addBlock(15*effectiveness)
+                userCombatant.statusEffect('Block Next Turn',15*effectiveness)
+            break
+            case 175:
+                userCombatant.statusEffect('Strength',effectiveness*this.battle.cardManagers[player].hand.numberAbstract(4,[[1]]))
+            break
+            case 176:
+                userCombatant.statusEffect('Strength in 3 Turns',4*effectiveness)
+                userCombatant.statusEffect('Dexterity in 3 Turns',4*effectiveness)
             break
 
             //mark p
@@ -1052,6 +1163,21 @@ class itemManager{
             break
             case 1038:
                 userCombatant.heal(userCombatant.base.life*effectiveness)
+            break
+            case 1039:
+                this.battle.overlayManager.overlays[8][player].active=true
+                this.battle.overlayManager.overlays[8][player].activate()
+                userCombatant.loseHealth(4*effectiveness)
+            break
+            case 1040:
+                this.battle.overlayManager.overlays[19][player].active=true
+                this.battle.overlayManager.overlays[19][player].activate()
+                userCombatant.loseHealth(4*effectiveness)
+            break
+            case 1041:
+                this.battle.overlayManager.overlays[40][player].active=true
+                this.battle.overlayManager.overlays[40][player].activate()
+                userCombatant.loseHealth(4*effectiveness)
             break
         }
         this.tempEffectiveness[player]=holdTempEffectiveness

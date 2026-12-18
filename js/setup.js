@@ -37,6 +37,7 @@ function setup(){
         current.setupBattle(types.encounter[1])
         //current.setupBattle(types.encounter[findName('Testing',types.encounter)])
 
+
             /*stage.scene='histogram'
             graphics.test=8*/
 
@@ -97,7 +98,7 @@ function setup(){
 
             /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(739+a,0)
+                quickRelic(741+a,0)
             }*/
             //current.overlayManager.closeAll()
 

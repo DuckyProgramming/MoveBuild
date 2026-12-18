@@ -113,6 +113,7 @@ class relicManager{
                 case 569: case 625: case 626: case 634: case 638: case 639: case 645: case 646: case 647: case 648:
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
                 case 712: case 713: case 714: case 716: case 717: case 718: case 724: case 730: case 734: case 736:
+                case 741:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -1041,6 +1042,10 @@ class relicManager{
                 this.battle.overlayManager.overlays[119][player].activate([])
                 this.battle.overlayManager.overlays[119][player].args[1]=4
             break
+            case 740:
+                this.battle.overlayManager.overlays[3][player].active=true
+                this.battle.overlayManager.overlays[3][player].activate([0,3,6])
+            break
 
             //mark a
         }
@@ -1240,7 +1245,7 @@ class relicManager{
                     this.battle.cardManagers[player].randomEffect(0,2,[0])
                 }
             break
-            case 215:
+            case 215: case 740:
                 this.battle.cardManagers[player].deck.removeAbstract(4,[constants.playerNumber+4])
             break
             case 216:

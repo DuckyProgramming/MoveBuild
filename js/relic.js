@@ -1641,6 +1641,7 @@ class relic{
                 case 'Random Arcana':
                     displaySymbol(this.layer,0,0,8,0,1.2,this.fade)
                     displaySymbol(this.layer,0,0,99,0,1,this.fade)
+                    displaySymbol(this.layer,0,0,64,0,1,this.fade)
                 break
                 case 'Free Common':
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
@@ -5569,6 +5570,19 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('4',0,0)
                 break
+                case 'Arcana':
+                    displaySymbol(this.layer,0,0,8,0,1.2,this.fade)
+                    displaySymbol(this.layer,0,0,99,0,1,this.fade)
+                break
+                case '3 Reward Power':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,4,17,0,0.3,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,21,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(8)
+                    this.layer.text('3',-8,-3)
+                break
 
                 //mark p
             }
@@ -5609,7 +5623,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%8}/8`,0,-16)
                     break
-                    case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash': case '3 Attack 6 Block':
+                    case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash': case '3 Attack 6 Block': case '3 Reward Power':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%3}/3`,0,-16)
