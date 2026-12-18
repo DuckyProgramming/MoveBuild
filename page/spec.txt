@@ -1,7 +1,15 @@
-most recent CS number used - 158
+most recent CS number used - 169
 most recent spec number used - 93
 
 total cards [standard] - 10000
 protocol for overruns - transfer cards from disband to invalid, using checkUnnecessary to find them
     it is also allowed to remove cards and exempt them from checkUnnecessary, typically because they follow an old specification
     example: "add a" instead of "add 1"
+
+total events [standard] - 160
+
+total relics [standard] - 400 (80/80/80/80/80), 80 event
+
+total items [standard] - 100 (40/40/20), 20 event
+
+total encounters [standard] - 200 (64/64/64/8), 40 event

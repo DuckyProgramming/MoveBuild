@@ -8733,7 +8733,7 @@ You make it out safely, but lose many of your belongings.`,
             },
         ],
     },{
-        name:'The Traitor',id:253,list:0,
+        name:'The Traitor',id:253,list:-1,
         pages:[
             {
                 desc:
@@ -9028,7 +9028,7 @@ Your heart is pounding, but you are otherwise unscathed.`,
 "I can take possession of something you don't need,
 for a good price," he offers. "Other than that,
 I don't have anything to sell, except for this extremely
-rare relic preserved over several centuries...`,
+rare relic preserved over several centuries..."`,
                 option:['Sell','Sell','Buy','Decline'],
                 optionDesc:['','','Lose 400 Currency',''],
                 link:[1,1,3,2],
@@ -10729,7 +10729,7 @@ As soon as you see the door, you don't look back.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Crimes`,id:301,list:-1,
+        name:`Ducky's Chocolate Experience`,id:301,list:0,
         pages:[
             {
                 desc:
@@ -12476,7 +12476,7 @@ Better to preserve your life for elsewhere.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Experience`,id:345,list:0,
+        name:`Ducky's Chocolate Crimes`,id:345,list:-1,
         pages:[
             {
                 desc:
@@ -12507,6 +12507,34 @@ you grab a golden ticket from Donka's pocket.`,
                 desc:
 `You have enough decency to leave him be.
 Those ducks can figure their dispute out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Relic Trader',id:346,list:0,
+        pages:[
+            {
+                desc:
+`A shadowy figure is... just standing there. He faces you.
+"Whattaya got?" the man inquires as he flares open his cloak.
+Inside, you see all manner of relics, immense riches.`,
+                option:['Trade','Trade','Trade','Decline'],
+                optionDesc:['','','','Lose 4 Health'],
+                link:[1,1,1,2],
+            },{
+                desc:
+`You swap a relic, causing him to snicker.
+"I like that deal" he hisses and disappears.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you move to decline, he speedily slaps you.
+Before you can strike back, he's vanished back into
+the night. You are left somewhat stunned.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],

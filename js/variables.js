@@ -6423,7 +6423,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Traitor 5'],class:0,world:-2,
+            level:['Traitor 5'],class:0,world:-1,
             name:'Traitor Event',
             player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
             enemy:[
@@ -6491,7 +6491,7 @@ types={
                 {position:{x:1,y:2},name:'Ducky McDuff'},
             ],
         },{
-            level:['Dual Induction 3'],class:0,world:-1,
+            level:['Dual Induction 3'],class:0,world:-2,
             name:`Ducky's Chocolate Experience (3)`,
             player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[

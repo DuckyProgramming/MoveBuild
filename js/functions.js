@@ -4192,6 +4192,7 @@ Event: ${types.encounter.filter(enc=>enc.world==-2).length}
 	//this is scuffed, as -h rewriter and -h eternal judge are counted in total but not normally
 	//meanwhile, admiral-manager and asshole are 2 fights that i counted under specials above as an exception but aren't part of total
 	//Specials:${manager.listing.static[3][4].length}/${goal[3][4]}
+	//types.encounter.filter(enc=>enc.world==-2).forEach(a=>print(a.name))
 }
 function outEncounterOld(){
 	//this uses the old numbers and shouldn't be relied upon

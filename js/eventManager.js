@@ -321,6 +321,7 @@ class eventManager{
                 !(this.listing.event[a]==343&&(this.battle.nodeManager.world!=2||userCombatant.base.life<3))&&
                 !(this.listing.event[a]==344&&(this.battle.nodeManager.world!=2||userCombatant.base.life<5))&&
                 !(this.listing.event[a]==345&&this.battle.nodeManager.world!=0)&&
+                !(this.listing.event[a]==346&&this.battle.relicManager.total[this.player]<5)&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -707,6 +708,13 @@ It's time to finish this.`
                     }
                     this.pages[0].optionDesc[a]=`Encounter - ${types.event[this.selection[a]].name}`
                 }
+            break
+            case 346:
+                this.selection=[this.battle.relicManager.getRandomRelic(this.player,3)]
+                this.selection[1]=this.battle.relicManager.makeRelicSelection(this.selection[0].map(relic=>constrain(types.relic[relic].rarity,0,4)))
+                this.pages[0].optionDesc[0]=`Lose Relic - ${types.relic[this.selection[0][0]].name}, Gain a Relic - ${types.relic[this.selection[1][0]].name}`
+                this.pages[0].optionDesc[1]=`Lose Relic - ${types.relic[this.selection[0][1]].name}, Gain a Relic - ${types.relic[this.selection[1][1]].name}`
+                this.pages[0].optionDesc[2]=`Lose Relic - ${types.relic[this.selection[0][2]].name}, Gain a Relic - ${types.relic[this.selection[1][2]].name}`
             break
         }
     }
@@ -4902,6 +4910,14 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }else if(this.page==1&&a==0){
                             this.battle.overlayManager.overlays[0][this.player].active=true
                             this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Edition Add Currency',types.relic)]}]])
+                        }
+                    break
+                    case 346:
+                        if(this.page==0&&(a==0||a==1||a==2)){
+                            this.battle.relicManager.loseRelic(this.selection[0][a],this.player)
+                            this.battle.relicManager.addRelic(this.selection[1][a],this.player)
+                        }else if(this.page==0&&a==3){
+                            this.harm(userCombatant,4)
                         }
                     break
                     
