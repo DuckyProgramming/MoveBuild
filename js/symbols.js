@@ -12706,6 +12706,24 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.fill(0,150,255,fade)
             layer.triangle(0,6,-3,-3,3,-3)
         break
+        case 1142:
+            layer.fill(140,120,160,fade)
+            layer.stroke(120,100,140,fade)
+            layer.strokeWeight(1)
+            regPoly(layer,0,0,8,3.5,3.5,0)
+            layer.stroke(0,fade)
+            layer.strokeWeight(1)
+            layer.noFill()
+            layer.ellipse(0,0,10)
+            layer.line(-8/3,-2/3,-4/3,2/3)
+            layer.line(-8/3,2/3,-4/3,-2/3)
+            layer.line(8/3,-2/3,4/3,2/3)
+            layer.line(8/3,2/3,4/3,-2/3)
+            layer.fill(125,fade)
+            layer.stroke(100,fade)
+            layer.strokeWeight(1)
+            layer.rect(0,0,3.75,5,1)
+        break
 
     }
     //mark s
@@ -20150,9 +20168,11 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.line(3,-3,8,-5)
         break
         case 36:
-            layer.fill(150)
+            //layer.fill(150)
+            layer.fill(150,fade)
             layer.triangle(0,-10,-3,4,3,4)
-            layer.fill(100,60,20)
+            //layer.fill(100,60,20)
+            layer.fill(100,60,20,fade)
             layer.rect(0,6,3,4)
         break
         case 37:
@@ -21743,7 +21763,7 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.vertex(1.875,-0.25)
             layer.vertex(4.125,-5.25)
             layer.vertex(5.25,1.5)
-            layer.vertex(10.5,1.125)
+            layer.vertex(10.5,1.5)
             layer.vertex(6,4.5)
             layer.endShape()
         break

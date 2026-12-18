@@ -12859,6 +12859,14 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12571: string+=`Upgrade Your Hand\nDraw ${effect[0]} Card${pl(effect[0])}`; break
         case 12572: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[1],4)} Health`; break
         case 12573: string+=`Upgrade All\nSkills in Hand\nDraw ${effect[0]} Skill${pl(effect[0])}`; break
+        case 12574: string+=`Push 1 Tile\nDraw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Temporary\nStrength`; break
+        case 12575: string+=`Take Another Turn\nDraw No Cards\nDuring it\nGain No ${variants.mtg?`Mana`:`Energy`}\nFor That Turn\nAdd ${effect[0]} Shiv${pl(effect[0])} to Hand\nAt the Start\nof That Turn`; break
+        case 12576: string+=`When a Construct Dies,\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12577: string+=`Deal ${this.calculateEffect(effect[0],2)} Damage\nIf X is More\nThan Base ${variants.mtg?`Mana`:`Energy`},\nDeals Double Damage`; break
+        case 12578: string+=`Gain ${effect[0]!=1?effect[0]:``}X Vigor`; break
+        case 12579: string+=`Gain ${effect[0]!=1?effect[0]:``}X Vigil`; break
+        case 12580: string+=`Gain ${effect[0]} Temporary\nDexterity\nDraw ${effect[1]} Card${pl(effect[1])}\nGain ${effect[2]} Metal`; break
+        case 12581: string+=`Gain ${effect[0]} Dexterity\nDraw ${effect[1]} Card${pl(effect[1])}\nPut a Card in Hand\nOn Top of Draw Pile`; break
 
         //mark p
         //mark q

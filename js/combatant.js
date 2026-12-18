@@ -114,7 +114,7 @@ constants.status={
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
         'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn','Armor Next Turn','Armor in 2 Turns','Armor in 3 Turns','Self Health Loss Skill Cost Down',
-        'Self Health Loss Double Damage','Single Attack Vulnerable',
+        'Self Health Loss Double Damage','Single Attack Vulnerable','Construct Death Draw',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -231,7 +231,7 @@ constants.status={
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
         2,2,2,0,2,0,2,2,2,0,//114
-        0,0,
+        0,0,0,
     ],
     /*
     0-none
@@ -357,7 +357,7 @@ constants.status={
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
         2,2,3,2,2,2,0,0,0,2,//114
-        2,0,
+        2,0,2,
     ]
     /*
     0-good
@@ -5839,9 +5839,11 @@ class combatant{
             break
             case 13:
                 if((this.battle.combatantManager.combatants[target].team>0?1:0)!=(this.team>0?1:0)){
-                    this.battle.combatantManager.combatants[target].orbTake(round(15*multi*playerMulti),-1)
+                    //this.battle.combatantManager.combatants[target].orbTake(round(15*multi*playerMulti),-1)
+                    this.battle.combatantManager.combatants[target].orbTake(round((12+this.status.main[670])*multi*playerMulti),-1)
                 }else{
-                    this.battle.combatantManager.combatants[target].addBlock(round(20*multi))
+                    //this.battle.combatantManager.combatants[target].addBlock(round(20*multi))
+                    this.battle.combatantManager.combatants[target].addBlock(round((16+this.status.main[822])*multi))
                 }
             break
             case 14:
@@ -5949,9 +5951,11 @@ class combatant{
             break
             case 13:
                 if((this.battle.combatantManager.combatants[target].team>0?1:0)!=(this.team>0?1:0)){
-                    this.battle.combatantManager.combatants[target].orbTake(round(8*multi*playerMulti),-1)
+                    //this.battle.combatantManager.combatants[target].orbTake(round(8*multi*playerMulti),-1)
+                    this.battle.combatantManager.combatants[target].orbTake(round((6+this.status.main[670])*multi*playerMulti),-1)
                 }else{
-                    this.battle.combatantManager.combatants[target].addBlock(round(10*multi))
+                    //this.battle.combatantManager.combatants[target].addBlock(round(10*multi))
+                    this.battle.combatantManager.combatants[target].addBlock(round((8+this.status.main[822])*multi))
                 }
             break
             case 14:
@@ -9709,6 +9713,10 @@ class combatant{
                         this.name=='Swap Wall'&&this.battle.cardManagers[this.team-1].hand.lastPlayed[0].name!='Use Teleporter\nSwap\nWall'
                     ){
                         this.battle.cardManagers[this.team-1].deAbstract(2,1,['Use\nConstruct'])
+                    }
+                    let builder=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.team-1)]
+                    if(builder.status.main[1142]>0){
+                        this.battle.cardManagers[this.team-1].draw(builder.status.main[1142])
                     }
                 }
             }

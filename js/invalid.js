@@ -11689,6 +11689,48 @@ types.invalid=[
                 {effect:[3],attack:7049,cost:[],target:[0],spec:[84],class:11},
             ],
         },
+    },{
+        name:'Crackle',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:41,cost:2,target:[0],spec:[2,11],class:11},
+            {effect:[2],attack:41,cost:2,target:[0],spec:[2,11],class:11},
+            {effect:[2],attack:41,cost:1,target:[0],spec:[2,11],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,4],
+            levels:[
+                {effect:[],attack:3975,cost:[2],target:[0],spec:[2,11],class:11},
+                {effect:[],attack:3976,cost:[2],target:[0],spec:[2,11],class:11},
+                {effect:[],attack:3977,cost:[2],target:[0],spec:[2,11],class:11},
+            ],
+        },
+    },{
+        name:'Convalescence',rarity:-1,list:-8,
+        levels:[
+            {effect:[4,1],attack:8493,cost:1,target:[0],spec:[],class:11},
+            {effect:[6,1],attack:8493,cost:1,target:[0],spec:[],class:11},
+            {effect:[8,1],attack:8493,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[3,1],attack:8493,cost:[1],target:[0],spec:[],class:11},
+                {effect:[4,1],attack:8493,cost:[1],target:[0],spec:[],class:11},
+                {effect:[5,1],attack:8493,cost:[1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Poke',rarity:-1,list:-8,
+        levels:[
+            {effect:[3,1],attack:496,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[5,1],attack:496,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[7,1],attack:496,cost:0,target:[2,1,1],spec:[],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[4,1],attack:496,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[5,2],attack:496,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[5,3],attack:496,cost:[],target:[2,1,1],spec:[],class:1},
+            ],
+        },
     },
 
     //mark er

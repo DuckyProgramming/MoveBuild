@@ -4592,6 +4592,16 @@ types={
             ],ally:[
             ],
         },{
+            level:['Basic 7'],class:0,world:-1,
+            name:'Testing',
+            player:{position:[[{x:3,y:3}],[{x:2,y:3},{x:3,y:2}]]},
+            enemy:[
+                {position:{x:2,y:2},name:'Duck'},
+            ],reinforce:[
+            ],assaultReinforce:[
+            ],ally:[
+            ],
+        },{
             level:['Split Induction 7'],class:0,world:-2,
             name:'Starved Sniper Outpost',
             player:{position:[[{x:1,y:2}],[{x:1,y:1},{x:2,y:3}]]},
@@ -4605,16 +4615,6 @@ types={
                 {position:{x:5,y:4},name:'Starved Shotgunner',turn:6},
                 {position:{x:1,y:0},name:'Starved Sniper',turn:10},
                 {position:{x:3,y:4},name:'Starved Sniper',turn:10},
-            ],ally:[
-            ],
-        },{
-            level:['Basic 7'],class:0,world:-1,
-            name:'Testing',
-            player:{position:[[{x:3,y:3}],[{x:2,y:3},{x:3,y:2}]]},
-            enemy:[
-                {position:{x:2,y:2},name:'Duck'},
-            ],reinforce:[
-            ],assaultReinforce:[
             ],ally:[
             ],
         },{
@@ -4662,7 +4662,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['2-Crushed 7'],class:0,world:-2,
+            level:['2-Crushed 7'],class:0,world:-1,
             name:'Trenchcoat Surrounded',
             player:{position:[[{x:3,y:1}],[{x:3,y:1},{x:2,y:1}]]},
             enemy:[
@@ -6423,7 +6423,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Traitor 5'],class:0,world:-1,
+            level:['Traitor 5'],class:0,world:-2,
             name:'Traitor Event',
             player:{position:[[{x:5,y:2}],[{x:5,y:2},{x:5,y:1}]]},
             enemy:[
@@ -6491,7 +6491,7 @@ types={
                 {position:{x:1,y:2},name:'Ducky McDuff'},
             ],
         },{
-            level:['Dual Induction 3'],class:0,world:-2,
+            level:['Dual Induction 3'],class:0,world:-1,
             name:`Ducky's Chocolate Experience (3)`,
             player:{position:[[{x:2,y:0}],[{x:2,y:1},{x:3,y:1}]]},
             enemy:[

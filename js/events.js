@@ -5217,7 +5217,7 @@ to having her as an ally eventually.`,
             },
         ],
     },{
-        name:'Short Stay',id:159,list:0,
+        name:'Short Stay',id:159,list:-1,
         pages:[
             {
                 desc:
@@ -8733,7 +8733,7 @@ You make it out safely, but lose many of your belongings.`,
             },
         ],
     },{
-        name:'The Traitor',id:253,list:-1,
+        name:'The Traitor',id:253,list:0,
         pages:[
             {
                 desc:
@@ -10729,7 +10729,7 @@ As soon as you see the door, you don't look back.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Experience`,id:301,list:0,
+        name:`Ducky's Chocolate Crimes`,id:301,list:-1,
         pages:[
             {
                 desc:
@@ -12476,7 +12476,7 @@ Better to preserve your life for elsewhere.`,
             },
         ],
     },{
-        name:`Ducky's Chocolate Crimes`,id:345,list:-1,
+        name:`Ducky's Chocolate Experience`,id:345,list:0,
         pages:[
             {
                 desc:

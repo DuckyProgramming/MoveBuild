@@ -5304,6 +5304,9 @@ class card{
             let colorDetail=0
             let target=[]
             let cost=0
+            if(this.falsed==undefined){
+                this.false=={trigger:false,name:this.name,attack:this.attack,effect:this.effect,spec:this.spec,rarity:this.rarity,list:this.list,class:this.class,reality:this.reality,colorDetail:this.colorDetail,target:this.target,cost:this.cost}
+            }
             if(this.falsed.trigger){
                 name=this.falsed.name
                 attack=this.falsed.attack

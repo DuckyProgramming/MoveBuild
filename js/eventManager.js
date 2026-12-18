@@ -3624,7 +3624,10 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         if(this.page==0&&a==0){
                             this.battle.addCurrency(200,this.player)
                             transition.scene='battle'
-                            this.battle.setupBattle(types.encounter[findName(`Traitor - ${types.combatant[this.selection].name}`,types.encounter)])
+                            let composite=JSON.parse(JSON.stringify(types.encounter[findName(`Traitor Event`,types.encounter)]))
+                            composite.enemy[0].name=types.combatant[this.selection].name
+                            this.battle.setupBattle(composite)
+                            //this.battle.setupBattle(types.encounter[findName(`Traitor - ${types.combatant[this.selection].name}`,types.encounter)])
                         }else if(this.page==0&&a==1){
                             this.battle.loseCurrency(50,this.player)
                             this.battle.overlayManager.overlays[3][this.player].active=true
