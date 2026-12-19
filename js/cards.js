@@ -3678,15 +3678,15 @@ types.card=[
     },{
         name:'Suplex',rarity:1,list:1,
         levels:[
-            {effect:[11],attack:5029,cost:4,target:[2,1,1],spec:[0,11],class:1},
-            {effect:[17],attack:5029,cost:4,target:[2,1,1],spec:[0,11],class:1},
-            {effect:[21],attack:5029,cost:4,target:[2,1,1],spec:[0,11],class:1},
+            {effect:[12],attack:5029,cost:4,target:[2,1,1],spec:[0,11],class:1},
+            {effect:[18],attack:5029,cost:4,target:[2,1,1],spec:[0,11],class:1},
+            {effect:[22],attack:5029,cost:4,target:[2,1,1],spec:[0,11],class:1},
         ],mtg:{
             rarity:1,list:1,color:[3],
             levels:[
-                {effect:[11],attack:5029,cost:[4],target:[2,1,1],spec:[0,11],class:1},
-                {effect:[17],attack:5029,cost:[4],target:[2,1,1],spec:[0,11],class:1},
-                {effect:[21],attack:5029,cost:[4],target:[2,1,1],spec:[0,11],class:1},
+                {effect:[12],attack:5029,cost:[4],target:[2,1,1],spec:[0,11],class:1},
+                {effect:[18],attack:5029,cost:[4],target:[2,1,1],spec:[0,11],class:1},
+                {effect:[22],attack:5029,cost:[4],target:[2,1,1],spec:[0,11],class:1},
             ],
         },
     },{
@@ -11472,20 +11472,6 @@ types.card=[
                 {effect:[4],attack:11598,cost:[13],target:[2,1,1],spec:[0],class:1},
                 {effect:[6],attack:11598,cost:[13],target:[2,1,1],spec:[0],class:1},
                 {effect:[8],attack:11598,cost:[13],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Doorman',rarity:0,list:4,
-        levels:[
-            {effect:[1,1],attack:11663,cost:1,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:11663,cost:0,target:[0],spec:[],class:11},
-            {effect:[1,1],attack:11663,cost:0,target:[0],spec:[2],class:11},
-        ],mtg:{
-            rarity:0,list:4,color:[3],
-            levels:[
-                {effect:[1,1],attack:11663,cost:[3],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:11663,cost:[],target:[0],spec:[],class:11},
-                {effect:[1,1],attack:11663,cost:[],target:[0],spec:[2],class:11},
             ],
         },
     },{
@@ -23732,20 +23718,6 @@ types.card=[
                 {effect:[2000,1,4,4,4],attack:8866,cost:[1,5,-1],target:[2,1,3],spec:[1],class:11},
                 {effect:[2000,1,6,6,6],attack:8866,cost:[1,5,-1],target:[2,1,3],spec:[1],class:11},
                 {effect:[2000,1,8,8,8],attack:8866,cost:[1,5,-1],target:[2,1,3],spec:[1],class:11},
-            ],
-        },
-    },{
-        name:'Unbox',rarity:1,list:10,
-        levels:[
-            {effect:[8,1],attack:8922,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[12,1],attack:8922,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[15,1],attack:8922,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:1,list:10,color:[3,4],
-            levels:[
-                {effect:[13,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
-                {effect:[19,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
-                {effect:[24,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },{
@@ -44684,20 +44656,6 @@ types.card=[
                 {effect:[15,15,15],attack:9516,cost:[13,-1,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[22,22,22],attack:9516,cost:[13,-1,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[27,27,27],attack:9516,cost:[13,-1,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Duck\nJump',rarity:1,list:19,
-        levels:[
-            {effect:[1,1],attack:9517,cost:2,target:[0],spec:[1],class:11},
-            {effect:[1,2],attack:9517,cost:2,target:[0],spec:[1],class:11},
-            {effect:[1,3],attack:9517,cost:2,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:1,list:19,color:[2,4],
-            levels:[
-                {effect:[1],attack:9518,cost:[2,4,-1],target:[0],spec:[1],class:11},
-                {effect:[1],attack:9519,cost:[2,4,-1],target:[0],spec:[1],class:11},
-                {effect:[1],attack:9520,cost:[2,4,-1],target:[0],spec:[1],class:11},
             ],
         },
     },{
@@ -66731,48 +66689,6 @@ types.card=[
             ],
         },
     },{
-        name:'Sunny, Glowing\nSunlight',rarity:-8,list:0,
-        levels:[
-            {effect:[6,3,4],attack:8354,cost:3,target:[0],spec:[],class:9},
-            {effect:[9,3,5],attack:8354,cost:3,target:[0],spec:[],class:9},
-            {effect:[12,3,6],attack:8354,cost:3,target:[0],spec:[],class:9},
-        ],mtg:{
-            rarity:-8,list:0,color:[5],
-            levels:[
-                {effect:[6,3,4],attack:8354,cost:[5,-1,-1],target:[0],spec:[],class:9},
-                {effect:[9,3,5],attack:8354,cost:[5,-1,-1],target:[0],spec:[],class:9},
-                {effect:[12,3,6],attack:8354,cost:[5,-1,-1],target:[0],spec:[],class:9},
-            ],
-        },
-    },{
-        name:'Luna, Silent\nMoonlight',rarity:-8,list:0,
-        levels:[
-            {effect:[6,3,2],attack:3076,cost:3,target:[0],spec:[],class:9},
-            {effect:[9,3,3],attack:3076,cost:3,target:[0],spec:[],class:9},
-            {effect:[12,3,3],attack:3076,cost:3,target:[0],spec:[],class:9},
-        ],mtg:{
-            rarity:-8,list:0,color:[1],
-            levels:[
-                {effect:[6,2],attack:6243,cost:[1,-1,-1],target:[0],spec:[],class:9},
-                {effect:[9,3],attack:6243,cost:[1,-1,-1],target:[0],spec:[],class:9},
-                {effect:[12,3],attack:6243,cost:[1,-1,-1],target:[0],spec:[],class:9},
-            ],
-        },
-    },{
-        name:'Star, Showering\nStarlight',rarity:-8,list:0,
-        levels:[
-            {effect:[10,1,20,2],attack:3075,cost:3,target:[0],spec:[],class:9},
-            {effect:[15,1,30,3],attack:3075,cost:3,target:[0],spec:[],class:9},
-            {effect:[18,1,36,4],attack:3075,cost:3,target:[0],spec:[],class:9},
-        ],mtg:{
-            rarity:-8,list:0,color:[3],
-            levels:[
-                {effect:[10,1,20,2],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
-                {effect:[15,1,30,3],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
-                {effect:[18,1,36,4],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
-            ],
-        },
-    },{
         name:'Shade',rarity:-8,list:0,
         levels:[
             {effect:[22,1],attack:8981,cost:1,target:[0],spec:[],class:2},
@@ -66910,6 +66826,48 @@ types.card=[
                 {effect:[1,1],attack:12489,cost:[],target:[0],spec:[1],class:11},
                 {effect:[1,1,1],attack:12490,cost:[],target:[0],spec:[1],class:11},
                 {effect:[1,2,1],attack:12490,cost:[],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Sunny, Glowing\nSunlight',rarity:-8,list:0,
+        levels:[
+            {effect:[6,3,4],attack:8354,cost:3,target:[0],spec:[],class:9},
+            {effect:[9,3,6],attack:8354,cost:3,target:[0],spec:[],class:9},
+            {effect:[12,3,6],attack:8354,cost:3,target:[0],spec:[],class:9},
+        ],mtg:{
+            rarity:-8,list:0,color:[5],
+            levels:[
+                {effect:[6,3,4],attack:8354,cost:[5,-1,-1],target:[0],spec:[],class:9},
+                {effect:[9,3,6],attack:8354,cost:[5,-1,-1],target:[0],spec:[],class:9},
+                {effect:[12,3,6],attack:8354,cost:[5,-1,-1],target:[0],spec:[],class:9},
+            ],
+        },
+    },{
+        name:'Luna, Silent\nMoonlight',rarity:-8,list:0,
+        levels:[
+            {effect:[12,3,2],attack:3076,cost:3,target:[0],spec:[],class:9},
+            {effect:[18,3,3],attack:3076,cost:3,target:[0],spec:[],class:9},
+            {effect:[24,3,3],attack:3076,cost:3,target:[0],spec:[],class:9},
+        ],mtg:{
+            rarity:-8,list:0,color:[1],
+            levels:[
+                {effect:[12,2],attack:6243,cost:[1,-1,-1],target:[0],spec:[],class:9},
+                {effect:[18,3],attack:6243,cost:[1,-1,-1],target:[0],spec:[],class:9},
+                {effect:[14,3],attack:6243,cost:[1,-1,-1],target:[0],spec:[],class:9},
+            ],
+        },
+    },{
+        name:'Star, Showering\nStarlight',rarity:-8,list:0,
+        levels:[
+            {effect:[10,1,20,2],attack:3075,cost:3,target:[0],spec:[],class:9},
+            {effect:[15,1,30,3],attack:3075,cost:3,target:[0],spec:[],class:9},
+            {effect:[20,1,40,3],attack:3075,cost:3,target:[0],spec:[],class:9},
+        ],mtg:{
+            rarity:-8,list:0,color:[3],
+            levels:[
+                {effect:[10,1,20,2],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
+                {effect:[15,1,30,3],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
+                {effect:[20,1,40,3],attack:3075,cost:[3,-1,-1],target:[0],spec:[],class:9},
             ],
         },
     },

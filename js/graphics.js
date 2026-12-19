@@ -4061,6 +4061,16 @@ function generateSprite(layer,type,direction){
 			displayTrianglesBackMerge3D(layer,data.parts.kimono.main[0],direction,20,8.5,0.5,0.12,data.color.kimono.mainBack.start,mid95,1,0,0)
 			displayTrianglesBackMerge3D(layer,data.parts.kimono.main[1],direction,20,8.5,0.5,0.12,mid95,data.color.kimono.mainBack.end,1,0,0)
 		break
+		case 96:
+			controlSpin(data.parts.under.dress,direction,0)
+			displayTrianglesFront(layer,data.parts.under.dress,direction,44,17,0.5,0.75,data.color.under.dress,1)
+			displayTrianglesFront(layer,data.parts.under.dressTop,direction,21,10,0.5,3.5/23,data.color.under.dress,1)
+			layer.quad(-5,21,5,21,8.5,44,-8.5,44)
+		break
+		case 97:
+			displayTrianglesBack(layer,data.parts.under.dress,direction,44,17,0.5,0.75,data.color.under.dressBack,1)
+			displayTrianglesBack(layer,data.parts.under.dressTop,direction,21,10,0.5,3.5/23,data.color.under.dressBack,1)
+		break
 		
 	}
 	//mark s
@@ -4741,7 +4751,7 @@ function setupCombatantGraphics(type){
 			graphics.combatant.push({
 				spin:{tail:108},
 				sprites:{detail:15,genAmount:0,animDirection:0,temp:0,hair:{back:[],front:[],tail:[]},under:{dress:{back:[],front:[]},dressDamage:{back:[],front:[]}}},
-				parts:{under:{dress:[],dressDamage:[],dressAnti:[]}},
+				parts:{under:{dress:[],dressTop:[],dressDamage:[],dressAnti:[]}},
 				color:{
                     hair:{back:[15,0,30],front:[10,0,20],glow:[40,0,80]},
                     skin:{head:[45,0,90],body:[40,0,80],legs:[35,0,70],arms:[35,0,70]},
@@ -4755,12 +4765,16 @@ function setupCombatantGraphics(type){
 
 			data.parts.hair={
 				main:[
-					{spin:[165,195,180],height:72},
-                    {spin:[135,225,180],height:36},
+					//{spin:[165,195,180],height:72},
+                    //{spin:[135,225,180],height:36},
+					{spin:[156,204,180],height:36},
+                    {spin:[135,225,180],height:30},
 					/*{spin:[-135,0,-90],height:4},
 					{spin:[0,135,90],height:4},*/
-					{spin:[-60,0,-39],height:1},
-					{spin:[0,60,39],height:1},
+					/*{spin:[-60,0,-39],height:1},
+					{spin:[0,60,39],height:1},*/
+					{spin:[-60,0,-33],height:1},
+					{spin:[0,60,33],height:1},
 					{spin:[-135,-45,-99],height:4},
 					{spin:[45,135,99],height:4},
 					{spin:[-165,-75,-120],height:8},
@@ -4775,6 +4789,9 @@ function setupCombatantGraphics(type){
 			for(let g=0;g<12;g++){
 				data.parts.under.dress.push({spin:[-171+g*30,-159+g*30,-165+g*30],height:5})
 				data.parts.under.dress.push({spin:[-189+g*30,-171+g*30,-180+g*30],height:7})
+			}
+			for(let g=0;g<12;g++){
+				data.parts.under.dressTop.push({spin:[-180+g*30,-150+g*30,-165+g*30],height:-0.5})
 			}
 			if(options.damage){
 				for(let g=0;g<12;g++){
@@ -4806,13 +4823,15 @@ function setupCombatantGraphics(type){
 				setupLayer(data.sprites.under.dress.front[g])
 				data.sprites.under.dress.front[g].translate(75,0)
 				data.sprites.under.dress.front[g].scale(5)
-				generateSprite(data.sprites.under.dress.front[g],37,g*data.sprites.detail)
+				generateSprite(data.sprites.under.dress.front[g],96,g*data.sprites.detail)
+				//generateSprite(data.sprites.under.dress.front[g],37,g*data.sprites.detail)
 				//console.log('Generated S-UDF-'+(g+1))
 				data.sprites.under.dress.back.push(createGraphics(150,300))
 				setupLayer(data.sprites.under.dress.back[g])
 				data.sprites.under.dress.back[g].translate(75,0)
 				data.sprites.under.dress.back[g].scale(5)
-				generateSprite(data.sprites.under.dress.back[g],38,g*data.sprites.detail)
+				generateSprite(data.sprites.under.dress.back[g],97,g*data.sprites.detail)
+				//generateSprite(data.sprites.under.dress.back[g],38,g*data.sprites.detail)
 				//console.log('Generated S-UDB-'+(g+1))
 			}
 			if(options.damage){

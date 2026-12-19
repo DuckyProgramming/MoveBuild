@@ -90,10 +90,14 @@ class card{
             this.additionalSpec=additionalSpec
             this.additionalSpec=this.additionalSpec==undefined?[]:copyArray(additionalSpec)
             let doubles=[]
-            if(this.additionalSpec.includes(61)&&spec==undefined){
+            if(spec==undefined){
                 for(let a=0,la=this.additionalSpec.length;a<la;a++){
                     if(this.additionalSpec[a]==61){
-                        doubles++
+                        doubles.push(0)
+                    }else if(this.additionalSpec[a]==90){
+                        doubles.push(1)
+                    }else if(this.additionalSpec[a]==93){
+                        doubles.push(2)
                     }
                 }
             }
@@ -316,9 +320,19 @@ class card{
                     this.spec.splice(this.spec.indexOf(0),1)
                 }
             }
-            if(doubles>0){
-                for(let a=0,la=doubles;a<la;a++){
-                    this.doubleBoth()
+            if(doubles.length>0){
+                for(let a=0,la=doubles.length;a<la;a++){
+                    switch(doubles[a]){
+                        case 0:
+                            this.doubleBoth()
+                        break
+                        case 1:
+                            this.doubleEffect()
+                        break
+                        case 2:
+                            this.tripleEffect()
+                        break
+                    }
                 }
             }
         }catch(error){
@@ -1500,7 +1514,7 @@ class card{
                 userCombatant.statusEffect('Temporary Strength',this.effect[0])
                 this.exhaust=true
             break
-            case 8868: case 9675: case 12546:
+            case 8868: case 9675:
                 this.battle.cardManagers[this.player].drawAbstract(this.effect[1],0,0,[1])
             break
             case 9571: case 9572:
@@ -1586,6 +1600,9 @@ class card{
             case 12291:
                 userCombatant.statusEffect('Counter All',this.effect[1])
                 this.battle.cardManagers[this.player].draw(this.effect[2])
+            break
+            case 12546:
+                this.battle.cardManagers[this.player].drawAbstract(this.effect[1],0,0,[2])
             break
         }
     }

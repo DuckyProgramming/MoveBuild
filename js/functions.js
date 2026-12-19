@@ -18,6 +18,7 @@ checkSpawns: finds enemy names in encounters that are invalid
 checkUnusedEncounter: finds enemy names that don't have an encounter associated with them
 checkUnusedMod: finds enemy names that don't have a mod associated with them
 checkUnnecessary: finds cards with reused attack ids
+checkUnnecessaryDesc: finds cards with identical descriptions
 checkUnnecessarySpec: finds cards with reused attack ids and a spec
 checkZero: finds cards with 0 as an effect
 
@@ -3226,15 +3227,17 @@ function checkExists(start=-1,end=-1){
 		5,16,134,135,201,236,237,244,245,250,
 		447,465,466,467,468,487,974,986,987,1001,
 		1017,1281,1386,2163,2186,2187,2664,2776,2837,3214,
-		3333,3368,4063,4066,4067,4550,4554,4812,5014,7411,
-		7412,8549,8550,8599,8868,8960,//invalid push
+		3333,3368,4063,4066,4067,4550,4554,4812,5014,6720,
+		7411,7412,8549,8550,8599,8868,8960,//invalid push
 		62,//invalid enlighten
 		116,665,4180,4181,//invalid false surrender
+		148,//invalid ally sap (calculates effect on ally rather than self)
 		188,440,1239,1255,1841,2813,3201,3488,3579,//damage taken up/down
 		274,//break off, using a deprecated subcard
 		275,//invalid crescent
 		352,//ally pack, using deprecated subcards
 		423,//invalid unbalanced
+		489,//invalid shockwave animation
 		507,//invalid clawchain
 		526,//invalid charge soruce
 		531,532,//invalid severance
@@ -3248,6 +3251,7 @@ function checkExists(start=-1,end=-1){
 		779,//start off, using a deprecated subcard
 		792,//invalid conjure blade
 		830,//attack shard s3, using a deprecated subcard
+		840,10199,//invalid charge spray
 		853,//invalid energy recoil
 		865,4800,//invalid luminous
 		870,871,//invalid frenzy
@@ -3303,8 +3307,11 @@ function checkExists(start=-1,end=-1){
 		3551,//invalid artifice
 		3589,3590,3591,3678,3755,3756,3757,3764,3765,3882,
 		3615,4249,//invalid steamblast
-		3943,4190,//invalid mtg mergers
+		3622,//old singular duel animation
 		3662,//invalid recycling
+		3943,4190,//invalid mtg mergers
+		3998,//invalid focus light
+		4123,9978,//old astrology animations and calculations
 		4298,//invalid shooting echo
 		5020,5021,//trying tojunkyard cards
 		5547,//invalid academia
@@ -3319,6 +3326,7 @@ function checkExists(start=-1,end=-1){
 		6319,6320,//wine and miracle, using a deprecated subcard
 		6399,//invalid circle of silence
 		6417,6477,6487,6542,6552,6553,6554,6556,6564,7084,
+		6561,8942,8948,9232,9240,9241,9284,//old discus animations
 		7085,12242,12243,12278,12279,12283,12284,12285,//draw to hand
 		6899,12238,//invalid lunar veil
 		7048,//invalid disparition
@@ -3326,6 +3334,7 @@ function checkExists(start=-1,end=-1){
 		7169,//invalid revive the saint
 		7196,7197,7198,7199,7200,7201,7672,11937,12006,12100,
 		12111,12113,12114,//x = evolve
+		7240,7241,7242,7243,7407,10574,//invalid leaders
 		7268,//invalid big time
 		7627,//invalid unrefined
 		7690,//invalid landmark
@@ -3335,9 +3344,9 @@ function checkExists(start=-1,end=-1){
 		8540,//invalid luminescent pillar
 		8558,//invalid checkpoint charlie
 		8695,//invalid set sail
-		8942,8948,9232,9240,//old discus animations
 		9661,//invalid silverswivel
 		10960,10961,10962,10963,10964,10965,11793,11794,11795,//invalid spectrals
+		11078,11079,//invalid evening
 		12101,//invalid fresh off the burner
 		12150,//invalid virtuous circle
 
@@ -3970,6 +3979,17 @@ function checkUnnecessary(oracle=false,start=-99999,end=99999){
 		}
 	}else{
 		names.forEach(name=>print(name))
+	}
+}
+function checkUnnecessaryDesc(){
+	current.collectionManager.executeQuery()
+	let desc=[]
+	current.collectionManager.cards.back.forEach(card=>desc.push(card.getDesc()))
+	desc=desc.sort()
+	for(let a=0,la=desc.length-1;a<la;a++){
+		if(desc[a]==desc[a+1]){
+			print(desc[a])
+		}
 	}
 }
 function checkUnnecessarySpec(spec,start=-99999,end=99999){

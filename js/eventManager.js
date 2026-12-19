@@ -335,6 +335,8 @@ class eventManager{
                 !(this.listing.event[a]==357&&(this.battle.currency.money[this.player]<200||userCombatant.base.life<13))&&
                 !(this.listing.event[a]==359&&(userCombatant.life>userCombatant.base.life-10||userManager.deck.cards.filter(card=>!card.basic&&!card.spec.includes(80)).length<2))&&
                 !(this.listing.event[a]==360&&(this.battle.currency.money[this.player]<50||userCombatant.life>userCombatant.base.life-10||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==361&&this.battle.relicManager.total[this.player]<3)&&
+                !(this.listing.event[a]==362&&(userCombatant.base.life<2||userManager.deck.numberAbstract(9,[[1]])<2||userManager.deck.numberAbstract(9,[[2]])<2))&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -737,6 +739,11 @@ It's time to finish this.`
             case 360:
                 this.selection=this.battle.itemManager.getRandomItem(this.player)
                 this.pages[0].optionDesc[1]=this.pages[0].optionDesc[1].replace('$i',types.item[this.selection].name)
+            break
+            case 361:
+                this.selection=[this.battle.relicManager.getRandomRelicRarity(this.player,1,[0,1,2,3])[0],this.battle.relicManager.makeRelicSelection([3])[0]]
+                this.pages[0].optionDesc[0]=this.pages[0].optionDesc[0].replaceAll('$r',types.relic[this.selection[0]].name).replaceAll('$n',types.relic[this.selection[1]].name)
+                this.pages[0].optionDesc[1]=this.pages[0].optionDesc[1].replaceAll('$n',types.relic[this.selection[1]].name)
             break
         }
     }
@@ -5127,6 +5134,30 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.itemManager.loseItem(this.selection,this.player)
                             this.battle.overlayManager.overlays[174][this.player].active=true
                             this.battle.overlayManager.overlays[174][this.player].activate([])
+                        }
+                    break
+                    case 361:
+                        if(this.page==0&&a==0){
+                            this.battle.relicManager.loseRelic(this.selection[0],this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[this.selection[1]]}]])
+                        }else if(this.page==0&&a==1){
+                            this.battle.relicManager.loseRandomRelic(this.player)
+                            this.battle.overlayManager.overlays[0][this.player].active=true
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[this.selection[1]]}]])
+                        }
+                    break
+                    case 362:
+                        if(this.page==0&&a==0){
+                            this.battle.cardManagers[this.player].deck.deAbstract(7,1,[[1]])
+                            this.battle.cardManagers[this.player].deck.amalgamate(1)
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].deck.deAbstract(7,1,[[2]])
+                            this.battle.cardManagers[this.player].deck.amalgamate(2)
+                        }else if(this.page==0&&a==2){
+                            this.harmMax(userCombatant,1)
+                            this.battle.overlayManager.overlays[28][this.player].active=true
+                            this.battle.overlayManager.overlays[28][this.player].activate()
                         }
                     break
                     

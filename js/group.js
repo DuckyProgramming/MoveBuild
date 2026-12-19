@@ -1195,6 +1195,16 @@ class group{
         }
         return total
     }
+    amalgamate(cardClass){
+        for(let a=0,la=this.cards.length;a<la;a++){
+            if(this.cards[a].getBasic(cardClass)){
+                this.cards[a].doubleEffect()
+                this.cards[a].spec.push(90)
+                this.cards[a].additionalSpec.push(90)
+                return this.cards[a]
+            }
+        }
+    }
     colorNumber(){
         let colors=[]
         for(let a=0,la=this.cards.length;a<la;a++){

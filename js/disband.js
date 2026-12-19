@@ -18330,15 +18330,15 @@ types.disband=[
     },{
         name:'Crystalline\nMove',rarity:-1,list:-8,
         levels:[
-            {effect:[1,1],attack:5494,cost:2,target:[1,1,1],spec:[0],class:3},
-            {effect:[2,1],attack:5494,cost:2,target:[1,1,2],spec:[0],class:3},
-            {effect:[2,2],attack:5494,cost:2,target:[1,1,2],spec:[0],class:3},
+            {effect:[1,1,1],attack:5494,cost:2,target:[1,1,1],spec:[0],class:3},
+            {effect:[2,1,1],attack:5494,cost:2,target:[1,1,2],spec:[0],class:3},
+            {effect:[2,2,1],attack:5494,cost:2,target:[1,1,2],spec:[0],class:3},
         ],mtg:{
             rarity:-1,list:-8,color:[1],
             levels:[
-                {effect:[1,1],attack:5494,cost:[1,1,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1,1],attack:5494,cost:[1,1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1,1],attack:5494,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,1,1],attack:5494,cost:[1,1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,1,1],attack:5494,cost:[1,1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,1,1],attack:5494,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
             ],
         },
     },{
@@ -28114,20 +28114,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Failed\nDiscus',rarity:-1,list:-8,
-        levels:[
-            {effect:[10,1,1],attack:6561,cost:2,target:[2,1,3],spec:[0],class:1},
-            {effect:[15,2,1],attack:6561,cost:2,target:[2,1,3],spec:[0],class:1},
-            {effect:[16,2,2],attack:6561,cost:2,target:[2,1,3],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2,4],
-            levels:[
-                {effect:[7,1,1],attack:6561,cost:[12,-1],target:[2,1,3],spec:[0],class:1},
-                {effect:[10,2,1],attack:6561,cost:[12,-1],target:[2,1,3],spec:[0],class:1},
-                {effect:[12,2,2],attack:6561,cost:[12,-1],target:[2,1,3],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Fearful\nMeditation',rarity:-1,list:-8,
         levels:[
             {effect:[1,1],attack:9070,cost:1,target:[0],spec:[],class:11},
@@ -28923,20 +28909,6 @@ types.disband=[
                 {effect:[2],attack:9231,cost:[1,3,-1],target:[0],spec:[],class:4},
                 {effect:[3],attack:9231,cost:[1,3,-1],target:[0],spec:[],class:4},
                 {effect:[3],attack:9231,cost:[8,-1],target:[0],spec:[],class:4},
-            ],
-        },
-    },{
-        name:'Yin-Yang\nOrb',rarity:-1,list:-8,
-        levels:[
-            {effect:[12,1],attack:9241,cost:2,target:[2,1,3],spec:[0,1,2,54],class:1},
-            {effect:[16,1],attack:9241,cost:2,target:[2,1,3],spec:[0,1,2,54],class:1},
-            {effect:[20,1],attack:9241,cost:2,target:[2,1,3],spec:[0,1,2,54],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,3],
-            levels:[
-                {effect:[10,1],attack:9241,cost:[8,-1],target:[2,1,3],spec:[0,1,2,54],class:1},
-                {effect:[14,1],attack:9241,cost:[8,-1],target:[2,1,3],spec:[0,1,2,54],class:1},
-                {effect:[18,1],attack:9241,cost:[8,-1],target:[2,1,3],spec:[0,1,2,54],class:1},
             ],
         },
     },{
@@ -29889,20 +29861,6 @@ types.disband=[
                 {effect:[20],attack:353,cost:[-1,-1],target:[0],spec:[0],class:1},
                 {effect:[30],attack:353,cost:[-1,-1],target:[0],spec:[0],class:1},
                 {effect:[36],attack:353,cost:[-1,-1],target:[0],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Ally\nCap',rarity:-1,list:-8,
-        levels:[
-            {effect:[16,8],attack:148,cost:1,target:[0],spec:[1],class:11},
-            {effect:[24,12],attack:148,cost:1,target:[0],spec:[1],class:11},
-            {effect:[30,15],attack:148,cost:1,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[constants.playerNumber+3],
-            levels:[
-                {effect:[12,6],attack:148,cost:[-1],target:[0],spec:[1],class:11},
-                {effect:[18,9],attack:148,cost:[-1],target:[0],spec:[1],class:11},
-                {effect:[24,12],attack:148,cost:[-1],target:[0],spec:[1],class:11},
             ],
         },
     },{
@@ -33179,20 +33137,6 @@ types.disband=[
                 {effect:[13],attack:4069,cost:[7,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[19],attack:4069,cost:[7,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[23],attack:4069,cost:[7,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Destroyed\nDiscus',rarity:-1,list:-8,
-        levels:[
-            {effect:[5,1,1],attack:9284,cost:2,target:[2,1,3],spec:[0],class:1},
-            {effect:[7,2,1],attack:9284,cost:2,target:[2,1,3],spec:[0],class:1},
-            {effect:[8,2,2],attack:9284,cost:2,target:[2,1,3],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2,4],
-            levels:[
-                {effect:[3,1,1],attack:9284,cost:[12,-1],target:[2,1,3],spec:[0],class:1},
-                {effect:[5,2,1],attack:9284,cost:[12,-1],target:[2,1,3],spec:[0],class:1},
-                {effect:[6,2,2],attack:9284,cost:[12,-1],target:[2,1,3],spec:[0],class:1},
             ],
         },
     },{
@@ -36598,20 +36542,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Saw\nKick',rarity:-1,list:-8,
-        levels:[
-            {effect:[3],attack:6720,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[5],attack:6720,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[6],attack:6720,cost:1,target:[2,1,1],spec:[],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3,5],
-            levels:[
-                {effect:[5],attack:6720,cost:[3,5],target:[2,1,1],spec:[],class:11},
-                {effect:[7],attack:6720,cost:[3,5],target:[2,1,1],spec:[],class:11},
-                {effect:[8],attack:6720,cost:[3,5],target:[2,1,1],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Spring\nBlast',rarity:-1,list:-8,
         levels:[
             {effect:[21,7],attack:3647,cost:0,target:[2,1,3],spec:[],class:1},
@@ -39048,20 +38978,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Divine\nChoice',rarity:-1,list:-8,
-        levels:[
-            {effect:[2,1],attack:4123,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[3,1],attack:4123,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[4,1],attack:4123,cost:0,target:[0],spec:[1,2],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[2,1],attack:4123,cost:[],target:[0],spec:[1,2],class:11},
-                {effect:[3,1],attack:4123,cost:[],target:[0],spec:[1,2],class:11},
-                {effect:[4,1],attack:4123,cost:[],target:[0],spec:[1,2],class:11},
-            ],
-        },
-    },{
         name:'Astrology',rarity:-1,list:-8,
         levels:[
             {effect:[2,1],attack:9977,cost:0,target:[0],spec:[1,2],class:11},
@@ -40266,20 +40182,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Superstition',rarity:-1,list:-8,
-        levels:[
-            {effect:[3,1],attack:9978,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[4,1],attack:9978,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[5,1],attack:9978,cost:0,target:[0],spec:[1,2],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[3,1],attack:9978,cost:[],target:[0],spec:[1,2],class:11},
-                {effect:[4,1],attack:9978,cost:[],target:[0],spec:[1,2],class:11},
-                {effect:[5,1],attack:9978,cost:[],target:[0],spec:[1,2],class:11},
-            ],
-        },
-    },{
         name:'Outride',rarity:-1,list:-8,
         levels:[
             {effect:[8],attack:5364,cost:0,target:[2,1,6],spec:[1],class:1},
@@ -40515,76 +40417,6 @@ types.disband=[
                 {effect:[10,40],attack:7239,cost:[],target:[0],spec:[41,80,81],class:14},
                 {effect:[10,40],attack:7239,cost:[],target:[0],spec:[41,80,81],class:14},
                 {effect:[10,40],attack:7239,cost:[],target:[0],spec:[41,80,81],class:14},
-            ],
-        },
-    },{
-        name:'Kosygin',rarity:-1,list:-8,
-        levels:[
-            {effect:[2,500,0],attack:7240,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[2,500,0],attack:7240,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[2,500,0],attack:7240,cost:0,target:[0],spec:[41,80,81],class:14},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[2,500,0],attack:7240,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[2,500,0],attack:7240,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[2,500,0],attack:7240,cost:[],target:[0],spec:[41,80,81],class:14},
-            ],
-        },
-    },{
-        name:'Tikhonov',rarity:-1,list:-8,
-        levels:[
-            {effect:[4],attack:7241,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[4],attack:7241,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[4],attack:7241,cost:0,target:[0],spec:[41,80,81],class:14},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[4],attack:7241,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[4],attack:7241,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[4],attack:7241,cost:[],target:[0],spec:[41,80,81],class:14},
-            ],
-        },
-    },{
-        name:'Ryzhkov',rarity:-1,list:-8,
-        levels:[
-            {effect:[1,20,0],attack:7242,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[1,20,0],attack:7242,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[1,20,0],attack:7242,cost:0,target:[0],spec:[41,80,81],class:14},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[1,20,0],attack:7242,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[1,20,0],attack:7242,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[1,20,0],attack:7242,cost:[],target:[0],spec:[41,80,81],class:14},
-            ],
-        },
-    },{
-        name:'Pavlov',rarity:-1,list:-8,
-        levels:[
-            {effect:[2,500,0],attack:7243,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[2,500,0],attack:7243,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[2,500,0],attack:7243,cost:0,target:[0],spec:[41,80,81],class:14},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[2,500,0],attack:7243,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[2,500,0],attack:7243,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[2,500,0],attack:7243,cost:[],target:[0],spec:[41,80,81],class:14},
-            ],
-        },
-    },{
-        name:'Silayev',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:7407,cost:0,target:[0],spec:[41,62,80,81],class:14},
-            {effect:[],attack:7407,cost:0,target:[0],spec:[41,62,80,81],class:14},
-            {effect:[],attack:7407,cost:0,target:[0],spec:[41,62,80,81],class:14},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[],attack:7407,cost:[],target:[0],spec:[41,62,80,81],class:14},
-                {effect:[],attack:7407,cost:[],target:[0],spec:[41,62,80,81],class:14},
-                {effect:[],attack:7407,cost:[],target:[0],spec:[41,62,80,81],class:14},
             ],
         },
     },{
@@ -43766,20 +43598,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Focus\nDown',rarity:-1,list:-8,
-        levels:[
-            {effect:[6,1],attack:3998,cost:-1,target:[0],spec:[],class:2},
-            {effect:[8,1],attack:3998,cost:-1,target:[0],spec:[],class:2},
-            {effect:[10,1],attack:3998,cost:-1,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3],
-            levels:[
-                {effect:[5],attack:4624,cost:[3,-3],target:[0],spec:[],class:2},
-                {effect:[7],attack:4624,cost:[3,-3],target:[0],spec:[],class:2},
-                {effect:[9],attack:4624,cost:[3,-3],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
         name:'Secret\nStash',rarity:-1,list:-8,
         levels:[
             {effect:[2,1],attack:886,cost:1,target:[0],spec:[1],class:11},
@@ -44337,20 +44155,6 @@ types.disband=[
                 {effect:[2],attack:57,cost:[],target:[2,1,3],spec:[],class:1},
                 {effect:[3],attack:57,cost:[],target:[2,1,3],spec:[],class:1},
                 {effect:[4],attack:57,cost:[],target:[2,1,3],spec:[],class:1},
-            ],
-        },
-    },{
-        name:'Shock\nWave',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:489,cost:1,target:[0],spec:[1],class:11},
-            {effect:[],attack:489,cost:1,target:[0],spec:[],class:11},
-            {effect:[],attack:489,cost:1,target:[0],spec:[2],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2,3],
-            levels:[
-                {effect:[],attack:489,cost:[2,3],target:[0],spec:[],class:11},
-                {effect:[],attack:489,cost:[11],target:[0],spec:[],class:11},
-                {effect:[],attack:489,cost:[-1],target:[0],spec:[2],class:11},
             ],
         },
     },{
@@ -44967,20 +44771,6 @@ types.disband=[
                 {effect:[6,2],attack:800,cost:[],target:[0],spec:[],class:2},
                 {effect:[9,2],attack:800,cost:[],target:[0],spec:[],class:2},
                 {effect:[11,2],attack:800,cost:[],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
-        name:'Charge\nGrey',rarity:-1,list:-8,
-        levels:[
-            {effect:[8,4,1,1],attack:840,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[11,4,1,2],attack:840,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[13,4,1,3],attack:840,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[5],
-            levels:[
-                {effect:[14,4,1],attack:10199,cost:[5,5],target:[2,1,1],spec:[0],class:1},
-                {effect:[20,4,2],attack:10199,cost:[5,5],target:[2,1,1],spec:[0],class:1},
-                {effect:[24,4,3],attack:10199,cost:[5,5],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },{
@@ -46857,20 +46647,6 @@ types.disband=[
                 {effect:[3,3],attack:3418,cost:[4,4],target:[0],spec:[],class:4},
                 {effect:[4,4],attack:3418,cost:[4,4],target:[0],spec:[],class:4},
                 {effect:[5,5],attack:3418,cost:[4,4],target:[0],spec:[],class:4},
-            ],
-        },
-    },{
-        name:'1v1\nMe',rarity:-1,list:-8,
-        levels:[
-            {effect:[8,2],attack:3622,cost:2,target:[2,1,6],spec:[],class:11},
-            {effect:[10,1],attack:3622,cost:2,target:[2,1,6],spec:[],class:11},
-            {effect:[12,1],attack:3622,cost:2,target:[2,1,6],spec:[],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[5],
-            levels:[
-                {effect:[8,2],attack:3622,cost:[5,5,-1],target:[2,1,6],spec:[],class:11},
-                {effect:[10,1],attack:3622,cost:[5,5,-1],target:[2,1,6],spec:[],class:11},
-                {effect:[12,1],attack:3622,cost:[5,5,-1],target:[2,1,6],spec:[],class:11},
             ],
         },
     },{
@@ -53020,20 +52796,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Central\nCommissioner',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:10574,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[],attack:10574,cost:0,target:[0],spec:[41,80,81],class:14},
-            {effect:[],attack:10574,cost:0,target:[0],spec:[41,80,81],class:14},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[],attack:10574,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[],attack:10574,cost:[],target:[0],spec:[41,80,81],class:14},
-                {effect:[],attack:10574,cost:[],target:[0],spec:[41,80,81],class:14},
-            ],
-        },
-    },{
         name:'Dream\nCapture',rarity:-1,list:-8,
         levels:[
             {effect:[15],attack:6519,cost:1,target:[2,1,1],spec:[0,1],class:1},
@@ -56545,20 +56307,6 @@ types.disband=[
                 {effect:[1],attack:11076,cost:[1,3,-1],target:[0],spec:[],class:4},
                 {effect:[1],attack:11076,cost:[8,-1],target:[0],spec:[],class:4},
                 {effect:[1],attack:11076,cost:[8],target:[0],spec:[],class:4},
-            ],
-        },
-    },{
-        name:'Daybringer',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:11078,cost:0,target:[0],spec:[],class:11},
-            {effect:[2],attack:11079,cost:0,target:[0],spec:[],class:11},
-            {effect:[4],attack:11079,cost:0,target:[0],spec:[],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[4,5],
-            levels:[
-                {effect:[],attack:11078,cost:[],target:[0],spec:[],class:11},
-                {effect:[2],attack:11079,cost:[],target:[0],spec:[],class:11},
-                {effect:[4],attack:11079,cost:[],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -60932,15 +60680,15 @@ types.disband=[
     },{
         name:'Procrastination',rarity:-1,list:-8,
         levels:[
-            {effect:[[3],[3]],attack:[6621,6622],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:6},
-            {effect:[[2],[2]],attack:[6621,6622],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:6},
-            {effect:[[1],[1]],attack:[6621,6622],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:6},
+            {effect:[[3],[3]],attack:[6621,6622],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[6,6]},
+            {effect:[[2],[2]],attack:[6621,6622],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[6,6]},
+            {effect:[[1],[1]],attack:[6621,6622],cost:0,target:[0],spec:[12],reality:[[1],[1]],class:[6,6]},
         ],mtg:{
             rarity:-1,list:-8,color:[constants.playerNumber+2],
             levels:[
-                {effect:[[3],[3]],attack:[6621,6622],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:6},
-                {effect:[[2],[2]],attack:[6621,6622],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:6},
-                {effect:[[1],[1]],attack:[6621,6622],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:6},
+                {effect:[[3],[3]],attack:[6621,6622],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[6,6]},
+                {effect:[[2],[2]],attack:[6621,6622],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[6,6]},
+                {effect:[[1],[1]],attack:[6621,6622],cost:[],target:[0],spec:[12],reality:[[1],[1]],class:[6,6]},
             ],
         },
     },{
@@ -63013,20 +62761,6 @@ types.disband=[
                 {effect:[2,3],attack:11817,cost:[5,-1],target:[0],spec:[27],class:2},
                 {effect:[3,4],attack:11817,cost:[5,-1],target:[0],spec:[27],class:2},
                 {effect:[4,5],attack:11817,cost:[5,-1],target:[0],spec:[27],class:2},
-            ],
-        },
-    },{
-        name:'Biblically\nAccurate Angel',rarity:-1,list:-8,
-        levels:[
-            {effect:[1],attack:10960,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1],attack:10960,cost:1,target:[0],spec:[15],limit:2,class:11},
-            {effect:[1],attack:10960,cost:1,target:[0],spec:[15],limit:3,class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[constants.playerNumber+5],
-            levels:[
-                {effect:[1],attack:10960,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1],attack:10960,cost:[-1,-1],target:[0],spec:[15],limit:2,class:11},
-                {effect:[1],attack:10960,cost:[-1,-1],target:[0],spec:[15],limit:3,class:11},
             ],
         },
     },{
@@ -69999,6 +69733,48 @@ types.disband=[
                 {effect:[6],attack:12575,cost:[2,5,-1],target:[0],spec:[1,64],class:11},
                 {effect:[8],attack:12575,cost:[2,5,-1],target:[0],spec:[1,64],class:11},
                 {effect:[10],attack:12575,cost:[2,5,-1],target:[0],spec:[1,64],class:11},
+            ],
+        },
+    },{
+        name:'Doorman',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,1,1],attack:11663,cost:1,target:[0],spec:[],class:11},
+            {effect:[1,1,1],attack:11663,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,1,1],attack:11663,cost:0,target:[0],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[1,1,1],attack:11663,cost:[3],target:[0],spec:[],class:11},
+                {effect:[1,1,1],attack:11663,cost:[],target:[0],spec:[],class:11},
+                {effect:[1,1,1],attack:11663,cost:[],target:[0],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Duck\nJump',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,1,1],attack:9517,cost:2,target:[0],spec:[1],class:11},
+            {effect:[1,2,1],attack:9517,cost:2,target:[0],spec:[1],class:11},
+            {effect:[1,3,1],attack:9517,cost:2,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,4],
+            levels:[
+                {effect:[1],attack:9518,cost:[2,4,-1],target:[0],spec:[1],class:11},
+                {effect:[1],attack:9519,cost:[2,4,-1],target:[0],spec:[1],class:11},
+                {effect:[1],attack:9520,cost:[2,4,-1],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Unbox',rarity:-1,list:-8,
+        levels:[
+            {effect:[8,1],attack:8922,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[12,1],attack:8922,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[15,1],attack:8922,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[13,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
+                {effect:[19,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
+                {effect:[24,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },

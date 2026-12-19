@@ -196,23 +196,27 @@ class collectionManager{
             this.cards.back.filter(card=>card.getDesc().toLowerCase().replaceAll('\n',' ').includes(minim)):
             this.cards.back.filter(card=>card.name.toLowerCase().replaceAll('\n',' ').includes(minim))
         this.cards.front=this.cards.front.filter(card=>{
-            return this.query.list.includes(card.sublist)&&
-            (
-                card.rarity>=0&&card.rarity<=2&&this.query.rarity[card.rarity]||
-                (card.rarity<0||card.rarity>=3)&&this.query.rarity[3]
-            )&&
-            (
-                (card.spec.includes(12)?card.class:[card.class]).some(a=>{
-                    return a==1&&this.query.class[0]||
-                        a==2&&this.query.class[1]||
-                        a==3&&this.query.class[2]||
-                        a==11&&this.query.class[3]||
-                        a==4&&this.query.class[4]||
-                        a==5&&this.query.class[5]||
-                        a==6&&this.query.class[6]||
-                        ![1,2,3,4,5,6,11].includes(a)&&this.query.class[7]
-                })
-            )
+            try{
+                return this.query.list.includes(card.sublist)&&
+                (
+                    card.rarity>=0&&card.rarity<=2&&this.query.rarity[card.rarity]||
+                    (card.rarity<0||card.rarity>=3)&&this.query.rarity[3]
+                )&&
+                (
+                    (card.spec.includes(12)?card.class:[card.class]).some(a=>{
+                        return a==1&&this.query.class[0]||
+                            a==2&&this.query.class[1]||
+                            a==3&&this.query.class[2]||
+                            a==11&&this.query.class[3]||
+                            a==4&&this.query.class[4]||
+                            a==5&&this.query.class[5]||
+                            a==6&&this.query.class[6]||
+                            ![1,2,3,4,5,6,11].includes(a)&&this.query.class[7]
+                    })
+                )
+            }catch(e){
+                print(`COLLECTIONMANAGER EXECUTION FAIL: ${card.name}`)
+            }
         })
         //print(this.cards.front.length,this.cards.back.length,fail.map(card=>card.name.replaceAll('\n',' ')).join('\n'))
         for(let a=0,la=this.cards.front.length;a<la;a++){
@@ -543,11 +547,17 @@ class collectionManager{
                         transition.scene='listQuery'
                     }else{
                         this.possible=` ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz12345678990+=-_<>,./?;':"{}`
-                        if(this.possible.includes(key)&&this.query.name.length<30){
+                        //if(this.possible.includes(key)&&this.query.name.length<30){
+                        this.layer.textSize(12)
+                        if(this.possible.includes(key)&&textWidth(this.query.name+key)<215){
                             this.query.name+=key
                             this.executeQuery()
                         }else if(code==BACKSPACE&&this.query.name.length>0){
-                            this.query.name=this.query.name.substring(0,this.query.name.length-1)
+                            if(keyIsDown(SHIFT)){
+                                this.query.name=``
+                            }else{
+                                this.query.name=this.query.name.substring(0,this.query.name.length-1)
+                            }
                             this.executeQuery()
                         }
                     }

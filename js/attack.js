@@ -8013,7 +8013,7 @@ class attack{
                     case 8922:
                         if(this.userCombatant.luckCheck()||!this.userCombatant.luckCheckFail()&&this.userCombatant.check10()){
                             for(let a=0,la=this.effect[1];a<la;a++){
-                                this.userManager.hand.add(findName('Miracle',types.card),0,0)
+                                this.userManager.hand.add(findName('Smite',types.card),0,0)
                             }
                             this.userCombatant.highRoll()
                         }else{
@@ -9792,7 +9792,8 @@ class attack{
                     break
                     case 2305:
                         this.userCombatant.addBlock(this.effect[0]*this.userManager.hand.cards.length)
-                        this.userManager.draw(this.effect[1])
+                        //this.userManager.draw(this.effect[1])
+                        this.userManager.hand.exhaust(this.effect[1])
                     break
                     case 2368:
                         this.userCombatant.statusEffect('Reflect',1)
@@ -16165,6 +16166,7 @@ class attack{
                         for(let a=0,la=this.effect[1];a<la;a++){
                             this.userCombatant.holdOrb(14)
                         }
+                        this.userCombatant.loseHealth(this.effect[2])
                     break
                     case 5495:
                         for(let a=0,la=this.effect[1];a<la;a++){
@@ -21901,7 +21903,6 @@ class attack{
                         }else{
                             this.userCombatant.charge+=this.effect[0]*this.handSize+this.effect[1]
                         }
-                        this.userManager.allEffect(2,2)
                     break
                     case 7778:
                         this.userCombatant.statusEffect('Dodge',this.effect[0])
@@ -23126,6 +23127,7 @@ class attack{
                     case 9517:
                         this.userCombatant.statusEffect('Buffer',this.effect[0])
                         this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                        this.userCombatant.loseHealth(this.effect[2])
                     break
                     case 9518:
                         this.userCombatant.statusEffect('Buffer',this.effect[0])
@@ -25143,7 +25145,6 @@ class attack{
                     break
                     case 12230:
                         this.userCombatant.charge+=this.effect[0]*this.handSize
-                        this.userManager.allEffect(2,2)
                     break
                     case 12260:
                         this.userCombatant.statusEffect('Dodge',this.effect[0])
@@ -32061,6 +32062,7 @@ class attack{
                     case 11663:
                         this.userManager.hand.exhaust(this.effect[0])
                         this.userManager.hand.duplicate(this.effect[1])
+                        this.userCombatant.loseHealth(this.effect[2])
                     break
                     case 11676:
                         this.battle.overlayManager.overlays[10][this.player].active=true
@@ -32318,11 +32320,11 @@ class attack{
                     break
                     case 12181:
                         this.userManager.draw(this.effect[0]*this.energy)
-                        this.userManager.hand.upgrade(this.effect[1]*this.energy)
+                        this.userManager.hand.exhaust(this.effect[1]*this.energy)
                     break
                     case 12182:
                         this.userManager.draw(this.effect[0]*this.energy)
-                        this.userManager.hand.upgrade(this.effect[1])
+                        this.userManager.hand.exhaust(this.effect[1])
                     break
                     case 12183:
                         this.userManager.draw(this.effect[0]*this.energy)

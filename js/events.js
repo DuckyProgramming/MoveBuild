@@ -510,7 +510,7 @@ while you enjoy some well-earned rest.`,
 Looks like nobody's used it for a long time.
 Despite that, it appears to be in good condition.
 You might still be able to use it for its intended purpose.`,
-                    option:['Use it','Take Tools','Leave'],
+                option:['Use it','Take Tools','Leave'],
                 optionDesc:['','',''],
                 link:[1,2,3],
             },{
@@ -9080,7 +9080,7 @@ and decide to leave before anything happens.`,
             },
         ],
     },{
-        name:'Mystery Gift',id:262,list:0,
+        name:'Mystery Grift',id:262,list:-1,
         pages:[
             {
                 desc:
@@ -13093,9 +13093,83 @@ He holds what seems to be two dowsing rods, moving them around.
                 link:[-1],
             },
         ],
+    },{
+        name:'Mystery Gift',id:361,list:-1,
+        pages:[
+            {
+                desc:
+`As you pass by a dumpster in the middle of town,
+you notice a strange creature eating something inside.
+When it notices you, it drops its food and runs towards you,
+trying to grab one of your relics.`,
+                option:['Give it the Relic','Toss Something','Run'],
+                optionDesc:['Lose Relic - $r, Gain a Relic - $n','Lose a Random Relic, Gain a Relic - $n',''],
+                link:[1,1,2],
+            },{
+                desc:
+`When it sees you hand it a relic, it quickly
+devours it and hands you something in return.`,
+                option:['Take it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`It tries to catch up, but you're way too fast.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Amalgamator',id:362,list:0,
+        pages:[
+            {
+                desc:
+`You hear a loud sound from around a brick wall.
+Taking a look, you see an aged man toiling away,
+working on a piece of hot metal on an anvil.
+"You've found me," he lets you know. "I've been working
+here for decades. And I stick only to the classics.
+So... are you combining?"`,
+                option:['Combine Strikes','Combine Defends','Trick Him','Leave'],
+                optionDesc:[`Remove a Strike, Double a Strike's Effect`,`Remove a Defend, Double a Defend's Effect`,'Lose 1 Max health, Deluxe Upgrade a Card',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`The clanging of metal erupts all around you
+for just a brief moment, before he is done.
+It's time to strike like never before.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The clanging of metal erupts all around you
+for just a brief moment, before he is done.
+It's time to defend like never before.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You pretend to give him something to combine,
+but you actually just want an improvement.
+"You would dare try to trick me?" he screeches,
+but goes through the work anyway.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're unnerved by this whole experience.
+Clutching your things, you run out of there.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
     },
     /*{
-        name:'',id:301,list:0,
+        name:'',id:363,list:0,
         pages:[
             {
                 desc:
