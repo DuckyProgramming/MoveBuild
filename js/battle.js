@@ -184,7 +184,7 @@ class battle{
         this.players=this.player.length
         this.initialGraphics()
 
-        this.encounter={class:0,world:0,name:'',custom:[0,0],badApple:0}
+        this.encounter={class:0,world:0,name:'',custom:[0,0],moneyMult:1,badApple:0}
         this.currency={money:[],ss:[]}
         this.energy={main:[],gen:[],base:[],originalBase:[],temp:[],lastSpend:[],crystal:[],crystalTotal:[]}
         this.stats={node:[0,0,0,0,0,0,0,0],killed:[],earned:[],damage:[],block:[],barrier:[],bounce:[],move:[],drawn:[],played:[],taken:[],card:[],relic:[],item:[]}
@@ -1180,9 +1180,9 @@ class battle{
                             this.dropDrawShuffle(this.turn.main,findName('Hunting\nRifle',types.card),0,0)
                         }
                     break*/
-                    case 'Shield Prison Guard':
+                    /*case 'Shield Prison Guard':
                         this.cardManagers[this.turn.main].hand.add(findName('Handcuffed',types.card),0,constants.playerNumber+1)
-                    break
+                    break*/
                 }
                 this.cardManagers[this.turn.main].switchCheck()
                 if(variants.witch){
@@ -4081,7 +4081,8 @@ class battle{
                                 }
                             }
                         }
-                        let mult=1
+                        let mult=this.encounter.moneyMult
+                        this.encounter.moneyMult=1
                         if(variants.business){
                             mult*=3
                         }

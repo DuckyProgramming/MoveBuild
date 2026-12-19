@@ -1333,11 +1333,17 @@ class item{
                     this.layer.text('15',9,0)
                 break
                 case 'Strength Per Attack':
-                    displaySymbol(this.layer,0,0,11,0,1.2,this.fade)
+                    /*displaySymbol(this.layer,0,0,11,0,1.2,this.fade)
                     displaySymbol(this.layer,0,0,18,0,1,this.fade)
                     this.layer.fill(0)
                     this.layer.textSize(10)
-                    this.layer.text('1',0,0)
+                    this.layer.text('1',0,0)*/
+                    displaySymbol(this.layer,-8,0,11,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,18,0,0.8,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
                 break
                 case '4 Strength in 3 Turns/4 Dexterity in 3 Turns':
                     displaySymbol(this.layer,-7,-3,145,0,1.75,this.fade)
@@ -1346,6 +1352,9 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('4',-7,-3)
                     this.layer.text('4',7,-3)
+                break
+                case 'Divinity':
+                    displaySymbol(this.layer,0,0,207,0,2,this.fade)
                 break
 
                 //mark b
@@ -1579,6 +1588,66 @@ class item{
                     this.layer.fill(0)
                     this.layer.textSize(10)
                     this.layer.text('-4',8,0)
+                break
+                case '3 Turn 3 Temporary Strength':
+                    displaySymbol(this.layer,-8,0,41,0,1,this.fade)
+                    displaySymbol(this.layer,8,6,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('3',8,-2)
+                break
+                case '2 Max HP/2 Strength':
+                    displaySymbol(this.layer,-7,0,10,0,0.5,this.fade)
+                    displaySymbol(this.layer,10,0,11,0,0.8,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-7,0)
+                    this.layer.text('2',10,0)
+                break
+                case 'Discover 5 Classes':
+                    displaySymbol(this.layer,0,0,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,0,-12,18,0,0.6,this.fade)
+                    displaySymbol(this.layer,-11.5,-3,19,0,0.6,this.fade)
+                    displaySymbol(this.layer,11.5,-3,20,0,0.6,this.fade)
+                    displaySymbol(this.layer,-7,10,123,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,10,21,0,0.6,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.4,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.5,this.fade)
+                    }
+                break
+                case '3 Weak/3 Vulnerable/3 Frail All':
+                    displaySymbol(this.layer,-9,-8,24,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,-8,26,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,-8,25,0,0.6,this.fade)
+                    displaySymbol(this.layer,-9,8,24,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,8,26,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,8,25,0,0.6,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-9,-8)
+                    this.layer.text('3',0,-8)
+                    this.layer.text('3',9,-8)
+                    this.layer.text('3',-9,8)
+                    this.layer.text('3',0,8)
+                    this.layer.text('3',9,8)
+                break
+                case 'Discover 3 Ethereal':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,179,0,2,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,0,0,-1,0,0.64,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,0,0,9,0,0.8,this.fade)
+                    }
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('3',0,0)
+                break
+                case 'Bonus Money':
+                    displaySymbol(this.layer,0,0,208,0,1,this.fade)
                 break
 
                 //mark p

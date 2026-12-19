@@ -5415,15 +5415,16 @@ class overlay{
                                         case 28:
                                             if(floor(random(0,2))==0){
                                                 this.battle.cardManagers[this.player].deck.copySelf(a)
+                                                this.activeTimer=30
                                             }else if(this.battle.cardManagers[this.player].deck.removeBypass(a)){
                                                 this.battle.relicManager.activate(11,[this.player,cardClass])
                                                 a--
                                                 la--
                                                 this.activated++
                                                 breakAfter=true
-                                            }else{
-                                                complete=false
+                                                this.activeTimer=30
                                             }
+                                            complete=false
                                         break
                                         case 29: case 50:
                                             base.edition=floor(random(1,7))
@@ -6360,7 +6361,8 @@ class overlay{
                         if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2+a*125-la*62.5+62.5,y:this.layer.height/2+125+offset},width:120,height:40})){
                             switch(set[a]){
                                 case 0:
-                                    this.sets.splice(this.sets.length-1,1)
+                                    //this.sets.splice(this.sets.length-1,1)
+                                    this.sets.splice(0,1)
                                     if(this.sets.length>0){
                                         this.activate([])
                                     }else{
@@ -6395,7 +6397,8 @@ class overlay{
                                 break
                                 case 2:
                                     let storeReroll=this.reroll+1
-                                    this.sets.splice(this.sets.length-1,1)
+                                    //this.sets.splice(this.sets.length-1,1)
+                                    this.sets.splice(0,1)
                                     this.activate(this.setupArgs)
                                     this.reroll=storeReroll
                                 break
@@ -6490,7 +6493,8 @@ class overlay{
                             this.cards[a].upSize=false
                             this.taken++
                             if(this.taken>=this.takable&&!(this.battle.relicManager.hasRelic(173,this.player)&&pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2,y:this.layer.height/2+170},width:120,height:40})&&a!=la-1)&&this.setupArgs[2]!=59){
-                                this.sets.splice(this.sets.length-1,1)
+                                //this.sets.splice(this.sets.length-1,1)
+                                this.sets.splice(0,1)
                                 if(this.sets.length>0){
                                     this.activate([])
                                 }else{
@@ -7241,15 +7245,16 @@ class overlay{
                                         case 28:
                                             if(floor(random(0,2))==0){
                                                 this.battle.cardManagers[this.player].deck.copySelf(a)
+                                                this.activeTimer=30
                                             }else if(this.battle.cardManagers[this.player].deck.removeBypass(a)){
                                                 this.battle.relicManager.activate(11,[this.player,cardClass])
                                                 a--
                                                 la--
                                                 this.activated++
                                                 breakAfter=true
-                                            }else{
-                                                complete=false
+                                                this.activeTimer=30
                                             }
+                                            complete=false
                                         break
                                         case 29: case 50:
                                             base.edition=floor(random(1,7))
@@ -8179,7 +8184,8 @@ class overlay{
                         if(key==inputs.hexadec[a+10]||set[a]==0&&(code==ENTER||code==ESCAPE)){
                             switch(set[a]){
                                 case 0:
-                                    this.sets.splice(this.sets.length-1,1)
+                                    //this.sets.splice(this.sets.length-1,1)
+                                    this.sets.splice(0,1)
                                     if(this.sets.length>0){
                                         this.activate([])
                                     }else{
@@ -8214,7 +8220,8 @@ class overlay{
                                 break
                                 case 2:
                                     let storeReroll=this.reroll+1
-                                    this.sets.splice(this.sets.length-1,1)
+                                    //this.sets.splice(this.sets.length-1,1)
+                                    this.sets.splice(0,1)
                                     this.activate(this.setupArgs)
                                     this.reroll=storeReroll
                                 break
@@ -8309,7 +8316,8 @@ class overlay{
                             this.cards[a].upSize=false
                             this.taken++
                             if(this.taken>=this.takable&&!(this.battle.relicManager.hasRelic(173,this.player)&&pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2,y:this.layer.height/2+170},width:120,height:40})&&a!=la-1)&&this.setupArgs[2]!=59){
-                                this.sets.splice(this.sets.length-1,1)
+                                //this.sets.splice(this.sets.length-1,1)
+                                this.sets.splice(0,1)
                                 if(this.sets.length>0){
                                     this.activate([])
                                 }else{

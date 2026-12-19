@@ -21791,6 +21791,23 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             }
             layer.endShape(CLOSE)
         break
+        case 207:
+            layer.stroke(255,200,255,fade)
+            layer.strokeWeight(1)
+            layer.line(-4,-4,4,4)
+            layer.line(-4,4,4,-4)
+            layer.line(-4,-4,-4,4)
+            layer.line(4,4,4,-4)
+            layer.line(-4,-4,0,-4)
+            layer.line(4,4,0,4)
+        break
+        case 208:
+            layer.fill(30,30,35,fade)
+            layer.stroke(30,30,35,fade)
+            layer.strokeWeight(2)
+            layer.line(-15,2,15,2)
+            layer.quad(-11,2,11,2,8,-4,-8,-4)
+        break
         //mark g
     }
     layer.pop()
@@ -21974,7 +21991,7 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 180-Mailshield
 181-Free Power
 182-Weird Move
-183-Bowler
+183-Bloodstained Bowler
 184-Duochrome
 185-Glass
 186-Graphene
@@ -21998,4 +22015,6 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 204-Pick
 205-Vigor
 206-Stun Explosion
+207-Divinity
+208-Bowler
 */

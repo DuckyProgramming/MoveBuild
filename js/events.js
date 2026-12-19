@@ -412,7 +412,7 @@ After a minute of lying in pain, you get back up and leave.`,
             },
         ],
     },{
-        name:'Dealer',id:4,list:0,
+        name:'The Dealer',id:4,list:-1,
         pages:[
             {
                 desc:
@@ -1672,7 +1672,7 @@ so you get out before anything can happen.`,
             },
         ],
     },{
-        name:'Bonfire Spirits',id:44,list:0,
+        name:'Bonfire',id:44,list:-1,
         pages:[
             {
                 desc:
@@ -3564,7 +3564,7 @@ Nothing hard for you, right?"`,
             },
         ],
     },{
-        name:'Friendly Duck',id:105,list:0,
+        name:'Faithful Duck',id:105,list:-1,
         pages:[
             {
                 desc:
@@ -3801,8 +3801,9 @@ like a lot of rebels didn't make it out alive...`,
             {
                 desc:
 `You see a small shop on the side of the road,
-looks like a store for old tools and equipment.
+which looks like a store for old tools and equipment.
 Maybe it's worth checking out what it has in stock?`,
+//looks like a store for old tools and equipment.
                 option:['Consider Buying','Get Out'],
                 optionDesc:['Enter Shop',''],
                 link:[-2,1],
@@ -3884,7 +3885,7 @@ but you're able to fill it with trash to your heart's content.`,
             },
         ],
     },{
-        name:'Rooftop Chase',id:115,list:0,
+        name:'Rooftop Run',id:115,list:-1,
         pages:[
             {
                 desc:
@@ -4235,7 +4236,7 @@ weapon far more effective. It'll be heavier, though.`,
             },
         ],
     },{
-        name:'Goddess of Poverty',id:127,list:0,
+        name:'Deity of Poverty',id:127,list:-1,
         pages:[
             {
                 desc:
@@ -4408,7 +4409,7 @@ and advised his successors never to repeat their mistakes.`,
             },
         ],
     },{
-        name:'Maelstrom',id:131,list:0,
+        name:'Failstrom',id:131,list:-1,
         pages:[
             {
                 desc:
@@ -4858,7 +4859,7 @@ you make a clean getaway out of the prison.`,
             },
         ],
     },{
-        name:'Prison Van',id:146,list:0,
+        name:'Prison Pain',id:146,list:-1,
         pages:[
             {
                 desc:
@@ -4974,7 +4975,7 @@ You're found guilty on all charges.`,
             },
         ],
     },{
-        name:'Vending Machine',id:150,list:0,
+        name:'Broken Machine',id:150,list:-1,
         pages:[
             {
                 desc:
@@ -5304,7 +5305,7 @@ But still, you do feel some guilt for how many of them were hurt.`,
             },
         ],
     },{
-        name:'Underground Vault',id:162,list:0,
+        name:'Secret Vault',id:162,list:-1,
         pages:[
             {
                 desc:
@@ -5717,7 +5718,7 @@ Looks like you didn't win anything.`,
             },
         ],
     },{
-        name:'Wheel of Surprise',id:175,list:0,
+        name:'Wheel of Anything',id:175,list:-1,
         pages:[
             {
                 desc:
@@ -5868,7 +5869,7 @@ Unfortunately, you're not sure if you know how to cook it.`,
             },
         ],
     },{
-        name:'Battle Site',id:180,list:0,
+        name:'Battlefield',id:180,list:-1,
         pages:[
             {
                 desc:
@@ -6647,7 +6648,7 @@ He's a little mortified and backs up instead of trying an exchange.`,
             },
         ],
     },{
-        name:'Cheese House',id:197,list:0,
+        name:'Cheese Building',id:197,list:-1,
         pages:[
             {
                 desc:
@@ -6713,7 +6714,7 @@ Right?`,
             },
         ],
     },{
-        name:'Unrest Site',id:199,list:0,
+        name:'Danger Site',id:199,list:-1,
         pages:[
             {
                 desc:
@@ -7018,7 +7019,7 @@ for about as far as you can see. You probably don't
 have enough time to read much, but there's lots
 of options, from history to the magical arts.`,
                 option:['Look For Books','Steel Something'],
-                optionDesc:['Add a Card','Gain an Item - Grimroire Page'],
+                optionDesc:['Add a Card','Gain an Item - Grimoire Page'],
                 link:[2,3],
             },{
                 desc:
@@ -7324,7 +7325,7 @@ all his stuff with you won't be easy.`,
             },
         ],
     },{
-        name:'The Trader',id:216,list:0,
+        name:'The Swapper',id:216,list:-1,
         pages:[
             {
                 desc:
@@ -9264,7 +9265,7 @@ shed, where an engineer is working on his projects.
                 link:[-1],
             },
         ],
-    },{//200
+    },{
         name:'Stone of All Time',id:268,list:0,
         pages:[
             {
@@ -12535,6 +12536,558 @@ Inside, you see all manner of relics, immense riches.`,
 `As you move to decline, he speedily slaps you.
 Before you can strike back, he's vanished back into
 the night. You are left somewhat stunned.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Dealer',id:347,list:0,
+        pages:[
+            {
+                desc:
+`A mysterious eye-patch wearing man walks up to you and
+invites you into a dark alley. Prepared to fight,
+you are quite surprised when he shows you several boxes.
+Within them are mysterious liquids and scientific tools.\n
+He asks you which you would like to test.`,
+                option:['Try a Mixture','Try Mutagens','Decline'],
+                optionDesc:['','Gain an Item - Mutagens',''],
+                link:[1,3,4],
+            },{
+                desc:`He points to one box, with a couple syringes in it.`,
+                option:['Take Mixture A','Take Mixture B','Take Mixture C','Change Your Mind'],
+                optionDesc:['Add Mixture A to Deck','Add Mixture B to Deck','Add Mixture C to Deck',''],
+                link:[2,2,2,4],
+            },{
+                desc:
+`He laughs and hands you a syringe, before
+turning around and vanishing into the darkness.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`He injects you suddenly with some unknown substance.
+You feel a little weakened, while he jots down some notes.
+When he seems satisfied, he disappears into the darkness.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`He looks at you with a disappointed expression, then leaves.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Cheese House',id:348,list:0,
+        pages:[
+            {
+                desc:
+`Lying around on a random countertop, you see a small model house.
+Except, it's completely made of cheese. The roof, the windows, everything.
+You couldn't possibly imagine why it's here or who made it,
+but it's probably not the weirdest thing you've seen so far.`,
+                option:['Keep it','Grab a Piece','Eat it','Leave'],
+                optionDesc:['Gain a Relic - Cheese House','Gain an Item - Chosen Cheese','Heal to Full, Become Cursed - Overweight',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You pick up the house. It's pretty light, especially since it's full of holes.
+You're not sure what you're gonna do with it, but you guess you have it now.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You would rather not keep the whole house, but take a bit of it.
+It takes some restraint to not just eat it now, but you manage.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You eat the whole thing. For a model house, it's surprisingly tasty.
+Except, maybe you ate a little too much cheese. Balanced meals and all that.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't want to deal with that thing.
+Isn't that how mousetraps get their victims, anyway?`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Maelstrom',id:349,list:0,
+        pages:[
+            {
+                desc:
+`In the center of a field, the clouds suddenly rush into
+position above, and a torrent of rain begins, along with wind.
+The planet's weather is normally very mild, but it's often
+said that sometimes, it can become very poor indeed.`,
+                option:['Embrace','Collect','Channel','Hide'],
+                optionDesc:['Add Maelstrom to Deck, Lose 15 Health','Gain an Item - Permanganic Acid','Remove 2 Cards, Add Any 2 Random Cards to Deck',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You allow the wind to surround you, absorbing its strength.
+It dissipates after a few moments, having completed its task.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You take out a bottle and allow the falling rain to
+collect inside, whipped up by the rapidly moving air.
+When it soon ends, the liquid inside has turned purple.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Your mind becomes gradually absorbed into the weather,
+only being freed as it passes.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Getting to nearby shelter, you watch the weather pass by.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Battle Site',id:350,list:0,
+        pages:[
+            {
+                desc:
+`You arrive too late to participate in a battle.
+The field is covered in bodies from both sides.
+You can barely even tell who the victor of the combat was.`,
+                option:['Pay Respects','Collect Parts','Rob the Bodies'],
+                optionDesc:['Lose 1 Currency','Lose 10 Health, Gain an Item - Broken Parts','Gain 200 Currency'],
+                link:[1,2,3],
+            },{
+                desc:
+`You place down a coin for the fallen and turn away.
+As you leave, you consider just how many there were...`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't want to outright rob the bodies,
+but still collect some of the things of the fallen.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Going through the remaining bodies, you find plenty of things of value.
+As you leave, you feel a little bad... but not that bad.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Going through the remaining bodies, you find plenty of things of value.
+As you leave, you feel a little bad... more like... really bad.`,
+                option:['Leave'],
+                optionDesc:['Become Cursed - Spoilage'],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Bonfire Spirits',id:351,list:0,
+        pages:[
+            {
+                desc:
+`You happen upon a group of what looks like
+purple fire spirits dancing around a large bonfire.
+The spirits toss small bones and fragments
+into the fire, which brilliantly erupts each time.
+As you approach, the spirits all turn to you, expectantly...`,
+                option:['Toss something in','Attack Them','Decline'],
+                optionDesc:['Remove a Card, Receive Reward Based on Card','Gain an Item - Bottled Song',''],
+                link:[2,8,1],
+            },{
+                desc:`The spirits make no move to stop you from leaving.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`They wait, ready for you to make your offering.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You throw something in, but nothing happens.
+You leave disappointed.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The flames grow slightly brighter.
+The spirits continue dancing.
+You feel slightly warmer from their presence.`,
+                option:['Leave'],
+                optionDesc:['Heal 5 Health'],
+                link:[-1],
+            },{
+                desc:
+`The flames erupt, growing significantly stronger.
+The spirits dance around you excitedly,
+filling you with a sense of warmth.`,
+                option:['Leave'],
+                optionDesc:['Heal All Health'],
+                link:[-1],
+            },{
+                desc:
+`The flames burst outward as the fire explodes in strength.
+The spirits dance around you excitedly before merging into you,
+filling you with warmth and strength.`,
+                option:['Leave'],
+                optionDesc:['Heal All Health, Gain 10 Max Health'],
+                link:[-1],
+            },{
+                desc:
+`You throw something in, but nothing happens, at first.
+But then, the fire seems to grow in size...
+and explodes in your face.`,
+                option:['Leave'],
+                optionDesc:['Lose 5 Health'],
+                link:[-1],
+            },{
+                desc:
+`They dispel as you take a swing, the fire going out.
+All that is left is an eerie sound.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Unrest Site',id:352,list:0,
+        pages:[
+            {
+                desc:
+`You find a nice spot to get some rest and set up your campfire.
+Except, the second you light the fire, the bushes around you rustle.
+A burst of wind then puts your fire out. You relight it, only for
+another gust of wind to appear. You try a few more times, with no luck.
+Can you really sleep under these conditions?`,
+                option:['Rest','Cook','Fight the Bushes'],
+                optionDesc:['Heal 30 Health, Become Cursed - Sleep Loss',`Gain an Item - Soldier's Soup`,'Start Fight'],
+                link:[1,2,-2],
+            },{
+                desc:
+`You try your best to sleep, but in the cold and in fear of what's around you.
+It's not the worst sleep imaginable, but it's probably close.
+By the time the morning comes, you're somewhat grateful.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You decide that rest here is impossible, but even a fire
+that barely stays alight can be used to cook. You collect ingredients
+from the surrounding area and manage to make... something.`,
+                option:['Get Out'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Friendly Duck',id:353,list:0,
+        pages:[
+            {
+                desc:
+`You find a duck wearing a bowler hat sitting on the side of
+the road. He looks up at you as you arrive with excited eyes.
+"I'm saved! You there, would you be so kind as to help an old
+duck on his final journey? I ended up here on the way to a
+critical meeting in the city of Septar. Bring me there!"
+Little does he know, Septar is the capital of Executrix.
+You're never going to get there, but he might be a useful ally.`,
+                option:['Bring Him Along','Steal His Hat','Slap Him'],
+                optionDesc:['Bowler Duck Will Join Your Team','Gain an Item - Bowler Hat',''],
+                link:[1,2,3],
+            },{
+                desc:
+`He gets up from the ground and follows you.
+Who knows how long he'll survive as your ally?`,
+                option:['Go'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You snatch his novelty hat and run off.
+He's surprised and nowhere near fast enough to catch you.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You slap him, sending him into the ground,
+where he whimpers somewhat pathetically.
+You continue on without him.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Underground Vault',id:354,list:0,
+        pages:[
+            {
+                desc:
+`You reach the Management vault underground.
+There's no lock on the door, only a sign that says,
+"DO NOT ENTER!"
+"THERE ARE NO OBJECTS OF VALUE WTIHIN!"`,
+                option:['Destroy the Entrance','Enter the Vault'],
+                optionDesc:['Gain 100 Currency',''],
+                link:[1,2],
+            },{
+                desc:
+`You destroy the entrance, sealing the vault off.
+You'll never know what was inside, but your mission's complete.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Curiosity gets the better of you and you enter
+the vault. Within, you find rows upon rows of barrels,
+each labelled simply as "Nuclear Waste".
+You don't feel so good...`,
+                option:['Take Nuclear Waste','Stay There','Run'],
+                optionDesc:['Gain a Relic - Nuclear Waste, Lose 5 Max Health','Transform a Card, Lose 3 Max Health','Lose 1 Max Health'],
+                link:[3,4,5],
+            },{
+                desc:
+`You grab a barrel and escape.
+You'll find some use for it, you hope.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You decide to stand around and soak in the radiation.
+It sure doesn't feel healthy.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You escape, spending as little time in
+the radioactivity as possible.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Prison Van',id:355,list:0,
+        pages:[
+            {
+                desc:
+`Having been ambushed, you now reside within a
+prison van, cuffed, and with one of the guards
+bringing you on your way to incarceration.`,
+                option:['Attack Him','Bribe Him','Try to Break the Handcuffs'],
+                optionDesc:['Start Fight','Lose 50 Currency','Lose 3 Health'],
+                link:[-2,1,2],
+            },{
+                desc:
+`Taking the bribe, he lets you escape.
+You're grateful to not have to deal with a prison sentence.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You attempt to smash the handcuffs,
+but they hold firm and refuse to break apart.`,
+                option:['Ouch'],
+                optionDesc:[''],
+                link:[0],
+            },{
+                desc:
+`You break the handcuffs apart by smashing
+them against the wall. The guard notices the sound.`,
+                option:['Take Him Out'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },
+        ],
+    },{
+        name:'Rooftop Chase',id:356,list:0,
+        pages:[
+            {
+                desc:
+`As you chase a target across the rooftops, you suddenly
+lose your grip and begin falling towards the ground.`,
+                option:['Fall Through a Window','Attempt a Three-Point Landing','Hit the Ground'],
+                optionDesc:['Add a Random Card','Lose 15 Health','Lose 5 Health'],
+                link:[1,2,4],
+            },{
+                desc:
+`You manage to get inside the nearby building,
+but the speed of the fall makes you dizzy.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You look great, but injure your leg.',
+                option:['Get Up'],
+                optionDesc:['Remove a Card'],
+                link:[-1],
+            },{
+                desc:'You fail the landing and faceplant.',
+                option:['Get Up'],
+                optionDesc:['Remove a Random Card'],
+                link:[-1],
+            },{
+                desc:'You hit the ground hard.',
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Goddess of Poverty',id:357,list:0,
+        pages:[
+            {
+                desc:
+`In the midst of the darkness, a purple glow surrounds you,
+and the Spectre of Poverty appears before you, with an accursed smile.
+It's said that she rarely appears to people, but when she does,
+it never ends well for them.
+"Well, well, well..." she begins. "Are you poor?"`,
+                option:[`I'm Poor!`,`I'm Not Poor!`,`Make Me Poor!`],
+                optionDesc:['Lose 12 Max Health','Become Cursed - Buy Safety','Lose All Currency'],
+                link:[1,2,3],
+            },{
+                desc:
+`You claim to have nothing, even though you know how untrue that is.
+She laughs... "Sure you're poor. Maybe after you experience what
+it's like, you'll know not to blaspheme in my presence!"`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`She smiles and says something unintelligible as you feel
+the coins you have collected becoming increasingly heavy.
+"Continue your fantasies," she says. "You'll wish you were poor!"`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You feel the coins you have collected being drained,
+disappearing into invisible voids, as she laughs, the purple glow
+becoming stronger as it blocks out everything else around.
+"Now, you'll be poor," she says. "Don't ever forget what it's like!"`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Vending Machine',id:358,list:0,
+        pages:[
+            {
+                desc:
+`You find a vending machine in the station you're waiting at.
+Seeing nobody around, you push it over, causing the contents
+to spill out. The sound of it crashing, however, alerts
+some nearby guards and you can hear them approaching.
+There's just enough time to grab something.`,
+                option:['Grab Something','Grab Something','Grab Something','Get Out'],
+                optionDesc:['Open a Standard Pack','Open a Colorless Pack','Open a Prism Pack',''],
+                link:[1,1,1,2],
+            },{
+                desc:
+`You grab a pack from the downed vending machine.
+With the guards fast approaching, you get out of there.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You are paralyzed by choice and run out of time.
+With the guards fast approaching, you get out of there.`,
+                option:['Escape'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Trader',id:359,list:0,
+        pages:[
+            {
+                desc:
+`You encounter a wealthy-looking man, dressed neatly in
+a fur coat and beret. He gives his name, which you barely
+register, and says he's on the lookout for unique cards.
+He offers to play a game to gain or lose a card,
+but he also seems to have his eye on one of your cards.`,
+                option:['Play Along','How About a Trade?','Give Him the Card','Leave'],
+                optionDesc:['Randomly Double or Nothing a Card','Receive Trade Offers','',''],
+                link:[1,-2,2,3],
+            },{
+                desc:`He flips his coin...`,
+                option:['Find Out'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`He takes the card he wanted.
+As thanks, you get a croissant, which you munch down.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You turn away, and he packs up and leaves
+to find the next victim to scam.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Wheel of Surprise',id:360,list:0,
+        pages:[
+            {
+                desc:
+`You find a duck standing in the midst of an empty field.
+He holds what seems to be two dowsing rods, moving them around.
+"Looks like there's some treasure here!" he tells you.
+"Pay a small fee and it's yours!"`,
+                option:['Pay Him','Give a Gift','Decline'],
+                optionDesc:['Lose 50 Currency','Lose Item - $i',''],
+                link:[1,1,2],
+            },{
+                desc:`You get whatever it was that he found.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`There's no way you're trusting this duck.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],

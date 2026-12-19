@@ -1768,7 +1768,7 @@ types={
         {name:'Energized Jade',internal:'Energy Down/2 Cost Down Per Turn',id:624,rarity:-3,list:0,mtg:0,world:[0,3],description:'Lose 1 Base Energy\nEach Turn, 2 Random\nCards Cost 1 Less'},
         {name:'Sad Flower',internal:'9 Turn Energy',id:625,rarity:-2,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\nEvery 9th Turn'},
         {name:'Sad Flower',internal:'9 Turn Mana',id:626,rarity:-2,list:0,mtg:2,world:[0,3],description:'Gain (N) (N) Every 9th Turn'},
-        {name:'Mutagens',internal:'Starting Temporary Strength',id:627,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Temporary Strength on Turn 1'},
+        {name:'JAX',internal:'Starting Temporary Strength',id:627,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Temporary Strength on Turn 1'},
         {name:'Healthy Vial',internal:'Weak Quick Heal',id:628,rarity:-2,list:0,mtg:0,world:[0,2],description:'Heal 1 HP at\nthe End of Combat'},
         {name:'Breadcrumbs',internal:'Weak Extra Draw',id:629,rarity:-2,list:0,mtg:0,world:[0,3],description:'Draw 1 More Card\non Turn 1'},
 
@@ -1898,8 +1898,8 @@ types={
 
         //mark mtg mark r
     ],item:[
-        {name:'',internal:'',id:0,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:''},
-        {name:'Empty',internal:'N/A',id:1,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'None'},
+        {name:'',internal:'',id:0,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:''},
+        {name:'Empty',internal:'N/A',id:1,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'None'},
         {name:'Little Rock',internal:'10 Damage',id:2,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal [10D]\nRange 1-6'},
         {name:'Attack Box',internal:'3 Free Attacks',id:3,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Add 3 Attacks to Your Hand\nThey Cost 0 Temporarily'},
         {name:'Defense Box',internal:'3 Free Defenses',id:4,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Add 3 Defenses to Your Hand\nThey Cost 0 Temporarily'},
@@ -2035,7 +2035,7 @@ types={
         {name:'Surprise Coupon',internal:'3 Free Purchases',id:121,rarity:2,list:0,menu:true,temp:false,mtg:0,description:'When Sold, Make 3\nRandom Purchases Free'},
         {name:'Perfect Stone',internal:'Upgrade All',id:122,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Upgrade All Cards This Combat'},
         {name:'Melted Mortar',internal:'Double Block',id:123,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Add Block Equal to Your Block'},
-        {name:'Confetti',internal:'1 Damage All 3 Times',id:124,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal [1D] to All Enemies 3 Times'},
+        {name:'Confetti Ball',internal:'1 Damage All 3 Times',id:124,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal [1D] to All Enemies 3 Times'},
         {name:'Starter Pack',internal:'Free Basic Cards',id:125,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Add 1 Strike, Defend,\nand Step to Hand\nThey Cost 0'},
         {name:'Barbed Wire',internal:'Barbed Wire Tile',id:126,rarity:0,list:0,menu:false,temp:false,mtg:0,description:'Create a Barbed Wire Tile'},
         {name:'Offense Tonic',internal:'Attack Redraw',id:127,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Discard Your Hand\nDraw That Many Attacks'},
@@ -2091,13 +2091,14 @@ types={
         {name:'Serrated Glove',internal:'Triple Damage',id:172,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Next Attack Deals\nTriple Damage'},
         {name:'Rare Box',internal:'Discover 3 Rares',id:173,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Discover 3 Rare Cards\nThey Cost 0'},
         {name:'Ship in a Bottle',internal:'15 Block For 2 Turns',id:174,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Add [15B]\nAdd [15B] Next Turn'},
-        {name:`Soldier's Stew`,internal:'Strength Per Attack',id:175,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 1 Strength Per Attack in Your Hand'},
+        {name:`Soldier's Soup`,internal:'Strength Per Attack',id:175,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Gain 1 Strength Per Attack in Your Hand'},
         {name:'Tree Sapling',internal:'4 Strength in 3 Turns/4 Dexterity in 3 Turns',id:176,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'In 3 Turns, Gain 4 Strength\nand 4 Dexterity'},
+        {name:'Ambrosia',internal:'Divinity',id:177,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Enter Divinity'},
 
         //mark n
 
-        {name:'Starflame Prototype',internal:'5 Strength/Burn',id:1001,rarity:-1,list:-1,menu:false,temp:false,mtg:0,description:'Gain 5 Strength,\nShuffle 5 Burns into Draw'},
-        {name:'Cola',internal:'15 Heal/No Block',id:1002,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Heal 15 HP\nCan No Longer Gain Block'},
+        {name:'Starflame Prototype',internal:'5 Strength/Burn',id:1001,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 5 Strength,\nShuffle 5 Burns into Draw'},
+        {name:'Cola',internal:'15 Heal/No Block',id:1002,rarity:-1,list:0,menu:true,temp:false,mtg:0,description:'Heal 15 HP\nCan No Longer Gain Block'},
         {name:'Salad',internal:'Heal 3',id:1003,rarity:3,list:0,menu:true,temp:true,mtg:0,description:'Heal 3 HP\nTemporary'},
         {name:'Energy Drink',internal:'1 Energy',id:1004,rarity:3,list:0,menu:false,temp:true,mtg:1,description:'Gain 1 Energy\nTemporary'},
         {name:'Glass Shard',internal:'5 Damage',id:1005,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Deal [5D]\nRange 1-3\nTemporary'},
@@ -2107,14 +2108,14 @@ types={
         {name:'Defense Dust',internal:'1 Dexterity',id:1009,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Gain 1 Dexterity\nTemporary'},
         {name:'Mystery Box',internal:'1 Free Card',id:1010,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Add a Random Free Card to Hand\nIt Has Exhaust and Ethereal\nTemporary'},
         
-        {name:'Mundane Dust',internal:'Nothing',id:1011,rarity:-1,list:-1,menu:false,temp:true,mtg:0,description:'No Effect'},
-        {name:'Cream Paper',internal:'Sanae Card',id:1012,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Choose a Sanae Card\nto Add to Deck'},
-        {name:'Pink Paper',internal:'Sakura Card',id:1013,rarity:-1,list:-1,menu:true,temp:false,mtg:0,description:'Choose a Sakura Card\nto Add to Deck'},
-        {name:'Quality Coffee',internal:'3 Energy/Draw and Upgrade 3',id:1014,rarity:-1,list:-1,menu:false,temp:false,mtg:1,description:'Gain 3 Energy,\nDraw and Upgrade 3 Cards'},
+        {name:'Mundane Dust',internal:'Nothing',id:1011,rarity:-1,list:0,menu:false,temp:true,mtg:0,description:'No Effect'},
+        {name:'Cream Paper',internal:'Sanae Card',id:1012,rarity:-1,list:0,menu:true,temp:false,mtg:0,description:'Choose a Sanae Card\nto Add to Deck'},
+        {name:'Pink Paper',internal:'Sakura Card',id:1013,rarity:-1,list:0,menu:true,temp:false,mtg:0,description:'Choose a Sakura Card\nto Add to Deck'},
+        {name:'Quality Coffee',internal:'3 Energy/Draw and Upgrade 3',id:1014,rarity:-1,list:0,menu:false,temp:false,mtg:1,description:'Gain 3 Energy,\nDraw and Upgrade 3 Cards'},
         {name:'Energy Drink',internal:'2 Mana',id:1015,rarity:3,list:0,menu:false,temp:true,mtg:2,description:'Gain (E) (E)\nTemporary'},
-        {name:'Quality Coffee',internal:'4 Mana/Draw and Upgrade 3',id:1016,rarity:-1,list:-1,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E) (E),\nDraw and Upgrade 3 Cards'},
-        {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Energy, Draw 1',id:1017,rarity:-1,list:-1,menu:false,temp:true,mtg:1,description:'Deal [9D] to a Random Enemy,\nGain 1 Energy, Draw 1 Card'},
-        {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Mana, Draw 1',id:1018,rarity:-1,list:-1,menu:false,temp:true,mtg:2,description:'Deal [9D] to a Random Enemy,\nGain (E), Draw 1 Card'},
+        {name:'Quality Coffee',internal:'4 Mana/Draw and Upgrade 3',id:1016,rarity:-1,list:0,menu:false,temp:false,mtg:2,description:'Gain (E) (E) (E) (E),\nDraw and Upgrade 3 Cards'},
+        {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Energy, Draw 1',id:1017,rarity:-1,list:0,menu:false,temp:true,mtg:1,description:'Deal [9D] to a Random Enemy,\nGain 1 Energy, Draw 1 Card'},
+        {name:'Mini Prismatic Bomb',internal:'9 Random Damage, 1 Mana, Draw 1',id:1018,rarity:-1,list:0,menu:false,temp:true,mtg:2,description:'Deal [9D] to a Random Enemy,\nGain (E), Draw 1 Card'},
         {name:'Rice',internal:'5 Heal/1 Strength',id:1019,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Heal 5 HP\nGain 1 Strength'},
 
         {name:'Quartz',internal:'6 Damage',id:1020,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Deal [6D]\nRange 1-3\nTemporary'},
@@ -2125,8 +2126,8 @@ types={
         {name:'Hydrazine',internal:'10 Splash Damage',id:1025,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Deal [10S]\nMay Target Any Tile Within Range 1-2\nTemporary'},
         {name:'Graphene',internal:'2 Strength 2',id:1026,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Gain 2 Strength'},
         {name:'Diamond',internal:'Draw 3, Free Card',id:1027,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Draw 3 Cards\nNext Card Played is Free'},
-        {name:'Prismatic Bomb',internal:'12 Random Damage, 1 Energy, Draw 1',id:1028,rarity:-1,list:-1,menu:false,temp:true,mtg:1,description:'Deal [12D] to a Random Enemy,\nGain 1 Energy, Draw 1 Card'},
-        {name:'Prismatic Bomb',internal:'12 Random Damage, 1 Mana, Draw 1',id:1029,rarity:-1,list:-1,menu:false,temp:true,mtg:2,description:'Deal [12D] to a Random Enemy,\nGain (E), Draw 1 Card'},
+        {name:'Prismatic Bomb',internal:'12 Random Damage, 1 Energy, Draw 1',id:1028,rarity:-1,list:0,menu:false,temp:true,mtg:1,description:'Deal [12D] to a Random Enemy,\nGain 1 Energy, Draw 1 Card'},
+        {name:'Prismatic Bomb',internal:'12 Random Damage, 1 Mana, Draw 1',id:1029,rarity:-1,list:0,menu:false,temp:true,mtg:2,description:'Deal [12D] to a Random Enemy,\nGain (E), Draw 1 Card'},
 
         {name:'Grimoire Page',internal:'Rare Discover',id:1030,rarity:-2,list:-1,menu:true,temp:false,mtg:1,description:'Discover a Rare Card\nFrom Any Character\nIt Costs 0'},
         {name:'Red Duck Pill',internal:'Pain Discard Pull',id:1031,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Put a Card in Discard\nPile in Your Hand\nLose 4 Health'},
@@ -2141,6 +2142,12 @@ types={
 
         {name:'Anaglyph Duck Pill',internal:'Pain Exhaust Pull',id:1040,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Put a Card in Exhaust\nPile in Your Hand\nLose 4 Health'},
         {name:'Purple Duck Pill',internal:'Pain Deck Pull',id:1041,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Put a Card From Your\nDeck in Your Hand\nLose 4 Health'},
+        {name:'Mutagens',internal:'3 Turn 3 Temporary Strength',id:1042,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Gain 3 Temporary Strength\nFor 3 Turns'},
+        {name:'Chosen Cheese',internal:'2 Max HP/2 Strength',id:1043,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Gain 2 Max HP,\nGain 2 Strength'},
+        {name:'Permanganic Acid',internal:'Discover 5 Classes',id:1044,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Discover an Attack, Defense,\nMovement, Skill, and Power\nThey Cost 0'},
+        {name:'Broken Parts',internal:'3 Weak/3 Vulnerable/3 Frail All',id:1045,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Apply 3 Weak, 3 Vulnerable, and 3 Frail\nto All Enemies'},
+        {name:'Bottled Song',internal:'Discover 3 Ethereal',id:1046,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Discover 3 Ethereal Cards From Any Character\nThey Cost 0'},
+        {name:'Bowler Hat',internal:'Bonus Money',id:1047,rarity:-2,list:-1,menu:true,temp:false,mtg:0,description:'Receive 50% More Currency\nFor This Combat'},
 
         /*{name:'Carbon',internal:'9 Block',id:1021,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Add [9B]\nRange 1-3'},
         {name:'Carbon',internal:'9 Block',id:1021,rarity:3,list:0,menu:false,temp:true,mtg:0,description:'Add [9B] to Self\nor [3B] to an Enemy\nRange 1-3'},
@@ -6166,7 +6173,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Tiny 3'],class:-1,world:0,
+            level:['Tiny 3'],class:0,world:-2,
             name:'Armored Biker',
             player:{position:[[{x:2,y:1}],[{x:1,y:0},{x:2,y:1}]]},
             enemy:[
@@ -8078,7 +8085,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Crescent 5'],class:-1,world:0,
+            level:['Crescent 5'],class:0,world:-1,
             name:'Old Lunar Shard',
             player:{position:[[{x:1,y:0}],[{x:0,y:0},{x:2,y:0}]]},
             enemy:[
@@ -8236,7 +8243,7 @@ types={
             ],ally:[
             ],
         },{
-            level:['Basic 5'],class:-1,world:0,
+            level:['Basic 5'],class:0,world:-1,
             name:'Human',
             player:{position:[[{x:2,y:2}],[{x:4,y:2},{x:2,y:4}]]},
             enemy:[

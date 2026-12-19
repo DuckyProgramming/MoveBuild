@@ -993,6 +993,9 @@ class itemManager{
                 userCombatant.statusEffect('Strength in 3 Turns',4*effectiveness)
                 userCombatant.statusEffect('Dexterity in 3 Turns',4*effectiveness)
             break
+            case 177:
+                userCombatant.enterStance(5)
+            break
 
             //mark p
 
@@ -1179,6 +1182,44 @@ class itemManager{
                 this.battle.overlayManager.overlays[40][player].activate()
                 userCombatant.loseHealth(4*effectiveness)
             break
+            case 1042:
+                userCombatant.statusEffect('Temporary Strength',3*effectiveness)
+                userCombatant.statusEffect('Temporary Strength Next Turn',3*effectiveness)
+                userCombatant.statusEffect('Temporary Strength in 2 Turns',3*effectiveness)
+            break
+            case 1043:
+                userCombatant.gainMaxHP(2*effectiveness)
+                userCombatant.statusEffect('Strength',2*effectiveness)
+            break
+            case 1044:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=5*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[0,3],57,[0],[[1,[1,2,3,11,4][a%5]]]])
+                }
+            break
+            case 1045:
+                this.battle.combatantManager.allEffect(48,['Weak',3*effectiveness,'Vulnerable',3*effectiveness,'Frail',3*effectiveness])
+            break
+            case 1046:
+                this.battle.overlayManager.overlays[10][player].active=true
+                for(let a=0,la=3*effectiveness;a<la;a++){
+                    this.battle.overlayManager.overlays[10][player].activate([0,[2,3],57,[0],[[3,4]]])
+                }
+            break
+            case 1047:
+                //this.battle.encounter.moneyMult=1+effectiveness
+                if(this.battle.overlayManager.overlays[0][player].active){
+                    for(let a=0,la=this.battle.overlayManager.overlays[0][player].rewards.length;a<la;a++){
+                        if(this.battle.overlayManager.overlays[0][player].rewards[a].type==0){
+                            this.battle.overlayManager.overlays[0][player].rewards[a].value[0]=round(this.battle.overlayManager.overlays[0][player].rewards[a].value[0]*(1+effectiveness*0.5))
+                        }
+                    }
+                }else{
+                    this.battle.encounter.moneyMult=1+effectiveness*0.5
+                }
+            break
+            
+            //mark p
         }
         this.tempEffectiveness[player]=holdTempEffectiveness
         if(!types.item[type].temp){
