@@ -34,7 +34,7 @@ class particle{
             case 97: case 99: case 114: case 115: case 116: case 117: case 118: case 119: case 120: case 121:
             case 126: case 135: case 136: case 139: case 152: case 154: case 155: case 156: case 163: case 164:
             case 168: case 169: case 170: case 173: case 192: case 193: case 195: case 196: case 199: case 206:
-            case 225: case 244: case 252: case 268: case 269: case 273: case 283: case 284: case 307:
+            case 225: case 244: case 252: case 268: case 269: case 273: case 283: case 284: case 307: case 308:
                 this.size=args[0]
                 this.fade=1
                 this.scale=0
@@ -4867,6 +4867,13 @@ class particle{
                     this.layer.fill(150,255,150,this.fade)
                     this.layer.ellipse(0,0,4,4)
                 break
+                case 308:
+                    this.layer.fill(255,200,255,this.fade*0.1)
+                    for(let a=0,la=12;a<la;a++){
+                        this.layer.rotate(360/la)
+                        this.layer.triangle(-1,-7.5,1,-7.5,0,0)
+                    }
+                break
 
             }
             //mark p
@@ -4910,7 +4917,7 @@ class particle{
             case 95: case 97: case 99: case 103: case 104: case 110: case 114: case 115: case 116: case 117:
             case 118: case 119: case 120: case 121: case 126: case 152: case 154: case 155: case 156: case 168:
             case 169: case 170: case 173: case 192: case 193: case 196: case 211: case 212: case 225: case 228:
-            case 233: case 259: case 269: case 283: case 307:
+            case 233: case 259: case 269: case 283: case 307: case 308:
                 this.fade-=0.1
                 this.scale+=0.1
                 if(this.fade<=0){

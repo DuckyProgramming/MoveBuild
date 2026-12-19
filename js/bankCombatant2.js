@@ -9,6 +9,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},logo:1}
@@ -31,6 +32,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-36},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-36},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-64},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-64},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},helmet:1,visor:1,belt:1,badge:1}
@@ -83,6 +85,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}}
@@ -222,6 +225,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}}
@@ -373,6 +377,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -418,6 +423,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3,y:-32},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3,y:-32},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:3.5,y:-58},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-58},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},button:1,hood:1,cape:1}
@@ -432,7 +438,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.color={eye:{back:[0,0,0],front:[0,20,30],glow:[200,255,255]},beak:{main:[255,140,25],mouth:[0,0,0],nostril:[0,0,0]},skin:{head:[255,250,200],body:[120,130,130],legs:[255,235,175],arms:[255,240,180]},hat:[200,200,75],coat:[165,155,45]}
             this.parts={eyeLevel:-48,beakLevel:-41,minor:13,legs:[{top:{x:4,y:-18},middle:{x:0,y:0}},{top:{x:4,y:-18},middle:{x:0,y:0}}],arms:[{top:{x:3.75,y:-30.5},middle:{x:0,y:0}},{top:{x:3.75,y:-30.5},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true},hat:true,coat:true,extra:{damage:false}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0,hand:0,foot:0}
@@ -481,6 +488,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}}
@@ -582,6 +590,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}}
@@ -623,6 +632,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},tie:1,belt:1,monocle:1}
@@ -642,6 +652,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},rose:1,bowtie:1,hat:1}
@@ -685,6 +696,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -729,6 +741,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:8,y:-56},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:8,y:-56},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],skin:{legs:1,arms:1,body:1,head:1},antenna:1,seal:1,belt:1}
@@ -746,6 +759,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -765,6 +779,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3,y:-34.5},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3,y:-34.5},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:3.5,y:-62},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-62},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},glasses:1,belt:1,pocket:1}
@@ -810,6 +825,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -887,6 +903,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -958,6 +975,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -1061,6 +1079,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -1099,7 +1118,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.color={eye:{back:[0,0,0],front:[30,20,0],glow:[255,255,200]},beak:{main:[255,140,25],mouth:[0,0,0],nostril:[0,0,0]},skin:{head:[175,235,115],body:[165,225,105],legs:[150,210,90],arms:[155,215,95]},hat:[180,140,80],belt:[180,145,120]}
             this.parts={eyeLevel:-48,beakLevel:-41,minor:13,legs:[{top:{x:4,y:-18},middle:{x:0,y:0}},{top:{x:4,y:-18},middle:{x:0,y:0}}],arms:[{top:{x:3.75,y:-30.5},middle:{x:0,y:0}},{top:{x:3.75,y:-30.5},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true},hat:true,belt:true,extra:{damage:false}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0,hand:0,foot:0}
@@ -1115,6 +1135,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},belt:1,goggles:0.8,mark:1,band:1}
@@ -1176,6 +1197,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -1219,6 +1241,7 @@ combatant.prototype.setupGraphics=function(direction){
                 arms:[{top:{x:16,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:16,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
                 //arms:[{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},overall:1,hat:1,glasses:1,button:1}
@@ -1319,6 +1342,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 head:[
                 ],
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
@@ -1337,7 +1361,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.color={eye:{back:[0,0,0],front:[30,20,0],glow:[255,255,200]},beak:{main:[255,140,25],mouth:[0,0,0],nostril:[0,0,0]},skin:{head:[235,145,125],body:[225,135,115],legs:[210,120,100],arms:[215,125,105]},helmet:[[100,25,25],[225,200,50]],medal:[[225,25,25],[225,225,225],[225,175,50]]}
             this.parts={eyeLevel:-48,beakLevel:-41,minor:13,legs:[{top:{x:4,y:-18},middle:{x:0,y:0}},{top:{x:4,y:-18},middle:{x:0,y:0}}],arms:[{top:{x:3.75,y:-30.5},middle:{x:0,y:0}},{top:{x:3.75,y:-30.5},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true},helmet:true,medal:1,extra:{damage:false}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0,hand:0,foot:0}
@@ -1379,6 +1404,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -1457,6 +1483,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -1539,6 +1566,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ]}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},sandal:{back:{x:0,y:0},front:{x:0,y:0}}}
@@ -1643,6 +1671,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:4,y:-38},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-38},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:7,y:-67},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:7,y:-67},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -1763,6 +1792,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-31},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-31},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-55},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-55},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -1825,7 +1855,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1}}
             this.spin={legs:[{top:90},{top:-90}],arms:[{top:90},{top:-90}],eye:[-18,18]}
             this.parts={eyeLevel:-40,beakLevel:-33,legs:[{top:{x:3,y:-15},middle:{x:0,y:0}},{top:{x:3,y:-15},middle:{x:0,y:0}}],arms:[{top:{x:3.5,y:-25},middle:{x:0,y:0}},{top:{x:3.5,y:-25},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -1923,7 +1954,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1}}
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.parts={eyeLevel:-56,beakLevel:-49,legs:[{top:{x:5,y:-21},middle:{x:0,y:0}},{top:{x:5,y:-21},middle:{x:0,y:0}}],arms:[{top:{x:4,y:-36},middle:{x:0,y:0}},{top:{x:4,y:-36},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -1964,6 +1996,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:4,y:-18},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-18},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:8,y:-30},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:8,y:-30},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -1998,7 +2031,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.spin={legs:[{top:-45},{top:-135},{top:135},{top:45}]}
             this.color={body:[[30,120,110],[30,210,200]],cover:[200,180,120],outer:[130,110,75]}
             this.parts={legs:[{top:{x:0,y:-30},middle:{x:0,y:0}},{top:{x:0,y:-30},middle:{x:0,y:0}},{top:{x:0,y:-30},middle:{x:0,y:0}},{top:{x:0,y:-30},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{body:true,cover:true,legs:true}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2009,7 +2043,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-18,arms:[{top:{x:14,y:-14},middle:{x:0,y:0}},{top:{x:14,y:-14},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2028,7 +2062,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-30,arms:[{top:{x:30,y:-20},middle:{x:0,y:0}},{top:{x:30,y:-20},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2053,7 +2087,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-45,arms:[{top:{x:45,y:-30},middle:{x:0,y:0}},{top:{x:45,y:-30},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2078,7 +2112,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-67.5,arms:[{top:{x:67.5,y:-45},middle:{x:0,y:0}},{top:{x:67.5,y:-45},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2098,7 +2132,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-36,36]}
             this.parts={eyeLevel:-46,arms:[{top:{x:0,y:-48},middle:{x:0,y:0}},{top:{x:0,y:-48},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2118,6 +2152,7 @@ combatant.prototype.setupGraphics=function(direction){
         case 'Goblin': case 'Sneaky Gremlin': case 'Fat Gremlin': case 'Angry Gremlin': case 'Gremlin': case 'Elf Archer':
             this.spin={legs:[{top:-60,bottom:-120},{top:60,bottom:120}],arms:[{top:-93,bottom:-75,lock:0},{top:93,bottom:75,lock:0}],eye:[-18,18],mouth:216}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -2210,6 +2245,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:7.5,y:-26},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:7.5,y:-26},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:16,y:-41},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -2266,6 +2302,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:5,y:-20},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:5,y:-20},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:30,y:-55},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:30,y:-55},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={skin:{legs:1,arms:1,body:1}}
@@ -2314,6 +2351,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:9,y:-30},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:9,y:-30},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:12,y:-72},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:12,y:-72},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.color={skin:{legs:[100,70,30],arms:[100,70,30]},gear:[80,50,10],main:[[120,90,50],[180,150,130]],diamond:[[200,150,100],[250,200,150]]}
@@ -2340,6 +2378,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:7.5,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:7.5,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],skin:{legs:1,arms:1,body:1,head:1}}
@@ -2424,7 +2463,7 @@ combatant.prototype.setupGraphics=function(direction){
         case 'Sentry':
             this.anim={direction:direction}
             this.color={leg:[100,100,100],body:[140,140,140],turret:[180,180,180]}
-            this.graphics={arms:[{bottom:{x:0,y:-20}},{bottom:{x:0,y:-20}}]}
+            this.graphics={update:false,arms:[{bottom:{x:0,y:-20}},{bottom:{x:0,y:-20}}]}
             this.fades={leg:1,body:1,turret:1}
             this.trigger={display:{leg:true,body:true,turret:true}}
             this.calc={int:[0,0,0,0]}
@@ -2455,7 +2494,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1}}
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.parts={eyeLevel:-40,beakLevel:-31,legs:[{top:{x:3,y:-15},middle:{x:0,y:0}},{top:{x:3,y:-15},middle:{x:0,y:0}}],arms:[{top:{x:3.5,y:-25},middle:{x:0,y:0}},{top:{x:3.5,y:-25},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2467,7 +2507,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-24,arms:[{top:{x:15,y:-21},middle:{x:0,y:0}},{top:{x:15,y:-21},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2489,7 +2529,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-24,arms:[{top:{x:12,y:-21},middle:{x:0,y:0}},{top:{x:12,y:-21},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2536,6 +2576,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -2558,6 +2599,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:4.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:12,y:-66},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:12,y:-66},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -2588,7 +2630,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],mouth:1,skin:{arms:1,body:1,tumor:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-33,33],mouth:216}
             this.parts={eyeLevel:-24,mouth:-15,minor:18,arms:[{top:{x:12,y:-21},middle:{x:0,y:0}},{top:{x:12,y:-21},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],mouth:true,skin:{arms:true,body:true,tumor:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2619,7 +2661,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}]}
             this.parts={arms:[{top:{x:3,y:-18},middle:{x:0,y:0}},{top:{x:3,y:-18},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2631,7 +2673,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={skin:{arms:1,body:1},glow:1}
             this.spin={arms:[{top:-90},{top:90}]}
             this.parts={arms:[{top:{x:4,y:-23},middle:{x:0,y:0}},{top:{x:4,y:-23},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{skin:{arms:true,body:true},glow:true}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2663,7 +2705,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-6,arms:[{top:{x:12,y:-12},middle:{x:0,y:0}},{top:{x:12,y:-12},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2688,6 +2730,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-36},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-36},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-64},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-64},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},helmet:1,visor:1,belt:1,badge:1}
@@ -2710,7 +2753,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1}}
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.parts={eyeLevel:-40,beakLevel:-33,legs:[{top:{x:3,y:-18},middle:{x:0,y:0}},{top:{x:3,y:-18},middle:{x:0,y:0}}],arms:[{top:{x:3.5,y:-27},middle:{x:0,y:0}},{top:{x:3.5,y:-27},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2782,7 +2826,7 @@ combatant.prototype.setupGraphics=function(direction){
         case 'Turret+': case 'Explosive Turret+': case 'Multiturret+': case 'Repulse Turret+': case 'Machine Gun+': case 'Armored Turret+': case 'Shotgun+': case 'Megaturret+': case 'Motor Turret+': case 'Scaling Turret+':
             this.anim={direction:direction}
             this.fades={base:1,body:1,dot:1}
-            this.graphics={arms:[{bottom:{x:0,y:-25}},{bottom:{x:0,y:-25}}]}
+            this.graphics={update:false,arms:[{bottom:{x:0,y:-25}},{bottom:{x:0,y:-25}}]}
             this.trigger={display:{base:true,body:true,dot:true}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -2879,7 +2923,7 @@ combatant.prototype.setupGraphics=function(direction){
         case 'Miniturret+': case 'Swarm Turret+':
             this.anim={direction:direction}
             this.fades={base:1,body:1,dot:1}
-            this.graphics={arms:[{bottom:{x:0,y:-15}},{bottom:{x:0,y:-15}}]}
+            this.graphics={update:false,arms:[{bottom:{x:0,y:-15}},{bottom:{x:0,y:-15}}]}
             this.trigger={display:{base:true,body:true,dot:true}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -3044,6 +3088,7 @@ combatant.prototype.setupGraphics=function(direction){
                 ],}
 
             this.graphics={
+                update:false,
                 legs:[
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},
                     {top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}
@@ -3097,6 +3142,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={skin:{legs:1,arms:1,body:1,head:1}}
@@ -3123,7 +3169,8 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1},shield:0}
             this.spin={legs:[{top:-90},{top:90}],arms:[{top:-90},{top:90}],eye:[-18,18]}
             this.parts={eyeLevel:-56,beakLevel:-49,legs:[{top:{x:5,y:-21},middle:{x:0,y:0}},{top:{x:5,y:-21},middle:{x:0,y:0}}],arms:[{top:{x:4,y:-36},middle:{x:0,y:0}},{top:{x:4,y:-36},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={
+                update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0,run:0}
@@ -3144,7 +3191,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],beak:{main:1,mouth:1,nostril:1},skin:{legs:1,arms:1,body:1,head:1}}
             this.spin={legs:[{top:90},{top:-90}],arms:[{top:90},{top:-90}],eye:[-18,18]}
             this.parts={eyeLevel:-40,beakLevel:-35,legs:[{top:{x:2,y:-18},middle:{x:0,y:0}},{top:{x:2,y:-18},middle:{x:0,y:0}}],arms:[{top:{x:3.5,y:-30},middle:{x:0,y:0}},{top:{x:3.5,y:-30},middle:{x:0,y:0}}]}
-            this.graphics={legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,legs:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}],arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],beak:{main:true,mouth:true,nostril:true},skin:{legs:true,arms:true,body:true,head:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -3207,7 +3254,7 @@ combatant.prototype.setupGraphics=function(direction){
             this.fades={eye:[1,1],skin:{arms:1,body:1}}
             this.spin={arms:[{top:-90},{top:90}],eye:[-24,24]}
             this.parts={eyeLevel:-36,arms:[{top:{x:21,y:-30},middle:{x:0,y:0}},{top:{x:21,y:-30},middle:{x:0,y:0}}]}
-            this.graphics={arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
+            this.graphics={update:false,arms:[{top:{x:0,y:0},middle:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0}}]}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
             this.calc={int:[0,0,0,0]}
             this.animSet={loop:0,flip:0}
@@ -3228,6 +3275,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-36},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-36},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:3.5,y:-64},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-64},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1},helmet:1,visor:1,belt:1,badge:1}
@@ -3302,6 +3350,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}
@@ -3321,6 +3370,7 @@ combatant.prototype.setupGraphics=function(direction){
                 legs:[{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-34},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-61},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
             this.graphics={
+                update:false,
                 legs:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0}}],
                 arms:[{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}},{top:{x:0,y:0},middle:{x:0,y:0},bottom:{x:0,y:0},topStack:{x:0,y:0},middleStack:{x:0,y:0},bottomStack:{x:0,y:0}}]}
             this.fades={eye:[1,1],mouth:1,skin:{legs:1,arms:1,body:1,head:1}}

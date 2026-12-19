@@ -9568,7 +9568,7 @@ combatant.prototype.display=function(){
                 for(let g=0;g<2;g++){
                     if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].top+this.anim.direction)>=0.4){
                         this.minorDisplay(8,g)
-                    }else if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].bottom+this.anim.direction)>=0.4&&lcos(this.spin.arms[g].top+this.anim.direction)<0.4){
+                    }else if(this.trigger.display.skin.arms&&lcos(this.spin.arms[g].bottom+this.anim.direction)>=0.4&&lcos(this.spin.arms[g].top+this.anim.direction)<0.4&&!this.graphics.update){
                         if(this.trigger.display.dress.sleeve){
                             this.minorDisplay(6,g)
                         }
@@ -9703,6 +9703,27 @@ combatant.prototype.display=function(){
                     this.layer.rect(2,0,2.5,0.25)
                     this.layer.image(graphics.combatant[12].sprites.minor[0],-5,-5,10,10)
                     this.layer.pop()
+                }
+                for(let g=0;g<2;g++){
+                    if(this.trigger.display.skin.arms&&this.graphics.arms[g].bottom.z>0&&this.graphics.update){
+                        if(this.trigger.display.dress.sleeve){
+                            this.minorDisplay(6,g)
+                        }
+                        this.layer.strokeCap(SQUARE)
+                        this.layer.stroke(...this.flashColor(this.color.skin.arms),this.fade*this.fades.skin.arms)
+                        this.layer.strokeWeight(4)
+                        this.layer.line(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,this.graphics.arms[g].bottom.x,this.graphics.arms[g].bottom.y)
+                        this.layer.strokeCap(ROUND)
+                        this.layer.point(this.graphics.arms[g].bottom.x,this.graphics.arms[g].bottom.y)
+                        if(this.trigger.display.dress.sleeve){
+                            this.minorDisplay(5,g)
+                        }
+                        this.layer.strokeCap(SQUARE)
+                        this.layer.stroke(...this.flashColor(this.color.skin.arms),this.fade*this.fades.skin.arms*0.5)
+                        this.layer.strokeWeight(4)
+                        this.layer.line(this.graphics.arms[g].middle.x,this.graphics.arms[g].middle.y,this.graphics.arms[g].bottom.x,this.graphics.arms[g].bottom.y)
+                        this.layer.strokeCap(ROUND)
+                    }
                 }
             break
             //mark p

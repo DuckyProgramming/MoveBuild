@@ -2110,15 +2110,15 @@ class combatant{
                     this.parts.legs[g].sandal.back.x=this.parts.legs[g].middle.x+lsin(this.anim.legs[g].bottom)*this.anim.legs[g].length.sandal.back
                     this.parts.legs[g].sandal.back.y=this.parts.legs[g].middle.y+lcos(this.anim.legs[g].bottom)*this.anim.legs[g].length.sandal.back
 
-                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction)
                     this.graphics.legs[g].top.y=this.parts.legs[g].top.y
-                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction)
                     this.graphics.legs[g].middle.y=this.parts.legs[g].middle.y
-                    this.graphics.legs[g].bottom.x=this.parts.legs[g].bottom.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].bottom.x=this.parts.legs[g].bottom.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].bottom.y=this.parts.legs[g].bottom.y
-                    this.graphics.legs[g].sandal.front.x=this.parts.legs[g].sandal.front.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].sandal.front.x=this.parts.legs[g].sandal.front.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].sandal.front.y=this.parts.legs[g].sandal.front.y
-                    this.graphics.legs[g].sandal.back.x=this.parts.legs[g].sandal.back.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].sandal.back.x=this.parts.legs[g].sandal.back.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].sandal.back.y=this.parts.legs[g].sandal.back.y
 
                     this.parts.arms[g].middle.x=this.parts.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top
@@ -2126,11 +2126,17 @@ class combatant{
                     this.parts.arms[g].bottom.x=this.parts.arms[g].middle.x+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom
                     this.parts.arms[g].bottom.y=this.parts.arms[g].middle.y+lcos(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom
 
-                    this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction),
+                    if(this.graphics.update){
+                        this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].middle.x=this.graphics.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.x=this.graphics.arms[g].middle.x+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom*lsin(this.spin.arms[g].bottom+this.anim.direction)
+                    }else{
+                        this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.x=this.parts.arms[g].bottom.x*lsin(this.spin.arms[g].bottom+this.anim.direction)
+                    }
                     this.graphics.arms[g].top.y=this.parts.arms[g].top.y
-                    this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction),
                     this.graphics.arms[g].middle.y=this.parts.arms[g].middle.y
-                    this.graphics.arms[g].bottom.x=this.parts.arms[g].bottom.x*lsin(this.spin.arms[g].bottom+this.anim.direction),
                     this.graphics.arms[g].bottom.y=this.parts.arms[g].bottom.y
 
                     this.graphics.arms[g].topStack.x=(this.parts.arms[g].top.x+(4-min(4,lcos(this.spin.arms[g].top+this.anim.direction)*5+2))/2)*lsin(this.spin.arms[g].top+this.anim.direction),
@@ -2155,15 +2161,15 @@ class combatant{
                     this.parts.legs[g].sandal.back.x=this.parts.legs[g].middle.x+lsin(this.anim.legs[g].bottom)*this.anim.legs[g].length.sandal.back
                     this.parts.legs[g].sandal.back.y=this.parts.legs[g].middle.y+lcos(this.anim.legs[g].bottom)*this.anim.legs[g].length.sandal.back
 
-                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction)
                     this.graphics.legs[g].top.y=this.parts.legs[g].top.y
-                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction)
                     this.graphics.legs[g].middle.y=this.parts.legs[g].middle.y
-                    this.graphics.legs[g].bottom.x=this.parts.legs[g].bottom.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].bottom.x=this.parts.legs[g].bottom.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].bottom.y=this.parts.legs[g].bottom.y
-                    this.graphics.legs[g].sandal.front.x=this.parts.legs[g].sandal.front.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].sandal.front.x=this.parts.legs[g].sandal.front.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].sandal.front.y=this.parts.legs[g].sandal.front.y
-                    this.graphics.legs[g].sandal.back.x=this.parts.legs[g].sandal.back.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].sandal.back.x=this.parts.legs[g].sandal.back.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].sandal.back.y=this.parts.legs[g].sandal.back.y
 
                     this.parts.arms[g].middle.x=this.parts.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top
@@ -2171,11 +2177,17 @@ class combatant{
                     this.parts.arms[g].bottom.x=this.parts.arms[g].middle.x+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom
                     this.parts.arms[g].bottom.y=this.parts.arms[g].middle.y+lcos(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom
 
-                    this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction),
+                    if(this.graphics.update){
+                        this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].middle.x=this.graphics.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.x=this.graphics.arms[g].middle.x+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom*lsin(this.spin.arms[g].bottom+this.anim.direction)
+                    }else{
+                        this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.x=this.parts.arms[g].bottom.x*lsin(this.spin.arms[g].bottom+this.anim.direction)
+                    }
                     this.graphics.arms[g].top.y=this.parts.arms[g].top.y
-                    this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction),
                     this.graphics.arms[g].middle.y=this.parts.arms[g].middle.y
-                    this.graphics.arms[g].bottom.x=this.parts.arms[g].bottom.x*lsin(this.spin.arms[g].bottom+this.anim.direction),
                     this.graphics.arms[g].bottom.y=this.parts.arms[g].bottom.y
 
                     this.graphics.arms[g].topStack.x=(this.parts.arms[g].top.x+(4-min(4,lcos(this.spin.arms[g].top+this.anim.direction)*5+2))/2)*lsin(this.spin.arms[g].top+this.anim.direction),
@@ -2197,11 +2209,11 @@ class combatant{
                     this.parts.legs[g].bottom.x=this.parts.legs[g].middle.x+lsin(this.anim.legs[g].bottom)*this.anim.legs[g].length.bottom
                     this.parts.legs[g].bottom.y=this.parts.legs[g].middle.y+lcos(this.anim.legs[g].bottom)*this.anim.legs[g].length.bottom
 
-                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].top.x=this.parts.legs[g].top.x*lsin(this.spin.legs[g].top+this.anim.direction)
                     this.graphics.legs[g].top.y=this.parts.legs[g].top.y
-                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction),
+                    this.graphics.legs[g].middle.x=this.parts.legs[g].middle.x*lsin(this.spin.legs[g].top+this.anim.direction)
                     this.graphics.legs[g].middle.y=this.parts.legs[g].middle.y
-                    this.graphics.legs[g].bottom.x=this.parts.legs[g].bottom.x*lsin(this.spin.legs[g].bottom+this.anim.direction),
+                    this.graphics.legs[g].bottom.x=this.parts.legs[g].bottom.x*lsin(this.spin.legs[g].bottom+this.anim.direction)
                     this.graphics.legs[g].bottom.y=this.parts.legs[g].bottom.y
 
                     this.parts.arms[g].middle.x=this.parts.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top
@@ -2209,11 +2221,20 @@ class combatant{
                     this.parts.arms[g].bottom.x=this.parts.arms[g].middle.x+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom
                     this.parts.arms[g].bottom.y=this.parts.arms[g].middle.y+lcos(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom
 
-                    this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin((this.name=='Sagume'?-93+g*186:this.spin.arms[g].top)+this.anim.direction),
+                    if(this.graphics.update){
+                        this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin((this.name=='Sagume'?-93+g*186:this.spin.arms[g].top)+this.anim.direction)
+                        this.graphics.arms[g].middle.x=this.graphics.arms[g].top.x+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.x=this.graphics.arms[g].middle.x+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom*lsin(this.spin.arms[g].bottom+this.anim.direction)
+                        this.graphics.arms[g].top.z=this.parts.arms[g].top.x*lcos((this.name=='Sagume'?-93+g*186:this.spin.arms[g].top)+this.anim.direction)
+                        this.graphics.arms[g].middle.z=this.graphics.arms[g].top.z+lsin(this.anim.arms[g].top)*this.anim.arms[g].length.top*lcos(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.z=this.graphics.arms[g].middle.z+lsin(this.anim.arms[g].bottom)*this.anim.arms[g].length.bottom*lcos(this.spin.arms[g].bottom+this.anim.direction)
+                    }else{
+                        this.graphics.arms[g].top.x=this.parts.arms[g].top.x*lsin((this.name=='Sagume'?-93+g*186:this.spin.arms[g].top)+this.anim.direction)
+                        this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction)
+                        this.graphics.arms[g].bottom.x=this.parts.arms[g].bottom.x*lsin(this.spin.arms[g].bottom+this.anim.direction)
+                    }
                     this.graphics.arms[g].top.y=this.parts.arms[g].top.y
-                    this.graphics.arms[g].middle.x=this.parts.arms[g].middle.x*lsin(this.spin.arms[g].top+this.anim.direction),
                     this.graphics.arms[g].middle.y=this.parts.arms[g].middle.y
-                    this.graphics.arms[g].bottom.x=this.parts.arms[g].bottom.x*lsin(this.spin.arms[g].bottom+this.anim.direction),
                     this.graphics.arms[g].bottom.y=this.parts.arms[g].bottom.y
 
                     this.graphics.arms[g].topStack.x=(this.parts.arms[g].top.x+(4-min(4,lcos(this.spin.arms[g].top+this.anim.direction)*5+2))/2)*lsin(this.spin.arms[g].top+this.anim.direction),
@@ -7965,6 +7986,7 @@ class combatant{
             case 'Shiru': case 'DD-610': case 'Prehextorica': case 'Vincent': case 'Daiyousei': case 'Sanae': case 'Shinmyoumaru': case 'Merlin': case 'Randy':
             case 'Sagume': case 'Fernando': case 'Decratite': case 'Meri': case 'Menessa':
             case 'Ume':
+                this.graphics.update=false
                 switch(type){
                     case 0:
                         this.animSet.loop=0
@@ -8018,6 +8040,12 @@ class combatant{
                     case 44:
                         this.animSet.loop=0
                         this.anim.eyeStyle=[2,2]
+                    break
+                    case 47:
+                        this.animSet.loop=0
+                        this.goal.anim.sword=false
+                        this.anim.eyeStyle=[2,2]
+                        this.graphics.update=true
                     break
                 }
             break
@@ -8517,6 +8545,16 @@ class combatant{
                             this.anim.arms[a].bottom=random(-180,180)
                             this.spin.arms[a].top=random(-180,180)
                             this.spin.arms[a].bottom=random(-180,180)
+                        }
+                    break
+                    case 47:
+                        this.animSet.loop+=rate
+                        this.anim.arms[0].top=24+lsin(this.animSet.loop*180)*84
+                        this.anim.arms[0].bottom=9+lsin(this.animSet.loop*180)*108
+                        this.spin.arms[0].top=-93+lsin(this.animSet.loop*180)*30
+                        this.spin.arms[0].bottom=-75+lsin(this.animSet.loop*180)*135
+                        for(let g=0;g<2;g++){
+                            this.anim.eye[g]=lsin(this.animSet.loop*180)
                         }
                     break
                 }

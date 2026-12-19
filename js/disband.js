@@ -61308,20 +61308,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Pathetic',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:10698,cost:1,target:[0],spec:[1,3,4],class:11},
-            {effect:[1],attack:2727,cost:1,target:[0],spec:[1,3,4],class:11},
-            {effect:[2],attack:2727,cost:1,target:[0],spec:[1,3,4],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3],
-            levels:[
-                {effect:[],attack:10698,cost:[3],target:[0],spec:[1,3,4],class:11},
-                {effect:[1],attack:2727,cost:[3],target:[0],spec:[1,3,4],class:11},
-                {effect:[2],attack:2727,cost:[3],target:[0],spec:[1,3,4],class:11},
-            ],
-        },
-    },{
         name:'Deluxe\nCopy',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:11509,cost:0,target:[0],spec:[1],class:11},

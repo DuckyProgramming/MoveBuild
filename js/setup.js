@@ -17,7 +17,7 @@ function setup(){
             current.overlayManager=new overlayManager(current.layer,current,1)*/
 
         current.menu.combatant=[26]
-        current.menu.deck=[0]
+        current.menu.deck=[-1]
 
             //variants.mtg=true
 
@@ -44,8 +44,8 @@ function setup(){
             /*money(1000)
             quickNode(4)*/
 
-            current.packManagers[0].packs[0].take()
-            event(last(types.event).name)
+            /*current.packManagers[0].packs[0].take()
+            event(last(types.event).name)*/
 
             //fight('Admiral-Manager')
 
