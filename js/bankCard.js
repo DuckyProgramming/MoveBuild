@@ -12878,7 +12878,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12582: string+=`Apply ${effect[0]} Splash Stun\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
         case 12583: string+=`Apply ${effect[0]} Weak\nApply ${effect[1]} Vulnerable\nApply ${effect[2]} Frail`; break
         case 12584: string+=`Apply ${effect[0]} Mortal`; break
-        //8-12595
+        case 12596: string+=`Apply ${effect[0]} Weak\nWhen Drawn,\nGains a Random Edition`; break
 
         //mark p
         //mark q

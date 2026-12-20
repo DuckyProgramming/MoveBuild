@@ -5670,7 +5670,7 @@ class card{
                     this.layer.line(0,-this.height/2,0,this.height/2)
                     this.layer.strokeWeight(5)
                     this.layer.noFill()
-                }else if(this.attack==3753||this.attack==3754||this.attack==4048||this.attack==5992){
+                }else if(this.attack==3753||this.attack==3754||this.attack==4048||this.attack==5992||this.attack==12596){
                     this.layer.noStroke()
                     this.layer.fill(50,this.fade*this.anim.select*0.2)
                     this.layer.rect(0,0,this.width+15,this.height+15,10)
@@ -5684,6 +5684,9 @@ class card{
                         break
                         case 5992:
                             bar=[40,200,220]
+                        break
+                        case 12596:
+                            bar=[220,225,230]
                         break
                     }
                     for(let a=0,la=20;a<la;a++){
@@ -6391,7 +6394,7 @@ class card{
                     this.layer.line(0,-this.height/2,0,this.height/2)
                     this.layer.strokeWeight(5)
                     this.layer.noFill()
-                }else if(this.attack==3753||this.attack==3754||this.attack==4048||this.attack==5992){
+                }else if(this.attack==3753||this.attack==3754||this.attack==4048||this.attack==5992||this.attack==12596){
                     this.layer.noStroke()
                     this.layer.fill(250,this.fade*this.anim.select*0.2)
                     this.layer.rect(0,0,this.width+15,this.height+15,10)
@@ -6405,6 +6408,9 @@ class card{
                         break
                         case 5992:
                             bar=[40,200,220]
+                        break
+                        case 12596:
+                            bar=[220,225,230]
                         break
                     }
                     for(let a=0,la=20;a<la;a++){
@@ -8227,7 +8233,7 @@ class card{
         return this.color==0&&!this.colorful&&!(this.list==-9&&variants.ultraprism)&&
             this.attack!=1328&&this.attack!=1330&&this.attack!=1393&&this.attack!=1615&&this.attack!=2064&&this.attack!=3454&&this.attack!=3459&&this.attack!=3460&&this.attack!=-1031&&this.attack!=-1032&&
             this.attack!=4225&&this.attack!=3629&&this.attack!=3630&&this.attack!=3631&&!(this.attack>=3694&&this.attack<=3699)&&this.attack!=3753&&this.attack!=3754&&this.attack!=4048&&this.attack!=4223&&
-            this.attack!=4224&&this.attack!=5992&&this.attack!=8717&&this.attack!=8718&&this.list!=-8
+            this.attack!=4224&&this.attack!=5992&&this.attack!=8717&&this.attack!=8718&&this.attack!=12596&&this.list!=-8
     }
     getBasic(cardClass){
         return this.basic&&(this.class==cardClass||cardClass==-1)||

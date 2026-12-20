@@ -4489,7 +4489,7 @@ class group{
             case 3581:
                 this.battle.loseEnergy(card.effect[2],this.player)
             break
-            case 3753: case 3754: case 4048: case 5992:
+            case 3753: case 3754: case 4048: case 5992: case 12596:
                 card.edition=floor(random(1,7))
             break
             case 3910: case 6430:

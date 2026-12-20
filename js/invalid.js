@@ -12235,6 +12235,48 @@ types.invalid=[
                 {effect:[4],attack:8,cost:[],target:[0],spec:[1,2],class:11},
             ],
         },
+    },{
+        name:'Glue\nDripper',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:3924,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[1,4],attack:12224,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[1,7],attack:12224,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[1],attack:3924,cost:[4],target:[2,1,1],spec:[0],class:1},
+                {effect:[1,3],attack:12224,cost:[4],target:[2,1,1],spec:[0],class:1},
+                {effect:[1,5],attack:12224,cost:[4],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Ripped\nUp',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:11412,cost:0,target:[2,1,6],spec:[1],class:1},
+            {effect:[1,1],attack:11535,cost:0,target:[2,1,6],spec:[1],class:1},
+            {effect:[1,2],attack:11535,cost:0,target:[2,1,6],spec:[1],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[1],attack:11412,cost:[],target:[2,1,6],spec:[1],class:1},
+                {effect:[1,1],attack:11535,cost:[],target:[2,1,6],spec:[1],class:1},
+                {effect:[1,2],attack:11535,cost:[],target:[2,1,6],spec:[1],class:1},
+            ],
+        },
+    },{
+        name:'Surprise\nCounter',rarity:-1,list:-8,
+        levels:[
+            {effect:[8,15],attack:23,cost:4,target:[0],spec:[11],class:2},
+            {effect:[12,20],attack:23,cost:4,target:[0],spec:[11],class:2},
+            {effect:[12,20],attack:23,cost:3,target:[0],spec:[11],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[8,15],attack:23,cost:[4],target:[0],spec:[11],class:2},
+                {effect:[12,20],attack:23,cost:[4],target:[0],spec:[11],class:2},
+                {effect:[12,20],attack:23,cost:[3],target:[0],spec:[11],class:2},
+            ],
+        },
     },
 
     //mark er

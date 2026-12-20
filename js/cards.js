@@ -3256,20 +3256,6 @@ types.card=[
             ],
         },
     },{
-        name:'Surprise\nCounter',rarity:1,list:1,
-        levels:[
-            {effect:[8,15],attack:23,cost:4,target:[0],spec:[11],class:2},
-            {effect:[12,20],attack:23,cost:4,target:[0],spec:[11],class:2},
-            {effect:[12,20],attack:23,cost:3,target:[0],spec:[11],class:2},
-        ],mtg:{
-            rarity:1,list:1,color:[1],
-            levels:[
-                {effect:[8,15],attack:23,cost:[4],target:[0],spec:[11],class:2},
-                {effect:[12,20],attack:23,cost:[4],target:[0],spec:[11],class:2},
-                {effect:[12,20],attack:23,cost:[3],target:[0],spec:[11],class:2},
-            ],
-        },
-    },{
         name:'Set\nSelf',rarity:0,list:1,
         levels:[
             {effect:[1,1],attack:248,cost:1,target:[1,1,1],spec:[0],class:3},
@@ -67336,6 +67322,48 @@ types.card=[
                 {effect:[3],attack:12592,cost:[],target:[0],spec:[1,4],class:11},
             ],
         },
+    },{
+        name:'Smite',rarity:-6,list:0,
+        levels:[
+            {effect:[12],attack:12593,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
+            {effect:[18],attack:12593,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
+            {effect:[22],attack:12593,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
+        ],mtg:{
+            rarity:-6,list:0,color:[0],
+            levels:[
+                {effect:[18],attack:12593,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
+                {effect:[27],attack:12593,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
+                {effect:[33],attack:12593,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
+            ],
+        },
+    },{
+        name:'Safety',rarity:-6,list:0,
+        levels:[
+            {effect:[18],attack:12594,cost:1,target:[0],spec:[1,2],class:2},
+            {effect:[26],attack:12594,cost:1,target:[0],spec:[1,2],class:2},
+            {effect:[32],attack:12594,cost:1,target:[0],spec:[1,2],class:2},
+        ],mtg:{
+            rarity:-6,list:0,color:[0],
+            levels:[
+                {effect:[27],attack:12594,cost:[-1,-1],target:[0],spec:[1,2],class:2},
+                {effect:[39],attack:12594,cost:[-1,-1],target:[0],spec:[1,2],class:2},
+                {effect:[48],attack:12594,cost:[-1,-1],target:[0],spec:[1,2],class:2},
+            ],
+        },
+    },{
+        name:'Insight',rarity:-6,list:0,
+        levels:[
+            {effect:[2],attack:12595,cost:0,target:[0],spec:[1,2],class:11},
+            {effect:[3],attack:12595,cost:0,target:[0],spec:[1,2],class:11},
+            {effect:[4],attack:12595,cost:0,target:[0],spec:[1,2],class:11},
+        ],mtg:{
+            rarity:-6,list:0,color:[0],
+            levels:[
+                {effect:[2],attack:12595,cost:[],target:[0],spec:[1,2],class:11},
+                {effect:[3],attack:12595,cost:[],target:[0],spec:[1,2],class:11},
+                {effect:[4],attack:12595,cost:[],target:[0],spec:[1,2],class:11},
+            ],
+        },
     },
 
     //mark s
@@ -67701,50 +67729,6 @@ types.card=[
     },
 
     //mark p
-
-    {
-        name:'Smite',rarity:-6,list:0,
-        levels:[
-            {effect:[12],attack:12593,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
-            {effect:[18],attack:12593,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
-            {effect:[22],attack:12593,cost:1,target:[2,1,1],spec:[0,1,2],class:1},
-        ],mtg:{
-            rarity:-6,list:0,color:[0],
-            levels:[
-                {effect:[18],attack:12593,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
-                {effect:[27],attack:12593,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
-                {effect:[33],attack:12593,cost:[-1,-1],target:[2,1,1],spec:[0,1,2],class:1},
-            ],
-        },
-    },{
-        name:'Safety',rarity:-6,list:0,
-        levels:[
-            {effect:[18],attack:12594,cost:1,target:[0],spec:[1,2],class:2},
-            {effect:[26],attack:12594,cost:1,target:[0],spec:[1,2],class:2},
-            {effect:[32],attack:12594,cost:1,target:[0],spec:[1,2],class:2},
-        ],mtg:{
-            rarity:-6,list:0,color:[0],
-            levels:[
-                {effect:[27],attack:12594,cost:[-1,-1],target:[0],spec:[1,2],class:2},
-                {effect:[39],attack:12594,cost:[-1,-1],target:[0],spec:[1,2],class:2},
-                {effect:[48],attack:12594,cost:[-1,-1],target:[0],spec:[1,2],class:2},
-            ],
-        },
-    },{
-        name:'Insight',rarity:-6,list:0,
-        levels:[
-            {effect:[2],attack:12595,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[3],attack:12595,cost:0,target:[0],spec:[1,2],class:11},
-            {effect:[4],attack:12595,cost:0,target:[0],spec:[1,2],class:11},
-        ],mtg:{
-            rarity:-6,list:0,color:[0],
-            levels:[
-                {effect:[2],attack:12595,cost:[],target:[0],spec:[1,2],class:11},
-                {effect:[3],attack:12595,cost:[],target:[0],spec:[1,2],class:11},
-                {effect:[4],attack:12595,cost:[],target:[0],spec:[1,2],class:11},
-            ],
-        },
-    },
 
     //mark q
 

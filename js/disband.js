@@ -61464,15 +61464,15 @@ types.disband=[
     },{
         name:'Ripped\nOff',rarity:-1,list:-8,
         levels:[
-            {effect:[1],attack:11412,cost:0,target:[2,1,6],spec:[1],class:1},
             {effect:[1,1],attack:11535,cost:0,target:[2,1,6],spec:[1],class:1},
             {effect:[1,2],attack:11535,cost:0,target:[2,1,6],spec:[1],class:1},
+            {effect:[1,3],attack:11535,cost:0,target:[2,1,6],spec:[1],class:1},
         ],mtg:{
             rarity:-1,list:-8,color:[2],
             levels:[
-                {effect:[1],attack:11412,cost:[],target:[2,1,6],spec:[1],class:1},
                 {effect:[1,1],attack:11535,cost:[],target:[2,1,6],spec:[1],class:1},
                 {effect:[1,2],attack:11535,cost:[],target:[2,1,6],spec:[1],class:1},
+                {effect:[1,3],attack:11535,cost:[],target:[2,1,6],spec:[1],class:1},
             ],
         },
     },{
@@ -66126,15 +66126,15 @@ types.disband=[
     },{
         name:'Glue\nMeasure',rarity:-1,list:-8,
         levels:[
-            {effect:[1],attack:3924,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[1,4],attack:12224,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[1,7],attack:12224,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[1,9],attack:12224,cost:1,target:[2,1,1],spec:[0],class:1},
         ],mtg:{
             rarity:-1,list:-8,color:[4],
             levels:[
-                {effect:[1],attack:3924,cost:[4],target:[2,1,1],spec:[0],class:1},
                 {effect:[1,3],attack:12224,cost:[4],target:[2,1,1],spec:[0],class:1},
                 {effect:[1,5],attack:12224,cost:[4],target:[2,1,1],spec:[0],class:1},
+                {effect:[1,7],attack:12224,cost:[4],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },{
@@ -68854,7 +68854,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Golden\nCandy',rarity:-1,list:-8,
+        name:'Ferrero',rarity:-1,list:-8,
         levels:[
             {effect:[3],attack:4048,cost:1,target:[0],spec:[1],class:11},
             {effect:[5],attack:4048,cost:1,target:[0],spec:[1],class:11},
@@ -69761,6 +69761,20 @@ types.disband=[
                 {effect:[13,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
                 {effect:[19,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
                 {effect:[24,1],attack:8922,cost:[3,4],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Raffaelo',rarity:-1,list:-8,
+        levels:[
+            {effect:[2],attack:12596,cost:1,target:[2,1,3],spec:[],class:11},
+            {effect:[3],attack:12596,cost:1,target:[2,1,3],spec:[],class:11},
+            {effect:[4],attack:12596,cost:1,target:[2,1,3],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[3],attack:12596,cost:[-1,-1],target:[2,1,3],spec:[],class:11},
+                {effect:[5],attack:12596,cost:[-1,-1],target:[2,1,3],spec:[],class:11},
+                {effect:[7],attack:12596,cost:[-1,-1],target:[2,1,3],spec:[],class:11},
             ],
         },
     },
