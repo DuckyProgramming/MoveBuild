@@ -12736,6 +12736,32 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.rect(-11,0,2)
             layer.rect(-14,0,2)
         break
+        case 1144:
+            layer.stroke(255,fade)
+            layer.strokeWeight(1)
+            layer.line(-4,-4,4,4)
+            layer.line(-4,4,4,-4)
+            layer.line(-4,-4,-4,4)
+            layer.line(4,4,4,-4)
+            layer.line(-4,-4,0,-4)
+            layer.line(4,4,0,4)
+            layer.fill(255,fade)
+            layer.noStroke()
+            layer.triangle(0,6.5,-1,9.5,1,9.5)
+        break
+        case 1145:
+            layer.stroke(255,200,255,fade)
+            layer.strokeWeight(1)
+            layer.line(-4,-4,4,4)
+            layer.line(-4,4,4,-4)
+            layer.line(-4,-4,-4,4)
+            layer.line(4,4,4,-4)
+            layer.line(-4,-4,0,-4)
+            layer.line(4,4,0,4)
+            layer.fill(255,200,255,fade)
+            layer.noStroke()
+            layer.triangle(0,6.5,-1,9.5,1,9.5)
+        break
 
     }
     //mark s

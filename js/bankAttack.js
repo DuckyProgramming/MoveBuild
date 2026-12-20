@@ -137,7 +137,7 @@ attack.prototype.update=function(){
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
-        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593:
+        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -657,7 +657,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case -15: case -30: case -39: case -40: case -89: case -92:
+        case -15: case -30: case -39: case -40: case -89: case -92: case -181:
         case 6: case 30: case 41: case 71: case 92: case 98: case 113: case 128: case 149: case 150: case 181: case 184: case 198: case 200: case 203: case 204: case 212: case 215: case 223: case 225:
         case 226: case 231: case 238: case 239: case 240: case 249: case 264: case 278: case 286: case 299: case 306: case 307: case 311: case 312: case 347: case 362: case 366: case 367: case 370: case 372:
         case 381: case 393: case 406: case 424: case 439: case 440: case 445: case 446: case 450: case 454: case 455: case 457: case 488: case 500: case 517: case 521: case 586: case 613: case 614: case 615:
@@ -750,7 +750,7 @@ attack.prototype.update=function(){
         case 12143: case 12144: case 12145: case 12146: case 12150: case 12175: case 12179: case 12193: case 12194: case 12195: case 12196: case 12220: case 12228: case 12230: case 12258: case 12260: case 12263: case 12268: case 12269:
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
-        case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581:
+        case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581: case 12598:
             //mark 4
             if(
                 this.timer==1&&(
@@ -890,7 +890,7 @@ attack.prototype.update=function(){
         case 12124: case 12125: case 12133: case 12147: case 12152: case 12153: case 12154: case 12155: case 12162: case 12163: case 12164: case 12165: case 12170: case 12172: case 12173: case 12174: case 12176: case 12181: case 12182: case 12183:
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
         case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428: case 12464: case 12469: case 12470: case 12471: case 12476: case 12480: case 12489: case 12490:
-        case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541: case 12550: case 12559: case 12560: case 12570: case 12595:
+        case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541: case 12550: case 12559: case 12560: case 12570: case 12595: case 12597: case 12600: case 12601:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1105,7 +1105,7 @@ attack.prototype.update=function(){
         case 11567: case 11568: case 11569: case 11580: case 11593: case 11594: case 11660: case 11664: case 11665: case 11666:
         case 11667: case 11668: case 11669: case 11670: case 11701: case 11761: case 11887: case 11908: case 11922: case 11923:
         case 11954: case 12025: case 12026: case 12027: case 12035: case 12036: case 12068: case 12273: case 12275: case 12280:
-        case 12301: case 12405: case 12426: case 12427: case 12460: case 12498: case 12499: case 12556: case 12572:
+        case 12301: case 12405: case 12426: case 12427: case 12460: case 12498: case 12499: case 12556: case 12572: case 12603:
             //mark 6
             if(
                 this.type==1322&&this.userCombatant.energyParity(this.energy)==0||
@@ -2253,7 +2253,7 @@ attack.prototype.update=function(){
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
         case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482: case 12502:
-        case 12532: case 12533: case 12583: case 12596:
+        case 12532: case 12533: case 12583: case 12596: case 12604: case 12607:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -2269,7 +2269,8 @@ attack.prototype.update=function(){
                 (this.type==8049||this.type==11359)&&this.timer==1&&!this.userCombatant.spendCharge(this.effect[0])||
                 this.type==8453&&this.userManager.hand.numberAbstract(4,[[2]])>0||
                 this.type==8866&&this.battle.currency.money[this.player]<this.effect[0]||
-                (this.type==9268||this.type==10170||this.type==10171)&&this.userManager.hand.numberAbstract(4,[[1]])<this.effect[0]
+                (this.type==9268||this.type==10170||this.type==10171)&&this.userManager.hand.numberAbstract(4,[[1]])<this.effect[0]||
+                this.type==12604&&this.userManager.hand.turnPlayed[0]>1
             ){
                 this.remove=true
             }else if(variants.nobasicanim){
@@ -3239,7 +3240,7 @@ attack.prototype.update=function(){
         case 12091: case 12092: case 12093: case 12096: case 12103: case 12141: case 12149: case 12212: case 12213: case 12216:
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
         case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432: case 12434: case 12435: case 12448:
-        case 12462: case 12473: case 12503: case 12518: case 12576: case 12592:
+        case 12462: case 12473: case 12503: case 12518: case 12576: case 12592: case 12605: case 12606:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -5312,6 +5313,7 @@ attack.prototype.update=function(){
         case 12023: case 12024: case 12062: case 12166: case 12167: case 12168: case 12169: case 12214: case 12222: case 12234:
         case 12240: case 12256: case 12257: case 12278: case 12279: case 12358: case 12359: case 12365: case 12406: case 12429:
         case 12441: case 12467: case 12475: case 12513: case 12516: case 12526: case 12542: case 12555: case 12563: case 12564:
+        case 12602:
             //mark 12
             if(this.type==2265&&this.userManager.exhaust.cards.length<5){
                 this.remove=true
@@ -17622,6 +17624,74 @@ attack.prototype.update=function(){
                 }
             }else if(this.timer>=30){
                 this.remove=true
+            }
+        break
+        case 12609: case 12610:
+            if(this.timer==1&&this.targetDistance>1){
+                this.userCombatant.startAnimation(0)
+            }else if(this.timer==15*this.targetDistance-14){
+                let index=this.battle.tileManager.getTileIndex(this.targetCombatant.tilePosition.x*2-this.userCombatant.tilePosition.x,this.targetCombatant.tilePosition.y*2-this.userCombatant.tilePosition.y)
+                this.procedure[0]=this.targetCombatant.noPush()?2:index>=0&&this.battle.tileManager.tiles[index].occupied==0?0:1
+                this.userCombatant.startAnimation(3)
+            }
+            if(this.timer>=15*this.targetDistance-14&&this.timer<15*this.targetDistance+6){
+                this.userCombatant.runAnimation(1/10,3)
+            }else if(this.timer<15*this.targetDistance-14){
+                this.userCombatant.moveTile(this.direction,this.distance/(15*this.targetDistance))
+                this.userCombatant.moveRelativeTile(this.relativeDirection,this.relativeDistance/(15*this.targetDistance))
+                this.userCombatant.runAnimation(1/15,0)
+            }
+            if(this.timer==15*this.targetDistance-15){
+                let offset=transformDirection(0,this.userCombatant.goal.anim.direction)
+                this.userCombatant.moveTilePosition(this.targetCombatant.tilePosition.x-offset[0],this.targetCombatant.tilePosition.y-offset[1])
+                this.battle.activate(1,this.userCombatant.id)
+            }else if(this.timer==15*this.targetDistance-5){
+                switch(this.type){
+                    case 12610:
+                        this.userManager.draw(this.effect[0])
+                    break
+                }
+            }else if(this.timer>=15*this.targetDistance+15){
+                this.remove=true
+            }
+            if(this.procedure[0]==2){
+                if(this.timer>15*this.targetDistance-5&&this.timer<=15*this.targetDistance+3){
+                    this.targetCombatant.moveTile(this.direction,this.distance/40/this.targetDistance)
+                    this.targetCombatant.moveRelativeTile(this.relativeDirection,this.relativeDistance/40/this.targetDistance)
+                }else if(this.timer>15*this.targetDistance+3&&this.timer<=15*this.targetDistance+11){
+                    this.targetCombatant.moveTile(this.direction,-this.distance/40/this.targetDistance)
+                    this.targetCombatant.moveRelativeTile(this.relativeDirection,-this.relativeDistance/40/this.targetDistance)
+                }
+                if(this.timer>=15*this.targetDistance+11){
+                    this.remove=true
+                }
+            }else if(this.procedure[0]==1){
+                if(this.timer>15*this.targetDistance-5&&this.timer<=15*this.targetDistance+3){
+                    this.targetCombatant.moveTile(this.direction,this.distance/10/this.targetDistance)
+                    this.targetCombatant.moveRelativeTile(this.relativeDirection,this.relativeDistance/10/this.targetDistance)
+                }else if(this.timer>15*this.targetDistance+3&&this.timer<=15*this.targetDistance+11){
+                    this.targetCombatant.moveTile(this.direction,-this.distance/10/this.targetDistance)
+                    this.targetCombatant.moveRelativeTile(this.relativeDirection,-this.relativeDistance/10/this.targetDistance)
+                }
+                if(this.timer==15*this.targetDistance+3){
+                    this.targetCombatant.collided(this.userCombatant)
+                    let index=this.battle.combatantManager.getCombatantIndex(this.targetCombatant.tilePosition.x*2-this.userCombatant.tilePosition.x,this.targetCombatant.tilePosition.y*2-this.userCombatant.tilePosition.y)
+                    if(index>=0){
+                        this.battle.combatantManager.combatants[index].collided(this.userCombatant)
+                    }
+                }else if(this.timer>=15*this.targetDistance+11){
+                    this.remove=true
+                }
+            }else{
+                if(this.timer>15*this.targetDistance-5){
+                    this.targetCombatant.moveTile(this.direction,this.distance/10/this.targetDistance)
+                    this.targetCombatant.moveRelativeTile(this.relativeDirection,this.relativeDistance/10/this.targetDistance)
+                }
+                if(this.timer>=15*this.targetDistance+5){
+                    this.targetCombatant.moveTilePosition(this.targetCombatant.tilePosition.x*2-this.userCombatant.tilePosition.x,this.targetCombatant.tilePosition.y*2-this.userCombatant.tilePosition.y)
+                    this.battle.activate(1,this.targetCombatant.id)
+                    this.remove=true
+                }
             }
         break
 

@@ -5902,7 +5902,7 @@ As you leave, you feel a little bad... more like... really bad.`,
             },
         ],
     },{
-        name:'Three Fairies',id:181,list:0,
+        name:'Three Fairies',id:181,list:-1,
         pages:[
             {
                 desc:
@@ -10634,7 +10634,7 @@ You see the door behind you has opened.`,
             },
         ],
     },{
-        name:'Winding Halls',id:299,list:0,
+        name:'Winding Halls',id:299,list:-1,
         pages:[
             {
                 desc:

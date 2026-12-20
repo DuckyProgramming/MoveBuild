@@ -1360,6 +1360,9 @@ class combatantManager{
                         this.combatants[a].statusEffect('Extra Turn',1)
                     }
                 break
+                case 16:
+                    this.combatants[a].takeDamage(args[0],args[1]==a?-1:args[1])
+                break
                 
             }
         }

@@ -3262,6 +3262,7 @@ function checkExists(start=-1,end=-1){
 		1098,//invalid ii - the priestess
 		1122,2318,7187,12172,12173,12174,//nothings cards (deprecated subcard)
 		1123,//invalid nothings
+		1192,//invalid tutorial cards
 		1250,//invalid magic switch
 		1266,//invalid dice blaster
 		1284,2583,3151,3152,//invalid lucky 7, edict, graphite, graphene
@@ -4332,18 +4333,18 @@ function outListing(){
 		}
 	}
 	let listed=[
-		64,//status
-		64,//curse
+		80,//64,//status
+		80,//64,//curse
 		40,//partnership
 		32,//tarot
 		24,//spectral
-		40,//subcard
-		24,//event
+		32,//40,//subcard
+		20,//24,//event
 		160,//reserve
 		160,//developer
 		12,//basic
 		28,//pack
-		32,//misc
+		12,//32,//misc
 	]
 	let unlisted=[
 		5000,//disband

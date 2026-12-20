@@ -35,7 +35,7 @@ class group{
         this.costDownListing=[]
         this.finalPosition=0
         this.sendAmounts=[]
-        this.listKey=64
+        this.listKey=65
         this.listInput=[
             [0,4],
             [1,8],
@@ -95,6 +95,7 @@ class group{
             [61,70],
             [62,71],
             [63,72],
+            [64,73],
         ]
 
         this.reset()
@@ -132,7 +133,9 @@ class group{
             case -1:
                 for(let a=0,la=6;a<la;a++){
                     let type=findName('-h Marker',types.card)+1+a
-                    this.addInitialBypass(type,level,types.card[type].list>=0?types.card[type].list:0)
+                    if(type<findName('Triofoil',types.card)){
+                        this.addInitialBypass(type,level,types.card[type].list>=0?types.card[type].list:0)
+                    }
                 }
             break
             case 0:
@@ -4050,7 +4053,7 @@ class group{
             case -17:
                 this.drawEffects.push([0,9,[card.effect[0]]])
             break
-            case -18: case -48:
+            case -18: case -48: case -181:
                 this.battle.loseEnergy(card.effect[0],this.player)
             break
             case -20:
@@ -4295,6 +4298,19 @@ class group{
             break
             case -178:
                 userCombatant.statusEffect('Temporary Offcolor Cost Up',1)
+            break
+            case -183:
+                for(let a=0,la=card.effect[0];a<la;a++){
+                    this.battle.cardManagers[this.player].hand.add(findName('Degredation',types.card),0,constants.playerNumber+1)
+                }
+            break
+            case -184:
+                for(let a=0,la=card.effect[0];a<la;a++){
+                    this.battle.drop(this.player,findName('Void',types.card),0,constants.playerNumber+1)
+                }
+            break
+            case -185:
+                userCombatant.statusEffect('Anti-Control',card.effect[0])
             break
 
             //mark n
@@ -6029,6 +6045,7 @@ class group{
                     this.anim[22],this.anim[23],this.anim[25],this.anim[27],this.anim[28],max(this.anim[31],this.anim[34]),this.anim[32],this.anim[33],this.anim[26],max(this.anim[35],this.anim[36],this.anim[49]),
                     this.anim[37],this.anim[38],this.anim[39],max(this.anim[40],this.anim[53]),this.anim[41],this.anim[42],this.anim[45],this.anim[46],this.anim[47],this.anim[48],
                     this.anim[50],this.anim[51],this.anim[52],this.anim[54],this.anim[55],this.anim[56],this.anim[57],this.anim[61],this.anim[62],this.anim[63],
+                    this.anim[64],
                 ]
                 for(let a=0,la=this.cards.length;a<la;a++){
                     if(this.cards[a].size<=1){
@@ -6675,9 +6692,11 @@ class group{
                 this.battle.updateTargetting()
                 for(let b=0,lb=this.cards.length;b<lb;b++){
                     if(!this.cards[b].usable){
-                        this.lastPlayed[0]=copyCard(this.cards[b])
+                        //this.lastPlayed[0]=copyCard(this.cards[b])
+                        this.lastPlayed[0]=this.cards[b]
                         if(this.cards[b].class!=0){
-                            this.lastPlayed[this.cards[b].class]=copyCard(this.cards[b])
+                            //this.lastPlayed[this.cards[b].class]=copyCard(this.cards[b])
+                            this.lastPlayed[this.cards[b].class]=this.cards[b]
                         }
                     }
                 }
@@ -6831,9 +6850,11 @@ class group{
                     }
                     if(this.cardInUse!=-1){
                         this.selfCall(42,[this.cardInUse,mode])
-                        this.lastPlayed[0]=copyCard(this.cardInUse)
+                        //this.lastPlayed[0]=copyCard(this.cardInUse)
+                        this.lastPlayed[0]=this.cardInUse
                         if(this.battle.attackManager.attackClass!=0){
-                            this.lastPlayed[this.battle.attackManager.attackClass]=copyCard(this.cardInUse)
+                            //this.lastPlayed[this.battle.attackManager.attackClass]=copyCard(this.cardInUse)
+                            this.lastPlayed[this.battle.attackManager.attackClass]=this.cardInUse
                         }
                         if(this.cardInUse.spec.includes(26)){
                             this.battle.cardManagers[this.battle.players-1-this.player].callAmalgums(this.battle.attackManager)
@@ -7108,9 +7129,11 @@ class group{
                 this.cardInUse=a
                 this.selfCall(5,0)
                 this.selfCall(42,[a,0])
-                this.lastPlayed[0]=copyCard(a)
+                //this.lastPlayed[0]=copyCard(a)
+                this.lastPlayed[0]=a
                 if(a.class!=0){
-                    this.lastPlayed[a.class]=copyCard(a)
+                    //this.lastPlayed[a.class]=copyCard(a)
+                    this.lastPlayed[a.class]=a
                 }
             break
             case 34:
@@ -7364,9 +7387,11 @@ class group{
                         this.battle.attackManager.execute()
                     }
                     this.battle.updateTargetting()
-                    this.lastPlayed[0]=copyCard(this.cardInUse)
+                    //this.lastPlayed[0]=copyCard(this.cardInUse)
+                    this.lastPlayed[0]=this.cardInUse
                     if(this.battle.attackManager.attackClass!=0){
-                        this.lastPlayed[this.battle.attackManager.attackClass]=copyCard(this.cardInUse)
+                        //this.lastPlayed[this.battle.attackManager.attackClass]=copyCard(this.cardInUse)
+                        this.lastPlayed[this.battle.attackManager.attackClass]=this.cardInUse
                     }
                     if(this.cardInUse.spec.includes(26)){
                         this.battle.cardManagers[this.battle.players-1-this.player].callAmalgums(this.battle.attackManager)
@@ -7490,9 +7515,11 @@ class group{
                     this.battle.attackManager.execute()
                 }
                 this.battle.updateTargetting()
-                this.lastPlayed[0]=copyCard(this.cardInUse)
+                //this.lastPlayed[0]=copyCard(this.cardInUse)
+                this.lastPlayed[0]=this.cardInUse
                 if(this.battle.attackManager.attackClass!=0){
-                    this.lastPlayed[this.battle.attackManager.attackClass]=copyCard(this.cardInUse)
+                    //this.lastPlayed[this.battle.attackManager.attackClass]=copyCard(this.cardInUse)
+                    this.lastPlayed[this.battle.attackManager.attackClass]=this.cardInUse
                 }
             break
             case 60:
@@ -7633,6 +7660,28 @@ class group{
                 this.cards[a].discardEffect.push(25)
                 if(this.status[63]>0){
                     this.status[63]--
+                }
+            break
+            case 73:
+                if(this.cards[a].attack!=-3){
+                    let num=0
+                    if(variants.mtg){
+                        if(specialCost(this.cards[a])){
+                            num=max(0,this.cards[a].cost[0])
+                        }else{
+                            num=this.cards[a].cost.length
+                        }
+                    }else{
+                        num=max(0,this.cards[a].cost)
+                    }
+                    for(let a=0,la=num;a<la;a++){
+                        this.add(findName('Shiv',types.card),0,0)
+                    }
+                    this.cards[a].deSize=true
+                    this.cards[a].exhaust=true
+                    if(this.status[64]>0){
+                        this.status[64]--
+                    }
                 }
             break
         }

@@ -1049,6 +1049,9 @@ class card{
                     }
                 }
             break
+            case -182:
+                this.battle.combatantManager.fullAllEffect(16,[this.effect[0],this.player])
+            break
             case 187:
                 userCombatant.takeDamage(this.effect[1],-1)
             break
@@ -1831,6 +1834,9 @@ class card{
             break
             case -177:
                 userCombatant.takeDamage(this.effect[0],-1)
+            break
+            case -180:
+                userCombatant.statusEffect('Temporary Draw',this.effect[0])
             break
             case 202:
                 userCombatant.combo+=this.effect[1]
@@ -7679,7 +7685,9 @@ class card{
                     this.layer.fill(0,this.fade)
                 }
                 if(name.substr(0,2)!='-h'){
-                    let effectiveName=name.replace('$colorcharacter',variants.mtg?'?':this.color==0?'Colorless':types.combatant[this.color].name)
+                    let effectiveName=attack==1200?
+                        name.replace('$colorcharacter',variants.mtg?'?':this.color==0?'Colorless':types.combatant[this.color].name):
+                        name
                     if(this.battle.modded(186)){
                         effectiveName=effectiveName.toLowerCase()
                     }
@@ -8008,7 +8016,7 @@ class card{
                         case 12: this.layer.stroke(100,255,200,this.fade*anim[a]); break
                         case 13: this.layer.stroke(255,150,0,this.fade*anim[a]); break
                         case 14: this.layer.stroke(200,255,100,this.fade*anim[a]); break
-                        case 15: case 35: this.layer.stroke(200,255,200,this.fade*anim[a]); break
+                        case 15: case 35: case 50: this.layer.stroke(200,255,200,this.fade*anim[a]); break
                         case 16: case 25: this.layer.stroke(255,125,50,this.fade*anim[a]); break
                         case 17: this.layer.stroke(200,0,50,this.fade*anim[a]); break
                         case 18: this.layer.stroke(120,135,150,this.fade*anim[a]); break
@@ -8023,7 +8031,7 @@ class card{
                     switch(a){
                         case 20: case 21: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30:
                         case 31: case 32: case 33: case 34: case 35: case 37: case 39: case 40: case 42: case 43:
-                        case 44: case 45: case 46: case 47:
+                        case 44: case 45: case 46: case 47: case 50:
                             switch(a){
                                 case 20: case 34: case 46:
                                     this.layer.stroke(150,255,255,this.fade*anim[a])
@@ -8043,7 +8051,7 @@ class card{
                                 case 29:
                                     this.layer.stroke(150,255,50,this.fade*anim[a])
                                 break
-                                case 30:
+                                case 30: case 50:
                                     this.layer.stroke(120,this.fade*anim[a])
                                 break
                                 case 31:

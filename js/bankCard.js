@@ -210,6 +210,12 @@ card.prototype.description=function(attack,effect,spec,target){
         case -177: string+=`When Exhausted,\nTake ${effect[0]} Damage`; break
         case -178: string+=`When Drawn,\nOffcolor Cards\nCost 1 More`; break
         case -179: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nAround Self and to Self`; break
+        case -180: string+=`When Exhausted,\nDraw ${effect[0]} More Card${pl(effect[0])}\nNext Turn`; break
+        case -181: string+=`Exhaust ${effect[0]} Card${pl(effect[0])}\nWhen Drawn,\nLose ${effect[1]} ${variants.mtg?`Random Mana`:`Energy`}`; break
+        case -182: string+=`At the End of Your Turn,\nAll Combatants\nTake ${effect[0]} Damage`; break
+        case -183: string+=`When Drawn,\nAdd ${effect[0]} Degredation${pl(effect[0])}\nto Hand`; break
+        case -184: string+=`When Drawn,\nAdd ${effect[0]} Void${pl(effect[0])}\nto Discard Pile`; break
+        case -185: string+=`When Drawn,\nGain ${effect[0]} Anti-Control`; break
 
         //mark n
 
@@ -357,7 +363,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 123: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd a Slow Bleed\nto Discard Pile`; break
         case 124: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nExhaust ${effect[1]} Random Card${pl(effect[1])}`; break
         case 125: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nLose ${effect[1]} Vigor`; break
-        case 126: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Weak`; break
+        case 126: case 12607:
+            string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Weak`; break
         case 127: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Vulnerable\nAdvance`; break
         case 128: string+=`Gain ${effect[0]} Combo`; break
         case 129: string+=`Deal ${this.calculateEffect(effect[0],0)}+${this.calculateEffect(effect[1],11)} Damage\nWhere X = Combo`; break
@@ -4361,7 +4368,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 4064: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nIncreases by ${effect[1]}\nWhen Incremented`; break
         case 4065: string+=`Gain ${effect[0]} Temporary\nStrength\nGain ${effect[1]} Temporary\nDexterity`; break
         case 4066: string+=`${effect[0]>0?`Deal ${this.calculateEffect(effect[0],0)} Damage\n`:`\n`}Push 1 Tile\nGain ${effect[1]} Dexterity`; break
-        case 4068: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile`; break
+        case 4068: case 5338: case 9745:
+            string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile`; break
         case 4069: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Blocked,\nEnter Calm`; break
         case 4070: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto Any Enemy\nGain ${effect[1]} Influence`; break
         case 4071: string+=`Swap With an\nAdjacent Target\nTarget Will Face User\nSteal up to ${effect[0]}\nBlock From Target`; break
@@ -5638,7 +5646,6 @@ card.prototype.description=function(attack,effect,spec,target){
         case 5335: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nDraw ${effect[1]} Card${pl(effect[1])}\n${effect[1]!=1?`They Become`:`It Becomes`} Foil`; break
         case 5336: string+=`Lose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}\nDraw ${effect[1]} Card${pl(effect[1])}`; break
         case 5337: string+=`Push 1 Tile`; break
-        case 5338: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile`; break
         case 5339: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile\nin Both Directions`; break
         case 5340: string+=`Push 2 Tiles\nAround Right`; break
         case 5341: string+=`Push 2 Tiles\nAround Left`; break
@@ -10064,7 +10071,6 @@ card.prototype.description=function(attack,effect,spec,target){
         case 9742: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nExactly 2 Total Mana:\nGain (K) (K)`; break
         case 9743: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nExactly 2 Total Mana:\nGain (E) (E)`; break
         case 9744: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n50%: Swap With Target`; break
-        case 9745: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nPush 1 Tile`; break
         case 9746: string+=`Push 1 Tile\n50%: Deal ${this.calculateEffect(effect[0],0)} Damage`; break
         case 9747: string+=`Deal ${this.diceEffect(1,6,2,effect[0])} Damage\nto a Random Enemy`; break
         case 9748: string+=`50%: Next ${effect[0]!=1?`${effect[0]} `:``}Attack${pl(effect[0])}\nDeal${effect[0]==1?`s`:``} Triple Damage\nand Exhaust`; break
@@ -12879,6 +12885,19 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12583: string+=`Apply ${effect[0]} Weak\nApply ${effect[1]} Vulnerable\nApply ${effect[2]} Frail`; break
         case 12584: string+=`Apply ${effect[0]} Mortal`; break
         case 12596: string+=`Apply ${effect[0]} Weak\nWhen Drawn,\nGains a Random Edition`; break
+        case 12597: string+=`Retain ${effect[0]} Card${pl(effect[0])}\nUntil Played\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
+        case 12598: string+=`Gain ${effect[0]} Buffer\nGain ${effect[1]} Chocolate Chip`; break
+        case 12599: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n10%: Next Card\nPlayed is Free`; break
+        case 12600: string+=`Exit Stance\nEnter it Next Turn`; break
+        case 12601: string+=`Exit Stance\nEnter it Next Turn\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12602: string+=`Gain ${effect[0]} Intangible\nGain ${effect[1]} Mantra`; break
+        case 12603: string+=`Heal ${this.calculateEffect(effect[0],4)} Health\nHeals Double Health if\nLast Card Played\nWas a Power`; break
+        case 12604: string+=`If Played First,\nDeal ${this.calculateEffect(effect[0],0)} Damage\nDiscard ${effect[1]} Card${pl(effect[1])}`; break
+        case 12605: string+=`Exhaust a Card\nAdd Shivs to Hand\nEqual to its Cost`; break
+        case 12606: string+=`Add a Shiv to Hand\nFor Every Card\nPlayed This Turn`; break
+        case 12608: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Bruise\nTake ${effect[2]} Damage\nIf You Do Not Attack\nAgain This Turn`; break
+        case 12609: string+=`Push 1 Tile\nAdvance`; break
+        case 12610: string+=`Push 1 Tile\nDraw ${effect[0]} Card${pl(effect[0])}\nAdvance`; break
 
         //mark p
         //mark q

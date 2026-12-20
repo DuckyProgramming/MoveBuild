@@ -1,15 +1,11 @@
-CS 171 [ENDSIEG ULTIMATE]
+CS 172 [ENDSIEG ULTIMATE]
 
-split doorman
-split duck jump
-split unbox
+replace relics for the emergency cards
+call button draws a movement now
+
+event to replace three fairies (merge with ball of light?)
+event to replace winding halls
 
 80 status / 80 curse
-
-guys to shoot:
-? nonstandard tarot
-instant stance
-emergency push (? other emergency cards)
-strike but _
 
 

@@ -123,7 +123,8 @@ You may get more options from relics.`,
 `Pick an option at the rest site and navigate to the shop.`,
 `At a shop, you can buy cards, buy packs, remove a card, or buy relics.
 Alternate options at the shop (highlighted) include:
-Selling relics and healing (10 HP for 60 Currency)`,
+Selling relics and healing (10 HP for 100 Currency)`,
+//Selling relics and healing (10 HP for 60 Currency)`,
 `Leave the shop (the button at the bottom) and navigate to the unknown.`,
 `Unknowns are completely random.
 They may be an event, which vary by quality.`,
@@ -1639,29 +1640,34 @@ while staying aware of when they can feed a quick combo.`,
             case 2:
                 switch(this.page){
                     case 1:
-                        this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,0)
                         //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[0]])
+                        this.battle.cardManagers[0].hand.addAbstract(findName('',types.card),0,0,0,[4],[[0]])
                         this.battle.cardManagers[0].hand.add(findName('Fatigue',types.card),0,constants.playerNumber+1)
                     break
                     case 2:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Strike But\nExhaust',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Strike But\nExhaust',types.card),0,0)
                         //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[1]])
+                        this.battle.cardManagers[0].hand.addAbstract(findName('',types.card),0,0,0,[4],[[1]])
                     break
                     case 4:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Strike But\nRetain',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Strike But\nRetain',types.card),0,0)
                         //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[2]])
+                        this.battle.cardManagers[0].hand.addAbstract(findName('',types.card),0,0,0,[4],[[2]])
                     break
                     case 5:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Strike But\nInnate',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Strike But\nInnate',types.card),0,0)
                         //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[3]])
+                        this.battle.cardManagers[0].hand.addAbstract(findName('',types.card),0,0,0,[4],[[3]])
                     break
                     case 6:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Strike But\nEthereal',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Strike But\nEthereal',types.card),0,0)
                         //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[4]])
+                        this.battle.cardManagers[0].hand.addAbstract(findName('',types.card),0,0,0,[4],[[4]])
                     break
                     /*case 7:
                         this.battle.cardManagers[0].allEffect(2,2)
@@ -1672,14 +1678,15 @@ while staying aware of when they can feed a quick combo.`,
                         this.battle.cardManagers[0].reserve.cards=[]
                         //this.battle.cardManagers[0].hand.add(findName('Tile',types.card),0,0)
                         this.battle.cardManagers[0].hand.add(findName('Token',types.card),0,0)
-                        this.battle.cardManagers[0].reserve.add(findName('Strike But\nReplenish',types.card),0,0)
-                        //this.battle.cardManagers[0].reserve.addAbstract(findName('',types.card),0,0,0,[4],[[62]])
+                        //this.battle.cardManagers[0].reserve.add(findName('Strike But\nReplenish',types.card),0,0)
+                        this.battle.cardManagers[0].reserve.addAbstract(findName('',types.card),0,0,0,[4],[[62]])
                         this.battle.cardManagers[0].reserve.add(findName('Strike',types.card),0,0)
                     break
                     case 8:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Placeholder\nUnplayable',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Placeholder\nUnplayable',types.card),0,0)
                         //this.battle.cardManagers[0].hand.addAbstract(findName('Strike',types.card),0,0,0,[4],[[5]])
+                        this.battle.cardManagers[0].hand.addAbstract(findName('',types.card),0,0,0,[4],[[5]])
                     break
                     /*case 9:
                         this.battle.cardManagers[0].allEffect(2,2)
