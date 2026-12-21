@@ -3117,7 +3117,7 @@ combatant.prototype.setupGraphics=function(direction){
 
             this.goal={anim:{direction:this.anim.direction,sword:true}}
         break
-        case 'Spirit of Wealth': case 'Spirit of Elegance':
+        case 'Spirit of Wealth': case 'Spirit of Health':
             this.anim={direction:direction}
             this.fades={body:1}
             this.trigger={display:{eye:[true,true],skin:{arms:true,body:true}}}
@@ -3128,7 +3128,7 @@ combatant.prototype.setupGraphics=function(direction){
                 case 'Spirit of Wealth':
                     this.color=[[255,245,125],[255,255,235]]
                 break
-                case 'Spirit of Elegance':
+                case 'Spirit of Health':
                     this.color=[[255,125,125],[255,235,235]]
                 break
             }

@@ -3580,12 +3580,16 @@ class battle{
                         this.layer.strokeWeight(thick*2)
                         this.layer.line(margin,this.layer.height-margin+thick,this.layer.width-margin,this.layer.height-margin+thick)
                     break
-                    case 2: case 3:
+                    case 2: case 3: case 13: case 14:
                         let part=1000
                         let char=15 
                         let allData=[]
                         let specData=[]
-                        let active=types.card.filter(card=>card.levels[0].class==graphics.test-1&&card.levels[0].cost==1&&card.levels[0].effect.length>0&&card.levels[0].effect[0]<=50)
+                        let active=types.card.filter(card=>
+                            card.levels[0].class==(graphics.test>=13?graphics.test-12:graphics.test-1)&&
+                            (card.levels[0].cost==1||graphics.test>=13)&&
+                            card.levels[0].effect.length>0&&card.levels[0].effect[0]<=(graphics.test>=13?60:50)
+                        )
                         let maximum=[
                             active.reduce((acc,card)=>max(acc,card.levels[0].attack),0),
                             active.reduce((acc,card)=>max(acc,card.levels[0].effect[0]),0),
@@ -3600,23 +3604,73 @@ class battle{
                             allData.push(card.levels[0].effect[0])
                             if(card.list==char){
                                 specData.push(card.levels[0].effect[0])
+                                //data on a specific char, currently unused
                             }
                         })
+                        /*let window=new deque(20)
+                        let maxIndex=new deque(20)
+                        let maxims=[]
+                        for(let a=0,la=active.length;a<la;a++){
+                            window.pushBack(active[a].levels[0].effect[0])
+                            maxIndex.pushBack(window.length-1)
+                            if(window.length>10){
+                                window.popFront()
+                                maxIndex.popFront()
+                            }
+                            let max=window.get(maxIndex.getBack())
+                            for(let b=maxIndex.length-1;b>=0;b--){
+                                if(window.get(maxIndex.get(b))<max){
+                                    maxIndex.popBack()
+                                }else{
+                                    break
+                                }
+                            }
+                            maxims.push(max)
+                        }
+                        for(let a=0,la=maxims;a<la;a++){
+                            active[a].local=active[a].levels[0].effect[0]==maxims[a]
+                        }
+                        this didn't work for some reason*/
+                        /*let window=[]
+                        for(let a=0,la=active.length;a<la;a++){
+                            window.push(active[a].levels[0].effect[0])
+                            if(window.length>51){
+                                window.shift()
+                            }
+                            if(a>25&&window.every((a,i)=>a<=window[25]||a>window[25]+3||i==25)){
+                                active[a-25].local=true
+                            }
+                        }
+                        this did work but it looked bad*/
+                        let pos=range(0,graphics.test>=13?61:51).map(a=>0)
+                        this.layer.textAlign(LEFT,CENTER)
+                        active.forEach((a,i,arr)=>{
+                            if(a.levels[0].attack.length==2){
+                                arr[i].levels[0].attack=max(a.levels[0].attack[0],a.levels[0].attack[1])
+                            }
+                        })
+                        active=active.sort((a,b)=>a.levels[0].attack-b.levels[0].attack)
                         active.forEach(card=>{
                             let prop=[
-                                (card.levels[0].attack.length==2?max(card.levels[0].attack[0],card.levels[0].attack[1]):card.levels[0].attack)/maximum[0],
+                                card.levels[0].attack/maximum[0],
                                 card.levels[0].effect[0]/maximum[1],
                             ]
                             this.layer.stroke(100)
                             this.layer.strokeWeight(3)
                             this.layer.point(margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2))
-                            if(prop[1]>0.5){
+                            //if(prop[1]>0.5){
+                            //if(card.local){
+                            if(margin+prop[0]*(this.layer.width-margin*2)>pos[card.levels[0].effect[0]]){
                                 this.layer.fill(0)
                                 this.layer.noStroke()
                                 this.layer.textSize(6)
-                                this.layer.text(card.name.replaceAll(`\n`,` `),margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)+10)
+                                //this.layer.text(card.name.replaceAll(`\n`,` `),margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)+10)
+                                let name=card.name.replaceAll(`\n`,` `)
+                                this.layer.text(name,margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)-4)
+                                pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+textWidth(name)*0.6
                             }
                         })
+                        this.layer.textAlign(CENTER,CENTER)
                         this.layer.stroke(255,0,0)
                         this.layer.strokeWeight(3)
                         this.layer.noFill()
@@ -3651,9 +3705,9 @@ class battle{
                         let mean=allData.reduce((a,b)=>a+b,0)/allData.length
                         let variance=allData.reduce((a,b)=>a+(b-mean)**2,0)/allData.length
                         this.layer.text(`Mean: ${round(mean*100)/100}\nVariance: ${round(variance*100)/100}\nn: ${allData.length}`,this.layer.width-100,100)
-                        mean=specData.reduce((a,b)=>a+b,0)/specData.length
+                        /*mean=specData.reduce((a,b)=>a+b,0)/specData.length
                         variance=specData.reduce((a,b)=>a+(b-mean)**2,0)/specData.length
-                        this.layer.text(`${types.combatant[char].name.toUpperCase()}:\nMean: ${round(mean*100)/100}\nVariance: ${round(variance*100)/100}\nn: ${specData.length}`,this.layer.width-100,200)
+                        this.layer.text(`${types.combatant[char].name.toUpperCase()}:\nMean: ${round(mean*100)/100}\nVariance: ${round(variance*100)/100}\nn: ${specData.length}`,this.layer.width-100,200)*/
                     break
                     case 4: case 5: case 6: case 7: case 11: case 12:
                         /*

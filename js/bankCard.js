@@ -142,7 +142,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case -109: string+=`At the End of Your Turn,\nTake ${effect[0]} Damage\nFor Every ${effect[1]}\nCurrency You Have`; break
         case -110: string+=`When Removed,\nSet Currency to ${effect[0]}`; break
         case -111: string+=`Gain ${effect[0]} Weak\nWhen an Enemy Dies`; break
-        case -112: string+=`When Drawn,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}\nNext 3 Turns`; break
+        case -112: string+=`When Drawn,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}\nFor 3 Turns`; break
         case -113: string+=`When Drawn,\nRandomize the Colors\nof Your Hand\nand Become Confused`; break
         case -114: string+=`When Drawn, 50%:\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}`; break
         case -115: string+=`At the End of Your Turn,\nTake ${effect[0]} Damage\nIf You Have No Block`; break
@@ -216,6 +216,27 @@ card.prototype.description=function(attack,effect,spec,target){
         case -183: string+=`When Drawn,\nAdd ${effect[0]} Degredation${pl(effect[0])}\nto Hand`; break
         case -184: string+=`When Drawn,\nAdd ${effect[0]} Void${pl(effect[0])}\nto Discard Pile`; break
         case -185: string+=`When Drawn,\nGain ${effect[0]} Anti-Control`; break
+        case -186: string+=`When Drawn,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}\nNext Turn`; break
+        case -187: string+=`When Drawn,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`} and\nDraw ${effect[1]} Less Card${pl(effect[1])}\nNext Turn`; break
+        case -188: string+=`When Drawn,\nDraw ${effect[0]} Less Card${pl(effect[0])}\nNext Turn`; break
+        case -189: string+=`When Drawn,\nDraw ${effect[0]} Less Card${pl(effect[0])}\nNext 3 Turns`; break
+        case -190: string+=`At the End of Your Turn,\nLose ${effect[0]} Currency`; break
+        case -191: string+=`If You Play Another Card,\nDiscard Your Hand`; break
+        case -192: string+=`If You Play Another Card,\nExhaust Your Hand`; break
+        case -193: string+=`After ${effect[0]} Combat${pl(effect[0])},\nBecomes Playable\n(${effect[1]}/${effect[0]})`; break
+        case -194: string+=`At the End of Your Turn,\nGain ${effect[0]} Weak\nGain ${effect[1]} Vulnerable\nGain ${effect[2]} Frail`; break
+        case -195: string+=`When Drawn,\nAdd ${effect[0]} Stuck${pl(effect[0])}\nto Discard Pile`; break
+        case -196: string+=`When Another\nCard is Exhausted,\nTake ${effect[0]} Damage`; break
+        case -197: string+=`Lose ${effect[0]} Currency\nWhen You Enter a Shop`; break
+        case -198: string+=`When Etherealed,\nTake ${effect[0]} Damage\nExhausts When You\nKill an Enemy`; break
+        case -199: string+=`Gain ${effect[0]} Currency\nWhen Drawn,\nLose ${effect[1]} Currency`; break
+        case -200: string+=`When Retained,\nLose ${effect[0]} Health`; break
+        case -201: string+=`You Cannot be Pushed\nThis Turn`; break
+        case -202: string+=`When Drawn,\nAll Cards Cost\n${effect[0]} More Temporarily`; break
+        case -203: string+=`At the End of Your Turn,\nLose ${effect[0]} Max Health`; break
+        case -204: string+=`If Unplayed,\nShuffle a Copy of This\nCard into Draw Pile`; break
+        case -205: string+=`When Retained,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}`; break
+        case -206: string+=`At the End of Your Turn,\nTake ${effect[0]} Damage\nand Doubles`; break
 
         //mark n
 
@@ -223,7 +244,8 @@ card.prototype.description=function(attack,effect,spec,target){
             string+=`Deal ${this.calculateEffect(effect[0],0)} Damage`; break
         case 2: case 1700: case 12594:
             string+=`Add ${this.calculateEffect(effect[0],1)} Block`; break
-        case 3: string+=`Move ${effect[0]} Tile${pl(effect[0])}`; break
+        case 3: case 12613:
+            string+=`Move ${effect[0]} Tile${pl(effect[0])}`; break
         case 4: case 729: case 6691:
             string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times`; break
         case 5: case 16:
@@ -12898,6 +12920,9 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12608: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Bruise\nTake ${effect[2]} Damage\nIf You Do Not Attack\nAgain This Turn`; break
         case 12609: string+=`Push 1 Tile\nAdvance`; break
         case 12610: string+=`Push 1 Tile\nDraw ${effect[0]} Card${pl(effect[0])}\nAdvance`; break
+        case 12611: string+=`Ally Adds Block\nEqual to Your Block`; break
+        case 12612: string+=`Ally Adds Block\nEqual to Your Block\nAdd ${this.calculateEffect(effect[0],1)} Block`; break
+        case 12614: string+=`If Target Has Block,\nIt Adds ${effect[0]} Block 3 Times\nDeal ${this.calculateEffect(effect[1],0)} Damage`; break
 
         //mark p
         //mark q

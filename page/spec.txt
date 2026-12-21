@@ -1,4 +1,4 @@
-most recent CS number used - 170
+most recent CS number used - 172
 most recent spec number used - 93
 
 total cards [standard] - 10000

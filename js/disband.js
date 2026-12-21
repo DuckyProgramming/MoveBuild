@@ -5558,7 +5558,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Amnesia',rarity:-1,list:-8,
+        name:'Amnesiac',rarity:-1,list:-8,
         levels:[
             {effect:[7],attack:1170,cost:0,target:[0],spec:[5],class:8},
             {effect:[10],attack:1170,cost:0,target:[0],spec:[5],class:8},
@@ -22119,20 +22119,6 @@ types.disband=[
                 {effect:[3,2],attack:6616,cost:[11,-1],target:[2,1,1],spec:[],class:11},
                 {effect:[4,3],attack:6616,cost:[11,-1],target:[2,1,1],spec:[],class:11},
                 {effect:[5,3],attack:6616,cost:[11,-1],target:[2,1,1],spec:[],class:11},
-            ],
-        },
-    },{
-        name:'Cemented',rarity:-1,list:-8,
-        levels:[
-            {effect:[1],attack:-20,cost:0,target:[0],spec:[4,5],class:5},
-            {effect:[1],attack:-20,cost:0,target:[0],spec:[4,5],class:5},
-            {effect:[1],attack:-20,cost:0,target:[0],spec:[4,5],class:5},
-        ],mtg:{
-            rarity:-1,list:-8,color:[constants.playerNumber+1],
-            levels:[
-                {effect:[1],attack:-20,cost:[],target:[0],spec:[4,5],class:5},
-                {effect:[1],attack:-20,cost:[],target:[0],spec:[4,5],class:5},
-                {effect:[1],attack:-20,cost:[],target:[0],spec:[4,5],class:5},
             ],
         },
     },{
@@ -50192,17 +50178,17 @@ types.disband=[
             ],
         },
     },{
-        name:'Trailing\nStep',rarity:-1,list:-8,
+        name:'Dropping\nStep',rarity:-1,list:-8,
         levels:[
-            {effect:[1],attack:1136,cost:1,target:[1,1,1],spec:[0],class:3},
-            {effect:[1],attack:1136,cost:0,target:[1,1,1],spec:[0],class:3},
-            {effect:[1],attack:1136,cost:0,target:[1,1,1],spec:[],class:3},
+            {effect:[1],attack:7987,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[1],attack:7987,cost:0,target:[1,1,1],spec:[0],class:3},
+            {effect:[1],attack:7987,cost:0,target:[1,1,1],spec:[],class:3},
         ],mtg:{
             rarity:-1,list:-8,color:[5],
             levels:[
-                {effect:[1],attack:1136,cost:[5,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1],attack:1136,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1],attack:1136,cost:[-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1],attack:7987,cost:[5,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1],attack:7987,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1],attack:7987,cost:[-1],target:[1,1,1],spec:[0],class:3},
             ],
         },
     },{
@@ -69985,6 +69971,34 @@ types.disband=[
                 {effect:[1],attack:4191,cost:[],target:[0],spec:[],class:11},
                 {effect:[1],attack:4192,cost:[],target:[0],spec:[],class:11},
                 {effect:[1],attack:4193,cost:[],target:[0],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Ally\nRedesign',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:8561,cost:1,target:[0],spec:[2],class:11},
+            {effect:[],attack:8561,cost:0,target:[0],spec:[2],class:11},
+            {effect:[5],attack:10871,cost:0,target:[0],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+3],
+            levels:[
+                {effect:[],attack:8561,cost:[-1],target:[0],spec:[2],class:11},
+                {effect:[],attack:8561,cost:[],target:[0],spec:[2],class:11},
+                {effect:[5],attack:10871,cost:[],target:[0],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Scalloped\nLine',rarity:-1,list:-8,
+        levels:[
+            {effect:[3],attack:8651,cost:1,target:[0],spec:[1],class:11},
+            {effect:[4],attack:8651,cost:1,target:[0],spec:[1],class:11},
+            {effect:[5],attack:8651,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[3],attack:8651,cost:[2,-1],target:[0],spec:[1],class:11},
+                {effect:[4],attack:8651,cost:[2,-1],target:[0],spec:[1],class:11},
+                {effect:[5],attack:8651,cost:[2,-1],target:[0],spec:[1],class:11},
             ],
         },
     },

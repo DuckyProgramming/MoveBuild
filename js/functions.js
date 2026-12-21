@@ -46,6 +46,8 @@ saveCharIcon: saves character icons
 saveItemIcon: saves item icons
 
 testAttack: mass runs every attack of a specification to check for crashes
+
+deque: custom class for some algorithms (unused actually lol)
 */
 function isCyclic(obj){
 	var seenObjects=[]
@@ -4863,6 +4865,56 @@ function testAttack(type,target,startpoint,endpoint){
 	attackTest(3,0,0);player(1).setMaxHP(999999);game.animRate=4
 	current.overlayManager.closeAll();manager(0).hand.clear();current.attackManager.attacks[0]
 	*/
+}
+class deque{
+    constructor(size){
+        this.size=size
+        this.data=[]
+        for(let a=0,la=size;a<la;a++){
+            this.data[a]=0
+        }
+        this.front=0
+        this.length=0
+    }
+    pushBack(num){
+        if(this.length>=this.size){
+            return
+        }
+        this.data[(this.front+this.length)%this.size]=num
+        this.length++
+    }
+    pushFront(num){
+        if(this.length>=this.size){
+            return
+        }
+        this.front=(this.front+this.size-1)%this.size
+        this.data[this.front]=num
+        this.length++
+    }
+    popBack(){
+        if(this.length==0){
+            return
+        }
+        this.length--
+        return this.data[(this.front+this.length-1)]
+    }
+    popFront(){
+        if(this.length==0){
+            return
+        }
+        this.front=(this.front+1)%this.size
+        this.length--
+        return this.data[(this.front+this.size-1)%this.size]
+    }
+	get(index){
+		return this.data[(this.front+index)%this.size]
+	}
+    getBack(){
+        return this.data[(this.front+this.length-1)%this.size]
+    }
+    getFront(){
+        return this.data[this.front]
+    }
 }
 //mark test
 /*chambers=[`B`,``,``,``,``,``]

@@ -1,11 +1,7 @@
-CS 172 [ENDSIEG ULTIMATE]
+CS 173 [ENDSIEG ULTIMATE]
 
 replace relics for the emergency cards
 call button draws a movement now
 
 event to replace three fairies (merge with ball of light?)
 event to replace winding halls
-
-80 status / 80 curse
-
-

@@ -12543,6 +12543,62 @@ types.invalid=[
                 {effect:[2],attack:3,cost:[],target:[1,1,2],spec:[1,4],class:3},
             ],
         },
+    },{
+        name:'Decaying\nWinter',rarity:3,list:constants.playerNumber+2,
+        levels:[
+            {effect:[2],attack:-4,cost:0,target:[0],spec:[5],class:6},
+            {effect:[1],attack:-4,cost:0,target:[0],spec:[5],class:6},
+            {effect:[1],attack:-4,cost:0,target:[0],spec:[5,62],class:6},
+        ],mtg:{
+            rarity:3,list:constants.playerNumber+2,color:[constants.playerNumber+2],
+            levels:[
+                {effect:[2],attack:-4,cost:[],target:[0],spec:[5],class:6},
+                {effect:[1],attack:-4,cost:[],target:[0],spec:[5],class:6},
+                {effect:[1],attack:-4,cost:[],target:[0],spec:[5,62],class:6},
+            ],
+        },
+    },{
+        name:'Toxic',rarity:3,list:constants.playerNumber+1,
+        levels:[
+            {effect:[2],attack:-160,cost:0,target:[0],spec:[5],class:5},
+            {effect:[4],attack:-160,cost:0,target:[0],spec:[5],class:5},
+            {effect:[6],attack:-160,cost:0,target:[0],spec:[5],class:5},
+        ],mtg:{
+            rarity:3,list:constants.playerNumber+1,color:[constants.playerNumber+1],
+            levels:[
+                {effect:[2],attack:-160,cost:[],target:[0],spec:[5],class:5},
+                {effect:[4],attack:-160,cost:[],target:[0],spec:[5],class:5},
+                {effect:[6],attack:-160,cost:[],target:[0],spec:[5],class:5},
+            ],
+        },
+    },{
+        name:'Downriver',rarity:-1,list:-8,
+        levels:[
+            {effect:[2],attack:3,cost:1,target:[1,1,2],spec:[0],class:3},
+            {effect:[2],attack:3,cost:0,target:[1,1,2],spec:[0],class:3},
+            {effect:[2],attack:3,cost:0,target:[1,1,2],spec:[],class:3},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[2],attack:3,cost:[-1,-1],target:[1,1,2],spec:[0],class:3},
+                {effect:[2],attack:3,cost:[-1],target:[1,1,2],spec:[0],class:3},
+                {effect:[2],attack:3,cost:[],target:[1,1,2],spec:[0],class:3},
+            ],
+        },
+    },{
+        name:'Pride Before\nthe Fall',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:-148,cost:1,target:[0],spec:[1,3],class:6},
+            {effect:[],attack:-148,cost:0,target:[0],spec:[1,3],class:6},
+            {effect:[],attack:-148,cost:0,target:[0],spec:[1,2,3],class:6},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+2],
+            levels:[
+                {effect:[],attack:-148,cost:[-1,-1],target:[0],spec:[1,3],class:6},
+                {effect:[],attack:-148,cost:[-1],target:[0],spec:[1,3],class:6},
+                {effect:[],attack:-148,cost:[-1],target:[0],spec:[1,2,3],class:6},
+            ],
+        },
     },
 
     //mark er

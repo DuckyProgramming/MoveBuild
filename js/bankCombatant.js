@@ -15270,7 +15270,7 @@ combatant.prototype.display=function(){
                     }
                 }
             break
-            case 'Spirit of Elegance':
+            case 'Spirit of Health':
                 for(let a=0,la=20;a<la;a++){
                     this.layer.fill(...this.flashColor(mergeColor(this.color[0],this.color[1],a/la)),this.fade*0.1)
                     for(let b=0,lb=2;b<lb;b++){

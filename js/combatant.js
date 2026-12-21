@@ -1072,7 +1072,7 @@ class combatant{
                 this.statusEffect('Armor in 3 Turns',diffUnfair?6:4)
                 //this.statusEffect('Armor Per Turn',1)
             break
-            case 'Spirit of Elegance':
+            case 'Spirit of Health':
                 this.statusEffect('Max Health Gift',1)
                 this.statusEffect('Control',1)
             break
@@ -1724,7 +1724,7 @@ class combatant{
                                 this.addSin(sin)*/
                                 this.subAttackTypeSwitch([[2,102,359,[]]])
                             break
-                            case 'Spirit of Wealth': case 'Spirit of Elegance':
+                            case 'Spirit of Wealth': case 'Spirit of Health':
                                 this.addBlock(26)
                                 this.statusEffect('Retain Block',3)
                             break
@@ -2398,7 +2398,7 @@ class combatant{
             case 'Motor Turret+': case 'Scaling Turret+':
                 this.graphics={arms:[{bottom:{x:lsin(this.anim.direction)*40,y:-25}},{bottom:{x:lsin(this.anim.direction)*40,y:-25}}]}
             break
-            case 'Spheron': case 'Flame': case 'Hexaghost Orb': case 'Hexaghost Core': case 'Host': case 'Host Drone': case 'Thornvine': case 'Keystone': case 'Spirit of Wealth': case 'Spirit of Elegance':
+            case 'Spheron': case 'Flame': case 'Hexaghost Orb': case 'Hexaghost Core': case 'Host': case 'Host Drone': case 'Thornvine': case 'Keystone': case 'Spirit of Wealth': case 'Spirit of Health':
             case 'Bronze Orb A': case 'Bronze Orb B': case 'Sentry': case 'Flying Rock': case 'Repulsor': case 'Dead Shell': case 'Management Drone': case 'Personnel Carrier': case 'Louse': case 'Hwurmp':
             case 'Glimmerrer': case 'Antihwurmp': case 'Half Spikeball': case 'Snail': case 'Infested Prism': case 'Zenith Eye A': case 'Zenith Eye B': case 'Zenith Eye C': case 'Zenith Eye D': case 'Zenith Eye E':
             case 'Zenith Eye F': case 'Battle Dummy': case 'Elite Dummy':
@@ -8090,7 +8090,7 @@ class combatant{
                 }
             break
             case 'Orb Walker': case 'Spheron': case 'Flame': case 'Hexaghost Orb': case 'Hexaghost Core': case 'Flying Rock': case 'Repulsor': case 'Dead Shell': case 'Louse': case 'Hwurmp':
-            case 'Glimmerrer': case 'Antihwurmp': case 'Host': case 'Host Drone': case 'Thornvine': case 'Keystone': case 'Spirit of Wealth': case 'Spirit of Elegance': case 'Half Spikeball': case 'Snail':
+            case 'Glimmerrer': case 'Antihwurmp': case 'Host': case 'Host Drone': case 'Thornvine': case 'Keystone': case 'Spirit of Wealth': case 'Spirit of Health': case 'Half Spikeball': case 'Snail':
             case 'Infested Prism': case 'Zenith Eye A': case 'Zenith Eye B': case 'Zenith Eye C': case 'Zenith Eye D': case 'Zenith Eye E': case 'Zenith Eye F':
             //these are two separate groups with extremely basic animations
             case 'Projector': case 'Readout': case 'Strengthener': case 'Gun Rack': case 'Metal Box': case 'Upgrader': case 'Transformer': case 'Doubler': case 'Exhauster': case 'Compactor':
@@ -8838,7 +8838,7 @@ class combatant{
                     break
                 }
             break
-            case 'Spheron': case 'Louse': case 'Spirit of Wealth': case 'Spirit of Elegance': case 'Snail': case 'Infested Prism': case 'Zenith Eye A': case 'Zenith Eye B': case 'Zenith Eye C': case 'Zenith Eye D':
+            case 'Spheron': case 'Louse': case 'Spirit of Wealth': case 'Spirit of Health': case 'Snail': case 'Infested Prism': case 'Zenith Eye A': case 'Zenith Eye B': case 'Zenith Eye C': case 'Zenith Eye D':
             case 'Zenith Eye E': case 'Zenith Eye F':
                 switch(type){
                     case 2:
@@ -10347,7 +10347,7 @@ class combatant{
                     }
                 }
             break
-            case 'Spirit of Wealth': case 'Spirit of Elegance':
+            case 'Spirit of Wealth': case 'Spirit of Health':
                 if(this.time%5==0&&this.life>0){
                     this.battle.particleManager.particlesNonCalc.push(new particle(
                         this.layer,this.position.x+random(-30,30),this.position.y+random(-30,5),197,

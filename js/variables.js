@@ -228,7 +228,7 @@ types={
         {name:'Ducky McDuff',life:48,behavior:2,spec:[0,31],move:{type:0,speed:1},attack:[{type:371,effect:[2,2]}],description:`Probably not legit`},
         {name:'Sick Duck',life:13,behavior:2,spec:[31],move:{type:2,speed:1},attack:[{type:394,effect:[2,1]},{type:5,effect:[1,'Cough']}],description:`Not referencing real events I promise`},
         {name:'Spirit of Wealth',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Seeing dollar signs`},
-        {name:'Spirit of Elegance',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Who needs Max Health?`},
+        {name:'Spirit of Health',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Making up for the 5 you just lost`},
         {name:'Puffball',life:14,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:396,effect:[4,8]},{type:6,effect:[6]}],description:`Strangely fluffy`},
         {name:'Pistol Biker',life:28,behavior:0,spec:[],move:{type:1,speed:1},attack:[{type:12,effect:[8]}],description:`Finally I can use disarm`},
         {name:'Brawler',life:44,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:14,effect:[10,1,'Concussion']},{type:82,effect:[7,1,'Concussion']}],description:`No surprise that he's a prisoner too`},
@@ -423,6 +423,7 @@ types={
         //{name:'Half Spikeball',life:35,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:417,effect:[10]},{type:418,effect:[10]}],description:`Poor rotational alignment`},
         //{name:'Hexaghost Core',life:96,behavior:4,spec:[0,2],move:{type:0,speed:0},attack:[{type:71,effect:[10]},{type:72,effect:[12,1]},{type:39,effect:[2,'Flame']},{type:73,effect:[8,1,'Burn']},{type:74,effect:[1,'Burn']},{type:21,effect:[]}],description:`Controls the boss`},
         //{name:'Globe Head',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:493,effect:[7,2]},{type:30,effect:[5,10]}],description:`Don't want to be around him`},
+        //{name:'Spirit of Elegance',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Who needs Max Health?`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -6095,10 +6096,10 @@ types={
             ],
         },{
             level:['Sided Looped 3'],class:3,world:0,
-            name:'Spirit of Elegance',
+            name:'Spirit of Health',
             player:{position:[[{x:2,y:1}],[{x:3,y:2},{x:3,y:1}]]},
             enemy:[
-                {position:{x:0,y:0},name:'Spirit of Elegance'},
+                {position:{x:0,y:0},name:'Spirit of Health'},
             ],reinforce:[
             ],assaultReinforce:[
             ],ally:[
@@ -10000,7 +10001,7 @@ When they are hit, their armor decreases by 1.`,
         {name:'Half Spikeball',desc:'Add 2 Random Bonus Mods'},
         {name:'Zombie Duck',desc:'25% of Enemies Gain 1 Revive'},
         {name:'Graphite Block',desc:'Enemies Have a 10% Chance to be Invulnerable Each Turn'},
-        {name:'Spirit of Elegance',desc:'Lose 1 Max Health After Combat'},
+        {name:'Spirit of Health',desc:'Lose 1 Max Health After Combat'},
         {name:'Pistol Duck',desc:'Lose 1 Temporary Strength Per Card Played'},
         {name:'Hit Squad',desc:'No Booster Packs in Shop'},
         {name:'Old Konaian',desc:'Lose an Item Slot'},

@@ -357,7 +357,7 @@ class attack{
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
-            case 12607: case 12608: case 12609: case 12610:
+            case 12607: case 12608: case 12609: case 12610: case 12614:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -465,7 +465,7 @@ class attack{
             case 11900: case 11919: case 11957: case 11995: case 11999: case 12005: case 12037: case 12038: case 12049: case 12050:
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
-            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566: case 12582:
+            case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566: case 12582: case 12613:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -563,7 +563,7 @@ class attack{
             case 4253: case 4254: case 5133: case 5134: case 5138: case 5139: case 5140: case 5142: case 6470: case 8155:
             case 8157: case 8177: case 8179: case 8180: case 8181: case 8182: case 8183: case 8184: case 8185: case 8186: 
             case 8187: case 8188: case 8189: case 8561: case 9394: case 9395: case 9396: case 9397: case 10871: case 10877:
-            case 10893: case 10894: case 10905: case 10906: case 11016: case 11488: case 11925: case 12116:
+            case 10893: case 10894: case 10905: case 10906: case 11016: case 11488: case 11925: case 12116: case 12611: case 12612:
                 this.targetCombatant=this.battle.combatantManager.combatants[this.battle.players-1-this.userCombatant.id]
 
                 this.direction=atan2(this.targetCombatant.position.x-this.position.x,this.targetCombatant.position.y-this.position.y)
@@ -3190,6 +3190,14 @@ class attack{
                     break
                     case 12577:
                         this.targetCombatant.takeDamage(this.effect[0]*this.energy*(this.energy>this.battle.getEnergyBase(this.player)?2:1),this.user)
+                    break
+                    case 12614:
+                        if(this.targetCombatant.block>0){
+                            for(let a=0,la=3;a<la;a++){
+                                this.targetCombatant.addBlock(this.effect[0])
+                            }
+                        }
+                        this.targetCombatant.takeDamage(this.effect[1],this.user)
                     break
                     default:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -17898,6 +17906,9 @@ class attack{
                         if(this.debut){
                             this.userCombatant.heal(this.effect[1])
                         }
+                    break
+                    case 12613:
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,308,[10]))
                     break
 
                 }
@@ -32618,6 +32629,9 @@ class attack{
                     case -179:
                         this.battle.combatantManager.areaAbstract(0,[this.effect[0],this.user,0],this.userCombatant.tilePosition,[0],[0,1],false,0)
                     break
+                    case -201:
+                        this.userCombatant.statusEffect('Cannot Be Pushed',1)
+                    break
                     case 10: case 1803: case 2598: case 3776: case 4048: case 4828: case 7514: case 9132: case 10609: case 10610:
                     case 11123: case 11375: case 11660:
                         this.userCombatant.heal(this.effect[0])
@@ -40484,6 +40498,9 @@ class attack{
                     break
                     case -168:
                         this.battle.quickReinforce('Duck')
+                    break
+                    case -199:
+                        this.battle.addCurrency(this.effect[0],this.player)
                     break
                     case 102:
                         if(this.userCombatant.armed){
@@ -48797,6 +48814,13 @@ class attack{
                     case 12602:
                         this.userCombatant.statusEffect('Intangible',this.effect[0])
                         this.userCombatant.gainMantra(this.effect[1])
+                    break
+                    case 12611:
+                        this.targetCombatant.addBlock(this.userCombatant.block)
+                    break
+                    case 12612:
+                        this.targetCombatant.addBlock(this.userCombatant.block)
+                        this.userCombatant.addBlock(this.effect[0])
                     break
 
                 }

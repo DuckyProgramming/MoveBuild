@@ -1435,17 +1435,23 @@ class group{
                         if(this.cards[a].spec.includes(10)){
                             this.cards[a].spec.splice(this.cards[a].spec.indexOf(10),1)
                         }
-                        switch(this.cards[a].attack){
+                        /*switch(this.cards[a].attack){
                             case -11:
+                                //this.battle.cardManagers[this.player].discard.add(findName('Pride',types.card),0,constants.playerNumber+2)
                                 this.battle.cardManagers[this.player].discard.add(findName('Pride',types.card),0,constants.playerNumber+2)
                             break
                             case -142:
+                                //this.battle.cardManagers[this.player].discard.add(findName('Ignominy',types.card),0,constants.playerNumber+2)
                                 this.battle.cardManagers[this.player].discard.add(findName('Ignominy',types.card),0,constants.playerNumber+2)
                             break
                             case -148:
+                                //this.battle.cardManagers[this.player].discard.add(findName(this.cards[a].name,types.card),0,constants.playerNumber+2)
                                 this.battle.cardManagers[this.player].discard.add(findName(this.cards[a].name,types.card),0,constants.playerNumber+2)
                             break
-                        }
+                            case -204:
+                                this.battle.cardManagers[this.player].reserve.add(findName(this.cards[a].name,types.card),0,constants.playerNumber+2)
+                            break
+                        }*/
                     }
                 break
                 case 2:
@@ -3344,6 +3350,9 @@ class group{
                         this.cards[a].effect[0]+=args[0]
                     }
                 break
+                case 91:
+                    this.cards[a].costUp(0,[args[0]])
+                break
                 //mark allargs
             }
         }
@@ -4312,6 +4321,32 @@ class group{
             case -185:
                 userCombatant.statusEffect('Anti-Control',card.effect[0])
             break
+            case -186:
+                userCombatant.statusEffect(variants.mtg?'Random Mana Next Turn':'Energy Next Turn',-card.effect[0])
+            break
+            case -187:
+                userCombatant.statusEffect(variants.mtg?'Random Mana Next Turn':'Energy Next Turn',-card.effect[0])
+                userCombatant.statusEffect('Temporary Draw',-card.effect[1])
+            break
+            case -188:
+                userCombatant.statusEffect('Temporary Draw',-card.effect[0])
+            break
+            case -189:
+                userCombatant.statusEffect('Temporary Draw',-card.effect[0])
+                userCombatant.statusEffect('Temporary Draw Next Turn',-card.effect[0])
+                userCombatant.statusEffect('Temporary Draw in 2 Turns',-card.effect[0])
+            break
+            case -195:
+                for(let a=0,la=card.effect[0];a<la;a++){
+                    this.battle.drop(this.player,findName('Stuck',types.card),0,constants.playerNumber+1)
+                }
+            break
+            case -199:
+                this.battle.loseCurrency(card.effect[1],this.player)
+            break
+            case -202:
+                this.drawEffects.push([10,91,[card.effect[0]]])
+            break
 
             //mark n
             
@@ -4795,6 +4830,9 @@ class group{
                     break
                     case 9:
                         abstractDraw.push(this.drawEffects[a][1])
+                    break
+                    case 10:
+                        parent.allEffectArgs(this.drawEffects[a][1],this.drawEffects[a][2])
                     break
                 }
             }

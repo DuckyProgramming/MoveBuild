@@ -947,6 +947,9 @@ class card{
             case -7:
                 userCombatant.takeDamage(this.effect[0]*(this.battle.cardManagers[this.player].hand.cards.length-1),-1)
             break
+            case -11:
+                this.battle.drop(this.player,findName('Pride',types.card),0,constants.playerNumber+2)
+            break
             case -36:
                 userCombatant.statusEffect('Poison',this.effect[1])
             break
@@ -1012,6 +1015,12 @@ class card{
             case -133:
                 userCombatant.statusEffectNext(['Weak','Vulnerable','Frail'][floor(random(0,3))],this.effect[0])
             break
+            case -142:
+                this.battle.drop(this.player,findName('Ignominy',types.card),0,constants.playerNumber+2)
+            break
+            case -148:
+                this.battle.drop(this.player,findName(this.name,types.card),0,constants.playerNumber+2)
+            break
             case -150:
                 for(let a=0,la=this.effect[0];a<la;a++){
                     this.battle.drop(this.player,findName('Refracted\nSunlight',types.card),0,constants.playerNumber+1)
@@ -1051,6 +1060,24 @@ class card{
             break
             case -182:
                 this.battle.combatantManager.fullAllEffect(16,[this.effect[0],this.player])
+            break
+            case -190:
+                this.battle.loseCurrency(this.effect[0],this.player)
+            break
+            case -194:
+                userCombatant.statusEffectNext('Weak',this.effect[0])
+                userCombatant.statusEffectNext('Vulnerable',this.effect[1])
+                userCombatant.statusEffectNext('Frail',this.effect[2])
+            break
+            case -203:
+                userCombatant.loseMaxHP(this.effect[0])
+            break
+            case -204:
+                this.battle.dropDrawShuffle(this.player,findName(this.name,types.card),0,constants.playerNumber+2)
+            break
+            case -206:
+                userCombatant.takeDamage(this.effect[0],-1)
+                this.effect[0]*=2
             break
             case 187:
                 userCombatant.takeDamage(this.effect[1],-1)
@@ -2093,7 +2120,11 @@ class card{
         }
     }
     callAnotherExhaustEffect(card){
+        let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         switch(this.attack){
+            case -196:
+                userCombatant.takeDamage(this.effect[0],-1)
+            break
             case 5533: case 9470:
                 this.costDown(0,[1])
             break
@@ -2726,12 +2757,12 @@ class card{
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         switch(this.attack){
             case -94:
-                if(encounterClass==2){
+                if(encounterClass==2&&this.spec.includes(5)){
                     this.spec.splice(this.spec.indexOf(5),1)
                 }
             break
             case -124:
-                if(encounterClass==1||encounterClass==2){
+                if((encounterClass==1||encounterClass==2)&&this.spec.includes(5)){
                     this.spec.splice(this.spec.indexOf(5),1)
                 }
             break
@@ -2739,6 +2770,14 @@ class card{
                 if(encounterClass==2&&this.battle.cardManagers[this.player].deck.cards.indexOf(this)>=0){
                     this.battle.cardManagers[this.player].deck.copySelf(this.battle.cardManagers[this.player].deck.cards.indexOf(this))
                     return true
+                }
+            break
+            case -193:
+                if(this.effect[1]<this.effect[0]){
+                    this.effect[1]++
+                }
+                if(this.effect[1]>=this.effect[0]&&this.spec.includes(5)){
+                    this.spec.splice(this.spec.indexOf(5),1)
                 }
             break
             case 1270:
@@ -3080,6 +3119,11 @@ class card{
     }
     callNodeEffect(node){
         switch(this.attack){
+            case -197:
+                if(node==4){
+                    this.battle.loseCurrency(this.effect[0],this.player)
+                }
+            break
             case 2064:
                 this.battle.cardManagers[this.player].addRandomAbstract(0,0,0,4,0,[],[0])
             break
@@ -3096,7 +3140,7 @@ class card{
     callRestOptionEffect(option){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         switch(this.attack){
-            case -140:
+            case 0:
                 if(option!=0&&option!=1){
                     userCombatant.loseHealth(this.effect[0])
                 }
@@ -3416,6 +3460,10 @@ class card{
             case -165:
                 this.battle.cardManagers[this.player].allEffect(2,22)
             break
+            case -198:
+                this.deSize=true
+                this.exhaust=true
+            break
             case 1275:
                 this.battle.addCurrency(this.effect[0],this.player)
             break
@@ -3428,7 +3476,7 @@ class card{
         }
     }
     callAlternateDeathEffect(){
-        let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+        //let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
         switch(this.attack){
             case 10479:
                 this.costDown(0,[1])
@@ -3935,6 +3983,12 @@ class card{
                 case -172:
                     userCombatant.takeDamage(this.effect[0],-1)
                     this.effect[0]+=this.effect[1]
+                break
+                case -191:
+                    this.battle.cardManagers[this.player].allEffect(2,2)
+                break
+                case -192:
+                    this.battle.cardManagers[this.player].allEffect(2,22)
                 break
                 case 52: case 220: case 594: case 1508: case 3914: case 7530: case 7531: case 8268: case 10872:
                     this.deSize=true
@@ -4590,6 +4644,9 @@ class card{
                     this.battle.cardManagers[this.player].randomEffect(2,3,[0])
                 }
             break
+            case -198:
+                userCombatant.takeDamage(this.effect[0],-1)
+            break
             case 151:
                 this.battle.cardManagers[this.player].hand.add(findName('Operational\nDefend',types.card),this.level,this.color)
             break
@@ -4688,6 +4745,12 @@ class card{
                 if(this.battle.cardManagers[this.player].hand.numberAbstract(0,[[this.name]])>=3){
                     userCombatant.loseHealth(this.effect[0])
                 }
+            break
+            case -200:
+                userCombatant.loseHealth(this.effect[0])
+            break
+            case -205:
+                userCombatant.statusEffect(variants.mtg?'Random Mana Next Turn':'Energy Next Turn',-this.effect[0])
             break
             case 757: case 1753: case 10681:
                 this.costDown(0,[1])
