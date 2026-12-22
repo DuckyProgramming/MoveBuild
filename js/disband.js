@@ -40364,20 +40364,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Scramjet',rarity:-1,list:-8,
-        levels:[
-            {effect:[1],attack:5326,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[2],attack:5326,cost:1,target:[2,1,1],spec:[],class:11},
-            {effect:[3],attack:5326,cost:1,target:[2,1,1],spec:[],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[4],
-            levels:[
-                {effect:[1],attack:5326,cost:[4],target:[2,1,1],spec:[],class:11},
-                {effect:[2],attack:5326,cost:[4],target:[2,1,1],spec:[],class:11},
-                {effect:[3],attack:5326,cost:[4],target:[2,1,1],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Touch of\nParsley',rarity:-1,list:-8,
         levels:[
             {effect:[1,2,1],attack:8113,cost:0,target:[0],spec:[1],class:11},
@@ -59852,7 +59838,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Ascension\nKick',rarity:-1,list:-8,
+        name:'Ascension\nToss',rarity:-1,list:-8,
         levels:[
             {effect:[1,3,3],attack:11447,cost:1,target:[0],spec:[2],class:11},
             {effect:[1,5,5],attack:11447,cost:1,target:[0],spec:[2],class:11},
@@ -69999,6 +69985,20 @@ types.disband=[
                 {effect:[3],attack:8651,cost:[2,-1],target:[0],spec:[1],class:11},
                 {effect:[4],attack:8651,cost:[2,-1],target:[0],spec:[1],class:11},
                 {effect:[5],attack:8651,cost:[2,-1],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Black\nSpark',rarity:-1,list:-8,
+        levels:[
+            {effect:[12,2],attack:4300,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[17,3],attack:4300,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[20,4],attack:4300,cost:2,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[16,2],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[22,3],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[26,4],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
             ],
         },
     },

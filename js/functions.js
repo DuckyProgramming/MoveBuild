@@ -3348,6 +3348,7 @@ function checkExists(start=-1,end=-1){
 		8558,//invalid checkpoint charlie
 		8695,//invalid set sail
 		9661,//invalid silverswivel
+		10048,10049,//invalid ramjet (became standard behavior)
 		10960,10961,10962,10963,10964,10965,11793,11794,11795,//invalid spectrals
 		11078,11079,//invalid evening
 		12101,//invalid fresh off the burner

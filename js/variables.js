@@ -3846,6 +3846,17 @@ types={
                 [{type:-1},{type:-1},{type:-1},{type:[13]},{type:[13]},{type:[13]},{type:[13]}],
             ],
         },{
+            name:'Spikespawn Sub 7',
+            map:[
+                [{type:[13]},{type:[13]},{type:[13]},{type:[13]},{type:-1},{type:-1},{type:-1}],
+                [{type:[13]},{type:[]},{type:[]},{type:[]},{type:[13]},{type:-1},{type:-1}],
+                [{type:[13]},{type:[]},{type:[13]},{type:[13]},{type:[]},{type:[13]},{type:-1}],
+                [{type:[13]},{type:[]},{type:[13]},{type:[]},{type:[13]},{type:[]},{type:[13]}],
+                [{type:-1},{type:[13]},{type:[]},{type:[13]},{type:[13]},{type:[]},{type:[13]}],
+                [{type:-1},{type:-1},{type:[13]},{type:[]},{type:[]},{type:[]},{type:[13]}],
+                [{type:-1},{type:-1},{type:-1},{type:[13]},{type:[13]},{type:[13]},{type:[13]}],
+            ],
+        },{
             name:'Drain 7',
             map:[
                 [{type:[]},{type:[]},{type:[]},{type:[]},{type:-1},{type:-1},{type:-1}],
@@ -7265,8 +7276,20 @@ types={
             ],ally:[
             ],
         },{
-            level:['Spikespawn 7'],class:2,world:1,
+            level:['Spikespawn Sub 7'],class:2,world:1,
             name:'Councilman',
+            player:{position:[[{x:6,y:6}],[{x:5,y:6},{x:6,y:5}]]},
+            enemy:[
+                {position:{x:1,y:1},name:'Councilman'},
+            ],reinforce:[
+            ],assaultReinforce:[
+                {position:{x:5,y:2},name:'Structural Energy',turn:7},
+                {position:{x:2,y:5},name:'Disorder Energy',turn:9},
+            ],ally:[
+            ],
+        },{
+            level:['Spikespawn 7'],class:0,world:-1,
+            name:'Councilman Legacy',
             player:{position:[[{x:6,y:6}],[{x:5,y:6},{x:6,y:5}]]},
             enemy:[
                 {position:{x:1,y:1},name:'Councilman'},
@@ -9379,11 +9402,13 @@ When Balance exceeds its limit (default 10), your turn ends and it is reset to 0
 `Deals 10 damage when stepped on, to the target and in an area.
 Removes itself afterward.`,
         },{name:'Spike Tile',mtg:0,basic:false,desc:
-`Deals 5 damage when stepped on.`,
+`Deals105 damage when stepped on.`,
+//`Deals 5 damage when stepped on.`,
         },{name:'Trench Tile',mtg:0,basic:false,desc:
 `Adds 10 block when stepped on, to enemies only.`,
         },{name:'Trap Tile',mtg:0,basic:false,desc:
-`Deals 15 damage when stepped on.`,
+`Deals 15 damage when stepped on, and then is removed.`,
+//`Deals 15 damage when stepped on.`,
         },{name:'Slime Tile',mtg:0,basic:false,desc:
 `Slimes a card when stepped on.`,
         },{name:'Money Tile',mtg:0,basic:false,desc:
@@ -9412,9 +9437,13 @@ If the Capitalist steps on it, he spawns a Bodyguard.`,
         },{name:'Transform',mtg:0,basic:false,desc:
 `Becomes a random card of the same color.`,
         },{name:'Targetted Spike Tile',mtg:0,basic:false,desc:
-`Deals 5 damage when stepped on, to players only.`,
+//`Deals 5 damage when stepped on, to players only.`,
+`Deals 10 damage when stepped on, to players only.`,
+        },{name:'Banland Tile',mtg:0,basic:false,desc:
+//`Deals 5 damage when stepped on, to players only.`,
+`Deals 10 damage and applies 1 vulnerable when stepped on, to players only.`,
         },{name:'Hold Orb',mtg:0,basic:false,desc:
-`Add an orb to first empty slot. If all slots are full, will evoke first b on self.`,
+`Add an orb to first empty slot. If all slots are full, will evoke first orb on self.`,
         },{name:'Evoke Orb',mtg:0,basic:false,desc:
 `Spends orb, applying some sort of effect corresponding to that orb.`,
         },{name:'Minor Evoke',mtg:0,basic:false,desc:
@@ -9465,7 +9494,9 @@ Unaffected by focus.`,
 `On evoke, deals 24 damage. When ticked, the amount of damage increases by 4.
 However, the damage also decrease by 8 each turn.`,
         },{name:'Dual Orb',mtg:0,basic:false,desc:
-`On evoke, deals 15 damage on an enemy or adds 20 block on an ally or yourself.`,
+//`On evoke, deals 15 damage on an enemy or adds 20 block on an ally or yourself.`,
+`On evoke, deals 12 damage on an enemy or adds 16 block on an ally or yourself.
+Counts as a basic and shield orb (when evoked, only counts as one).`,
         },{name:'Holding',mtg:0,basic:false,desc:
 `Draw 1 Card When Discarded`,
         },{name:'Quickdraw',mtg:0,basic:false,desc:

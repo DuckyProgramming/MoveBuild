@@ -12599,6 +12599,34 @@ types.invalid=[
                 {effect:[],attack:-148,cost:[-1],target:[0],spec:[1,2,3],class:6},
             ],
         },
+    },{
+        name:'Ramjet',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:10048,cost:1,target:[76,1,1],spec:[2],class:11},
+            {effect:[1],attack:10049,cost:1,target:[76,1,1],spec:[2],class:11},
+            {effect:[2],attack:10049,cost:1,target:[76,1,1],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[],attack:10048,cost:[4],target:[76,1,1],spec:[2],class:11},
+                {effect:[1],attack:10049,cost:[4],target:[76,1,1],spec:[2],class:11},
+                {effect:[2],attack:10049,cost:[4],target:[76,1,1],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Dedeploy',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:11010,cost:1,target:[29,1,1],spec:[0],class:3},
+            {effect:[],attack:11010,cost:0,target:[29,1,1],spec:[0],class:3},
+            {effect:[],attack:11010,cost:0,target:[29,1,1],spec:[0,2],class:3},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,3],
+            levels:[
+                {effect:[],attack:11010,cost:[11,-1],target:[29,1,1],spec:[0],class:3},
+                {effect:[],attack:11010,cost:[11],target:[29,1,1],spec:[0],class:3},
+                {effect:[],attack:11010,cost:[-1],target:[29,1,1],spec:[0],class:3},
+            ],
+        },
     },
 
     //mark er

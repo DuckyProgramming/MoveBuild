@@ -382,7 +382,7 @@ class combatant{
         this.team=team
         this.id=id
         this.minion=minion
-        this.offset={position:{x:0,y:0},life:{x:0,y:25}}
+        this.offset={position:{x:0,y:0},dodge:{x:0,y:0},life:{x:0,y:25}}
 
         this.fade=0
         this.time=0
@@ -4145,30 +4145,7 @@ class combatant{
                         dodged=true
                         this.blocked=0
                         this.dodges.push({timer:0,direction:atan2(userCombatant.relativePosition.x-this.relativePosition.x,userCombatant.relativePosition.y-this.relativePosition.y)-90+180*floor(random(0,2))})
-                        this.turnStatus[0]++
-                        if(this.status.main[458]>0){
-                            this.statusEffect('Strength',this.status.main[458])
-                        }
-                        if(this.status.main[728]>0&&this.id<this.battle.players){
-                            this.battle.cardManagers[this.id].draw(this.status.main[728])
-                        }
-                        if(this.status.main[459]>0){
-                            if(this.battle.turn.main<=this.id){
-                                this.battle.addSpecificEnergy(this.status.main[459],this.id,6)
-                            }else{
-                                this.statusEffect('Energy Next Turn',this.status.main[459])
-                            }
-                        }
-                        if(this.status.main[584]>0){
-                            if(this.battle.turn.main<=this.id){
-                                this.battle.addSpecificEnergy(this.status.main[584],this.id,4)
-                            }else{
-                                this.statusEffect('(G) Next Turn',this.status.main[584])
-                            }
-                        }
-                        if(this.status.main[601]>0){
-                            this.battle.combatantManager.areaAbstract(0,[this.status.main[601],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
-                        }
+                        this.dodged()
                     }
                     if(this.status.main[173]>0){
                         this.status.main[173]--
@@ -4264,30 +4241,7 @@ class combatant{
                     dodged=true
                     this.blocked=0
                     this.dodges.push({timer:0,direction:random(0,360)})
-                    this.turnStatus[0]++
-                    if(this.status.main[458]>0){
-                        this.statusEffect('Strength',this.status.main[458])
-                    }
-                    if(this.status.main[728]>0&&this.id<this.battle.players){
-                        this.battle.cardManagers[this.id].draw(this.status.main[728])
-                    }
-                    if(this.status.main[459]>0){
-                        if(this.battle.turn.main<=this.id){
-                            this.battle.addSpecificEnergy(this.status.main[459],this.id,6)
-                        }else{
-                            this.statusEffect('Energy Next Turn',this.status.main[459])
-                        }
-                    }
-                    if(this.status.main[584]>0){
-                        if(this.battle.turn.main<=this.id){
-                            this.battle.addSpecificEnergy(this.status.main[584],this.id,4)
-                        }else{
-                            this.statusEffect('(G) Next Turn',this.status.main[584])
-                        }
-                    }
-                    if(this.status.main[601]>0){
-                        this.battle.combatantManager.areaAbstract(0,[this.status.main[601],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
-                    }
+                    this.dodged()
                 }
             }
             if(this.status.main[210]>0&&this.battle.turn.main==this.id&&hit){
@@ -5569,6 +5523,10 @@ class combatant{
         this.offset.position.x+=sin(direction)*speed
         this.offset.position.y+=cos(direction)*speed
     }
+    moveOffsetDodge(direction,speed){
+        this.offset.dodge.x+=sin(direction)*speed
+        this.offset.dodge.y+=cos(direction)*speed
+    }
     moveTile(direction,speed){
         this.position.x+=sin(direction)*speed
         this.position.y+=cos(direction)*speed
@@ -5644,7 +5602,12 @@ class combatant{
         let count=0
         let checked=[]
         for(let a=0,la=this.orbs.length;a<la;a++){
-            if(type>=0&&this.orbs[a]==type||type==-1&&this.orbs[a]>=0||type==-2&&this.orbs[a]>=0&&!checked.includes(this.orbs[a])){
+            if(
+                type>=0&&this.orbs[a]==type||
+                type==-1&&this.orbs[a]>=0||
+                type==-2&&this.orbs[a]>=0&&!checked.includes(this.orbs[a])||
+                (type==0||type==1)&&this.orbs[a]==13
+            ){
                 count++
                 checked.push(this.orbs[a])
             }
@@ -5682,7 +5645,10 @@ class combatant{
     }
     replaceOrb(start,end){
         for(let a=0,la=this.orbs.length;a<la;a++){
-            if(this.orbs[a]==start){
+            if(
+                this.orbs[a]==start||
+                (start==0||start==1)&&this.orbs[a]==13
+            ){
                 this.orbs[a]=end
             }
         }
@@ -6090,7 +6056,10 @@ class combatant{
             break
             case 6:
                 for(let a=0,la=this.orbs.length;a<la;a++){
-                    if(this.orbs[a]==args[0]){
+                    if(
+                        this.orbs[a]==args[0]||
+                        (args[0]==0||args[0]==1)&&this.orbs[a]==13
+                    ){
                         this.alternateEvoke(this.orbs[a],this.orbDetail[a],target)
                         for(let b=0,lb=this.orbs.length-1;b<lb;b++){
                             this.orbs[b]=this.orbs[b+1]
@@ -6646,6 +6615,32 @@ class combatant{
             userCombatant.statusEffect('Temporary Strength',this.status.main[1094])
         }
         this.turnStatus[6]++
+    }
+    dodged(){
+        this.turnStatus[0]++
+        if(this.status.main[458]>0){
+            this.statusEffect('Strength',this.status.main[458])
+        }
+        if(this.status.main[728]>0&&this.id<this.battle.players){
+            this.battle.cardManagers[this.id].draw(this.status.main[728])
+        }
+        if(this.status.main[459]>0){
+            if(this.battle.turn.main<=this.id){
+                this.battle.addSpecificEnergy(this.status.main[459],this.id,6)
+            }else{
+                this.statusEffect('Energy Next Turn',this.status.main[459])
+            }
+        }
+        if(this.status.main[584]>0){
+            if(this.battle.turn.main<=this.id){
+                this.battle.addSpecificEnergy(this.status.main[584],this.id,4)
+            }else{
+                this.statusEffect('(G) Next Turn',this.status.main[584])
+            }
+        }
+        if(this.status.main[601]>0){
+            this.battle.combatantManager.areaAbstract(0,[this.status.main[601],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
+        }
     }
     clearStatus(){
         for(let a=0,la=this.status.main.length;a<la;a++){
@@ -7857,14 +7852,22 @@ class combatant{
     }
     tickOrbs(type){
         for(let a=0,la=this.orbs.length;a<la;a++){
-            if(this.orbs[a]==type||type==-1){
+            if(
+                this.orbs[a]==type||
+                type==-1||
+                (type==0||type==1)&&this.orbs[a]==13
+            ){
                 this.tickOrb(a)
             }
         }
     }
     preTickOrbs(type){
         for(let a=0,la=this.orbs.length;a<la;a++){
-            if(this.orbs[a]==type||type==-1){
+            if(
+                this.orbs[a]==type||
+                type==-1||
+                (type==0||type==1)&&this.orbs[a]==13
+            ){
                 this.preTickOrb(a)
             }
         }
@@ -10235,9 +10238,9 @@ class combatant{
         for(let a=0,la=this.dodges.length;a<la;a++){
             this.dodges[a].timer++
             if(this.dodges[a].timer<=8){
-                this.moveOffset(this.dodges[a].direction,5)
+                this.moveOffsetDodge(this.dodges[a].direction,5)
             }else if(this.dodges[a].timer<=16){
-                this.moveOffset(this.dodges[a].direction,-5)
+                this.moveOffsetDodge(this.dodges[a].direction,-5)
             }else{
                 this.dodges.splice(a,1)
                 a--

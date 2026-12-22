@@ -925,10 +925,10 @@ attack.prototype.update=function(){
         break
         case 9: case 333: case 569: case 650: case 1591: case 1592: case 1593: case 1594: case 1645: case 1646:
         case 2095: case 2164: case 2165: case 2380: case 2626: case 4071: case 5905: case 6408: case 6726: case 7656:
-        case 8455: case 9051: case 9052: case 9214: case 10470: case 11010: case 11262: case 11720:
+        case 8455: case 9051: case 9052: case 9214: case 10470: case 11010: case 11262: case 11720: case 12615:
             if(this.timer==1){
                 this.userCombatant.startAnimation(0)
-                if(this.targetClass==2&&this.type!=650&&this.type!=1646&&this.type!=2165&&this.type!=11010){
+                if(this.targetClass==2&&this.type!=650&&this.type!=1646&&this.type!=2165&&this.type!=11010&&this.type!=12615){
                     this.targetCombatant.goal.anim.direction=this.relativeDirection
                 }
                 if(this.type==1645||this.type==1646){
@@ -1036,6 +1036,11 @@ attack.prototype.update=function(){
                                 this.userCombatant.addBlock(this.targetCombatant.block)
                             }
                             this.targetCombatant.block=0
+                        break
+                        case 12615:
+                            this.targetCombatant.autoAim()
+                            this.battle.updateTargetting()
+                            this.userManager.draw(this.effect[0])
                         break
 
                     }
@@ -2254,7 +2259,7 @@ attack.prototype.update=function(){
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
         case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482: case 12502:
-        case 12532: case 12533: case 12583: case 12596: case 12604: case 12607:
+        case 12532: case 12533: case 12583: case 12596: case 12604: case 12607: case 12616:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||

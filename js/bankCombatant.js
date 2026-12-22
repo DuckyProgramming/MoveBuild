@@ -2,7 +2,7 @@ combatant.prototype.display=function(){
     if(this.fade>0&&this.size>0){
         this.calculateParts()
         this.layer.push()
-        this.layer.translate(this.position.x+this.offset.position.x,this.position.y+this.offset.position.y)
+        this.layer.translate(this.position.x+this.offset.position.x+this.offset.dodge.x,this.position.y+this.offset.position.y+this.offset.dodge.y)
         this.layer.rotate(this.direction)
         this.layer.scale(this.size)
         if(this.infoAnim.orb>0){
@@ -9153,7 +9153,8 @@ combatant.prototype.display=function(){
                                 this.layer.fill(...this.flashColor(upColor(this.color.shoe.main,lcos(this.anim.direction+this.spin.legs[h].top)*5,[1,1,1])),this.fade)
                                 this.layer.noStroke()
                                 this.layer.push()
-                                this.layer.translate(this.graphics.legs[h].bottom.x,this.graphics.legs[h].bottom.y+0.375)
+                                //this.layer.translate(this.graphics.legs[h].bottom.x,this.graphics.legs[h].bottom.y+0.375)
+                                this.layer.translate(this.graphics.legs[h].bottom.x,this.graphics.legs[h].bottom.y+0.5)
                                 this.layer.rotate(-this.anim.direction)
                                 if(this.anim.shoe[h]!=0){
                                     this.layer.translate(0,3.5)
@@ -9246,8 +9247,10 @@ combatant.prototype.display=function(){
                                     this.layer.arc(-0.3,5.3,3+a*0.05,3+a*0.05,12+a*6,78-a*6)
                                 }*/
                                 for(let a=0,la=8;a<la;a++){
-                                    this.layer.strokeWeight(0.4-a*0.05)
-                                    this.layer.arc(-0.3,5.2,3+a*0.05,3+a*0.05,12+a*3,78-a*3)
+                                    //this.layer.strokeWeight(0.4-a*0.05)
+                                    //this.layer.arc(-0.3,5.2,3+a*0.05,3+a*0.05,12+a*3,78-a*3)
+                                    this.layer.strokeWeight(0.48-a*0.06)
+                                    this.layer.arc(-0.35,5.2,3+a*0.05,3+a*0.05,12+a*3,78-a*3)
                                 }
                                 this.layer.noStroke()
                                 //glow
@@ -9319,13 +9322,17 @@ combatant.prototype.display=function(){
                                     [-2.1,0],
                                     [-2.1,2.75],
                                     [-1.75,3.55+expand],
-                                    [-1.25,4.15+expand],
-                                    [-0.8,4.6+expand],
+                                    //[-1.25,4.15+expand],
+                                    [-1.15,4.15+expand],
+                                    //[-0.8,4.6+expand],
+                                    [-0.75,4.6+expand],
                                     [-0.3,4.65+expand],
                                     [0,4.65+expand],
                                 ]
                                 for(let a=0,la=pos.length-1;a<la;a++){
                                     pos.splice(la+1,0,[-pos[a][0],pos[a][1]])
+                                    pos[a][0]=pos[a][0]*min(1.2+0.24*lsin(this.anim.direction),1)
+                                    pos[la+a][0]=pos[la+a][0]*min(1.2-0.24*lsin(this.anim.direction),1)
                                 }
                                 this.layer.arc(0,0,-pos[0][0]*2,-pos[0][0]*2,-180,0)
                                 this.layer.ellipse(0,0,pos[0][0]*2,2)
@@ -9371,13 +9378,17 @@ combatant.prototype.display=function(){
                                         [-1.825,2],
                                         [-1.825,2.75],
                                         [-1.45,3.45+expand],
-                                        [-1.05,3.9+expand],
-                                        [-0.7,4.3+expand],
+                                        //[-1.05,3.9+expand],
+                                        [-0.95,3.9+expand],
+                                        //[-0.7,4.3+expand],
+                                        [-0.65,4.3+expand],
                                         [-0.25,4.35+expand],
                                         [0,4.35+expand],
                                     ]
                                     for(let a=0,la=pos.length-1;a<la;a++){
                                         pos.splice(la+1,0,[-pos[a][0],pos[a][1]])
+                                        pos[a][0]=pos[a][0]*min(1.2+0.24*lsin(this.anim.direction),1)
+                                        pos[la+a][0]=pos[la+a][0]*min(1.2-0.24*lsin(this.anim.direction),1)
                                     }
                                     this.layer.arc(0,0,pos[0][0]*2,pos[0][0]*2,-180,0)
                                     this.layer.ellipse(0,0,pos[0][0]*2,2)
@@ -9449,13 +9460,17 @@ combatant.prototype.display=function(){
                                     [-2,0],
                                     [-2,2.5],
                                     [-1.65,3.5+expand],
-                                    [-1.2,4+expand],
-                                    [-0.8,4.45+expand],
+                                    //[-1.2,4+expand],
+                                    [-1.1,4+expand],
+                                    //[-0.8,4.45+expand],
+                                    [-0.75,4.45+expand],
                                     [-0.3,4.5+expand],
                                     [0,4.5+expand],
                                 ]
                                 for(let a=0,la=pos.length-1;a<la;a++){
                                     pos.splice(la+1,0,[-pos[a][0],pos[a][1]])
+                                    pos[a][0]=pos[a][0]*min(1.2+0.24*lsin(this.anim.direction),1)
+                                    pos[la+a][0]=pos[la+a][0]*min(1.2-0.24*lsin(this.anim.direction),1)
                                 }
                                 this.layer.arc(0,0.25,pos[0][0]*2,3.5,-180,0)
                                 this.layer.ellipse(0,0.25,pos[0][0]*2,2)
@@ -9482,7 +9497,8 @@ combatant.prototype.display=function(){
                                         this.layer.rotate(-this.anim.shoe[h]*36)
                                         this.layer.translate(0,-3.5)
                                     }
-                                    this.layer.translate(0,5.4+expand*0.5)
+                                    //this.layer.translate(0,5.4+expand*0.5)
+                                    this.layer.translate(0,5.3+expand*0.75)
                                     this.layer.image(graphics.combatant[12].sprites.minor[1],-1.5,-1.2,3,2.4)
                                     this.layer.pop()
                                 }

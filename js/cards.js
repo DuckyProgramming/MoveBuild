@@ -15333,20 +15333,6 @@ types.card=[
             ],
         },
     },{
-        name:'Ramjet',rarity:1,list:6,
-        levels:[
-            {effect:[],attack:10048,cost:1,target:[76,1,1],spec:[2],class:11},
-            {effect:[1],attack:10049,cost:1,target:[76,1,1],spec:[2],class:11},
-            {effect:[2],attack:10049,cost:1,target:[76,1,1],spec:[2],class:11},
-        ],mtg:{
-            rarity:1,list:6,color:[4],
-            levels:[
-                {effect:[],attack:10048,cost:[4],target:[76,1,1],spec:[2],class:11},
-                {effect:[1],attack:10049,cost:[4],target:[76,1,1],spec:[2],class:11},
-                {effect:[2],attack:10049,cost:[4],target:[76,1,1],spec:[2],class:11},
-            ],
-        },
-    },{
         name:'Prospector',rarity:1,list:6,
         levels:[
             {effect:[5,1],attack:5265,cost:1,target:[0],spec:[1],class:11},
@@ -15963,20 +15949,6 @@ types.card=[
             ],
         },
     },{
-        name:'Redeploy',rarity:0,list:6,
-        levels:[
-            {effect:[],attack:11010,cost:1,target:[29,1,1],spec:[0],class:3},
-            {effect:[],attack:11010,cost:0,target:[29,1,1],spec:[0],class:3},
-            {effect:[],attack:11010,cost:0,target:[29,1,1],spec:[0,2],class:3},
-        ],mtg:{
-            rarity:0,list:6,color:[2,3],
-            levels:[
-                {effect:[],attack:11010,cost:[11,-1],target:[29,1,1],spec:[0],class:3},
-                {effect:[],attack:11010,cost:[11],target:[29,1,1],spec:[0],class:3},
-                {effect:[],attack:11010,cost:[-1],target:[29,1,1],spec:[0],class:3},
-            ],
-        },
-    },{
         name:'Remote\nRepair',rarity:0,list:6,
         levels:[
             {effect:[16],attack:11011,cost:1,target:[28],spec:[],class:11},
@@ -16282,6 +16254,34 @@ types.card=[
                 {effect:[1],attack:12576,cost:[2,4,-1],target:[0],spec:[],class:4},
                 {effect:[1],attack:12576,cost:[12,-1],target:[0],spec:[],class:4},
                 {effect:[1],attack:12576,cost:[12],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Scramjet',rarity:1,list:6,
+        levels:[
+            {effect:[1],attack:5326,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[2],attack:5326,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[3],attack:5326,cost:1,target:[2,1,1],spec:[],class:11},
+        ],mtg:{
+            rarity:1,list:6,color:[4],
+            levels:[
+                {effect:[1],attack:5326,cost:[4],target:[2,1,1],spec:[],class:11},
+                {effect:[2],attack:5326,cost:[4],target:[2,1,1],spec:[],class:11},
+                {effect:[3],attack:5326,cost:[4],target:[2,1,1],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Redeploy',rarity:0,list:6,
+        levels:[
+            {effect:[],attack:11010,cost:0,target:[29,1,1],spec:[],class:3},
+            {effect:[1],attack:12615,cost:0,target:[29,1,1],spec:[],class:3},
+            {effect:[2],attack:12615,cost:0,target:[29,1,1],spec:[],class:3},
+        ],mtg:{
+            rarity:0,list:6,color:[2,3],
+            levels:[
+                {effect:[],attack:11010,cost:[],target:[29,1,1],spec:[],class:3},
+                {effect:[1],attack:12615,cost:[],target:[29,1,1],spec:[],class:3},
+                {effect:[2],attack:12615,cost:[],target:[29,1,1],spec:[],class:3},
             ],
         },
     },
@@ -19107,20 +19107,6 @@ types.card=[
             ],
         },
     },{
-        name:'Dark\nSpark',rarity:1,list:8,
-        levels:[
-            {effect:[12,2],attack:4300,cost:2,target:[2,1,2],spec:[0],class:1},
-            {effect:[17,3],attack:4300,cost:2,target:[2,1,2],spec:[0],class:1},
-            {effect:[20,4],attack:4300,cost:2,target:[2,1,2],spec:[0],class:1},
-        ],mtg:{
-            rarity:1,list:8,color:[3],
-            levels:[
-                {effect:[16,2],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
-                {effect:[22,3],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
-                {effect:[26,4],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Vivid\nDownpour',rarity:0,list:8,
         levels:[
             {effect:[8,8],attack:4724,cost:1,target:[2,1,3],spec:[0],class:1},
@@ -20770,6 +20756,20 @@ types.card=[
                 {effect:[1],attack:11245,cost:[],target:[0],spec:[1],class:11},
                 {effect:[2],attack:11245,cost:[],target:[0],spec:[1],class:11},
                 {effect:[2],attack:11246,cost:[],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Dark\nSpark',rarity:1,list:8,
+        levels:[
+            {effect:[12,2,2],attack:12616,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[17,3,3],attack:12616,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[20,4,4],attack:12616,cost:2,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:1,list:8,color:[3],
+            levels:[
+                {effect:[16,2,2],attack:12616,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[22,3,3],attack:12616,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[26,4,4],attack:12616,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
             ],
         },
     },

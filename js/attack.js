@@ -357,7 +357,7 @@ class attack{
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
-            case 12607: case 12608: case 12609: case 12610: case 12614:
+            case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -39570,7 +39570,8 @@ class attack{
                         for(let a=0,la=5;a<la;a++){
                             let index=this.battle.tileManager.getTileIndex(this.targetTile.tilePosition.x*(a+2)-this.userCombatant.tilePosition.x*(a+1),this.targetTile.tilePosition.y*(a+2)-this.userCombatant.tilePosition.y*(a+1))
                             if(index>=0){
-                                this.battle.tileManager.tiles[index].addType(19)
+                                //this.battle.tileManager.tiles[index].addType(19)
+                                this.battle.tileManager.tiles[index].addType(1)
                             }
                         }
                         this.userManager.draw(this.effect[0])
@@ -39633,6 +39634,11 @@ class attack{
                     case 12607:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.targetCombatant.statusEffect('Weak',this.effect[1])
+                    break
+                    case 12616:
+                        this.targetCombatant.takeDamage(this.effect[0],this.user)
+                        this.userManager.drawAbstract(this.effect[1],3,0,['Wisp'])
+                        this.userManager.hand.exhaust(this.effect[2])
                     break
 
                 }

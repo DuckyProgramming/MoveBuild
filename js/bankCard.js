@@ -939,7 +939,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 673: string+=`Hold ${effect[0]} Basic Orb${pl(effect[0])}\nand Evoke ${effect[1]}`; break
         case 674: string+=`Move to Any Tile\nSwap With its\nOccupants`; break
         case 675: string+=`Add ${effect[0]}X+${effect[1]} Random\nColorless Cards\nto Hand`; break
-        case 676: string+=`Destroy a Construct\nReturn ${effect[0]} Metal`; break
+        case 676: string+=`Destroy a Construct\nGain ${effect[0]} Metal`; break
         case 677: string+=`Heal All Health\nto Construct`; break
         case 678: string+=`Construct Takes\nAn Extra Turn`; break
         case 679: string+=`Construct Gains\n${effect[0]} Intangible`; break
@@ -12923,6 +12923,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12611: string+=`Ally Adds Block\nEqual to Your Block`; break
         case 12612: string+=`Ally Adds Block\nEqual to Your Block\nAdd ${this.calculateEffect(effect[0],1)} Block`; break
         case 12614: string+=`If Target Has Block,\nIt Adds ${effect[0]} Block 3 Times\nDeal ${this.calculateEffect(effect[1],0)} Damage`; break
+        case 12615: string+=`Swap With an\nAdjacent Construct\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12616: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDraw ${effect[1]} Wisp${pl(effect[1])}\nExhaust ${effect[2]} Card${pl(effect[2])}`; break
 
         //mark p
         //mark q
