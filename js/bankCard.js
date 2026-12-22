@@ -3148,7 +3148,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 2881: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain ${effect[1]} Dexterity\nIf You Have\na Construct`; break
         case 2882: string+=`Adjacent Cards Cost 0`; break
         case 2883: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nChoose a Standard Discus\nof Equivalent Level\nto Add to Hand`; break
-        case 2884: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nAdd a Moriya Discus\nof Equivalent Level\nto Hand`; break
+        case 2884: case 6388:
+            string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nAdd a Moriya Discus\nof Equivalent Level\nto Hand`; break
         case 2885: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nAdd ${this.calculateEffect(effect[1],17)} Barrier`; break
         case 2886: case 9241: case 12237:
             string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nExhaust ${effect[1]} Card${pl(effect[1])}`; break
@@ -6726,7 +6727,6 @@ card.prototype.description=function(attack,effect,spec,target){
         case 6385: string+=`Attacks This Combat\nApply ${effect[0]} Bruise`; break
         case 6386: string+=`Upgrade ${effect[0]} Card${pl(effect[0])}\nFrom Draw\nUpgrade ${effect[1]} Card${pl(effect[1])}\nFrom Discard\nUpgrade ${effect[2]} Card${pl(effect[2])}\nFrom Hand`; break
         case 6387: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nAdd ${this.calculateEffect(effect[1],1)} Block`; break
-        case 6388: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nAdd a Dual Discus\nof Equivalent Level\nto Hand`; break
         case 6389: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nChoose a Spiritual Discus\nof Equivalent Level\nto Add to Hand`; break
         case 6390: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nStatus Card in Hand:\nExhaust It\nGain ${effect[1]} Strength`; break
         case 6391: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nDraw ${effect[1]} Card${pl(effect[1])}\nIf it is Upgraded,\nAdd ${this.calculateEffect(effect[2],17)} Barrier`; break
@@ -12925,6 +12925,9 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12614: string+=`If Target Has Block,\nIt Adds ${effect[0]} Block 3 Times\nDeal ${this.calculateEffect(effect[1],0)} Damage`; break
         case 12615: string+=`Swap With an\nAdjacent Construct\nDraw ${effect[0]} Card${pl(effect[0])}`; break
         case 12616: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDraw ${effect[1]} Wisp${pl(effect[1])}\nExhaust ${effect[2]} Card${pl(effect[2])}`; break
+
+        case 12617: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n${effect[1]} or More Currency:\nDeals Double Damage`; break
+        //6792
 
         //mark p
         //mark q

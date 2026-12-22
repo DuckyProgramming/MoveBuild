@@ -631,9 +631,25 @@ class combatant{
             //ringing:[0,0,0,0,0,0],
         }
     }
-    resetTempStatus(){
-        this.tempStatus=[1,0,0,0,0,0,0]
-        //multiplier,add,damage block convert,damage repeat in 2 turns,single attack bleed,single attack regeneration
+    resetTempStatus(type=0){
+        switch(type){
+            case 0:
+                this.tempStatus=[1,0,0,0,0,0,0,1]
+                //multiplier,add,damage block convert,damage repeat in 2 turns,single attack bleed,single attack regeneration,block multiplier
+            break
+            case 1:
+                this.tempStatus[0]=1
+                this.tempStatus[1]=0
+                this.tempStatus[2]=0
+                this.tempStatus[3]=0
+                this.tempStatus[4]=0
+                this.tempStatus[5]=0
+                this.tempStatus[6]=0
+            break
+            case 2:
+                this.tempStatus[7]=1
+            break
+        }
     }
     reset(){
         this.size=this.base.size
@@ -5358,6 +5374,9 @@ class combatant{
             }
             if(this.status.main[652]>0&&this.stance==1){
                 block*=2
+            }
+            if(this.tempStatus[7]!=1){
+                block*=this.tempStatus[7]
             }
             /*if(this.stance==4){
                 block*=2

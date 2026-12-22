@@ -1,12 +1,6 @@
 CS 173 [ENDSIEG ULTIMATE]
 
-replace relics for the emergency cards
-call button draws a movement now
-bring back shinies are doubled (mystic lighter)
-
 event to replace three fairies (merge with ball of light?)
-event to replace winding halls
-actually no madness is back
-+3 eventi, -4 misc
++3 event cards
 
 

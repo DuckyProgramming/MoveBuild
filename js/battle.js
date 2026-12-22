@@ -1456,9 +1456,11 @@ class battle{
         if(this.modded(155)){
             switch(card.edition){
                 case 1:
-                    if(this.relicManager.hasRelic(354,player)){
+                    //if(this.relicManager.hasRelic(354,player)){
+                    if(this.relicManager.hasRelic(746,player)){
                         //userCombatant.loseHealth(1+1*this.relicManager.active[354][player+1])
-                        this.combatantManager.allEffect(7,[1+1*this.relicManager.active[354][player+1]])
+                        //this.combatantManager.allEffect(7,[1+1*this.relicManager.active[354][player+1]])
+                        this.combatantManager.allEffect(7,[1+this.relicManager.active[746][player+1]])
                     }else{
                         //userCombatant.loseHealth(1)
                         this.combatantManager.allEffect(7,[1])
@@ -1503,9 +1505,11 @@ class battle{
         }else{
             switch(card.edition){
                 case 1:
-                    if(this.relicManager.hasRelic(354,player)){
+                    //if(this.relicManager.hasRelic(354,player)){
+                    if(this.relicManager.hasRelic(746,player)){
                         //userCombatant.heal(1+1*this.relicManager.active[354][player+1])
-                        this.combatantManager.allEffect(19,[1+1*this.relicManager.active[354][player+1]])
+                        //this.combatantManager.allEffect(19,[1+1*this.relicManager.active[354][player+1]])
+                        this.combatantManager.allEffect(19,[1+this.relicManager.active[746][player+1]])
                     }else{
                         //userCombatant.heal(1)
                         this.combatantManager.allEffect(19,[1])
@@ -2717,6 +2721,7 @@ class battle{
             if(this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(player)].getStatus('Currency Block')>0){
                 this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(player)].addBlock(this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(player)].getStatus('Currency Block')*amount)
             }
+            this.relicManager.activate(25,[round((amount+bonus)*multi),player])
         }
     }
     loseCurrency(amount,player){

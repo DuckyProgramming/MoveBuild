@@ -11566,20 +11566,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Discus\nObtainment',rarity:-1,list:-8,
-        levels:[
-            {effect:[3],attack:2884,cost:1,target:[2,1,3],spec:[0],class:1},
-            {effect:[4],attack:2884,cost:1,target:[2,1,3],spec:[0],class:1},
-            {effect:[5],attack:2884,cost:1,target:[2,1,3],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,4],
-            levels:[
-                {effect:[5],attack:2884,cost:[1,4],target:[2,1,3],spec:[0],class:1},
-                {effect:[7],attack:2884,cost:[1,4],target:[2,1,3],spec:[0],class:1},
-                {effect:[9],attack:2884,cost:[1,4],target:[2,1,3],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Discus of\nExorcism',rarity:-1,list:-8,
         levels:[
             {effect:[18,12,1],attack:3021,cost:3,target:[0],spec:[0],class:1},
@@ -51466,20 +51452,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Blunt',rarity:-1,list:-8,
-        levels:[
-            {effect:[2],attack:10550,cost:0,target:[2,1,2],spec:[],class:11},
-            {effect:[3],attack:10550,cost:0,target:[2,1,2],spec:[],class:11},
-            {effect:[4],attack:10550,cost:0,target:[2,1,2],spec:[],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[2],attack:10550,cost:[],target:[2,1,2],spec:[],class:11},
-                {effect:[3],attack:10550,cost:[],target:[2,1,2],spec:[],class:11},
-                {effect:[4],attack:10550,cost:[],target:[2,1,2],spec:[],class:11},
-            ],
-        },
-    },{
         name:'Relative\nPrimacy',rarity:-1,list:-8,
         levels:[
             {effect:[1,6],attack:10559,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -69918,34 +69890,6 @@ types.disband=[
             ],
         },
     },{
-        name:'-h Bluescreen',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:8717,cost:0,target:[0],spec:[41],class:8},
-            {effect:[],attack:8717,cost:0,target:[0],spec:[41],class:8},
-            {effect:[],attack:8717,cost:0,target:[0],spec:[41],class:8},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[],attack:8717,cost:[],target:[0],spec:[41],class:8},
-                {effect:[],attack:8717,cost:[],target:[0],spec:[41],class:8},
-                {effect:[],attack:8717,cost:[],target:[0],spec:[41],class:8},
-            ],
-        },
-    },{
-        name:'-h XOR',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:8718,cost:0,target:[0],spec:[41],class:8},
-            {effect:[],attack:8718,cost:0,target:[0],spec:[41],class:8},
-            {effect:[],attack:8718,cost:0,target:[0],spec:[41],class:8},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[],attack:8718,cost:[],target:[0],spec:[41],class:8},
-                {effect:[],attack:8718,cost:[],target:[0],spec:[41],class:8},
-                {effect:[],attack:8718,cost:[],target:[0],spec:[41],class:8},
-            ],
-        },
-    },{
         name:'Bloodletting',rarity:-1,list:-8,
         levels:[
             {effect:[1,1],attack:283,cost:0,target:[0],spec:[],class:11},
@@ -69999,6 +69943,62 @@ types.disband=[
                 {effect:[16,2],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
                 {effect:[22,3],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
                 {effect:[26,4],attack:4300,cost:[3,-1,-1],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Overthrow',rarity:-1,list:-8,
+        levels:[
+            {effect:[500,18],attack:6792,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[500,27],attack:6792,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[500,33],attack:6792,cost:1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[400,14],attack:6792,cost:[14],target:[2,1,2],spec:[0],class:1},
+                {effect:[600,21],attack:6792,cost:[14],target:[2,1,2],spec:[0],class:1},
+                {effect:[800,26],attack:6792,cost:[14],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Dripper',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:12528,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:12528,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:12528,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[],attack:12528,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:12528,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:12528,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Aquifer',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:12529,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:12529,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:12529,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[],attack:12529,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:12529,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:12529,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'End\nIt',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:1000,cost:0,target:[0],spec:[],class:1},
+            {effect:[1],attack:10811,cost:0,target:[0],spec:[],class:1},
+            {effect:[2],attack:10811,cost:0,target:[0],spec:[],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[],attack:1000,cost:[],target:[0],spec:[],class:1},
+                {effect:[1],attack:10811,cost:[],target:[0],spec:[],class:1},
+                {effect:[2],attack:10811,cost:[],target:[0],spec:[],class:1},
             ],
         },
     },

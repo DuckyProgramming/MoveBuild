@@ -98,7 +98,7 @@ function setup(){
 
             /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(741+a,0)
+                quickRelic(753+a,0)
             }*/
             //current.overlayManager.closeAll()
 

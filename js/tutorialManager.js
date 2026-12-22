@@ -1633,7 +1633,8 @@ while staying aware of when they can feed a quick combo.`,
             case 1:
                 switch(this.page){
                     case 10: case 12: case 14:
-                        this.battle.cardManagers[0].hand.add(findName('End\nIt',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('End\nIt',types.card),0,0)
+                        this.battle.combatantManager.allEffect(17)
                     break
                 }
             break
@@ -1717,25 +1718,29 @@ while staying aware of when they can feed a quick combo.`,
             case 4:
                 switch(this.page){
                     case 1:
-                        this.battle.cardManagers[0].hand.add(findName('Apply\nWeak',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Apply\nWeak',types.card),0,0)
+                        this.battle.cardManagers[0].hand.add(findName('Blunt',types.card),0,0)
                     break
                     case 2:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Apply\nVulnerable',types.card),0,0)
+                        //this.battle.cardManagers[0].hand.add(findName('Apply\nVulnerable',types.card),0,0)
+                        this.battle.cardManagers[0].hand.add(findName('Trip',types.card),0,0)
                         this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,0)
                     break
                     case 3:
                         this.battle.cardManagers[0].allEffect(2,2)
-                        this.battle.cardManagers[0].hand.add(findName('Apply\nFrail',types.card),0,0)
+                        this.battle.cardManagers[0].hand.add(findName('Blind',types.card),0,0)
                     break
                     case 4:
                         this.battle.cardManagers[0].allEffect(2,2)
                         //this.battle.cardManagers[0].hand.add(findName('Get\nStrength',types.card),0,0)
+                        this.battle.cardManagers[0].hand.add(findName('Inflame',types.card),0,0)
                         this.battle.cardManagers[0].hand.add(findName('Strike',types.card),0,0)
                     break
                     case 5:
                         this.battle.cardManagers[0].allEffect(2,2)
                         //this.battle.cardManagers[0].hand.add(findName('Get\nDexterity',types.card),0,0)
+                        this.battle.cardManagers[0].hand.add(findName('Adroit',types.card),0,0)
                         this.battle.cardManagers[0].hand.add(findName('Defend',types.card),0,0)
                     break
                 }

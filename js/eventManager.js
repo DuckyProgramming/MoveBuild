@@ -797,17 +797,17 @@ It's time to finish this.`
     }
     harm(combatant,amount){
         if(!this.battle.relicManager.hasRelic(259,this.player)){
-            combatant.safeDamage(amount)
+            combatant.safeDamage(amount*(this.battle.relicManager.hasRelic(743,this.player)?0.5**this.battle.relicManager.active[743][this.player+1]:1))
             this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[10568])
         }
     }
     harmBypass(combatant,amount){
-        combatant.safeDamage(amount*(this.battle.relicManager.hasRelic(259,this.player)?0.5:1))
+        combatant.safeDamage(amount*(this.battle.relicManager.hasRelic(743,this.player)?0.5**this.battle.relicManager.active[743][this.player+1]:1)*(this.battle.relicManager.hasRelic(259,this.player)?0.5:1))
         this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[10568])
     }
     harmMax(combatant,amount){
         if(!this.battle.relicManager.hasRelic(259,this.player)){
-            combatant.loseMaxHP(amount)
+            combatant.loseMaxHP(amount*(this.battle.relicManager.hasRelic(743,this.player)?0.5**this.battle.relicManager.active[743][this.player+1]:1))
             this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[10568])
         }
     }
@@ -1669,7 +1669,8 @@ It's time to finish this.`
                         }else if(this.page==1&&a==0){
                             //this.battle.relicManager.addRelic(findInternal('Click to Swap',types.relic),this.player)
                             this.battle.overlayManager.overlays[0][this.player].active=true
-                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Click to Swap',types.relic)]}]])
+                            //this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Click to Swap',types.relic)]}]])
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Click to Move',types.relic)]}]])
                         }else if(this.page==2&&a==0){
                             this.battle.addCurrency(120,this.player)
                         }

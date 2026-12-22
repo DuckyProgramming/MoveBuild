@@ -137,7 +137,7 @@ attack.prototype.update=function(){
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
-        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614:
+        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -8446,7 +8446,8 @@ attack.prototype.update=function(){
                             this.battle.overlayManager.overlays[10][this.player].activate([this.level,0,21,3])
                         break
                         case 2884:
-                            this.userManager.hand.add(findName('Moriya\nDiscus',types.card),this.level,0)
+                            //this.userManager.hand.add(findName('Moriya\nDiscus',types.card),this.level,0)
+                            this.userManager.hand.add(findName('Dual\nDiscus',types.card),this.level,0)
                         break
                         case 2885:
                             this.userCombatant.addBarrier(this.effect[1])
@@ -17782,7 +17783,11 @@ attack.prototype.update=function(){
                 if(this.userCombatant.getStatus('Single Attack Poison')>0&&this.clearAttack[16]){
                     this.userCombatant.status.main[findList('Single Attack Poison',this.userCombatant.status.name)]=0
                 }
-                this.userCombatant.tempStatus=[1,0,0,0,0,0,0]
+                //this.userCombatant.tempStatus=[1,0,0,0,0,0,0,0]
+                this.userCombatant.resetTempStatus(1)
+            break
+            case 2:
+                this.userCombatant.resetTempStatus(2)
             break
         }
     }

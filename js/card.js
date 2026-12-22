@@ -7920,9 +7920,10 @@ class card{
                             if(this.battle.modded(155)){
                                 switch(this.edition){
                                     case 1:
-                                        if(this.battle.relicManager.hasRelic(349,this.player)){
-                                            //this.layer.text(`Shiny: -1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Health`,0,this.height/2)
-                                            this.layer.text(`Shiny: 1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Health to All Enemies`,0,this.height/2)
+                                        //if(this.battle.relicManager.hasRelic(349,this.player)){
+                                        if(this.battle.relicManager.hasRelic(746,this.player)){
+                                            //this.layer.text(`Shiny: -1(${2+2*this.battle.relicManager.active[354][this.player+1]}) Health`,0,this.height/2)
+                                            this.layer.text(`Shiny: 1(${1+this.battle.relicManager.active[746][this.player+1]}) Health to All Enemies`,0,this.height/2)
                                         }else{
                                             //this.layer.text(`Shiny: -1 Health`,0,this.height/2)
                                             this.layer.text(`Shiny: 1 Health to All Enemies`,0,this.height/2)
@@ -7970,9 +7971,11 @@ class card{
                             }else{
                                 switch(this.edition){
                                     case 1:
-                                        if(this.battle.relicManager.hasRelic(349,this.player)){
+                                        //if(this.battle.relicManager.hasRelic(349,this.player)){
+                                        if(this.battle.relicManager.hasRelic(746,this.player)){
                                             //this.layer.text(`Shiny: 1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Health`,0,this.height/2)
-                                            this.layer.text(`Shiny: 1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Damage to All Enemies`,0,this.height/2)
+                                            //this.layer.text(`Shiny: 1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Damage to All Enemies`,0,this.height/2)
+                                            this.layer.text(`Shiny: 1(${1+this.battle.relicManager.active[746][this.player+1]}) Damage to All Enemies`,0,this.height/2)
                                         }else{
                                             //this.layer.text(`Shiny: 1 Health`,0,this.height/2)
                                             this.layer.text(`Shiny: 1 Damage to All Enemies`,0,this.height/2)

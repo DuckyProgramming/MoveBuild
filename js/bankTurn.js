@@ -4652,7 +4652,10 @@ turn.prototype.update=function(){
                         if(this.userCombatant.getStatus('Single Attack Poison')>0&&this.clearAttack[16]){
                             this.userCombatant.status.main[findList('Single Attack Poison',this.userCombatant.status.name)]=0
                         }
-                        this.userCombatant.tempStatus=[1,0,0,0,0,0,0]
+                        this.userCombatant.resetTempStatus(1)
+                    break
+                    case 2:
+                        this.userCombatant.resetTempStatus(2)
                     break
                 }
             }
