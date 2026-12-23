@@ -242,7 +242,7 @@ card.prototype.description=function(attack,effect,spec,target){
 
         case 1: case 25: case 32: case 36: case 57: case 590: case 1139: case 1191: case 11679: case 12593:
             string+=`Deal ${this.calculateEffect(effect[0],0)} Damage`; break
-        case 2: case 1700: case 12594:
+        case 2: case 1700: case 12594: case 12632:
             string+=`Add ${this.calculateEffect(effect[0],1)} Block`; break
         case 3: case 12613:
             string+=`Move ${effect[0]} Tile${pl(effect[0])}`; break
@@ -3490,7 +3490,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 3206: string+=`Take Another Turn\nGain ${effect[0]} Dodge`; break
         case 3207: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nin All Directions\nCosts 1 Less Temporarily\nWhen You Scry`; break
         case 3208: string+=`Take 50% Less Damage\nThis Turn`; break
-        case 3209: string+=`Upgrade Your Hand`; break
+        case 3209: case 12635:
+            string+=`Upgrade Your Hand`; break
         case 3210: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto Any Enemy\nTarget Becomes\nInvisible Permanently`; break
         case 3211: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nA Random Enemy\nBecomes Invisible\nPermanently`; break
         case 3212: case 3717:
@@ -12892,7 +12893,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12568: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nRepeat Per Gun\nPlayed This Turn`; break
         case 12569: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Evolved,\nDuplicates Once`; break
         case 12570: string+=`Upgrade ${effect[0]} Card${pl(effect[0])}\nNext ${effect[1]!=1?`${effect[1]} `:``}Card${pl(effect[1])}\nPlayed ${effect[1]!=1?`are`:`is`} Duplicated`; break
-        case 12571: string+=`Upgrade Your Hand\nDraw ${effect[0]} Card${pl(effect[0])}`; break
+        case 12571: case 12636:
+            string+=`Upgrade Your Hand\nDraw ${effect[0]} Card${pl(effect[0])}`; break
         case 12572: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[1],4)} Health`; break
         case 12573: string+=`Upgrade All\nSkills in Hand\nDraw ${effect[0]} Skill${pl(effect[0])}`; break
         case 12574: string+=`Push 1 Tile\nDraw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Temporary\nStrength`; break
@@ -12939,6 +12941,12 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12628: string+=`Add ${effect[0]} Dual Discus${effect[0]!=1?`es`:``}\nof Equivalent Level\nto Hand\n${effect[0]!=1?`They Gain`:`It Gains`} ${effect[1]} Damage\nFor Each Exhausted Card`; break
         case 12629: string+=`Gain ${effect[0]} Temporary\nStrength Next 3 Turns\nGain ${effect[1]} Influence`; break
         case 12630: string+=`Gain ${effect[0]} Orb Slot${pl(effect[0])}\nDraw ${effect[1]} Card${pl(effect[1])}\nCosts 1 More`; break
+        case 12631: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Temporary\nStrength Per\nAttack Drawn\nGain ${effect[2]} Temporary\nDexterity Per\nDefense Drawn`; break
+        case 12633: string+=`Apply ${effect[0]} Lock On\nin All Directions`; break
+        case 12634: string+=`When You Gain\nTemporary Dexterity,\nGain ${effect[0]} Dexterity`; break
+        case 12637: string+=`Gain ${effect[0]} Armor\nGain ${effect[1]} Control`; break
+        case 12638: string+=`The Enemy With\nthe Lowest Health\nLoses ${effect[0]} Health\nThey Lose Double Health\nif Last Card Played\nWas a Skill`; break
+        case 12639: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nReturn When You Play\n${effect[1]} Skill${pl(effect[1])} in a Turn`; break
 
         //mark p
         //mark q

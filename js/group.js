@@ -3353,6 +3353,13 @@ class group{
                 case 91:
                     this.cards[a].costUp(0,[args[0]])
                 break
+                case 92:
+                    if(args[0].includes(this.cards[a].attack)&&args[1]%this.cards[a].effect[1]==0){
+                        this.send(this.battle.cardManagers[this.player].hand.cards,a,a+1,this.cards[a].attack==5163||this.cards[a].attack==6511||this.cards[a].attack==10917||this.cards[a].attack==11448||this.cards[a].attack==12327||this.cards[a].attack==12328||this.cards[a].attack==12371?4:1)
+                        a--
+                        la--
+                    }
+                break
                 //mark allargs
             }
         }

@@ -1340,6 +1340,8 @@ class battle{
         this.cardManagers[player].hand.turnPlayed[0]++
         if(cardClass!=0){
             this.cardManagers[player].hand.turnPlayed[cardClass]++
+            this.cardManagers[player].discard.allEffectArgs(92,[[12639],this.cardManagers[player].hand.turnPlayed[cardClass]])
+            this.cardManagers[player].reserve.allEffectArgs(92,[[12639],this.cardManagers[player].hand.turnPlayed[cardClass]])
         }
         this.cardManagers[player].hand.turnPlayedEdition[card.edition]++
     }

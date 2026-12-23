@@ -137,7 +137,7 @@ attack.prototype.update=function(){
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
-        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617: case 12619:
+        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617: case 12619: case 12639:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -751,7 +751,7 @@ attack.prototype.update=function(){
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
         case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581: case 12598: case 12623: case 12624:
-        case 12625:
+        case 12625: case 12631:
             //mark 4
             if(
                 this.timer==1&&(
@@ -3249,7 +3249,7 @@ attack.prototype.update=function(){
         case 12091: case 12092: case 12093: case 12096: case 12103: case 12141: case 12149: case 12212: case 12213: case 12216:
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
         case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432: case 12434: case 12435: case 12448:
-        case 12462: case 12473: case 12503: case 12518: case 12576: case 12592: case 12605: case 12606:
+        case 12462: case 12473: case 12503: case 12518: case 12576: case 12592: case 12605: case 12606: case 12634: case 12638:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -10597,7 +10597,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 3831: case 3833: case 3875: case 11576: case 11827: case 11830: case 11844: case 11845:
+        case 3831: case 3833: case 3875: case 11576: case 11827: case 11830: case 11844: case 11845: case 12632: case 12633:
             if(variants.nobasicanim){
                 this.selfCall(22)
                 this.remove=true
@@ -17612,7 +17612,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 12585: case 12586: case 12587: case 12588: case 12589: case 12590: case 12591:
+        case 12585: case 12586: case 12587: case 12588: case 12589: case 12590: case 12591: case 12635: case 12636: case 12637:
             if(this.timer==1){
                 this.userCombatant.startAnimation(47)
             }
@@ -17644,6 +17644,17 @@ attack.prototype.update=function(){
                     case 12591:
                         this.battle.addSpecificEnergy(4,this.player,0)
                         this.userManager.draw(this.effect[0])
+                    break
+                    case 12635:
+                        this.userManager.allEffect(2,4)
+                    break
+                    case 12636:
+                        this.userManager.allEffect(2,4)
+                        this.userManager.draw(this.effect[0])
+                    break
+                    case 12637:
+                        this.userCombatant.statusEffect('Armor',this.effect[0])
+                        this.userCombatant.statusEffect('Control',this.effect[1])
                     break
                 }
             }else if(this.timer>=30){

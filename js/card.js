@@ -3654,7 +3654,7 @@ class card{
             case 4972: case 5002: case 5003: case 5080: case 8338: case 8339: case 8340: case 8442: case 9329: case 11305:
             case 11306: case 11307: case 11308: case 11309: case 11310: case 11311: case 11312: case 11576: case 11607: case 11652:
             case 11653: case 11654: case 11655: case 11656: case 11657: case 11658: case 11659: case 11827: case 11830: case 11842:
-            case 11843: case 11844: case 11845:
+            case 11843: case 11844: case 11845: case 12632: case 12633:
                 if(this.spec.includes(60)){
                     this.discardEffectBuffered.push(1)
                 }else{
@@ -5240,6 +5240,12 @@ class card{
             break
             case 11845:
                 userCombatant.wish+=this.battle.cardManagers[this.player].hand.numberAbstract(4,[[12]])
+            break
+            case 12632:
+                userCombatant.addBlock(this.effect[0])
+            break
+            case 12633:
+                this.battle.combatantManager.areaAbstract(2,['Lock On',this.effect[0]],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
             break
         }
     }

@@ -718,6 +718,9 @@ class combatantManager{
                         combatant.life=0
                     }
                 break
+                case 3:
+                    this.combatants[possible[floor(random(0,possible.length))]].loseHealth(args[0])
+                break
             }
         }
     }
