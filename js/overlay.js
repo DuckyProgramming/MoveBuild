@@ -1991,6 +1991,7 @@ class overlay{
                                     }
                                 break
                                 case 4:
+                                    this.marks.push(0)
                                     names=args[1]
                                     for(let a=0,la=names.length;a<la;a++){
                                         let index=0

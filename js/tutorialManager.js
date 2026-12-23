@@ -96,7 +96,8 @@ Relics (permanent buff), Items (single use), Upgrade a Card`,
                     [],
                     [],
                     [],
-                    [{x:68,y:578,size:30},{x:26,y:578,size:30}],
+                    [{x:26,y:578,size:30}],
+                    //[{x:68,y:578,size:30},{x:26,y:578,size:30}],
                     [],
                     [],
                     [],
@@ -122,8 +123,9 @@ Typically, you get Heal (HP) and Upgrade (a card) as options.
 You may get more options from relics.`,
 `Pick an option at the rest site and navigate to the shop.`,
 `At a shop, you can buy cards, buy packs, remove a card, or buy relics.
-Alternate options at the shop (highlighted) include:
-Selling relics and healing (10 HP for 100 Currency)`,
+Another option is to sell your relics if you no longer need them.`,
+/*Alternate options at the shop (highlighted) include:
+Selling relics and healing (10 HP for 100 Currency)`,*/
 //Selling relics and healing (10 HP for 60 Currency)`,
 `Leave the shop (the button at the bottom) and navigate to the unknown.`,
 `Unknowns are completely random.

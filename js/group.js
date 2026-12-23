@@ -5787,6 +5787,7 @@ class group{
             }
             if(
                 !(userCombatant.getStatus('Free Defenses')>0&&cardClass==2)&&
+                !(userCombatant.getStatus('Free Skills')>0&&cardClass==11)&&
                 !(userCombatant.getStatus('Free Cables')>0&&card.name.includes('Cable')&&cardClass==1)&&
                 !(userCombatant.getStatus('Free Minerals')>0&&card.spec.includes(52))
             ){

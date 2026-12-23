@@ -3611,6 +3611,7 @@ class card{
                 this.effect[0]=1+floor(random(0,3))*2
             break
             case 1654: case 1909: case 5103: case 5104: case 5792: case 6130: case 6169: case 6998: case 8697: case 9254:
+            case 12630:
                 this.costUp(2,[1])
             break
             case 1739:
@@ -8292,6 +8293,7 @@ class card{
                 (userCombatant.getStatus('Free Skill')>0||userCombatant.getStatus('Cycle Skill')>0)&&this.class==11||
                 userCombatant.getStatus('Temporary Free Non-Rare Colorless')>0&&this.colorless()&&this.rarity!=2||
                 userCombatant.getStatus('Free Defenses')>0&&(this.class==2||this.spec.includes(12)&&this.class[0]==2&&this.class[1]==2)||
+                userCombatant.getStatus('Free Skills')>0&&(this.class==11||this.spec.includes(12)&&this.class[0]==11&&this.class[1]==11)||
                 userCombatant.getStatus('Free Cables')>0&&this.name.includes('Cable')&&this.class==1||
                 userCombatant.getStatus('Free Minerals')>0&&this.spec.includes(52)||
                 userCombatant.getStatus('Free Strike Time')>0&&this.getBasic(1)||
@@ -8332,6 +8334,7 @@ class card{
             (userCombatant.getStatus('Free Skill')>0||userCombatant.getStatus('Cycle Skill')>0)&&this.class==11||
             userCombatant.getStatus('Temporary Free Non-Rare Colorless')>0&&this.colorless()&&this.rarity!=2||
             userCombatant.getStatus('Free Defenses')>0&&(this.class==2||this.spec.includes(12)&&this.class[0]==2&&this.class[1]==2)||
+            userCombatant.getStatus('Free Skills')>0&&(this.class==11||this.spec.includes(12)&&this.class[0]==11&&this.class[1]==11)||
             userCombatant.getStatus('Free Cables')>0&&this.name.includes('Cable')&&this.class==1||
             userCombatant.getStatus('Free Minerals')>0&&this.spec.includes(52)||
             userCombatant.getStatus('Free Strike Time')>0&&this.getBasic(1)||

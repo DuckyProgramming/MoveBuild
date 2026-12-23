@@ -3265,7 +3265,6 @@ function checkExists(start=-1,end=-1){
 		1122,2318,7187,12172,12173,12174,//nothings cards (deprecated subcard)
 		1123,//invalid nothings
 		1192,//invalid tutorial cards
-		1194,1195,8319,//old tutorial cards
 		1250,//invalid magic switch
 		1266,//invalid dice blaster
 		1284,2583,3151,3152,//invalid lucky 7, edict, graphite, graphene
@@ -3341,6 +3340,7 @@ function checkExists(start=-1,end=-1){
 		7240,7241,7242,7243,7407,10574,//invalid leaders
 		7268,//invalid big time
 		7627,//invalid unrefined
+		7640,//invalid discus confluence
 		7690,//invalid landmark
 		7822,//invalid shield source
 		7929,//invalid suit up
@@ -3348,6 +3348,10 @@ function checkExists(start=-1,end=-1){
 		8540,//invalid luminescent pillar
 		8558,//invalid checkpoint charlie
 		8695,//invalid set sail
+		9058,9059,9060,9061,9062,9066,9067,9069,9070,9071,
+		9072,9073,9074,9076,9077,9078,9079,9080,9081,9082,
+		9083,9084,9085,9086,9087,9088,9089,9090,9091,9134,
+		9135,//wheel ghosts
 		9661,//invalid silverswivel
 		10048,10049,//invalid ramjet (became standard behavior)
 		10960,10961,10962,10963,10964,10965,11793,11794,11795,//invalid spectrals

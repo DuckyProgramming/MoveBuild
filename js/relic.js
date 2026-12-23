@@ -3960,7 +3960,7 @@ class relic{
                     displaySymbol(this.layer,1,12,4,0,0.8,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('2',9,-2)
+                    this.layer.text('4',9,-2)
                 break
                 case 'Switching Buff':
                     displaySymbol(this.layer,0,0,84,0,2,this.fade)
@@ -5687,6 +5687,23 @@ class relic{
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('1',9,-3)
+                break
+                case 'Shuffle Block':
+                    displaySymbol(this.layer,-8,0,14,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',8,0)
+                break
+                case 'No Item 6 Block':
+                    displaySymbol(this.layer,-9,-2,30,0,0.54,this.fade)
+                    displaySymbol(this.layer,-9,-2,16,0,0.72,this.fade)
+                    displaySymbol(this.layer,9,-2,27,0,0.8,this.fade)
+                    displaySymbol(this.layer,1,12,4,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',9,-2)
                 break
 
                 //mark p

@@ -337,6 +337,7 @@ class eventManager{
                 !(this.listing.event[a]==360&&(this.battle.currency.money[this.player]<50||userCombatant.life>userCombatant.base.life-10||this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==361&&this.battle.relicManager.total[this.player]<3)&&
                 !(this.listing.event[a]==362&&(userCombatant.base.life<2||userManager.deck.numberAbstract(9,[[1]])<2||userManager.deck.numberAbstract(9,[[2]])<2))&&
+                !(this.listing.event[a]==363&&(userCombatant.life<25||userCombatant.base.life<13||userManager.deck.numberAbstract(19,[1])<2))&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
                     (this.listing.event[a]==32&&effectiveEnergy[5]<2)||
@@ -355,7 +356,10 @@ class eventManager{
                     (this.listing.event[a]==247&&effectiveEnergy[3]<1)||
                     (this.listing.event[a]==251&&effectiveEnergy[4]<1)||
                     (this.listing.event[a]==316&&effectiveEnergy[3]<1)||
-                    (this.listing.event[a]==349&&(effectiveEnergy[2]<1||effectiveEnergy[4]<1))
+                    (this.listing.event[a]==349&&(effectiveEnergy[2]<1||effectiveEnergy[4]<1))||
+                    (this.listing.event[a]==363&&effectiveEnergy[1]<2)||
+                    (this.listing.event[a]==364&&effectiveEnergy[3]<2)||
+                    (this.listing.event[a]==365&&(effectiveEnergy[1]<1||effectiveEnergy[4]<1))
                 ))
             ){
                 this.listing.sublist.push(this.listing.event[a])
@@ -5159,6 +5163,51 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.harmMax(userCombatant,1)
                             this.battle.overlayManager.overlays[28][this.player].active=true
                             this.battle.overlayManager.overlays[28][this.player].activate()
+                        }
+                    break
+                    case 363:
+                        if(this.page==0&&a==0){
+                            this.harm(userCombatant,12)
+                        }else if(this.page==1&&a==0){
+                            this.harm(userCombatant,12)
+                        }else if(this.page==1&&a==1){
+                            this.battle.cardManagers[this.player].randomEffect(0,2,[0])
+                            this.battle.cardManagers[this.player].randomEffect(0,2,[0])
+                        }else if(this.page==3&&a==0){
+                            this.harmMax(userCombatant,12)
+                        }else if(this.page==3&&a==1){
+                            this.battle.overlayManager.overlays[103][this.player].active=true
+                            this.battle.overlayManager.overlays[103][this.player].activate([])
+                            this.battle.overlayManager.overlays[103][this.player].args[1]=2
+                        }else if(this.page==5&&a==0){
+                            this.battle.cardManagers[this.player].deck.add(findName('Stunning\nSunlight',types.card),0,0)
+                        }else if(this.page==5&&a==1){
+                            this.battle.overlayManager.overlays[104][this.player].active=true
+                            this.battle.overlayManager.overlays[104][this.player].activate([])
+                            this.battle.overlayManager.overlays[104][this.player].args[1]=2
+                        }
+                    break
+                    case 364:
+                        if(this.page==0&&a==0){
+                            this.battle.addCurrency(400,this.player)
+                            this.battle.cardManagers[this.player].deck.add(findName('Folly',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==1){
+                            this.battle.addCurrency(400,this.player)
+                            this.battle.cardManagers[this.player].deck.add(findName('Manslaughter',types.card),0,constants.playerNumber+2)
+                        }else if(this.page==0&&a==2){
+                            this.battle.cardManagers[this.player].deck.add(findName('Corruption',types.card),0,0)
+                        }
+                    break
+                    case 365:
+                        if(this.page==0&&a==0){
+                            userCombatant.gainMaxHP(5)
+                        }else if(this.page==0&&a==1){
+                            this.battle.cardManagers[this.player].deck.add(findName('Toric\nToughness',types.card),0,0)
+                        }else if(this.page==0&&a==2){
+                            for(let a=0,la=3;a<la;a++){
+                                this.battle.relicManager.addRandomRelic(this.player)
+                            }
+                            this.battle.cardManagers[this.player].deck.add(findName('Regret',types.card),0,constants.playerNumber+2)
                         }
                     break
                     

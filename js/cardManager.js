@@ -421,6 +421,9 @@ class cardManager{
             case 8:
                 list=copyArray(this.listing.disband)
             break
+            case 9:
+                list=range(0,types.card.length)
+            break
         }
         for(let a=0,la=filter.length;a<la;a++){
             for(let b=0,lb=list.length;b<lb;b++){

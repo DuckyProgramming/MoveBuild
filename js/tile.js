@@ -38,9 +38,9 @@ class tile{
         if(this.type.length==0&&game.ascend>=26&&floor(random(0,12))==0){
             this.addType(20)
         }
-        if(this.type.length==0&&game.diff>=12&&floor(random(0,15))==0){
+        /*if(this.type.length==0&&game.diff>=12&&floor(random(0,15))==0){
             this.addType(game.diff>=20?28:20)
-        }
+        }*/
         if(this.type.length==0&&this.battle.modded(81)&&floor(random(0,12))==0){
             this.addType(22)
         }
@@ -644,21 +644,25 @@ class tile{
                     this.layer.strokeWeight(2)
                     this.layer.noFill()
                     this.layer.ellipse(0,0,24,24)
-                    this.layer.line(-12,0,-18,0)
+                    /*this.layer.line(-12,0,-18,0)
                     this.layer.line(-12,0,-18,-6)
                     this.layer.line(-12,0,-18,6)
                     this.layer.line(12,0,18,0)
                     this.layer.line(12,0,18,-6)
                     this.layer.line(12,0,18,6)
                     this.layer.line(0,-7.5,0,3)
-                    this.layer.point(0,7.5)
+                    this.layer.point(0,7.5)*/
+                    this.layer.line(-7,-2,-3,2)
+                    this.layer.line(-7,2,-3,-2)
+                    this.layer.line(7,-2,3,2)
+                    this.layer.line(7,2,3,-2)
                 break
                 case 24:
                     this.layer.stroke(255,100,100,this.fade*this.anim.part[a])
                     this.layer.strokeWeight(2)
                     this.layer.noFill()
                     this.layer.ellipse(0,0,24,24)
-                    this.layer.line(-12,0,-18,0)
+                    /*this.layer.line(-12,0,-18,0)
                     this.layer.line(-12,0,-18,-6)
                     this.layer.line(-12,0,-18,6)
                     this.layer.line(12,0,18,0)
@@ -669,7 +673,11 @@ class tile{
                     this.layer.line(0,-12,6,-6)
                     this.layer.line(0,12,0,6)
                     this.layer.line(0,12,-6,6)
-                    this.layer.line(0,12,6,6)
+                    this.layer.line(0,12,6,6)*/
+                    this.layer.line(-7,-2,-3,2)
+                    this.layer.line(-7,2,-3,-2)
+                    this.layer.line(7,-2,3,2)
+                    this.layer.line(7,2,3,-2)
                 break
                 case 25:
                     let color=[[200,0,255],[0,100,200],[0,150,255],[255,150,50],[255,75,255],[50,255,50],[125,255,125],[255,255,100],[180,180,180],[255,100,100]][floor((game.timer+this.tilePosition.x*64+this.tilePosition.y*27)/15)%10]
@@ -684,7 +692,7 @@ class tile{
                     this.layer.strokeWeight(2)
                     this.layer.noFill()
                     this.layer.ellipse(0,0,24,24)
-                    this.layer.line(-12,0,-18,0)
+                    /*this.layer.line(-12,0,-18,0)
                     this.layer.line(-12,0,-18,-6)
                     this.layer.line(-12,0,-18,6)
                     this.layer.line(12,0,18,0)
@@ -695,7 +703,11 @@ class tile{
                     this.layer.line(0,-12,6,-6)
                     this.layer.line(0,12,0,6)
                     this.layer.line(0,12,-6,6)
-                    this.layer.line(0,12,6,6)
+                    this.layer.line(0,12,6,6)*/
+                    this.layer.line(-7,-2,-3,2)
+                    this.layer.line(-7,2,-3,-2)
+                    this.layer.line(7,-2,3,2)
+                    this.layer.line(7,2,3,-2)
                 break
                 case 27:
                     this.layer.fill(60,this.fade*this.anim.part[a])

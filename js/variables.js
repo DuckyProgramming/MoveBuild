@@ -373,7 +373,7 @@ types={
         {name:'-h Rewriter',life:750,behavior:0,spec:[0,2],move:{type:1,speed:1},attack:[{type:244,effect:[]},{type:72,effect:[36,2]},{type:191,effect:[8]},{type:192,effect:[18]},{type:193,effect:[32,1]},{type:194,effect:[15,3,'Dazed']},{type:195,effect:[27]},{type:189,effect:[6,'Glitch','Glitched Giant']}],description:`Reality is but an opinion`},
         {name:'-h Eternal Judge',life:666,behavior:0,spec:[0,2],move:{type:0,speed:1},attack:[{type:356,effect:[]},{type:357,effect:[5]},{type:358,effect:[13,1,'Trial']},{type:102,effect:[66]}],description:`Fine... I'll do it myself`},
 
-        {name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]},{type:539,effect:[4,'Fear']}],description:`I come to bury Caesar`},
+        {name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:18,speed:1},attack:[{type:539,effect:[4,'Fear']},{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]}],description:`I come to bury Caesar`},
         {name:'Asshole',life:1945,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:530,effect:[50,1]},{type:532,effect:[36,2,2]},{type:534,effect:[40,2,40]},{type:536,effect:[10]},{type:538,effect:[24,2,2]},{type:540,effect:[4,'Fear',1]}],description:`The man behind the slaughter`},
 
         //{name:'Sakura',moniker:'The Creation',identifier:['Sister','Miss'],life:54,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:419,effect:[3]},{type:24,effect:[8,2]},{type:308,effect:[13]}],description:`One of the last heirs to the\npractices of the Daistilian plateaus,\nparticipant in the "Meeting of Five",\ndistrustful of the Operator but\nwith too much at stake to leave.`},
@@ -424,6 +424,7 @@ types={
         //{name:'Hexaghost Core',life:96,behavior:4,spec:[0,2],move:{type:0,speed:0},attack:[{type:71,effect:[10]},{type:72,effect:[12,1]},{type:39,effect:[2,'Flame']},{type:73,effect:[8,1,'Burn']},{type:74,effect:[1,'Burn']},{type:21,effect:[]}],description:`Controls the boss`},
         //{name:'Globe Head',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:493,effect:[7,2]},{type:30,effect:[5,10]}],description:`Don't want to be around him`},
         //{name:'Spirit of Elegance',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Who needs Max Health?`},
+        //{name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]},{type:539,effect:[4,'Fear']}],description:`I come to bury Caesar`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -1316,7 +1317,7 @@ types={
         {name:'Faceless Face',internal:'Movement Remove Currency',id:212,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain 400 Currency When\na Movement Card is Removed'},
         {name:'Shiny Button',internal:'Energy/Shinies',id:213,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nFind No Editions and\nLose Existing Editions'},
         {name:'Auto Arm',internal:'Energy/Unupgrade',id:214,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nWhen Taken, Unupgrade 5 Random Cards'},
-        {name:'Cartomancer',internal:'Random Arcana',id:215,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Add a Random\nArcana to Deck'},
+        {name:'Card Answer',internal:'Random Arcana',id:215,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Add a Random\nArcana to Deck'},
         {name:'Super Common Voucher',internal:'Free Common',id:216,rarity:-1,list:0,mtg:0,world:[0,1],description:'Common Cards in the\nShop are Free'},
         {name:'Invisible Duck',internal:'Copy Random Relic',id:217,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Sold, Copy a\nRandom Owned Relic'},
         {name:'Aerogel',internal:'Anti-Innate Card',id:218,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make\na Card Anti-Innate'},
@@ -1456,7 +1457,7 @@ types={
         
         {name:'Horizon Diamond',internal:'Energy/Invisible',id:340,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAll Enemies are Invisible Until Hit'},
         {name:'Old Key',internal:'Extra Map Path',id:341,rarity:1,list:0,mtg:0,world:[0,2],description:'Extra Paths are Available in the Map'},
-        {name:'Beanstalk',internal:'Boss Extra Relic',id:342,rarity:1,list:0,mtg:0,world:[0,1],description:'Gain a Normal Relic Reward\nAfter Every Boss'},
+        {name:'Beanstalk',internal:'Boss Extra Relic',id:342,rarity:2,list:0,mtg:0,world:[0,1],description:'Gain a Normal Relic Reward\nAfter Every Boss'},
         {name:'Broken Ladle',internal:'8 Skill Draw',id:343,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 8 Skills Played,\nDraw 2 Cards'},
         {name:'Rainbow Lotus',internal:'1 Cost Down Per Turn/Energy Gain Block',id:344,rarity:-1,list:0,mtg:1,world:[0,3],description:'Each Turn, a Random Card Costs 1 Less\nAdd 6 Block When You Gain Energy'},
         {name:'Corrugated Fiber',internal:'Energy/Shop Relics',id:345,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nAll Relics in the Shop Cost 2x More'},
@@ -1474,7 +1475,7 @@ types={
         {name:'Congestion Control',internal:'Protocol',id:356,rarity:-1,list:0,mtg:1,world:[0,3],description:'Shuffle 1 Protocol Into\nDraw on Turn 1'},
         {name:'Tactical Metronome',internal:'Cheap Skills',id:357,rarity:-1,list:0,mtg:1,world:[0,3],description:'Skills Have a 50%\nChance to Cost 1 Less\nTemporarily When Drawn'},
         {name:'Blackened Nebula',internal:'Energy/Colorless',id:358,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAll Colorless Cards Cost 1 More'},
-        {name:'Malicious Flame',internal:'Power Draw',id:359,rarity:2,list:0,mtg:0,world:[0,3],description:'When a Power is Played,\nDraw 1 Card'},
+        {name:'Malicious Flame',internal:'Power Draw',id:359,rarity:1,list:0,mtg:0,world:[0,3],description:'When a Power is Played,\nDraw 1 Card'},
 
         {name:'Lantern',internal:'First Turn Mana',id:360,rarity:0,list:0,mtg:2,world:[0,3],description:'Gain (K) (K) on\nTurn 1'},
         {name:'Silver Rng',internal:'5 Turn Mana',id:361,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (G) (G) Every 5th Turn'},
@@ -1573,7 +1574,7 @@ types={
         {name:'Sword of Hisou',internal:'Turn Splash Damage',id:446,rarity:2,list:0,mtg:0,world:[0,3],description:'Deal 5 Splash Damage at\nthe Start of Your Turn'},
         {name:'Preserved Duck',internal:'Boss Debuff',id:447,rarity:-1,list:0,mtg:0,world:[0,2],description:'Enemies in Boss Combats Gain\n2 Weak, Vulnerable, and Frail\non Turn 1'},
         {name:'Nimble Fabric',internal:'Extended Initiative',id:448,rarity:-1,list:0,mtg:0,world:[0,3],description:'You Add Initiatives\nto Hand on Turn 2'},
-        {name:'Enhanced Facilities',internal:'Better Shop Heal',id:449,rarity:3,list:0,mtg:0,world:[0,2],description:'Heal 50% More at Shops'},
+        {name:'Enhanced Facilities',internal:'Better Shop Heal',id:449,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 50% More at Shops'},
 
         {name:'Anaglyph Glasses',internal:'No Attack Temporary Strength',id:450,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Do Not Attack,\nGain 5 Temporary Strength\nNext Turn'},
         {name:'Craggleroot',internal:'Energy/Random Cost',id:451,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEach Turn, a Random\nCard Costs 1 More'},
@@ -1649,7 +1650,7 @@ types={
         {name:'Taraxis',internal:'Extra Mana Temporary Dexterity',id:515,rarity:2,list:0,mtg:2,world:[0,3],description:'Extra Mana is Converted\nto Temporary Dexterity'},
         {name:'Dry Tomato',internal:'Double or Half',id:516,rarity:5,list:0,mtg:0,world:[0,3],description:'When Taken, Randomly Double\nor Halve Your Currency'},
         {name:'Half Cent',internal:'Odd Turn Vigor',id:517,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 4 Vigor\non Odd Turns'},
-        {name:'Tri-Bagel',internal:'Enemy Block Life Loss',id:518,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Enemy Gains Block,\nIt Loses 3 Health'},
+        {name:'Quad-Bagel',internal:'Enemy Block Life Loss',id:518,rarity:-1,list:0,mtg:0,world:[0,3],description:'When an Enemy Gains Block,\nIt Loses 3 Health'},
         {name:'Glueball',internal:'Turn 3 Block Retain',id:519,rarity:-1,list:0,mtg:0,world:[0,3],description:'On Turn 3,\nRetain Block For 1 Turn'},
 
         {name:'Accusatory Arrow',internal:'Missing Health Vigor',id:520,rarity:-1,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nGain Vigor Equal to Half\nof Your Missing Health'},
@@ -1666,7 +1667,7 @@ types={
         {name:'Napkin Ring',internal:'Discover Colorless',id:530,rarity:3,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nDiscover a Common Colorless Card\nIt Costs 0'},
         {name:'Fava Bean Soup',internal:'Rare Relic Party',id:531,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Restock All Shop\nRelics With Rare Relics'},
         {name:'Monterrey Jack',internal:'Triple Free Card',id:532,rarity:-1,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nAdd 3 Copies of a Random\nCard in Deck to Hand\nThey Cost 0 Temporarily'},
-        {name:'Belt Buckle',internal:'No Item Block',id:533,rarity:0,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 4 Block'},
+        {name:'Belt Back',internal:'No Item Block',id:533,rarity:-1,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 4 Block'},
         {name:'Neutrinoball',internal:'Switching Buff',id:534,rarity:-1,list:0,mtg:0,world:[0,3],description:'20% Chance to Oscillate Each Room'},
         {name:'Tauball',internal:'Switching Strength',id:535,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Strength on Turn 1\n20% Chance to Oscillate Each Room'},
         {name:'Muonball',internal:'Switching Dexterity',id:536,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 3 Dexterity on Turn 1\n20% Chance to Oscillate Each Room'},
@@ -1909,6 +1910,8 @@ types={
         {name:'Twine',internal:'12 Defense Block',id:751,rarity:0,list:0,mtg:0,world:[0,3],description:'Every 12th Defense Played\nAdds Double Block'},
         {name:'Ivory Tile',internal:'3 Cost Energy',id:752,rarity:2,list:0,mtg:1,world:[0,3],description:'Cards Costing 3 or More\nGive 1 Energy'},
         {name:'Broken Funnel',internal:'No Attack Draw',id:753,rarity:1,list:0,mtg:1,world:[0,3],description:'When You Do Not Attack,\nDraw 1 More Card Next Turn'},
+        {name:'Abacus',internal:'Shuffle Block',id:754,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Shuffle Your Draw Pile,\nAdd 6 Block'},
+        {name:'Belt Buckle',internal:'No Item 6 Block',id:755,rarity:3,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 6 Block'},
 
         //mark mtg mark r
     ],item:[
@@ -9760,19 +9763,19 @@ When they are hit, their armor decreases by 1.`,
         {name:'Shortage',desc:'The Shop Offers Less Options'},//new
         {name:'Less Items',desc:'Items Drop Less Often'},//11
         {name:'Less Upgrades',desc:'Upgraded Cards are Less Common'},//12
-        {name:'Poor Bosses',desc:'Bosses Drop Half Currency'},//13
+        {name:'Poverty',desc:'Combats Drop 25% Less Currency'},//13
         {name:'Less Max Health',desc:'Lose 10% Max Health'},//14
-        {name:'Badlands',desc:'Battles Start With Randomly Positioned Anti-Player Spikes'},//26
+        {name:'Restless',desc:'Heal 20% Less Health at Rest Sites'},//26
         {name:'Elite Unknowns',desc:'Unknowns are More Likely to be Elites'},//15
-        {name:'Expensive Remove',desc:'Card Serve Costs 20% More'},//16
+        {name:'Expensive Remove',desc:'Card Service Costs 20% More'},//16
         {name:'Enemy Tactics',desc:'Enemies Are More Dangerous'},//17-19
         {name:'Bad Cards',desc:'Basic Cards are Worse'},//20
         {name:'Broke',desc:'Start With No Currency'},//22
         {name:'Mimic',desc:'A Random Stash is an Elite'},//23
         {name:'Start More Cursed',desc:'Start With Ignominy'},//25
-        {name:'Banlands',desc:'Anti-Player Spikes Apply Vulnerable'},//26
+        {name:'Appraisal',desc:'Dropped Relics and Items are Less Likely to be Rare'},//26
         {name:'Enemy Scaling',desc:'Enemies Scale Their Damage'},//27-29
-        {name:'Price Gouging',desc:'Rarer and Unique Items in the Shop Cost Randomly More'},//new
+        {name:'Price Gouging',desc:'A Card in the Shop Costs Randomly More'},//new
         {name:'Unfriendly',desc:'Random Allies Give Less Benefit'},//new
         {name:'Unfair',desc:'All Enemies Have Their Unique Strengths Enhanced'},//31
         {name:'Brutal',desc:'Every Enemy is Buffed Heavily'},//32
@@ -9784,6 +9787,10 @@ When they are hit, their armor decreases by 1.`,
         //{name:'Mimic',desc:'The Second Stash is an Elite'},//23
         //{name:'Ultimate',desc:'The Final Boss is Far Worse'},//30
         //{name:'Ruination',desc:'???'},//33
+        //{name:'Badlands',desc:'Battles Start With Randomly Positioned Anti-Player Spikes'},//26
+        //{name:'Banlands',desc:'Anti-Player Spikes Apply Vulnerable'},//26
+        //{name:'Poor Bosses',desc:'Bosses Drop Half Currency'},//13
+        //{name:'Price Gouging',desc:'Rarer and Unique Items in the Shop Cost Randomly More'},//new
     ],ascend:[
         {name:'Base',desc:'No Changes'},//0
         {name:'More Elites',desc:'Elites are More Likely to Spawn'},

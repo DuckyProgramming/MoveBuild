@@ -154,7 +154,7 @@ class relicManager{
             }
         }else{
             let relics=copyArrayStack(this.listing.relic)
-            let possible=[0,0,0,1,1,2]
+            let possible=game.diff>=20?[0,0,0,0,0,0,1,1,1,2]:[0,0,0,1,1,2]
             for(let a=0,la=relics.length;a<la;a++){
                 relics[a]=relics[a].filter(relic=>(types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld))
             }
@@ -354,7 +354,7 @@ class relicManager{
         return result
     }
     addRandomRelic(player){
-        let possible=[0,0,0,1,1,2]
+        let possible=game.diff>=20?[0,0,0,0,0,0,1,1,1,2]:[0,0,0,1,1,2]
         let rarity=possible[floor(random(0,possible.length))]
         let res
         if(this.listing.relic[rarity]==0){
@@ -377,7 +377,7 @@ class relicManager{
         }
     }
     addRandomRelicMult(player,mult){
-        let possible=[0,0,0,1,1,2]
+        let possible=game.diff>=20?[0,0,0,0,0,0,1,1,1,2]:[0,0,0,1,1,2]
         let rarity=possible[floor(random(0,possible.length))]
         if(this.listing.relic[rarity]==0){
             this.addRelic(findName('Menger Square',types.relic),player)
@@ -2245,6 +2245,9 @@ class relicManager{
                     if(this.active[728][a+1]>0&&args[0]>=2){
                         this.getPlayer(a).addBlock(10*this.active[728][a+1])
                     }
+                    if(this.active[755][a+1]>0&&this.battle.itemManager.total[a]==0){
+                        this.getPlayer(a).addBlock(this.active[755][a+1]*6)
+                    }
                 }
                 if(this.active[450][a+1]>0){
                     if(args[0]>1&&this.detail[450][a]==0){
@@ -4014,6 +4017,9 @@ class relicManager{
                 }
                 if(this.active[480][args[1]+1]>0){
                     this.battle.combatantManager.randomEnemyEffect(3,[5*this.active[480][args[1]+1],this.getPlayer(args[1]).id])
+                }
+                if(this.active[754][args[1]+1]>0){
+                    this.getPlayer(args[1]).addBlock(6*this.active[754][args[1]+1])
                 }
                 if(game.ascend>=24){
                     this.battle.cardManagers[args[1]].fatigue(false,true)

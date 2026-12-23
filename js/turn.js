@@ -1482,7 +1482,7 @@ class turn{
                                     this.set()
                                 }
                             break
-                            case 17:
+                            case 17: case 18:
                                 this.target=[this.battle.combatantManager.getPlayerCombatantIndex(this.userCombatant.target)]
                                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
                                 this.possible=[]
@@ -1517,7 +1517,7 @@ class turn{
                                             curr-=subject.fire[b]*10
                                         }
                                     }
-                                    let iKey=(this.userCombatant.intent+(this.battle.turn.main<this.battle.players?5:0))%6
+                                    let iKey=(this.userCombatant.intent+(this.battle.turn.main<this.battle.players?5:0)+(this.type==18?5:0))%6
                                     curr-=dist(subject.relativePosition.x,subject.relativePosition.y,width/2,height/2)/20
                                     switch(iKey){
                                         case 0: case 3:

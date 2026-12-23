@@ -108,7 +108,7 @@ class itemManager{
         //}
     }
     addRandomItem(player){
-        let possible=[0,0,0,1,1,2]
+        let possible=game.diff>=20?[0,0,0,0,0,0,1,1,1,2]:[0,0,0,1,1,2]
         let rarity=possible[floor(random(0,possible.length))]
         let index=floor(random(0,this.listing.item[rarity].length))
         this.addItem(this.listing.item[rarity][index],player)
@@ -156,7 +156,7 @@ class itemManager{
         }
     }
     makeRandom(){
-        let possible=[0,0,0,1,1,2]
+        let possible=game.diff>=20?[0,0,0,0,0,0,1,1,1,2]:[0,0,0,1,1,2]
         let rarity=possible[floor(random(0,possible.length))]
         let index=floor(random(0,this.listing.item[rarity].length))
         return this.listing.item[rarity][index]

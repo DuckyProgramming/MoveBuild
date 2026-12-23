@@ -12925,9 +12925,20 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12614: string+=`If Target Has Block,\nIt Adds ${effect[0]} Block 3 Times\nDeal ${this.calculateEffect(effect[1],0)} Damage`; break
         case 12615: string+=`Swap With an\nAdjacent Construct\nDraw ${effect[0]} Card${pl(effect[0])}`; break
         case 12616: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nDraw ${effect[1]} Wisp${pl(effect[1])}\nExhaust ${effect[2]} Card${pl(effect[2])}`; break
-
         case 12617: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n${effect[1]} or More Currency:\nDeals Double Damage`; break
-        //6792
+        case 12618: string+=`Upgrade Your Hand\nDeal ${this.calculateEffect(effect[0],0)} Damage 2 Times\nto a Random Enemy`; break
+        case 12619: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Weak\nApply ${effect[2]} Vulnerable`; break
+        case 12620: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Weak\nApply ${effect[2]} Vulnerable\nAdd ${effect[3]} Random\n(Temporary) Curse${pl(effect[3])}\nto Hand`; break
+        case 12621: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nApply ${effect[1]} Weak\nApply ${effect[2]} Vulnerable\nDiscover a Curse`; break
+        case 12622: string+=`Overdrive ${effect[0]}:\nDeal ${this.calculateEffect(effect[1],0)} Damage\nApply ${effect[2]} Weak\nApply ${effect[3]} Vulnerable`; break
+        case 12623: string+=`All Skills are\nFree and Exhaust\nThis Combat`; break
+        case 12624: string+=`Gain ${effect[0]} Energy\nDraw ${effect[1]} Card${pl(effect[1])}\nGain ${effect[2]} Influence`; break
+        case 12625: string+=`Gain (W) (R)\nDraw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Influence`; break
+        case 12626: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto a Random Enemy\n2 Times\nDraw ${effect[1]} Card${pl(effect[1])}`; break
+        case 12627: string+=`Discover a Power\nIt Costs 0`; break
+        case 12628: string+=`Add ${effect[0]} Dual Discus${effect[0]!=1?`es`:``}\nof Equivalent Level\nto Hand\n${effect[0]!=1?`They Gain`:`It Gains`} ${effect[1]} Damage\nFor Each Exhausted Card`; break
+        case 12629: string+=`Gain ${effect[0]} Temporary\nStrength Next 3 Turns\nGain ${effect[1]} Influence`; break
+        case 12630: string+=`Gain ${effect[0]} Orb Slot${pl(effect[0])}\nDraw ${effect[1]} Card${pl(effect[1])}\nCosts 1 More`; break
 
         //mark p
         //mark q

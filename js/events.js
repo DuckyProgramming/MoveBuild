@@ -6967,7 +6967,7 @@ Confused by the ordeal, you run off.`,
 `A duck approaches you, several valuable-looking
 cards in his hand. He offers to trade.`,
                 option:['Trade a Card','Pay Him','Ask For His Best','Decline'],
-                optionDesc:['','Lose 150 Currency, Add a Rare Card','Lose 300 Currency, Add a Card - Black Lotus',''],
+                optionDesc:['','Lose 150 Currency, Add a Rare Card','Lose 300 Currency, Add Black Lotus to Deck',''],
                 link:[1,2,3,4],
             },{
                 desc:
@@ -7421,7 +7421,7 @@ He recoils from the collision. You leave, feeling satisfied.`,
             },
         ],
     },{
-        name:'Donut Shop',id:219,list:0,
+        name:'Donut Stop',id:219,list:-1,
         pages:[
             {
                 desc:
@@ -7594,7 +7594,7 @@ while you enjoy some well-earned rest.`,
             },
         ],
     },{
-        name:'Shining Light',id:223,list:0,
+        name:'Shining Sphere',id:223,list:-1,
         pages:[
             {
                 desc:
@@ -7634,7 +7634,7 @@ but you feel impressed by your own resilience.`,
             },
         ],
     },{
-        name:'Corruption',id:224,list:0,
+        name:'Corruption',id:224,list:-1,
         pages:[
             {
                 desc:
@@ -13094,7 +13094,7 @@ He holds what seems to be two dowsing rods, moving them around.
             },
         ],
     },{
-        name:'Mystery Gift',id:361,list:-1,
+        name:'Mystery Gift',id:361,list:0,
         pages:[
             {
                 desc:
@@ -13163,6 +13163,158 @@ but goes through the work anyway.`,
 `You're unnerved by this whole experience.
 Clutching your things, you run out of there.`,
                 option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Shining Light',id:363,list:0,
+        pages:[
+            {
+                desc:
+`In a clearing, you notice a ball of light,
+floating in the center of the area. You feel
+a strong warmth glow radiating from it, and feel
+compelled to enter for reasons you can't explain.`,
+                option:['Enter the Ball','Ignore it'],
+                optionDesc:['Lose 12 Health',''],
+                link:[1,2],
+            },{
+                desc:
+`Despite the pain, you sense great knowledge within the ball,
+feeling invigorated. It does hurt more and more though,
+but maybe you should stay just a little longer?`,
+                option:['Stay in','Leave'],
+                optionDesc:['Lose 12 Health','Upgrade 2 Random Cards'],
+                link:[3,4],
+            },{
+                desc:`You go around it, wondering what it might have been.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You're impressed by your own resilience, but you feel as if
+you can't stay in there too much longer. Yet you're sure you
+could stay in there if you really pushed yourself to the limit.`,
+                option:['Stay in','Leave'],
+                optionDesc:['Lose 12 Max Health','Upgrade 2 Cards'],
+                link:[5,6],
+            },{
+                desc:`Not wanting to burn any more, you step out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You can feel the ball starting to weaken around you.
+It's as if your strength has finally begun to overpower it.`,
+                option:['Stay in','Leave'],
+                optionDesc:['Add Stunning Sunlight to Deck','Deluxe Upgrade 2 Cards'],
+                link:[7,8],
+            },{
+                desc:`Unwilling to bear it any more, you step out.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`The ball dispels around you, leaving nothing.
+You feel strange... its strength seems to be within you now.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You fear what might happen when the ball vanishes.
+Not wanting to be responsible, you finally leave it.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Panicked Man',id:364,list:0,
+        pages:[
+            {
+                desc:
+`As you walk, you are suddenly jumped by a man in a suit,
+who seems to be looking around frantically for something.
+When he sees you, he hands you a piece of paper and tells
+you to keep it safe, until the right recipient appears.
+You understandably react with confusion, and seeing that,
+he tries to push some money into your hands as thanks.`,
+                option:['Take it','Punch Him','Interrogate Him','Decline'],
+                optionDesc:['Gain 400 Currency, Become Cursed - Folly','Gain 400 Currency, Become Cursed - Manslaughter','Add Corruption to Deck',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`He runs off, leaving you with the paper.
+You try to read it, but it's all bureaucratic nonsense.`,
+                option:['Easy Money'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`With a single punch, you knock him to the ground.
+You get the money, but was that really necessary?`,
+                option:['Easy Money'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You shake him down and strongly interrogate
+him about how he got here. Faced with your anger,
+he lets you know he works for the Management planetary
+administration, but has discovered serious false
+reporting among its military commanders.\n
+With nothing else to gain, you let him go.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`He runs off, still holding the paper,
+trying to find more passerby.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Donut Shop',id:365,list:0,
+        pages:[
+            {
+                desc:
+`You've just passed by a donut shop, where
+you graciously took a free sample they offered.
+At that moment, however, a tiny duck appears,
+carrying a box whose contents you don't quite see.
+"Nice donut you got there," he says.
+"Would be a shame if I got it instead."`,
+                option:['Eat the Donut','Keep the Donut','Trade For the Box'],
+                optionDesc:['Gain 5 Max HP','Add Toric Toughness to Deck','Gain 3 Relics, Become Cursed - Regret'],
+                link:[1,2,3],
+            },{
+                desc:
+`You refuse to hand it over and he eventually leaves.
+Now, you can enjoy your donut in peace.`,
+                option:['Eat it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You refuse to hand it over and he eventually leaves.
+But even with him gone, you choose not to eat it.`,
+                option:['Eat it'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You decide that the donut isn't actually that valuable.
+Handing it over, you receive the box, full of things.
+But you really wanted to eat that donut....`,
+                option:['Take the Contents'],
                 optionDesc:[''],
                 link:[-1],
             },

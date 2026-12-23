@@ -100,7 +100,7 @@ class optionManager{
                 userCombatant.healLifable(
                     this.battle.relicManager.hasRelic(406,this.player)?round(userCombatant.base.life):
                     this.battle.relicManager.active[65][this.player+1]*10+
-                    round(userCombatant.base.life)*0.4
+                    round(userCombatant.base.life)*(game.diff>=12?0.4:0.5)
                 )
                 if(this.battle.relicManager.hasRelic(603,this.player)){
                     userCombatant.gainMaxHP(4*this.battle.relicManager.active[603][this.player+1])

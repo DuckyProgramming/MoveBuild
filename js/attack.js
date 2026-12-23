@@ -357,7 +357,7 @@ class attack{
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
-            case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617:
+            case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -6349,8 +6349,8 @@ class attack{
                         this.userManager.drawAbstract(this.effect[1],1,0,[1])
                     break
                     case 5794:
-                        this.targetCombatant.statusEffect('Weak',this.effect[1])
-                        this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
+                        this.targetCombatant.statusEffect('Weak',this.effect[2])
+                        this.targetCombatant.statusEffect('Vulnerable',this.effect[3])
                     break
                     case 5806:
                         this.targetCombatant.statusEffect('Weak',this.effect[1])
@@ -9601,7 +9601,11 @@ class attack{
                         this.targetCombatant.statusEffect('Bruise',this.effect[1])
                         this.userCombatant.statusEffect('Must Attack or Take Damage',this.effect[2])
                     break
-
+                    case 12619:
+                        this.targetCombatant.statusEffect('Weak',this.effect[1])
+                        this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
+                    break
+                    
                 }
                 //mark 1s
             break
@@ -13200,7 +13204,9 @@ class attack{
                     break
                     case 8401:
                         if(!this.userCombatant.orbs.some(orb=>orb<0)){
-                            this.userCombatant.newOrb()
+                            for(let a=0,la=this.effect[1];a<la;a++){
+                                this.userCombatant.newOrb()
+                            }
                         }
                     break
                     case 8422:
@@ -25393,6 +25399,21 @@ class attack{
                         this.userCombatant.statusEffect('Buffer',this.effect[0])
                         this.userCombatant.statusEffect('Chocolate Chip',this.effect[1])
                     break
+                    case 12623:
+                        this.userCombatant.statusEffect('Free Skills',999)
+                        this.userCombatant.statusEffect('Exhausting Skills',999)
+                    break
+                    case 12624:
+                        this.battle.addEnergy(this.effect[0],this.player)
+                        this.userManager.draw(this.effect[1])
+                        this.userCombatant.wish+=this.effect[2]
+                    break
+                    case 12625:
+                        this.battle.addSpecificEnergy(1,this.player,1)
+                        this.battle.addSpecificEnergy(1,this.player,5)
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.wish+=this.effect[1]
+                    break
 
                 }
                 //mark 4
@@ -32594,6 +32615,10 @@ class attack{
                         }
                         this.userCombatant.enterStance(0)
                     break
+                    case 12627:
+                        this.battle.overlayManager.overlays[10][this.player].active=true
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[0],[[1,4]]])
+                    break
 
                 }
                 //mark 5
@@ -34676,6 +34701,17 @@ class attack{
                     break
                     case 12603:
                         this.userCombatant.heal(this.effect[0]*(this.lastPlayed[0].class==4?2:1))
+                    break
+                    case 12628:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userManager.hand.addAbstract(findName('Dual\nDiscus',types.card),this.level,0,0,[7],[0,this.userManager.exhaust.cards.length*this.effect[1]])
+                        }
+                    break
+                    case 12629:
+                        this.userCombatant.statusEffect('Temporary Strength',this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Strength Next Turn',this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Strength in 2 Turns',this.effect[0])
+                        this.userCombatant.wish+=this.effect[1]
                     break
 
                 }
@@ -39642,6 +39678,11 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.userManager.drawAbstract(this.effect[1],3,0,['Wisp'])
                         this.userManager.hand.exhaust(this.effect[2])
+                    break
+                    case 12622:
+                        this.targetCombatant.takeDamage(this.effect[1],this.user)
+                        this.targetCombatant.statusEffect('Weak',this.effect[2])
+                        this.targetCombatant.statusEffect('Vulnerable',this.effect[3])
                     break
 
                 }
@@ -46394,7 +46435,9 @@ class attack{
                         }
                     break
                     case 5948:
-                        this.userCombatant.newOrb()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userCombatant.newOrb()
+                        }
                     break
                     case 5963:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -46404,7 +46447,9 @@ class attack{
                         }
                     break
                     case 6015:
-                        this.userCombatant.newOrb()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userCombatant.newOrb()
+                        }
                         this.userCombatant.statusEffect('Focus',this.effect[1])
                         for(let a=0,la=this.effect[2];a<la;a++){
                             this.userCombatant.holdOrb(0)
@@ -47024,7 +47069,9 @@ class attack{
                         }
                     break
                     case 7828:
-                        this.userCombatant.newOrb()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userCombatant.newOrb()
+                        }
                         this.userCombatant.statusEffect('Focus',this.effect[1])
                         for(let a=0,la=this.effect[2];a<la;a++){
                             this.userCombatant.holdOrb(0)
@@ -47326,13 +47373,17 @@ class attack{
                         }
                     break
                     case 7882:
-                        this.userCombatant.newOrb()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userCombatant.newOrb()
+                        }
                         for(let a=0,la=this.effect[1];a<la;a++){
                             this.userCombatant.holdOrb(0)
                         }
                     break
                     case 7883:
-                        this.userCombatant.newOrb()
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userCombatant.newOrb()
+                        }
                         for(let a=0,la=this.effect[1];a<la;a++){
                             this.userCombatant.holdOrb(1)
                         }
@@ -48831,6 +48882,16 @@ class attack{
                         this.targetCombatant.addBlock(this.userCombatant.block)
                         this.userCombatant.addBlock(this.effect[0])
                     break
+                    case 12618:
+                        this.userManager.allEffect(2,4)
+                        this.battle.combatantManager.randomEnemyEffect(21,[this.effect[0],this.battle.combatantManager.getPlayerCombatantIndex(this.player),2])
+                    break
+                    case 12630:
+                        for(let a=0,la=this.effect[0];a<la;a++){
+                            this.userCombatant.newOrb()
+                        }
+                        this.userManager.draw(this.effect[1])
+                    break
 
                 }
                 //mark 12
@@ -49955,7 +50016,8 @@ class attack{
                         this.userManager.allEffect(2,85)
                     break
                     case 2633:
-                        this.userManager.addRandomAbstract(2,0,0,2,8,[4],[3,53])
+                        //this.userManager.addRandomAbstract(2,0,0,2,8,[4],[3,53])
+                        this.userManager.addRandomAbstract(2,0,0,9,8,[4],[53])
                     break
                     case 2635:
                         for(let a=0,la=this.effect[0];a<la;a++){
@@ -49990,7 +50052,8 @@ class attack{
                         }
                     break
                     case 4146:
-                        this.userManager.addRandomAbstract(2,this.effect[0],0,2,8,[4],[3,53])
+                        //this.userManager.addRandomAbstract(2,this.effect[0],0,2,8,[4],[3,53])
+                        this.userManager.addRandomAbstract(2,this.effect[0],0,9,8,[4],[53])
                     break
                     case 4528:
                         this.userCombatant.statusEffect('Item Use (N)',this.effect[0])
