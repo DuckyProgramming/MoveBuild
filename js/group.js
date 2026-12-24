@@ -35,7 +35,7 @@ class group{
         this.costDownListing=[]
         this.finalPosition=0
         this.sendAmounts=[]
-        this.listKey=65
+        this.listKey=66
         this.listInput=[
             [0,4],
             [1,8],
@@ -96,6 +96,7 @@ class group{
             [62,71],
             [63,72],
             [64,73],
+            [65,74],
         ]
 
         this.reset()
@@ -3360,6 +3361,12 @@ class group{
                         la--
                     }
                 break
+                case 93:
+                    if(this.cards[a].getBasic(-1)&&!this.cards[a].spec.includes(args[0])){
+                        this.cards[a].spec.push(args[0])
+                        this.cards[a].additionalSpec.push(args[0])
+                    }
+                break
                 //mark allargs
             }
         }
@@ -6089,7 +6096,7 @@ class group{
                     max(this.anim[0],this.anim[43]),max(this.anim[1],this.anim[13],this.anim[29],this.anim[30],this.anim[44],this.anim[58],this.anim[59],this.anim[60]),max(this.anim[2],this.anim[24]),this.anim[3],this.anim[4],this.anim[5],max(this.anim[6],this.anim[17]),this.anim[7],this.anim[8],this.anim[9],
                     this.anim[10],this.anim[11],this.anim[12],this.anim[14],this.anim[15],this.anim[16],this.anim[18],this.anim[19],this.anim[20],this.anim[21],
                     this.anim[22],this.anim[23],this.anim[25],this.anim[27],this.anim[28],max(this.anim[31],this.anim[34]),this.anim[32],this.anim[33],this.anim[26],max(this.anim[35],this.anim[36],this.anim[49]),
-                    this.anim[37],this.anim[38],this.anim[39],max(this.anim[40],this.anim[53]),this.anim[41],this.anim[42],this.anim[45],this.anim[46],this.anim[47],this.anim[48],
+                    this.anim[37],this.anim[38],this.anim[39],max(this.anim[40],this.anim[53],this.anim[65]),this.anim[41],this.anim[42],this.anim[45],this.anim[46],this.anim[47],this.anim[48],
                     this.anim[50],this.anim[51],this.anim[52],this.anim[54],this.anim[55],this.anim[56],this.anim[57],this.anim[61],this.anim[62],this.anim[63],
                     this.anim[64],
                 ]
@@ -7730,6 +7737,21 @@ class group{
                     }
                 }
             break
+            case 74:
+                if(!this.cards[a].spec.includes(15)&&this.cards[a].class==11){
+                    if(this.status[65]>0){
+                        for(let b=0,lb=this.status[65];b<lb;b++){
+                            this.copySelf(a)
+                            this.cards[a+1].setCost(0,[0])
+                            if(!this.cards[a+1].spec.includes(1)){
+                                this.cards[a+1].spec.push(1)
+                                this.cards[a+1].additionalSpec.push(1)
+                            }
+                        }
+                        this.status[65]=0
+                    }
+                }
+            break
         }
     }
     generalUpgrade(card){
@@ -8316,7 +8338,7 @@ class group{
                 if(
                     this.battle.combatantManager.combatants[a].life>0&&
                     //this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&
-                    a!=this.battle.attackManager.user&&
+                    a==this.battle.attackManager.user&&
                     dist(inputs.rel.x,inputs.rel.y,this.battle.combatantManager.combatants[a].position.x,this.battle.combatantManager.combatants[a].position.y)<constants.targetRadius){
                     this.selfCall(this.battle.attackManager.targetInfo[0]==64?46:3,a)
                 }
@@ -8813,7 +8835,7 @@ class group{
                     if(
                         this.battle.combatantManager.combatants[a].life>0&&
                         //this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&
-                        a!=this.battle.attackManager.user&&
+                        a==this.battle.attackManager.user&&
                         this.battle.combatantManager.combatants[a].tilePosition.x==int(inputs.lastKey[0])-1+this.battle.tileManager.offset.x&&this.battle.combatantManager.combatants[a].tilePosition.y==int(inputs.lastKey[1])-1+this.battle.tileManager.offset.y){
                         this.selfCall(this.battle.attackManager.targetInfo[0]==64?46:3,a)
                     }

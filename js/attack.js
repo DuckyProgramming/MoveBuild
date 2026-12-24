@@ -357,7 +357,7 @@ class attack{
             case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
-            case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639:
+            case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -466,6 +466,7 @@ class attack{
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
             case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566: case 12582: case 12613:
+            case 12642: case 12653:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 
@@ -3201,6 +3202,9 @@ class attack{
                     break
                     case 12617:
                         this.targetCombatant.takeDamage(this.effect[0]*(this.battle.currency.money[this.player]>=this.effect[1]?2:1),this.user)
+                    break
+                    case 12652:
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.limit%3==2?3:1),this.user)
                     break
                     default:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -9605,6 +9609,22 @@ class attack{
                         this.targetCombatant.statusEffect('Weak',this.effect[1])
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
                     break
+                    case 12640:
+                        if(this.targetCombatant.getStatus('Lock On')>0){
+                            this.userCombatant.statusEffect('Armor',this.effect[1])
+                        }
+                    break
+                    case 12641:
+                        if(this.targetCombatant.life<=0){
+                            this.userCombatant.wish+=this.effect[1]
+                        }
+                    break
+                    case 12652:
+                        this.userCombatant.addBlock(this.effect[1]*(this.limit%3==2?3:1))
+                    break
+                    case 12654:
+                        this.userCombatant.statusEffect('Shock',this.effect[1])
+                    break
                     
                 }
                 //mark 1s
@@ -14655,6 +14675,9 @@ class attack{
                     case 12594:
                         this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,308,[10]))
                     break
+                    case 12655:
+                        this.userManager.hand.exhaustEnergy(1)
+                    break
 
                 }
                 //mark 2s
@@ -17918,6 +17941,9 @@ class attack{
                     break
                     case 12613:
                         this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,308,[10]))
+                    break
+                    case 12642:
+                        this.userManager.drawAbstract(this.effect[1],14,0,[])
                     break
 
                 }
@@ -25430,6 +25456,34 @@ class attack{
                             }
                         }
                     break
+                    case 12645:
+                        this.userCombatant.wish+=this.effect[0]
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0,0]))
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0.5,10]))
+                        this.userCombatant.statusEffect('Energy Next Turn',this.effect[1])
+                    break
+                    case 12646:
+                        this.userCombatant.wish+=this.effect[0]
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0,0]))
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0.5,10]))
+                        this.userCombatant.statusEffect('(G) Next Turn',2)
+                    break
+                    case 12647:
+                        this.userCombatant.wish+=this.effect[0]
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0,0]))
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0.5,10]))
+                        this.userCombatant.statusEffect('(E) Next Turn',1)
+                        this.userCombatant.statusEffect('(G) Next Turn',1)
+                    break
+                    case 12648:
+                        this.userCombatant.wish+=this.effect[0]
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0,0]))
+                        this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-50,153,[10,0.5,10]))
+                        this.userCombatant.statusEffect('(E) Next Turn',2)
+                    break
+                    case 12656:
+                        this.userCombatant.statusEffect('Enemy Debuff Block',this.effect[0])
+                    break
 
                 }
                 //mark 4
@@ -32635,6 +32689,18 @@ class attack{
                         this.battle.overlayManager.overlays[10][this.player].active=true
                         this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[0],[[1,4]]])
                     break
+                    case 12643:
+                        this.userManager.hand.allEffectArgs(93,[57])
+                    break
+                    case 12644:
+                        this.userManager.drawAbstract(this.effect[0],14,2,[])
+                    break
+                    case 12649:
+                        this.userManager.draw(this.effect[0])
+                        if(this.userManager.hand.numberAbstract(4,[[11]])>0){
+                            this.userManager.hand.generalStatus(65,this.effect[0])
+                        }
+                    break
 
                 }
                 //mark 5
@@ -32677,7 +32743,7 @@ class attack{
                         this.userCombatant.statusEffect('Cannot Be Pushed',1)
                     break
                     case 10: case 1803: case 2598: case 3776: case 4048: case 4828: case 7514: case 9132: case 10609: case 10610:
-                    case 11123: case 11375: case 11660:
+                    case 11123: case 11375: case 11660: case 12651:
                         this.userCombatant.heal(this.effect[0])
                     break
                     case 64:
@@ -39699,6 +39765,10 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[1],this.user)
                         this.targetCombatant.statusEffect('Weak',this.effect[2])
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[3])
+                    break
+                    case 12650:
+                        this.battle.combatantManager.allEffect(43,[this.effect[1],this.user])
+                        this.battle.combatantManager.allEffect(48,['Weak',this.effect[2],'Vulnerable',this.effect[3]])
                     break
 
                 }

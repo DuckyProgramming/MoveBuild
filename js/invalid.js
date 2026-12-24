@@ -13243,6 +13243,48 @@ types.invalid=[
                 {effect:[26,13,26],attack:8626,cost:[9,-1],target:[0],spec:[2],class:2},
             ],
         },
+    },{
+        name:'Apply\nWeak',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:1194,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[2],attack:1194,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[3],attack:1194,cost:1,target:[2,1,1],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[1],attack:1194,cost:[-1],target:[2,1,1],spec:[],class:11},
+                {effect:[2],attack:1194,cost:[-1],target:[2,1,1],spec:[],class:11},
+                {effect:[3],attack:1194,cost:[-1],target:[2,1,1],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Apply\nVulnerable',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:1195,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[2],attack:1195,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[3],attack:1195,cost:1,target:[2,1,1],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[1],attack:1195,cost:[-1],target:[2,1,1],spec:[],class:11},
+                {effect:[2],attack:1195,cost:[-1],target:[2,1,1],spec:[],class:11},
+                {effect:[3],attack:1195,cost:[-1],target:[2,1,1],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Apply\nFrail',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:8319,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[2],attack:8319,cost:1,target:[2,1,1],spec:[],class:11},
+            {effect:[3],attack:8319,cost:1,target:[2,1,1],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[1],attack:8319,cost:[-1],target:[2,1,1],spec:[],class:11},
+                {effect:[2],attack:8319,cost:[-1],target:[2,1,1],spec:[],class:11},
+                {effect:[3],attack:8319,cost:[-1],target:[2,1,1],spec:[],class:11},
+            ],
+        },
     },
 
     //mark er

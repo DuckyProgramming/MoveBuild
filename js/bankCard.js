@@ -1374,7 +1374,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 1103: string+=`Heal ${this.calculateEffect(effect[0],4)} Health\nto Everything`; break
         case 1104: string+=`Move to End of Board,\nDeal ${this.calculateEffect(effect[0],0)} Damage\nto All Targets and Swap`; break
         case 1105: string+=`Deal Double Damage\nThis Turn\nBut No Enemies\nCan Die`; break
-        case 1106: string+=`Move to Any\nEmpty Tile\nPush 1 Tile\nin All Directions\nAt 2 Range`; break
+        case 1106: string+=`Move to Any\nEmpty Tile\nPush 1 Tile\nin All Directions\nAt Range 2`; break
         case 1107: string+=`${effect[0]} Spin${pl(effect[0])}\n12.5% Each:\n10 Currency, 1 Item\n2 Strength, 2 Dexterity\n${this.calculateEffect(5,1)} Block, 1 Buffer\n1 Energy, 2 Cards`; break
         case 1108: string+=`Gain ${effect[0]} Strength\nAdd ${effect[1]} Basicit${effect[1]!=1?`ies`:`y`}\nto Draw`; break
         case 1109: string+=`All Hits Taken\n${effect[0]!=1?`Next ${effect[0]} Turns`:`This Turn`}\nAdd Block Instead`; break
@@ -2719,7 +2719,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 2454: string+=`Cards Will Always\nConsider Your Energy\nto Be Odd`; break
         case 2455: string+=`Add ${effect[0]} Random\nSilver Card${pl(effect[0])} to Hand`; break
         case 2456: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nTick Your Own Statuses`; break
-        case 2457: string+=`Existing Mineral Cards\nHave 2 Range`; break
+        case 2457: string+=`Existing Mineral Cards\nHave Range 2`; break
         case 2458: string+=`Apply ${effect[0]} Random Debuff\nOdd Energy:\nDraw ${effect[1]} Card${pl(effect[1])}`; break
         case 2459: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nIf Something is Ahead,\nDraw ${effect[1]} Card${pl(effect[1])}`; break
         case 2460: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nOdd Energy: 10%:\nMake a Card Polychrome\nPermanently`; break
@@ -8715,7 +8715,7 @@ card.prototype.description=function(attack,effect,spec,target){
             case -1087: string+=`-3: Add ${effect[2]} Riptide${pl(effect[2])}\nto Hand`; break
             case -1088: string+=`-6: Deal ${this.calculateEffect(effect[3],0)} Damage\nto Any Enemy\nIf Fatal, Gain ${effect[4]} Intangible`; break
         case 8356: string+=`Move Any Combatant\n${effect[0]} Tile${pl(effect[0])}`; break
-        case 8357: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nApply ${effect[1]} Lock On\nAdvance\nAt 2 Range,\nDraw ${effect[2]} Card${pl(effect[2])}`; break
+        case 8357: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nApply ${effect[1]} Lock On\nAdvance\nAt Range 2,\nDraw ${effect[2]} Card${pl(effect[2])}`; break
         case 8358: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nSteal Up to ${effect[1]} Block\nFrom Every Enemy`; break
         case 8359: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Energy\nPer Movement Drawn`; break
         case 8360: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain (N) (N)\nPer Movement Drawn`; break
@@ -12947,6 +12947,24 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12637: string+=`Gain ${effect[0]} Armor\nGain ${effect[1]} Control`; break
         case 12638: string+=`The Enemy With\nthe Lowest Health\nLoses ${effect[0]} Health\nThey Lose Double Health\nif Last Card Played\nWas a Skill`; break
         case 12639: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nReturn When You Play\n${effect[1]} Skill${pl(effect[1])} in a Turn`; break
+        case 12640: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Target Has Lock On,\nGain ${effect[1]} Armor`; break
+        case 12641: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Fatal,\nGain ${effect[1]} Influence`; break
+        case 12642: string+=`Move ${effect[0]} Tile${pl(effect[0])}\nDraw ${effect[1]} Basic Card${pl(effect[1])}`; break
+        case 12643: string+=`All Basic Cards\nin Hand Duplicate\nOnce When Played`; break
+        case 12644: string+=`Draw ${effect[0]} Basic Card${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 0 Temporarily`; break
+        case 12645: string+=`Gain ${effect[0]} Influence\nGain ${effect[1]} Energy\nNext Turn`; break
+        case 12646: string+=`Gain ${effect[0]} Influence\nGain (N) (N) Next Turn`; break
+        case 12647: string+=`Gain ${effect[0]} Influence\nGain (W) (R) Next Turn`; break
+        case 12648: string+=`Gain ${effect[0]} Influence\nGain (E) (E) Next Turn`; break
+        case 12649: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nMake ${effect[1]} Cop${effect[1]!=1?`ies`:`y`} of a\nSkill in Hand\nCop${effect[1]!=1?`ies Cost`:`y Costs`} 0 Temporarily\nand Exhaust${effect[1]!=1?``:`s`}`; break
+        case 12650: string+=`Overdrive ${effect[0]}:\nDeal ${this.calculateEffect(effect[1],0)} Damage\nApply ${effect[2]} Weak\nApply ${effect[3]} Vulnerable\nto All Enemies`; break
+        case 12651: string+=`Heal ${this.calculateEffect(effect[0],4)} Health\nCosts 1 Less Temporarily\nWhen an Attack is Played`; break
+        case 12652: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${this.calculateEffect(effect[1],1)} Block\nEvery 3rd Time Played,\nTriple Both\nOn Play: ${this.limit%3+1}/3`; break
+        case 12653: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nGain ${effect[1]} Weak Next Turn\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
+        case 12654: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Shock\nRange ${target[1]}-${this.calculateEffect(target[2],19)}`; break
+        case 12655: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nExhaust a Card\nGain ${variants.mtg?`Mana`:`Energy`} Equal\nto its Cost`; break
+        case 12656: string+=`When You Debuff an Enemy,\nAdd ${this.calculateEffect(effect[0],1)} Block`; break
+        case 12657: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Added,\nChoose a 3 ${variants.mtg?`Total `:``}Cost Card\nto Add to Deck`; break
 
         //mark p
         //mark q

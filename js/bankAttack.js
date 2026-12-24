@@ -137,7 +137,7 @@ attack.prototype.update=function(){
         case 12117: case 12128: case 12131: case 12136: case 12139: case 12140: case 12142: case 12151: case 12177: case 12178: case 12191: case 12192: case 12224: case 12226: case 12231: case 12242: case 12250: case 12251: case 12264:
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
-        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617: case 12619: case 12639:
+        case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617: case 12619: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -315,7 +315,7 @@ attack.prototype.update=function(){
         case 12000: case 12013: case 12016: case 12017: case 12018: case 12021: case 12028: case 12042: case 12073: case 12074: case 12102: case 12105: case 12111: case 12129: case 12130: case 12134: case 12137: case 12148: case 12171:
         case 12215: case 12243: case 12244: case 12245: case 12247: case 12248: case 12249: case 12282: case 12319: case 12322: case 12323: case 12338: case 12346: case 12347: case 12371: case 12380: case 12381: case 12382: case 12383:
         case 12396: case 12403: case 12409: case 12416: case 12419: case 12425: case 12450: case 12456: case 12483: case 12484: case 12485: case 12486: case 12487: case 12488: case 12491: case 12492: case 12496: case 12506: case 12515:
-        case 12594:
+        case 12594: case 12655:
             //mark 2
             if(
                 this.timer==1&&(
@@ -441,7 +441,7 @@ attack.prototype.update=function(){
         case 11605: case 11662: case 11686: case 11687: case 11688: case 11739: case 11740: case 11741: case 11742: case 11744:
         case 11751: case 11776: case 11790: case 11808: case 11809: case 11900: case 11919: case 11995: case 11999: case 12005:
         case 12037: case 12038: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
-        case 12229: case 12350: case 12351: case 12493: case 12565: case 12566: case 12613:
+        case 12229: case 12350: case 12351: case 12493: case 12565: case 12566: case 12613: case 12642:
             //mark 3
             if(
                 this.timer==1&&(
@@ -751,7 +751,7 @@ attack.prototype.update=function(){
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
         case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581: case 12598: case 12623: case 12624:
-        case 12625: case 12631:
+        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656:
             //mark 4
             if(
                 this.timer==1&&(
@@ -892,7 +892,7 @@ attack.prototype.update=function(){
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
         case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428: case 12464: case 12469: case 12470: case 12471: case 12476: case 12480: case 12489: case 12490:
         case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541: case 12550: case 12559: case 12560: case 12570: case 12595: case 12597: case 12600: case 12601:
-        case 12627:
+        case 12627: case 12643: case 12644: case 12649:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1114,7 +1114,7 @@ attack.prototype.update=function(){
         case 11667: case 11668: case 11669: case 11670: case 11701: case 11761: case 11887: case 11908: case 11922: case 11923:
         case 11954: case 12025: case 12026: case 12027: case 12035: case 12036: case 12068: case 12273: case 12275: case 12280:
         case 12301: case 12405: case 12426: case 12427: case 12460: case 12498: case 12499: case 12556: case 12572: case 12603:
-        case 12628: case 12629:
+        case 12628: case 12629: case 12651:
             //mark 6
             if(
                 this.type==1322&&this.userCombatant.energyParity(this.energy)==0||
@@ -2262,7 +2262,7 @@ attack.prototype.update=function(){
         case 12205: case 12206: case 12207: case 12210: case 12211: case 12232: case 12233: case 12261: case 12262: case 12274:
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
         case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482: case 12502:
-        case 12532: case 12533: case 12583: case 12596: case 12604: case 12607: case 12616: case 12622:
+        case 12532: case 12533: case 12583: case 12596: case 12604: case 12607: case 12616: case 12622: case 12650:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -2275,7 +2275,7 @@ attack.prototype.update=function(){
                 this.type==4797&&(this.relPos[0]!=3||this.mtgEnergy.length!=3)||
                 (this.type==4831||this.type==4855||this.type==9659)&&this.userCombatant.energyParity(this.mtgEnergy.length)!=0||
                 this.type==4888&&this.userCombatant.energyParity(this.mtgEnergy.length)==0||
-                (this.type==8049||this.type==11359||this.type==12622)&&this.timer==1&&!this.userCombatant.spendCharge(this.effect[0])||
+                (this.type==8049||this.type==11359||this.type==12622||this.type==12650)&&this.timer==1&&!this.userCombatant.spendCharge(this.effect[0])||
                 this.type==8453&&this.userManager.hand.numberAbstract(4,[[2]])>0||
                 this.type==8866&&this.battle.currency.money[this.player]<this.effect[0]||
                 (this.type==9268||this.type==10170||this.type==10171)&&this.userManager.hand.numberAbstract(4,[[1]])<this.effect[0]||
@@ -15223,7 +15223,7 @@ attack.prototype.update=function(){
             }
         break
         case 9037: case 9038: case 9039: case 9041: case 9042: case 9043: case 9044: case 9045: case 9046: case 9047:
-        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344: case 12582:
+        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344: case 12582: case 12653:
             if(this.timer==1){
                 this.userCombatant.startAnimation(15)
             }
@@ -15339,6 +15339,9 @@ attack.prototype.update=function(){
                     break
                     case 12344:
                         this.userManager.allEffectArgs(2,64,[this.effect[1]])
+                    break
+                    case 12653:
+                        this.userCombatant.statusEffect('Weak Next Turn',this.effect[1])
                     break
                 }
             }else if(this.timer>=10*this.targetDistance+25){

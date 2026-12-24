@@ -114,7 +114,7 @@ constants.status={
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
         'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn','Armor Next Turn','Armor in 2 Turns','Armor in 3 Turns','Self Health Loss Skill Cost Down',
-        'Self Health Loss Double Damage','Single Attack Vulnerable','Construct Death Draw','Temporary Draw in 3 Turns','Haste Next Turn','Divinity Next Turn','Free Skills',
+        'Self Health Loss Double Damage','Single Attack Vulnerable','Construct Death Draw','Temporary Draw in 3 Turns','Haste Next Turn','Divinity Next Turn','Free Skills','Enemy Debuff Block',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -231,7 +231,7 @@ constants.status={
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
         2,2,2,0,2,0,2,2,2,0,//114
-        0,0,0,2,1,1,
+        0,0,0,2,1,1,0,
     ],
     /*
     0-none
@@ -357,7 +357,7 @@ constants.status={
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
         2,2,3,2,2,2,0,0,0,2,//114
-        2,0,2,2,2,2,2,
+        2,0,2,2,2,2,2,2,
     ]
     /*
     0-good
@@ -6793,6 +6793,9 @@ class combatant{
                         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.battle.turn.main)]
                         if(userCombatant.getStatus('Debuff Damage')>0){
                             this.takeDamage(userCombatant.getStatus('Debuff Damage'),userCombatant.id,4)
+                        }
+                        if(userCombatant.getStatus('Enemy Debuff Block')>0){
+                            userCombatant.addBlock(userCombatant.getStatus('Enemy Debuff Block'),userCombatant.id,4)
                         }
                     }
                     if(this.battle.modded(203)&&this.battle.turn.main>=0&&this.battle.turn.main<this.battle.players&&this.team!=this.battle.turn.main+1&&this.battle.turn.main<this.battle.combatantManager.combatants.length){

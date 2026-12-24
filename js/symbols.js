@@ -5019,10 +5019,11 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.rect(-3,0,3,3)
         break
         case 511:
-            layer.fill(200,0,0,fade)
-            layer.triangle(0,6,-3,-3,3,-3)
             layer.fill(150,175,200,fade)
-            layer.triangle(-9,0,4.5,-3,4.5,3)
+			layer.triangle(-5,-3,5,-3,0,-6)
+			layer.arc(0,-3,10,16,0,180)
+            layer.fill(255,50,50,fade)
+            layer.triangle(0,6,-3,-3,3,-3)
         break
         case 512:
             layer.fill(60,fade)
@@ -12770,6 +12771,14 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.quad(-3.2,0,0,-4,3.2,0,0,4)
             layer.triangle(-4,-0.5,-4,0.5,-5,0)
             layer.triangle(4,-0.5,4,0.5,5,0)
+        break
+        case 1147:
+            layer.fill(150,175,200,fade)
+			layer.triangle(-5,-3,5,-3,0,-6)
+			layer.arc(0,-3,10,16,0,180)
+            layer.fill(255,50,50,fade)
+            layer.triangle(-2,4,-4,-2,0,-2)
+            layer.triangle(1,-2,1,2,5,0)
         break
 
     }

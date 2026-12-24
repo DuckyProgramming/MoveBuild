@@ -3072,6 +3072,10 @@ class card{
                     this.battle.cardManagers[this.player].deck.add(findName('Pride',types.card),0,constants.playerNumber+2)
                 }
             break
+            case 12657:
+                this.battle.overlayManager.overlays[3][this.player].active=true
+                this.battle.overlayManager.overlays[3][this.player].activate([0,3,18,3])
+            break
         }
     }
     callAnotherAddEffect(){
@@ -3999,7 +4003,7 @@ class card{
                         this.costUp(0,[1])
                     }
                 break
-                case 414: case 416: case 11200: case 12517:
+                case 414: case 416: case 11200: case 12517: case 12651:
                     if(cardClass==1){
                         this.costDown(0,[1])
                     }
