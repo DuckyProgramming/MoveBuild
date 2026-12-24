@@ -12278,7 +12278,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Instant\nWrath',rarity:-1,list:-8,
+        name:'Daryan\nCrescend',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:740,cost:0,target:[0],spec:[1,2],class:11},
             {effect:[1],attack:4002,cost:0,target:[0],spec:[1,2],class:11},
@@ -12292,7 +12292,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Instant\nCalm',rarity:-1,list:-8,
+        name:'Tranquil\nMemory',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:741,cost:0,target:[0],spec:[1,2],class:11},
             {effect:[1],attack:4003,cost:0,target:[0],spec:[1,2],class:11},
@@ -12306,7 +12306,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Instant\nSturdy',rarity:-1,list:-8,
+        name:'Standing\nOvation',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:743,cost:0,target:[0],spec:[1,2],class:11},
             {effect:[1],attack:4005,cost:0,target:[0],spec:[1,2],class:11},
@@ -12558,13 +12558,13 @@ types.invalid=[
             ],
         },
     },{
-        name:'Decaying\nWinter',rarity:3,list:constants.playerNumber+2,
+        name:'Decaying\nWinter',rarity:-1,list:-8,
         levels:[
             {effect:[2],attack:-4,cost:0,target:[0],spec:[5],class:6},
             {effect:[1],attack:-4,cost:0,target:[0],spec:[5],class:6},
             {effect:[1],attack:-4,cost:0,target:[0],spec:[5,62],class:6},
         ],mtg:{
-            rarity:3,list:constants.playerNumber+2,color:[constants.playerNumber+2],
+            rarity:-1,list:-8,color:[constants.playerNumber+2],
             levels:[
                 {effect:[2],attack:-4,cost:[],target:[0],spec:[5],class:6},
                 {effect:[1],attack:-4,cost:[],target:[0],spec:[5],class:6},
@@ -12572,13 +12572,13 @@ types.invalid=[
             ],
         },
     },{
-        name:'Toxic',rarity:3,list:constants.playerNumber+1,
+        name:'Toxic',rarity:-1,list:-8,
         levels:[
             {effect:[2],attack:-160,cost:0,target:[0],spec:[5],class:5},
             {effect:[4],attack:-160,cost:0,target:[0],spec:[5],class:5},
             {effect:[6],attack:-160,cost:0,target:[0],spec:[5],class:5},
         ],mtg:{
-            rarity:3,list:constants.playerNumber+1,color:[constants.playerNumber+1],
+            rarity:-1,list:-8,color:[constants.playerNumber+1],
             levels:[
                 {effect:[2],attack:-160,cost:[],target:[0],spec:[5],class:5},
                 {effect:[4],attack:-160,cost:[],target:[0],spec:[5],class:5},
@@ -13216,13 +13216,13 @@ types.invalid=[
             ],
         },
     },{
-        name:'Discus\nConvergence',rarity:2,list:21,
+        name:'Discus\nConvergence',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:7640,cost:1,target:[0],spec:[],class:11},
             {effect:[1],attack:7640,cost:1,target:[0],spec:[],class:11},
             {effect:[1],attack:7640,cost:1,target:[0],spec:[],class:11},
         ],mtg:{
-            rarity:2,list:21,color:[2,5],
+            rarity:-1,list:-8,color:[2,5],
             levels:[
                 {effect:[1],attack:7640,cost:[13,13],target:[0],spec:[2],class:11},
                 {effect:[1],attack:7640,cost:[13,13],target:[0],spec:[2],class:11},
@@ -13283,6 +13283,118 @@ types.invalid=[
                 {effect:[1],attack:8319,cost:[-1],target:[2,1,1],spec:[],class:11},
                 {effect:[2],attack:8319,cost:[-1],target:[2,1,1],spec:[],class:11},
                 {effect:[3],attack:8319,cost:[-1],target:[2,1,1],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Demon\nForm',rarity:-1,list:-8,
+        levels:[
+            {effect:[3],attack:7817,cost:3,target:[0],spec:[],class:4},
+            {effect:[4],attack:7817,cost:3,target:[0],spec:[],class:4},
+            {effect:[5],attack:7817,cost:3,target:[0],spec:[],class:4},
+        ],mtg:{
+            rarity:-1,list:-8,color:[5],
+            levels:[
+                {effect:[3],attack:7817,cost:[5,5,5,-1,-1],target:[0],spec:[],class:4},
+                {effect:[4],attack:7817,cost:[5,5,5,-1,-1],target:[0],spec:[],class:4},
+                {effect:[5],attack:7817,cost:[5,5,5,-1,-1],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Snakebite',rarity:-1,list:-8,
+        levels:[
+            {effect:[7],attack:81,cost:2,target:[2,1,3],spec:[2],class:11},
+            {effect:[10],attack:81,cost:2,target:[2,1,3],spec:[2],class:11},
+            {effect:[12],attack:81,cost:2,target:[2,1,3],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[8],attack:81,cost:[3,-1,-1],target:[2,1,3],spec:[2],class:11},
+                {effect:[11],attack:81,cost:[3,-1,-1],target:[2,1,3],spec:[2],class:11},
+                {effect:[13],attack:81,cost:[3,-1,-1],target:[2,1,3],spec:[2],class:11},
+            ]
+        },
+    },{
+        name:'Wraith\nTime',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:2535,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[],attack:2535,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[],attack:2535,cost:1,target:[0],spec:[15],limit:1,class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[],attack:2535,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[],attack:2535,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[],attack:2535,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+            ],
+        },
+    },{
+        name:'Solidarity\nUnion',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:2957,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[],attack:2957,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[],attack:2957,cost:1,target:[0],spec:[15],limit:1,class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[],attack:4625,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[],attack:4625,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[],attack:4625,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+            ],
+        },
+    },{
+        name:'Dumpster\nDrag',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:7141,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:7141,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:7141,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[],attack:7141,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:7141,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:7141,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Impermanent\nReality',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,1],attack:8916,cost:2,target:[1,1,1],spec:[0],class:3},
+            {effect:[1,1],attack:8916,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[2,1],attack:8916,cost:1,target:[1,1,2],spec:[0],class:3},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[1,1],attack:8916,cost:[1,-1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,1],attack:8916,cost:[1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[1,1],attack:8916,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
+            ],
+        },
+    },{
+        name:'Dynamic\nProgramming',rarity:-1,list:-8,
+        levels:[
+            {effect:[12,1],attack:8917,cost:2,target:[0],spec:[],class:2},
+            {effect:[20,1],attack:8917,cost:2,target:[0],spec:[],class:2},
+            {effect:[26,1],attack:8917,cost:2,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[16,1],attack:8917,cost:[1,-1,-1],target:[0],spec:[],class:2},
+                {effect:[25,1],attack:8917,cost:[1,-1,-1],target:[0],spec:[],class:2},
+                {effect:[32,1],attack:8917,cost:[1,-1,-1],target:[0],spec:[],class:2},
+            ],
+        },
+    },{
+        name:'Toxic\nGrazer',rarity:-1,list:-8,
+        levels:[
+            {effect:[5,1,2],attack:5907,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[8,1,3],attack:5907,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[10,1,4],attack:5907,cost:1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[5],
+            levels:[
+                {effect:[8,1,3],attack:5907,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[13,1,3],attack:5907,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[16,1,3],attack:5907,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
             ],
         },
     },

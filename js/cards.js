@@ -6803,20 +6803,6 @@ types.card=[
             ],
         },
     },{
-        name:'Backlash',rarity:0,list:2,
-        levels:[
-            {effect:[15,3],attack:10705,cost:2,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[23,4],attack:10705,cost:2,target:[2,1,1],spec:[0,1],class:1},
-            {effect:[27,5],attack:10705,cost:2,target:[2,1,1],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:0,list:-1,color:[1],
-            levels:[
-                {effect:[18,3],attack:10705,cost:[1,1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[28,4],attack:10705,cost:[1,1,-1],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[32,5],attack:10705,cost:[1,-1,-1],target:[2,1,1],spec:[0,1],class:1},
-            ],
-        },
-    },{
         name:'Internal\nIntegration',rarity:2,list:2,
         levels:[
             {effect:[16],attack:10716,cost:1,target:[0],spec:[],class:4},
@@ -7225,15 +7211,15 @@ types.card=[
     },{
         name:'Heartstopper',rarity:1,list:2,
         levels:[
-            {effect:[1,1],attack:12299,cost:2,target:[2,1,2],spec:[],class:11},
-            {effect:[2,1],attack:12299,cost:2,target:[2,1,2],spec:[],class:11},
             {effect:[3,1],attack:12299,cost:2,target:[2,1,2],spec:[],class:11},
+            {effect:[6,1],attack:12299,cost:2,target:[2,1,2],spec:[],class:11},
+            {effect:[8,1],attack:12299,cost:2,target:[2,1,2],spec:[],class:11},
         ],mtg:{
             rarity:1,list:2,color:[1,3],
             levels:[
-                {effect:[2,1],attack:12299,cost:[1,3,-1],target:[2,1,2],spec:[],class:11},
-                {effect:[3,1],attack:12299,cost:[1,3,-1],target:[2,1,2],spec:[],class:11},
                 {effect:[4,1],attack:12299,cost:[1,3,-1],target:[2,1,2],spec:[],class:11},
+                {effect:[7,1],attack:12299,cost:[1,3,-1],target:[2,1,2],spec:[],class:11},
+                {effect:[9,1],attack:12299,cost:[1,3,-1],target:[2,1,2],spec:[],class:11},
             ],
         },
     },{
@@ -7304,6 +7290,20 @@ types.card=[
                 {effect:[4],attack:12603,cost:[1,2],target:[0],spec:[1],class:11},
                 {effect:[6],attack:12603,cost:[1,2],target:[0],spec:[1],class:11},
                 {effect:[8],attack:12603,cost:[1,2],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Backlash',rarity:0,list:2,
+        levels:[
+            {effect:[15,3],attack:12658,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[23,4],attack:12658,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[27,5],attack:12658,cost:2,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:0,list:-1,color:[1],
+            levels:[
+                {effect:[18,3],attack:12658,cost:[1,1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[28,4],attack:12658,cost:[1,1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[32,5],attack:12658,cost:[1,-1,-1],target:[2,1,2],spec:[0],class:1},
             ],
         },
     },
@@ -8838,20 +8838,6 @@ types.card=[
             ],
         },
     },{
-        name:'Night\nDance',rarity:1,list:3,
-        levels:[
-            {effect:[10,2,1],attack:5885,cost:3,target:[2,1,6],spec:[0,1],class:1},
-            {effect:[15,3,1],attack:5885,cost:3,target:[2,1,6],spec:[0,1],class:1},
-            {effect:[18,4,1],attack:5885,cost:3,target:[2,1,6],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:1,list:3,color:[4,5],
-            levels:[
-                {effect:[11,2,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
-                {effect:[17,3,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
-                {effect:[21,4,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
-            ],
-        },
-    },{
         name:'Convection',rarity:1,list:3,
         levels:[
             {effect:[5],attack:5101,cost:1,target:[0],spec:[],class:4},
@@ -9549,6 +9535,20 @@ types.card=[
                 {effect:[5],attack:12549,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[8],attack:12549,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[10],attack:12549,cost:[],target:[2,1,1],spec:[],class:1},
+            ],
+        },
+    },{
+        name:'Night\nDance',rarity:1,list:3,
+        levels:[
+            {effect:[10,1,2],attack:12660,cost:3,target:[2,1,6],spec:[0],class:1},
+            {effect:[15,1,3],attack:12660,cost:3,target:[2,1,6],spec:[0],class:1},
+            {effect:[18,1,4],attack:12660,cost:3,target:[2,1,6],spec:[0],class:1},
+        ],mtg:{
+            rarity:1,list:3,color:[4,5],
+            levels:[
+                {effect:[11,1,2],attack:12660,cost:[16,16,-1,-1],target:[2,1,6],spec:[0],class:1},
+                {effect:[17,1,3],attack:12660,cost:[16,16,-1,-1],target:[2,1,6],spec:[0],class:1},
+                {effect:[21,1,4],attack:12660,cost:[16,16,-1,-1],target:[2,1,6],spec:[0],class:1},
             ],
         },
     },
@@ -31125,20 +31125,6 @@ types.card=[
             ],
         },
     },{
-        name:'Toxic\nGeyser',rarity:0,list:13,
-        levels:[
-            {effect:[5,1,2],attack:5907,cost:1,target:[2,1,2],spec:[0],class:1},
-            {effect:[8,1,3],attack:5907,cost:1,target:[2,1,2],spec:[0],class:1},
-            {effect:[10,1,4],attack:5907,cost:1,target:[2,1,2],spec:[0],class:1},
-        ],mtg:{
-            rarity:0,list:13,color:[5],
-            levels:[
-                {effect:[8,1,3],attack:5907,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
-                {effect:[13,1,3],attack:5907,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
-                {effect:[16,1,3],attack:5907,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Start\nReactor',rarity:1,list:13,
         levels:[
             {effect:[2],attack:5910,cost:1,target:[0],spec:[],class:4},
@@ -31990,6 +31976,20 @@ types.card=[
                 {effect:[4],attack:12569,cost:[],target:[2,1,1],spec:[79],class:1},
                 {effect:[6],attack:12569,cost:[],target:[2,1,1],spec:[79],class:1},
                 {effect:[8],attack:12569,cost:[],target:[2,1,1],spec:[79],class:1},
+            ],
+        },
+    },{
+        name:'Toxic\nGeyser',rarity:0,list:13,
+        levels:[
+            {effect:[5,2,1],attack:12659,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[8,3,1],attack:12659,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[10,4,1],attack:12659,cost:1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:0,list:13,color:[5],
+            levels:[
+                {effect:[8,3,1],attack:12659,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[13,3,1],attack:12659,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[16,3,1],attack:12659,cost:[5,-1],target:[2,1,2],spec:[0],class:1},
             ],
         },
     },
@@ -63903,7 +63903,7 @@ types.card=[
             ],
         },
     },{
-        name:'Shattered',rarity:3,list:constants.playerNumber+1,
+        name:'Sickly',rarity:3,list:constants.playerNumber+1,
         levels:[
             {effect:[],attack:-117,cost:0,target:[0],spec:[5],class:5},
             {effect:[],attack:-117,cost:0,target:[0],spec:[5],class:5},
@@ -64548,20 +64548,6 @@ types.card=[
                 {effect:[],attack:0,cost:[],target:[0],spec:[5,7],class:6},
                 {effect:[],attack:0,cost:[-1],target:[0],spec:[7],class:6},
                 {effect:[],attack:0,cost:[],target:[0],spec:[7],class:6},
-            ],
-        },
-    },{
-        name:'Sickly',rarity:3,list:constants.playerNumber+2,
-        levels:[
-            {effect:[12],attack:-49,cost:0,target:[0],spec:[5],class:6},
-            {effect:[8],attack:-49,cost:0,target:[0],spec:[5],class:6},
-            {effect:[4],attack:-49,cost:0,target:[0],spec:[5],class:6},
-        ],mtg:{
-            rarity:3,list:constants.playerNumber+2,color:[constants.playerNumber+2],
-            levels:[
-                {effect:[12],attack:-49,cost:[],target:[0],spec:[5],class:6},
-                {effect:[8],attack:-49,cost:[],target:[0],spec:[5],class:6},
-                {effect:[4],attack:-49,cost:[],target:[0],spec:[5],class:6},
             ],
         },
     },{
@@ -65654,6 +65640,20 @@ types.card=[
                 {effect:[],attack:-204,cost:[-1,-1],target:[0],spec:[1,3],class:6},
                 {effect:[],attack:-204,cost:[-1],target:[0],spec:[1,3],class:6},
                 {effect:[],attack:-204,cost:[-1],target:[0],spec:[1,2,3],class:6},
+            ],
+        },
+    },{
+        name:'Sickly',rarity:3,list:constants.playerNumber+2,
+        levels:[
+            {effect:[12,1],attack:-207,cost:0,target:[0],spec:[5],class:6},
+            {effect:[8,1],attack:-207,cost:0,target:[0],spec:[5],class:6},
+            {effect:[4,1],attack:-207,cost:0,target:[0],spec:[5],class:6},
+        ],mtg:{
+            rarity:3,list:constants.playerNumber+2,color:[constants.playerNumber+2],
+            levels:[
+                {effect:[12,1],attack:-207,cost:[],target:[0],spec:[5],class:6},
+                {effect:[8,1],attack:-207,cost:[],target:[0],spec:[5],class:6},
+                {effect:[4,1],attack:-207,cost:[],target:[0],spec:[5],class:6},
             ],
         },
     },

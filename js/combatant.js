@@ -896,7 +896,8 @@ class combatant{
                 this.statusEffect('Dodge',3)
             break
             case 'Spheron':
-                this.addBlock(20)
+                //this.addBlock(20)
+                this.addBlock(diffUnfair?40:20)
                 this.statusEffect('Retain Block',999)
             break
             case 'Enforcer':
@@ -909,7 +910,8 @@ class combatant{
                 this.statusEffect('Metallicize',2)
             break
             case 'Slow King':
-                this.addBlock(60)
+                //this.addBlock(60)
+                this.addBlock(diffUnfair?80:60)
                 this.statusEffect('Retain Block',999)
             break
             case 'Donu': case 'Deca':
@@ -929,7 +931,8 @@ class combatant{
                 this.statusEffect('Mortal',diffUnfair?1:3)
             break
             case 'Armored Ninja':
-                this.addBlock(18)
+                //this.addBlock(18)
+                this.addBlock(diffUnfair?36:18)
                 this.statusEffect('Retain Block',999)
                 this.statusEffect('Counter All Combat',1)
             break
@@ -1332,9 +1335,9 @@ class combatant{
                                 this.statusEffect('Counter Gun Once Per Turn',6)
                                 this.statusEffect('Counter Gun Once',6)
                             break
-                            case 'Spheron':
+                            /*case 'Spheron':
                                 this.statusEffect('Metallicize',2)
-                            break
+                            break*/
                             case 'Enforcer':
                                 this.statusEffect('Counter Push Once Per Turn',4)
                                 this.statusEffect('Counter Push Once',4)
@@ -1521,7 +1524,8 @@ class combatant{
                                 this.subAttackTypeSwitch([[2,134,134,[1,2]]])
                             break
                             case 'Armored Ninja':
-                                this.statusEffect('All Strength Cycle 4 4',1)
+                                //this.statusEffect('All Strength Cycle 4 4',1)
+                                this.subAttackTypeSwitch([[1,10,401,[1]]])
                             break
                             case 'Assistant Fitness Officer': case 'MMIS Agent':
                                 this.statusEffect('Strength Per Turn',1)
@@ -3081,6 +3085,9 @@ class combatant{
                         break
                         case 29:
                             this.intent=this.turnsAlive>=5?1:0
+                        break
+                        case 30:
+                            this.intent=this.turnsAlive%this.attack.length==0?this.attack.length-1:floor(random(0,this.attack.length-1))
                         break
                     }
                     this.convertIntent()

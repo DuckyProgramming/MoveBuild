@@ -37466,34 +37466,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Impermanent\nReality',rarity:-1,list:-8,
-        levels:[
-            {effect:[1,1],attack:8916,cost:2,target:[1,1,1],spec:[0],class:3},
-            {effect:[1,1],attack:8916,cost:1,target:[1,1,1],spec:[0],class:3},
-            {effect:[2,1],attack:8916,cost:1,target:[1,1,2],spec:[0],class:3},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[1,1],attack:8916,cost:[1,-1,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1,1],attack:8916,cost:[1,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[1,1],attack:8916,cost:[-1,-1],target:[1,1,1],spec:[0],class:3},
-            ],
-        },
-    },{
-        name:'Dynamic\nProgramming',rarity:-1,list:-8,
-        levels:[
-            {effect:[12,1],attack:8917,cost:2,target:[0],spec:[],class:2},
-            {effect:[20,1],attack:8917,cost:2,target:[0],spec:[],class:2},
-            {effect:[26,1],attack:8917,cost:2,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[16,1],attack:8917,cost:[1,-1,-1],target:[0],spec:[],class:2},
-                {effect:[25,1],attack:8917,cost:[1,-1,-1],target:[0],spec:[],class:2},
-                {effect:[32,1],attack:8917,cost:[1,-1,-1],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
         name:'Fiberglass',rarity:-1,list:-8,
         levels:[
             {effect:[6],attack:942,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -69218,7 +69190,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Daryan\nCrescend',rarity:-1,list:-8,
+        name:'Instant\nWrath',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:740,cost:1,target:[0],spec:[1,2],class:11},
             {effect:[1],attack:10640,cost:1,target:[0],spec:[1,2],class:11},
@@ -69232,7 +69204,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Tranquil\nMemory',rarity:-1,list:-8,
+        name:'Instant\nCalm',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:741,cost:1,target:[0],spec:[1,2],class:11},
             {effect:[1],attack:10641,cost:1,target:[0],spec:[1,2],class:11},
@@ -69246,7 +69218,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Standing\nOvation',rarity:-1,list:-8,
+        name:'Instant\nSturdy',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:743,cost:1,target:[0],spec:[1,2],class:11},
             {effect:[1],attack:10643,cost:1,target:[0],spec:[1,2],class:11},
@@ -69999,6 +69971,34 @@ types.disband=[
                 {effect:[34,3],attack:9047,cost:[1,5],target:[8,1,2],spec:[0],class:1},
                 {effect:[49,4],attack:9047,cost:[1,5],target:[8,1,2],spec:[0],class:1},
                 {effect:[60,5],attack:9047,cost:[1,5],target:[8,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Sickly',rarity:-1,list:-8,
+        levels:[
+            {effect:[12],attack:-49,cost:0,target:[0],spec:[5],class:6},
+            {effect:[8],attack:-49,cost:0,target:[0],spec:[5],class:6},
+            {effect:[4],attack:-49,cost:0,target:[0],spec:[5],class:6},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+2],
+            levels:[
+                {effect:[12],attack:-49,cost:[],target:[0],spec:[5],class:6},
+                {effect:[8],attack:-49,cost:[],target:[0],spec:[5],class:6},
+                {effect:[4],attack:-49,cost:[],target:[0],spec:[5],class:6},
+            ],
+        },
+    },{
+        name:'Night\nBringer',rarity:-1,list:-8,
+        levels:[
+            {effect:[10,2,1],attack:5885,cost:3,target:[2,1,6],spec:[0,1],class:1},
+            {effect:[15,3,1],attack:5885,cost:3,target:[2,1,6],spec:[0,1],class:1},
+            {effect:[18,4,1],attack:5885,cost:3,target:[2,1,6],spec:[0,1],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4,5],
+            levels:[
+                {effect:[11,2,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
+                {effect:[17,3,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
+                {effect:[21,4,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
             ],
         },
     },

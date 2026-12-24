@@ -3321,6 +3321,7 @@ function checkExists(start=-1,end=-1){
 		5752,//invalid light it up
 		5781,//invalid omnipotence
 		5868,//invalid halflife
+		5907,//invalid toxic geyser
 		5999,6000,//macro beam, using a deprecated subcard
 		6032,//invalid seven hakus
 		6100,6333,//slash of future (now primed pulse)
@@ -3348,6 +3349,7 @@ function checkExists(start=-1,end=-1){
 		8540,//invalid luminescent pillar
 		8558,//invalid checkpoint charlie
 		8695,//invalid set sail
+		8916,8917,//old instant stance
 		9058,9059,9060,9061,9062,9063,9064,9065,9066,9067,
 		9068,9069,9070,9071,9072,9073,9074,9075,9076,9077,
 		9078,9079,9080,9081,9082,9083,9084,9085,9086,9087,
@@ -3363,15 +3365,17 @@ function checkExists(start=-1,end=-1){
 		945,1208,1209,1212,1213,1214,1216,1217,1219,1220,
 		1221,3762,3763,4726,//blackjack
 		1215,1218,1222,1223,3761,//cyclic draw
-		1292,//techless
-		1905,1906,1946,1947,1952,2535,2957,3564,4625,7141,//assorted invalid
+		1292,//invalid techless
+		1905,1906,1946,1947,1952,//stolen attack
+		2535,//invalid wraith
+		2957,//invalid deep freeze
+		3564,4625,//invalid solidarity
+		7141,//invalid dumpster dive
 
 		83,84,85,86,3595,7962,9974,10352,11671,11679,
 		11680,11681,11682,11975,12040,12041,12044,12049,
 		12050,12098,12440,12463,12482,12582,12583,12584,//items
 	]
-	//771,1095,2338,3443,3450,3545,3546,4054,4055,4056,
-	//4057,4139,6649,8556,8678,//add "a" (rather than a number)
 	let total=0
 	/*let incl=[]
 	for(let a=0,la=types.card.length;a<la;a++){

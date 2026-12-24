@@ -1079,6 +1079,12 @@ class card{
                 userCombatant.takeDamage(this.effect[0],-1)
                 this.effect[0]*=2
             break
+            case -207:
+                userCombatant.block=max(0,userCombatant.block-this.effect[0])
+                for(let a=0,la=this.effect[1];a<la;a++){
+                    this.battle.drop(this.player,findName('Cough',types.card),0,constants.playerNumber+1)
+                }
+            break
             case 187:
                 userCombatant.takeDamage(this.effect[1],-1)
             break

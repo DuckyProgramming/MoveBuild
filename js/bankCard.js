@@ -237,6 +237,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case -204: string+=`If Unplayed,\nShuffle a Copy of This\nCard into Draw Pile`; break
         case -205: string+=`When Retained,\nLose ${effect[0]} ${variants.mtg?`Random Mana`:`Energy`}`; break
         case -206: string+=`At the End of Your Turn,\nTake ${effect[0]} Damage\nand Doubles`; break
+        case -207: string+=`At the End of Your Turn,\nLose ${effect[0]} Block and\nAdd ${effect[1]} Cough${pl(effect[1])}\nto Discard Pile`; break
 
         //mark n
 
@@ -11713,7 +11714,8 @@ card.prototype.description=function(attack,effect,spec,target){
         case 11369: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAmplify:\nDraw ${effect[1]} Card${pl(effect[1])}\nand Retain ${effect[1]!=1?`Them`:`it`}\nUntil Played`; break
         case 11370: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAmplify (B):\nDraw ${effect[1]} Card${pl(effect[1])}\nand Retain ${effect[1]!=1?`Them`:`it`}\nUntil Played`; break
         case 11371: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nOverdrive ${effect[1]}:\nGain ${effect[2]} Armor\nDraw ${effect[3]} Card${pl(effect[3])}`; break
-        case 11372: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[1],4)} Health`; break
+        case 11372: case 12658:
+            string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[1],4)} Health`; break
         case 11373: string+=`Draw ${effect[0]} Claw${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 0 Temporarily\nClaw Up ${effect[1]}`; break
         case 11374: string+=`Claw Up ${effect[0]}\nEvery Turn`; break
         case 11375: string+=`Heal ${this.calculateEffect(effect[0],4)} Health\nWhen Etherealed,\nGain ${effect[1]} Currency`; break
@@ -12810,11 +12812,11 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12481: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n4th Card in Hand:\nAdd ${this.calculateEffect(effect[1],1)} Block\nGain ${effect[2]} Currency\nand Exhaust`; break
         case 12482: string+=`Create 1 Nails Tile`; break
         case 12483: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[1]}`; break
-        case 12484: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nLose ${effect[1]} Health\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
-        case 12485: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nGain ${effect[1]} Shock\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
-        case 12486: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nAdd ${effect[1]} Shiv${pl(effect[1])}\nto Hand\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
-        case 12487: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nScry ${effect[1]}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
-        case 12488: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPermanently\nLose ${effect[1]} Currency\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nIncreases by ${effect[2]}`; break
+        case 12484: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nLose ${effect[1]} Health\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[2]}`; break
+        case 12485: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nGain ${effect[1]} Shock\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[2]}`; break
+        case 12486: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nAdd ${effect[1]} Shiv${pl(effect[1])}\nto Hand\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[2]}`; break
+        case 12487: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nScry ${effect[1]}\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[2]}`; break
+        case 12488: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nLose ${effect[1]} Currency\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nPermanently\nIncreases by ${effect[2]}`; break
         case 12489: string+=`All Cards in Hand\nCost ${effect[0]} Less Temporarily\nAdd ${effect[1]} Void${pl(effect[1])}\nto Discard Pile`; break
         case 12490: string+=`All Cards in Hand\nCost ${effect[0]} Less Temporarily\nDraw ${effect[1]} Card${pl(effect[1])}\nAdd ${effect[2]} Void${pl(effect[2])}\nto Discard Pile`; break
         case 12491: string+=`Add ${this.calculateEffect(effect[0],1)}+${this.calculateEffect(effect[1],16)} Block\nWhere X = Influence\nWhen Exhausted,\nGain ${effect[2]} Buffer`; break
@@ -12965,6 +12967,11 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12655: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nExhaust a Card\nGain ${variants.mtg?`Mana`:`Energy`} Equal\nto its Cost`; break
         case 12656: string+=`When You Debuff an Enemy,\nAdd ${this.calculateEffect(effect[0],1)} Block`; break
         case 12657: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Added,\nChoose a 3 ${variants.mtg?`Total `:``}Cost Card\nto Add to Deck`; break
+
+        case 12659: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Radiation\nDraw ${effect[2]} Card${pl(effect[2])}`; break
+        //5907
+        case 12660: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nGain ${effect[1]} Dodge\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[2],4)} Health`; break
+        //5885
 
         //mark p
         //mark q
