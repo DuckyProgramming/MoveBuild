@@ -3237,6 +3237,7 @@ function checkExists(start=-1,end=-1){
 		188,440,1239,1255,1841,2813,3201,3488,3579,//damage taken up/down
 		274,//break off, using a deprecated subcard
 		275,//invalid crescent
+		289,313,925,2725,2726,
 		352,//ally pack, using deprecated subcards
 		423,//invalid unbalanced
 		489,//invalid shockwave animation
@@ -4318,8 +4319,9 @@ function outListing(){
 		current.collectionManager.totals.list[constants.playerNumber+11][0]+
 		current.collectionManager.totals.list[constants.playerNumber+12][0]+
 		current.collectionManager.totals.list[constants.playerNumber+13][0]
-	let char=manager.listing.allPlayerCard[3].length+manager.listing.card[0][3].length
-	let box=`(${manager.listing.card[0][3].length-160}) Colorless: ${manager.listing.card[0][0].length}, ${manager.listing.card[0][1].length}, ${manager.listing.card[0][2].length}\n`
+	//let char=manager.listing.allPlayerCard[3].length+manager.listing.card[0][3].length
+	let char=manager.listing.allPlayerCard[3].length
+	let box=``
 	//let colorChanges=0
 	let colorChanges=[]
 	for(let a=0,la=constants.playerNumber;a<la;a++){
@@ -4376,25 +4378,29 @@ function outListing(){
 	let overTotal=types.card.length
 	let arbitrary=160*(constants.playerNumber+1)+listed.reduce((acc,num)=>acc+num,0)+unlisted.reduce((acc,num)=>acc+num,0)
 	let goal=160*(constants.playerNumber+1)+listed.reduce((acc,num)=>acc+num,0)
-	let charGoal=160*(constants.playerNumber+1)
+	let charGoal=160*constants.playerNumber
+	//let charGoal=160*(constants.playerNumber+1)
 	console.log(`
 (${overTotal-arbitrary}) Total Cards: ${overTotal}/${arbitrary}
 (${actual-goal}) Listed Cards: ${actual}/${goal}
 (${char-charGoal}) Character Cards: ${char}/${charGoal}
 
 ${box}
+(${manager.listing.card[0][3].length-160}) Colorless: ${manager.listing.card[0][0].length}, ${manager.listing.card[0][1].length}, ${manager.listing.card[0][2].length}
+(${current.collectionManager.totals.list[constants.playerNumber+8][0]-listed[7]}) Reserve: ${current.collectionManager.totals.list[constants.playerNumber+8][0]}
+(${current.collectionManager.totals.list[constants.playerNumber+9][0]-listed[8]}) Developer: ${current.collectionManager.totals.list[constants.playerNumber+9][0]}
 (${manager.listing.card[constants.playerNumber+1][3].length-listed[0]}) Status: ${manager.listing.card[constants.playerNumber+1][3].length}
 (${manager.listing.card[constants.playerNumber+2][3].length-listed[1]}) Curse: ${manager.listing.card[constants.playerNumber+2][3].length}
+
 (${manager.listing.card[constants.playerNumber+3][3].length-listed[2]}) Partnership: ${manager.listing.card[constants.playerNumber+3][0].length}, ${manager.listing.card[constants.playerNumber+3][1].length}, ${manager.listing.card[constants.playerNumber+3][2].length}
 (${manager.listing.card[constants.playerNumber+4][3].length-listed[3]}) Tarot: ${manager.listing.card[constants.playerNumber+4][3].length}
 (${manager.listing.card[constants.playerNumber+5][3].length-listed[4]}) Spectral: ${manager.listing.card[constants.playerNumber+5][3].length}
 (${current.collectionManager.totals.list[constants.playerNumber+6][0]-listed[5]}) Subcard: ${current.collectionManager.totals.list[constants.playerNumber+6][0]}
 (${current.collectionManager.totals.list[constants.playerNumber+7][0]-listed[6]}) Event: ${current.collectionManager.totals.list[constants.playerNumber+7][0]}
-(${current.collectionManager.totals.list[constants.playerNumber+8][0]-listed[7]}) Reserve: ${current.collectionManager.totals.list[constants.playerNumber+8][0]}
-(${current.collectionManager.totals.list[constants.playerNumber+9][0]-listed[8]}) Developer: ${current.collectionManager.totals.list[constants.playerNumber+9][0]}
 (${current.collectionManager.totals.list[constants.playerNumber+11][0]-listed[9]}) Basic: ${current.collectionManager.totals.list[constants.playerNumber+11][0]}
 (${current.collectionManager.totals.list[constants.playerNumber+12][0]-listed[10]}) Pack: ${current.collectionManager.totals.list[constants.playerNumber+12][0]}
 (${current.collectionManager.totals.list[constants.playerNumber+13][0]-listed[11]}) Misc: ${current.collectionManager.totals.list[constants.playerNumber+13][0]}
+
 (${current.collectionManager.totals.list[constants.playerNumber+10][0]-unlisted[0]}) Disband: ${current.collectionManager.totals.list[constants.playerNumber+10][0]}`,
 //Invalid: ${types.invalid.length}`,
 //Invalid: ${types.card.filter(card=>card.rarity==-1&&card.list==-10).length}`,

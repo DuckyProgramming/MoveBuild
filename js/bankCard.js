@@ -242,6 +242,7 @@ card.prototype.description=function(attack,effect,spec,target){
         //mark n
 
         case 1: case 25: case 32: case 36: case 57: case 590: case 1139: case 1191: case 11679: case 12593:
+        case 12664:
             string+=`Deal ${this.calculateEffect(effect[0],0)} Damage`; break
         case 2: case 1700: case 12594: case 12632:
             string+=`Add ${this.calculateEffect(effect[0],1)} Block`; break
@@ -555,7 +556,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 286: string+=`Counter ${effect[0]} All\nThis Combat`; break
         case 287: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nTarget Takes ${effect[1]}\nDamage Per Card\nPlayed This Turn`; break
         case 288: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Drawn,\nMake ${effect[1]} Cop${effect[1]!=1?`ies`:`y`}`; break
-        case 289: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nIf Last Card Played\nWas a Defense,\nAdd ${this.calculateEffect(effect[1],1)} Block`; break
+        case 289: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nIf Last Card is a Defense,\nAdd ${this.calculateEffect(effect[1],1)} Block`; break
         case 290: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n3 Times\nCosts 1 Less Temporarily\nWhen a Card is Discarded\nDuring Your Turn`; break
         case 291: string+=`Draw to ${effect[0]} Card${pl(effect[0])}`; break
         case 292: string+=`Apply ${effect[0]} Weak\nAdd ${this.calculateEffect(effect[1],1)} Block`; break
@@ -11438,7 +11439,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 11089: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nReturn on Invocation`; break
         case 11090: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nReturn on Amplify`; break
         case 11091: string+=`Apply ${effect[0]} Mortal\nTarget Cannot Heal\nThis Combat`; break
-        case 11092: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPut a Card in Discard\nPile on Top of\nYour Draw pile`; break
+        case 11092: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nPut a Card in Discard\nPile on Top of\nYour Draw Pile`; break
         case 11093: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf Target is Debuffed,\nIncreases by ${effect[1]}`; break
         case 11094: string+=`Draw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 0 Temporarily\nand Become${effect[0]==1?`s`:``} Stapled\nGain ${effect[1]} Faith`; break
         case 11095: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nIf You Have Vigor,\nIncreases by ${effect[1]}`; break
@@ -12967,11 +12968,16 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12655: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nExhaust a Card\nGain ${variants.mtg?`Mana`:`Energy`} Equal\nto its Cost`; break
         case 12656: string+=`When You Debuff an Enemy,\nAdd ${this.calculateEffect(effect[0],1)} Block`; break
         case 12657: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nWhen Added,\nChoose a 3 ${variants.mtg?`Total `:``}Cost Card\nto Add to Deck`; break
-
         case 12659: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nGain ${effect[1]} Radiation\nDraw ${effect[2]} Card${pl(effect[2])}`; break
-        //5907
         case 12660: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nGain ${effect[1]} Dodge\nFirst Time Played:${this.nonCalc?``:` (${this.debut?`Yes`:`No`})`}\nHeal ${this.calculateEffect(effect[2],4)} Health`; break
-        //5885
+        case 12661: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nDraw ${effect[1]} Card${pl(effect[1])}\nIf it is an Attack,\nGain ${effect[2]} Strength`; break
+        case 12662: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nIf it is a Defense,\nAdd ${this.calculateEffect(effect[1],1)} Block`; break
+        case 12663: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nIf it is an Attack,\nAdd ${effect[1]} Shiv${pl(effect[1])}\nto Hand`; break
+        case 12665: string+=`Put a Card in Discard\nPile on Top of\nYour Draw Pile\nGain ${effect[0]} Energy\nNext Turn`; break
+        case 12666: string+=`Put a Card in Discard\nPile on Top of\nYour Draw Pile\nGain (B) (N)\nNext Turn`; break
+        case 12667: string+=`Put a Card in Discard\nPile on Top of\nYour Draw Pile\nGain (B) (B) (N)\nNext Turn`; break
+        case 12668: string+=`Put a Card in Discard\nPile on Top of\nYour Draw Pile\nGain (E) (E) (N)\nNext Turn`; break
+        case 12669: string+=`Retain Block\nFor ${effect[0]} Turn${pl(effect[0])}\nReturn and Costs 0\nWhen You Play\n${effect[1]} Defense${pl(effect[1])} in a Turn`; break
 
         //mark p
         //mark q

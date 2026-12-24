@@ -358,7 +358,7 @@ class attack{
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
             case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658: case 12659:
-            case 12660:
+            case 12660: case 12664:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -9631,6 +9631,11 @@ class attack{
                             this.userCombatant.heal(this.effect[1])
                         }
                     break
+                    case 12664:
+                        for(let a=0,la=5;a<la;a++){
+                            this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.userCombatant.position.x,this.userCombatant.position.y-25,309,[random(0.6,1),360*(a+0.5)/la,random(1,2.5),random(-3,3)]))
+                        }
+                    break
                     
                 }
                 //mark 1s
@@ -14684,6 +14689,12 @@ class attack{
                     case 12655:
                         this.userManager.hand.exhaustEnergy(1)
                     break
+                    case 12661:
+                        let result12661=this.userManager.drawReturn(this.effect[1])
+                        if(result12661.length>0&&result12661[0].class==1){
+                            this.userCombatant.statusEffect('Strength',this.effect[2])
+                        }
+                    break
 
                 }
                 //mark 2s
@@ -18043,7 +18054,7 @@ class attack{
                         this.userCombatant.statusEffect('Conditioning',this.effect[0])
                         this.userCombatant.loseHealth(this.effect[1])
                     break
-                    case 203:
+                    case 203: case 12669:
                         this.userCombatant.statusEffect('Retain Block',this.effect[0])
                     break
                     case 204:
@@ -32707,6 +32718,20 @@ class attack{
                             this.userManager.hand.generalStatus(65,this.effect[0])
                         }
                     break
+                    case 12662:
+                        let result12662=this.userManager.drawReturn(this.effect[0])
+                        if(result12662.length>0&&result12662[0].class==2){
+                            this.userCombatant.addBlock(this.effect[1])
+                        }
+                    break
+                    case 12663:
+                        let result12663=this.userManager.drawReturn(this.effect[0])
+                        if(result12663.length>0&&result12663[0].class==1){
+                            for(let a=0,la=this.effect[1];a<la;a++){
+                                this.userManager.hand.add(findName('Shiv',types.card),0,0)
+                            }
+                        }
+                    break
 
                 }
                 //mark 5
@@ -44216,6 +44241,29 @@ class attack{
                     break
                     case 12638:
                         this.battle.combatantManager.lowestEffect(3,[this.effect[0]*(this.lastPlayed[0].class==11?2:1)])
+                    break
+                    case 12665:
+                        this.battle.overlayManager.overlays[30][this.player].active=true
+                        this.battle.overlayManager.overlays[30][this.player].activate()
+                        this.userCombatant.statusEffect('Energy Next Turn',this.effect[0])
+                    break
+                    case 12666:
+                        this.battle.overlayManager.overlays[30][this.player].active=true
+                        this.battle.overlayManager.overlays[30][this.player].activate()
+                        this.userCombatant.statusEffect('(B) Next Turn',1)
+                        this.userCombatant.statusEffect('(N) Next Turn',1)
+                    break
+                    case 12667:
+                        this.battle.overlayManager.overlays[30][this.player].active=true
+                        this.battle.overlayManager.overlays[30][this.player].activate()
+                        this.userCombatant.statusEffect('(B) Next Turn',2)
+                        this.userCombatant.statusEffect('(N) Next Turn',1)
+                    break
+                    case 12668:
+                        this.battle.overlayManager.overlays[30][this.player].active=true
+                        this.battle.overlayManager.overlays[30][this.player].activate()
+                        this.userCombatant.statusEffect('(E) Next Turn',2)
+                        this.userCombatant.statusEffect('(N) Next Turn',1)
                     break
 
                 }

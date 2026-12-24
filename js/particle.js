@@ -679,7 +679,7 @@ class particle{
                 this.fade=1
                 this.scale=0
             break
-            case 213:
+            case 213: case 309:
                 this.size=args[0]
                 this.direction=args[1]
                 this.speed=args[2]
@@ -4874,6 +4874,10 @@ class particle{
                         this.layer.triangle(-1,-7.5,1,-7.5,0,0)
                     }
                 break
+                case 309:
+                    this.layer.rotate(this.time*this.gear)
+                    flower(this.layer,0.1,[[248,213,222],[253,239,241],[248,231,233],[255,242,244]],[20,40,12,4],[54],min(1,this.fade)*0.1,4)
+                break
 
             }
             //mark p
@@ -6118,6 +6122,22 @@ class particle{
                     this.remove=true
                 }
                 this.direction+=this.pivot
+            break
+            case 309:
+                this.position.x+=lsin(this.direction)*this.speed
+                this.position.y-=lcos(this.direction)*this.speed
+                this.speed-=this.baseSpeed/60
+                if(!this.trigger){
+                    this.fade+=0.1
+                    if(this.fade>=1.5){
+                        this.trigger=true
+                    }
+                }else{
+                    this.fade-=0.1
+                    if(this.fade<=0){
+                        this.remove=true
+                    }
+                }
             break
 
         }

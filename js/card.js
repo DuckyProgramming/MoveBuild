@@ -1568,12 +1568,12 @@ class card{
             break
             case 10604:
                 this.battle.itemManager.addRandomItem(this.player)
-                this.userManager.draw(this.effect[0])
+                this.battle.cardManagers[this.player].draw(this.effect[0])
                 this.exhaust=true
             break
             case 10605:
                 userCombatant.statusEffect('Extra Turn',1)
-                this.userManager.draw(this.effect[0])
+                this.battle.cardManagers[this.player].draw(this.effect[0])
                 this.exhaust=true
             break
             case 10606:
@@ -8362,7 +8362,9 @@ class card{
             this.spec.includes(92)
     }
     update(sizeCap=1,diff='nonhand',fattened=false){
-        this.time++
+        if(diff=='hand'){
+            this.time++
+        }
         this.sizeCap=sizeCap
         if(this.select){
             this.upSize=true

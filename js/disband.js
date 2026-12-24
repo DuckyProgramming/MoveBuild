@@ -1176,48 +1176,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Escape\nPlan',rarity:-1,list:-8,
-        levels:[
-            {effect:[1,3],attack:289,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,6],attack:289,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,9],attack:289,cost:0,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[1,3],attack:289,cost:[],target:[0],spec:[1],class:11},
-                {effect:[1,6],attack:289,cost:[],target:[0],spec:[1],class:11},
-                {effect:[1,9],attack:289,cost:[],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
-        name:'Summon\nBlades',rarity:-1,list:-8,
-        levels:[
-            {effect:[1,1],attack:313,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,2],attack:313,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,3],attack:313,cost:0,target:[0],spec:[1],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[5],
-            levels:[
-                {effect:[1,1],attack:313,cost:[],target:[0],spec:[1],class:11},
-                {effect:[1,2],attack:313,cost:[],target:[0],spec:[1],class:11},
-                {effect:[1,3],attack:313,cost:[],target:[0],spec:[1],class:11},
-            ],
-        },
-    },{
-        name:'Time\nTrouble',rarity:-1,list:-8,
-        levels:[
-            {effect:[10,1,1],attack:925,cost:1,target:[0],spec:[],class:2},
-            {effect:[14,1,2],attack:925,cost:1,target:[0],spec:[],class:2},
-            {effect:[16,1,3],attack:925,cost:1,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2],
-            levels:[
-                {effect:[7,1,1],attack:925,cost:[2],target:[0],spec:[],class:2},
-                {effect:[10,1,2],attack:925,cost:[2],target:[0],spec:[],class:2},
-                {effect:[11,1,3],attack:925,cost:[2],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
         name:'VRAM',rarity:-1,list:-8,
         levels:[
             {effect:[1,1,4],attack:1849,cost:1,target:[0],spec:[],class:11},
@@ -15035,20 +14993,6 @@ types.disband=[
                 {effect:[6,1],attack:2069,cost:[2,-1],target:[0],spec:[2],class:2},
                 {effect:[10,2],attack:2069,cost:[2,-1],target:[0],spec:[2],class:2},
                 {effect:[10,3],attack:2069,cost:[2,-1],target:[0],spec:[2],class:2},
-            ],
-        },
-    },{
-        name:'Power\nThrough',rarity:-1,list:-8,
-        levels:[
-            {effect:[4],attack:203,cost:1,target:[0],spec:[2],class:11},
-            {effect:[6],attack:203,cost:1,target:[0],spec:[2],class:11},
-            {effect:[8],attack:203,cost:1,target:[0],spec:[2],class:11},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1,4],
-            levels:[
-                {effect:[3],attack:203,cost:[9],target:[0],spec:[2],class:11},
-                {effect:[5],attack:203,cost:[9],target:[0],spec:[2],class:11},
-                {effect:[6],attack:203,cost:[-1],target:[0],spec:[2],class:11},
             ],
         },
     },{
@@ -45334,34 +45278,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Salient\nSpear',rarity:-1,list:-8,
-        levels:[
-            {effect:[7,1,14],attack:2725,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[11,1,22],attack:2725,cost:1,target:[2,1,1],spec:[0],class:1},
-            {effect:[14,1,28],attack:2725,cost:1,target:[2,1,1],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2],
-            levels:[
-                {effect:[11,1,22],attack:2725,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[17,1,34],attack:2725,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[21,1,42],attack:2725,cost:[2,-1],target:[2,1,1],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Salient\nShield',rarity:-1,list:-8,
-        levels:[
-            {effect:[9,1,18],attack:2726,cost:1,target:[0],spec:[],class:2},
-            {effect:[14,1,28],attack:2726,cost:1,target:[0],spec:[],class:2},
-            {effect:[18,1,36],attack:2726,cost:1,target:[0],spec:[],class:2},
-        ],mtg:{
-            rarity:-1,list:-8,color:[2],
-            levels:[
-                {effect:[14,1,28],attack:2726,cost:[2,-1],target:[0],spec:[],class:2},
-                {effect:[21,1,42],attack:2726,cost:[2,-1],target:[0],spec:[],class:2},
-                {effect:[27,1,54],attack:2726,cost:[2,-1],target:[0],spec:[],class:2},
-            ],
-        },
-    },{
         name:'Lime\nLake',rarity:-1,list:-8,
         levels:[
             {effect:[8,1],attack:2757,cost:1,target:[2,1,2],spec:[0,1],class:1},
@@ -69876,7 +69792,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Irish\nCoffee',rarity:-1,list:-8,
+        name:'Welsh\nCoffee',rarity:-1,list:-8,
         levels:[
             {effect:[9],attack:9933,cost:0,target:[0],spec:[84],class:1},
             {effect:[13],attack:9933,cost:0,target:[0],spec:[84],class:1},
@@ -69890,7 +69806,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Thread\nthe Needle',rarity:-1,list:-8,
+        name:'Threading\nNeedle',rarity:-1,list:-8,
         levels:[
             {effect:[9,3],attack:9854,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[14,4],attack:9854,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -69960,7 +69876,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Thermal\nDetonator',rarity:-1,list:-8,
+        name:'Pheremonic\nHarpoon',rarity:-1,list:-8,
         levels:[
             {effect:[22,3],attack:9047,cost:1,target:[8,1,2],spec:[0],class:1},
             {effect:[32,4],attack:9047,cost:1,target:[8,1,2],spec:[0],class:1},
@@ -69971,20 +69887,6 @@ types.disband=[
                 {effect:[34,3],attack:9047,cost:[1,5],target:[8,1,2],spec:[0],class:1},
                 {effect:[49,4],attack:9047,cost:[1,5],target:[8,1,2],spec:[0],class:1},
                 {effect:[60,5],attack:9047,cost:[1,5],target:[8,1,2],spec:[0],class:1},
-            ],
-        },
-    },{
-        name:'Sickly',rarity:-1,list:-8,
-        levels:[
-            {effect:[12],attack:-49,cost:0,target:[0],spec:[5],class:6},
-            {effect:[8],attack:-49,cost:0,target:[0],spec:[5],class:6},
-            {effect:[4],attack:-49,cost:0,target:[0],spec:[5],class:6},
-        ],mtg:{
-            rarity:-1,list:-8,color:[constants.playerNumber+2],
-            levels:[
-                {effect:[12],attack:-49,cost:[],target:[0],spec:[5],class:6},
-                {effect:[8],attack:-49,cost:[],target:[0],spec:[5],class:6},
-                {effect:[4],attack:-49,cost:[],target:[0],spec:[5],class:6},
             ],
         },
     },{
@@ -69999,6 +69901,104 @@ types.disband=[
                 {effect:[11,2,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
                 {effect:[17,3,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
                 {effect:[21,4,1],attack:5885,cost:[16,16,-1,-1],target:[2,1,6],spec:[0,1],class:1},
+            ],
+        },
+    },{
+        name:'Backcrash',rarity:-1,list:-8,
+        levels:[
+            {effect:[15,3],attack:10705,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[23,4],attack:10705,cost:2,target:[2,1,2],spec:[0],class:1},
+            {effect:[27,5],attack:10705,cost:2,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[18,3],attack:10705,cost:[1,1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[28,4],attack:10705,cost:[1,1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[32,5],attack:10705,cost:[1,-1,-1],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Time\nTrouble',rarity:-1,list:-8,
+        levels:[
+            {effect:[10,1,1],attack:12661,cost:1,target:[0],spec:[2],class:2},
+            {effect:[12,1,2],attack:12661,cost:1,target:[0],spec:[2],class:2},
+            {effect:[16,1,3],attack:12661,cost:1,target:[0],spec:[2],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[7,1,1],attack:12661,cost:[2],target:[0],spec:[2],class:2},
+                {effect:[10,1,2],attack:12661,cost:[2],target:[0],spec:[2],class:2},
+                {effect:[11,1,3],attack:12661,cost:[2],target:[0],spec:[2],class:2},
+            ],
+        },
+    },{
+        name:'Escape\nPlan',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,3],attack:12662,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,6],attack:12662,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,9],attack:12662,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[1,3],attack:12662,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,6],attack:12662,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,9],attack:12662,cost:[],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Summon\nBlades',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,1],attack:12663,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,2],attack:12663,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,3],attack:12663,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[5],
+            levels:[
+                {effect:[1,1],attack:12663,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,2],attack:12663,cost:[],target:[0],spec:[1],class:11},
+                {effect:[1,3],attack:12663,cost:[],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Rebuild',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:710,cost:0,target:[28],spec:[2],class:11},
+            {effect:[1],attack:3988,cost:0,target:[28],spec:[2],class:11},
+            {effect:[2],attack:3988,cost:0,target:[28],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[5],
+            levels:[
+                {effect:[],attack:710,cost:[],target:[28],spec:[2],class:11},
+                {effect:[1],attack:3988,cost:[],target:[28],spec:[2],class:11},
+                {effect:[2],attack:3988,cost:[],target:[28],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Misdirection',rarity:-1,list:-8,
+        levels:[
+            {effect:[13,1],attack:10617,cost:1,target:[0],spec:[],class:2},
+            {effect:[19,1],attack:10617,cost:1,target:[0],spec:[],class:2},
+            {effect:[24,1],attack:10617,cost:1,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2],
+            levels:[
+                {effect:[10,1],attack:10617,cost:[2],target:[0],spec:[],class:2},
+                {effect:[15,1],attack:10617,cost:[2],target:[0],spec:[],class:2},
+                {effect:[18,1],attack:10617,cost:[2],target:[0],spec:[],class:2},
+            ],
+        },
+    },{
+        name:'Weave\nFortune',rarity:-1,list:-8,
+        levels:[
+            {effect:[4],attack:2994,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[6],attack:2994,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[8],attack:2994,cost:0,target:[2,1,1],spec:[],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,5],
+            levels:[
+                {effect:[4],attack:2994,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[6],attack:2994,cost:[],target:[2,1,1],spec:[],class:1},
+                {effect:[8],attack:2994,cost:[],target:[2,1,1],spec:[],class:1},
             ],
         },
     },
