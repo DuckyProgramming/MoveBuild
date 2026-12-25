@@ -1199,13 +1199,19 @@ class group{
         }
         return total
     }
-    amalgamate(cardClass){
+    basicEffect(type,cardClass){
         for(let a=0,la=this.cards.length;a<la;a++){
             if(this.cards[a].getBasic(cardClass)){
-                this.cards[a].doubleEffect()
-                this.cards[a].spec.push(90)
-                this.cards[a].additionalSpec.push(90)
-                return this.cards[a]
+                switch(type){
+                    case 0:
+                        this.cards[a].doubleEffect()
+                        this.cards[a].spec.push(90)
+                        this.cards[a].additionalSpec.push(90)
+                        return this.cards[a]
+                    case 1:
+                        this.cards[a]=this.battle.cardManagers[this.player].transformCard(this.cards[a])
+                        return this.cards[a]
+                }
             }
         }
     }

@@ -17,7 +17,9 @@ class node{
             readable:this.readable,
             reality:this.reality,
             //combat:this.combat,
-            combat:this.combat==-1?-1:types.encounter[this.combat].name,
+            combat:this.combat==-1?-1:
+                this.type==5&&this.reality==5?types.event[this.combat].name:
+                types.encounter[this.combat].name,
             connections:this.connections,
             extraConnections:this.extraConnections,
             scroll:this.scroll,
@@ -164,7 +166,7 @@ class node{
         if(this.combat==undefined&&this.type>=0&&this.type<=2){
             this.combat=findName(['Duck','Big Duck','General Duckion'][this.type],types.encounter)
         }else if(typeof this.combat=='string'){
-            this.combat=findName(this.combat,types.encounter)
+            this.combat=findName(this.combat,this.type==5&&this.reality==5?types.event:types.encounter)
         }
     }
     display(type=this.type){
@@ -605,7 +607,7 @@ class node{
             }
             return contained
         }
-        return []
+        //return []
     }
     update(active,contain,past){
         this.size=smoothAnim(this.size,dist(inputs.rel.x,inputs.rel.y,this.position.x,this.position.y)<25,1,1.5,5)

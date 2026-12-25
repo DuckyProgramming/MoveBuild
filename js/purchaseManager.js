@@ -23,7 +23,8 @@ class purchaseManager{
     generalizedListing(type){
         switch(type){
             case 0:
-                return variants.business?[[80,100],[180,225],[480,600]]:[[80,100],[120,150],[300,375]]
+                //return variants.business?[[80,100],[180,225],[480,600]]:[[80,100],[120,150],[300,375]]
+                return variants.business?[[80,100],[160,200],[480,600]]:[[80,100],[120,150],[300,375]]
             case 1:
                 return variants.business?[[100,125],[240,360],[600,750]]:[[100,125],[160,200],[400,500]]
             case 2:
@@ -241,7 +242,7 @@ class purchaseManager{
                             (this.battle.modded(152)||this.battle.relicManager.hasRelic(732,0)?[0,0,0,0]:[0,bar,1+bar,3]),
                         ][shopVersion]
                         cost=this.generalizedListing(2)
-                        list=this.battle.relicManager.makeRelicSelection(group)
+                        list=this.battle.relicManager.makeRelicSelection(group,1)
                         let index=floor(random(0,group.length))
                         for(let a=0,la=group.length;a<la;a++){
                             let price=list[a]==516?0:round(random(cost[group[a]][0],cost[group[a]][1]))
@@ -371,7 +372,7 @@ class purchaseManager{
                             (this.battle.modded(152)||this.battle.relicManager.hasRelic(732,0)?[0,0,0,0,0,0]:[0,0,1,1,2,3]),
                         ][shopVersion]
                         cost=this.generalizedListing(2)
-                        list=this.battle.relicManager.makeRelicSelection(group)
+                        list=this.battle.relicManager.makeRelicSelection(group,1)
                         let index=floor(random(0,group.length))
                         for(let a=0,la=group.length;a<la;a++){
                             let price=list[a]==516?0:round(random(cost[group[a]][0],cost[group[a]][1]))
@@ -479,7 +480,7 @@ class purchaseManager{
                         this.battle.modded(152)||this.battle.relicManager.hasRelic(732,0)?[0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,1,1,2,2,2,2,3,3,3,3]:
                         this.battle.modded(152)||this.battle.relicManager.hasRelic(732,0)?[0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,1,1,2,2,3,3,3,3]
                     cost=this.generalizedListing(3)
-                    list=this.battle.relicManager.makeRelicSelection(group)
+                    list=this.battle.relicManager.makeRelicSelection(group,1)
                     let index=floor(random(0,group.length))
                     for(let a=0,la=group.length;a<la;a++){
                         let price=list[a]==516?0:round(random(cost[group[a]][0],cost[group[a]][1]))
@@ -495,7 +496,7 @@ class purchaseManager{
                         this.battle.modded(152)||this.battle.relicManager.hasRelic(732,0)?[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,1,1,1,2,2,2,2,2,2,3,3,3,3,3,3]:
                         this.battle.modded(152)||this.battle.relicManager.hasRelic(732,0)?[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]:[0,0,0,0,0,0,1,1,1,2,2,2,3,3,3,3,3,3]
                     cost=this.generalizedListing(3)
-                    list=this.battle.relicManager.makeRelicSelection(group)
+                    list=this.battle.relicManager.makeRelicSelection(group,1)
                     let index=floor(random(0,group.length))
                     for(let a=0,la=group.length;a<la;a++){
                         let price=list[a]==516?0:round(random(cost[group[a]][0],cost[group[a]][1]))
@@ -608,7 +609,7 @@ class purchaseManager{
                     this.battle.players==2?[2,2,2,2,2,2,2,2]:[2,2,2,2,2,2],
                 ][shopVersion]
                 cost=this.generalizedListing(2)
-                list=this.battle.relicManager.makeRelicSelection(group)
+                list=this.battle.relicManager.makeRelicSelection(group,1)
                 if(this.battle.players==1){
                     let index=floor(random(0,group.length))
                     for(let a=0,la=group.length;a<la;a++){
@@ -831,7 +832,7 @@ class purchaseManager{
                         let res=list.length==0?findName('Menger Square',types.relic):randin(list)
                         /*let overrun=0
                         while(this.purchases.some(purchase=>purchase.type==3&&purchase.args[0]==list)){
-                            list=this.battle.relicManager.makeRelicSelection([rarity])[0]
+                            list=this.battle.relicManager.makeRelicSelection([rarity],1)[0]
                             overrun++
                             if(overrun>=1000){
                                 list=findName('Menger Square',types.relic)

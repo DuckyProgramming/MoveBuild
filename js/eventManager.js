@@ -213,6 +213,7 @@ class eventManager{
                 !(this.listing.event[a]==216&&(this.battle.nodeManager.world!=1||userManager.deck.cards.filter(card=>!card.basic&&!card.spec.includes(80)).length<2))&&
                 !(this.listing.event[a]==217&&this.battle.currency.money[this.player]<180)&&
                 !(this.listing.event[a]==218&&this.battle.currency.money[this.player]<120)&&
+                !(this.listing.event[a]==220&&(this.battle.nodeManager.world!=1||userCombatant.life<19))&&
                 !(this.listing.event[a]==222&&(userCombatant.life<7||this.battle.currency.money[this.player]<50||this.battle.nodeManager.world!=0))&&
                 !(this.listing.event[a]==223&&userCombatant.life<25)&&
                 !(this.listing.event[a]==225&&(userCombatant.life<7||this.battle.nodeManager.world!=1))&&
@@ -4373,7 +4374,7 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }
                     break
                     case 307:
-                        if(this.page>=1&&this.page<=3&&a>=0&&a<=2){
+                        if(this.page>=1&&this.page<=4&&a>=0&&a<=3){
                             this.battle.overlayManager.overlays[3][this.player].active=true
                             this.battle.overlayManager.overlays[3][this.player].activate([0,3,31,[0,1,2,-99][this.page-1],[1,2,11,-99][a]])
                         }
@@ -5155,10 +5156,10 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     case 362:
                         if(this.page==0&&a==0){
                             this.battle.cardManagers[this.player].deck.deAbstract(7,1,[[1]])
-                            this.battle.cardManagers[this.player].deck.amalgamate(1)
+                            this.battle.cardManagers[this.player].deck.basicEffect(0,1)
                         }else if(this.page==0&&a==1){
                             this.battle.cardManagers[this.player].deck.deAbstract(7,1,[[2]])
-                            this.battle.cardManagers[this.player].deck.amalgamate(2)
+                            this.battle.cardManagers[this.player].deck.basicEffect(0,2)
                         }else if(this.page==0&&a==2){
                             this.harmMax(userCombatant,1)
                             this.battle.overlayManager.overlays[28][this.player].active=true

@@ -83,7 +83,8 @@ class relicManager{
             this.position.push(0)
             this.total.push(0)
             this.overTotal.push(0)
-            this.up.push(false)
+            //this.up.push(false)
+            this.up.push(true)
             this.lost.push([])
         }
     }
@@ -420,11 +421,18 @@ class relicManager{
             }
         }
     }
-    makeRelicSelection(rarity){
+    makeRelicSelection(rarity,variant){
+        /*
+        variant 1 - shop, so no iou
+        */
         let list=[]
         let relics=copyArrayStack(this.listing.relic)
         for(let a=0,la=relics.length;a<la;a++){
-            relics[a]=relics[a].filter(relic=>(types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld))
+            relics[a]=relics[a].filter(relic=>
+                types.relic[relic].world[0]<=this.battle.nodeManager.stashWorld&&
+                types.relic[relic].world[1]>=this.battle.nodeManager.stashWorld&&
+                !(relic==30&&variant==1)
+            )
         }
         for(let a=0,la=rarity.length;a<la;a++){
             if(relics[rarity[a]].length>0){
@@ -1056,6 +1064,10 @@ class relicManager{
                 this.battle.overlayManager.overlays[103][player].activate([])
                 this.battle.overlayManager.overlays[103][player].args[1]=4
             break
+            case 756:
+                this.battle.cardManagers[player].deck.basicEffect(1,1)
+                this.battle.cardManagers[player].deck.basicEffect(1,2)
+            break
 
             //mark a
         }
@@ -1596,6 +1608,10 @@ class relicManager{
                 for(let a=0,la=4;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,3,[0])
                 }
+            break
+            case 756:
+                this.battle.cardManagers[player].deck.add(findName('Strike',types.card),0,this.battle.player[player])
+                this.battle.cardManagers[player].deck.add(findName('Defend',types.card),0,this.battle.player[player])
             break
 
             //mark l

@@ -1466,6 +1466,7 @@ function intentDescription(attack,user,info){
 			case 548: return `Apply ${info?attack.effect[0]:`?`} Poison\nPush 1 Tile\nRange 1-1`
 			case 549: return `Heal ${info?calculateIntent(attack.effect[0],user,4):`?`} Health\nand Apply ${info?attack.effect[1]:`?`} Strength\nto All Enemies`
 			case 550: return `Apply ${info?attack.effect[0]:`?`} Weak\nGain ${info?attack.effect[1]:`?`} Strength\nRange 1-1`
+			case 551: return `Apply ${info?attack.effect[0]:`?`} Weak\nGain ${info?attack.effect[1]:`?`} Strength\nRange 1-2`
 
 			//mark desc
 			/*
@@ -3297,6 +3298,7 @@ function checkExists(start=-1,end=-1){
 		2695,//invalid learn by example
 		2703,//invalid evening
 		2826,4579,//invalid total internal reflection
+		2828,2829,2830,//invalid three fairies
 		2883,6389,7122,9239,9355,//old discus discover series
 		3018,//invalid lily of the valley
 		3080,//star, showering starlight proxy

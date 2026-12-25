@@ -52475,15 +52475,15 @@ types.card=[
     },{
         name:'Next to\nNone',rarity:2,list:23,
         levels:[
-            {effect:[1],attack:6973,cost:2,target:[2,1,3],spec:[2],class:11},
             {effect:[1],attack:6973,cost:1,target:[2,1,3],spec:[2],class:11},
             {effect:[1,1],attack:6974,cost:1,target:[2,1,3],spec:[2],class:11},
+            {effect:[1,2],attack:6974,cost:1,target:[2,1,3],spec:[2],class:11},
         ],mtg:{
             rarity:2,list:23,color:[3],
             levels:[
-                {effect:[1],attack:6973,cost:[3,-1],target:[2,1,3],spec:[2],class:11},
                 {effect:[1],attack:6973,cost:[3],target:[2,1,3],spec:[2],class:11},
                 {effect:[1,1],attack:6974,cost:[3],target:[2,1,3],spec:[2],class:11},
+                {effect:[1,2],attack:6974,cost:[3],target:[2,1,3],spec:[2],class:11},
             ],
         },
     },{
@@ -54111,7 +54111,7 @@ types.card=[
             ],
         },
     },{
-        name:'Reflected\nRazor',rarity:0,list:23,
+        name:'Reflected\nPulse',rarity:0,list:23,
         levels:[
             {effect:[12,8],attack:7733,cost:2,target:[0],spec:[0,2],class:1},
             {effect:[18,12],attack:7733,cost:2,target:[0],spec:[0,2],class:1},

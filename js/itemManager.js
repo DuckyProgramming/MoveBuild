@@ -1246,7 +1246,7 @@ class itemManager{
                 case 2:
                     switch(types.item[this.items[player][a].type].id){
                         case 68:
-                            reward.push({type:2,value:[]})
+                            reward.push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             this.items[player][a].type=1
                             this.items[player][a].refresh()
                             this.total[player]--
@@ -1320,6 +1320,7 @@ class itemManager{
                 }
             break
             case 'shop':
+                this.up=this.up.map(a=>true)
                 for(let a=0,la=this.items.length;a<la;a++){
                     this.items[a].forEach(item=>item.update(this.up[a],la,inputs,true,this.battle))
                 }
@@ -1371,7 +1372,12 @@ class itemManager{
             case 'rewards':
                 for(let a=0,la=this.items.length;a<la;a++){
                     for(let b=0,lb=this.items[a].length;b<lb;b++){
-                        if(dist(inputs.rel.x,inputs.rel.y,this.items[a][b].position.x,this.items[a][b].position.y)<20*this.items[a][b].size&&this.items[a][b].name!='Mundane Dust'&&this.items[a][b].type>=2&&this.up[a]){
+                        if(
+                            dist(inputs.rel.x,inputs.rel.y,this.items[a][b].position.x,this.items[a][b].position.y)<20*this.items[a][b].size&&
+                            this.items[a][b].name!='Mundane Dust'&&
+                            this.items[a][b].type>=2&&
+                            this.up[a]
+                        ){
                             let menu=this.items[a][b].menu
                             let type=this.items[a][b].type
                             this.total[a]--
@@ -1388,7 +1394,13 @@ class itemManager{
             case 'map':
                 for(let a=0,la=this.items.length;a<la;a++){
                     for(let b=0,lb=this.items[a].length;b<lb;b++){
-                        if(dist(inputs.rel.x,inputs.rel.y,this.items[a][b].position.x,this.items[a][b].position.y)<20*this.items[a][b].size&&this.items[a][b].name!='Mundane Dust'&&this.items[a][b].type>=2&&this.up[a]&&this.items[a][b].menu){
+                        if(
+                            dist(inputs.rel.x,inputs.rel.y,this.items[a][b].position.x,this.items[a][b].position.y)<20*this.items[a][b].size&&
+                            this.items[a][b].name!='Mundane Dust'&&
+                            this.items[a][b].type>=2&&
+                            this.up[a]&&
+                            this.items[a][b].menu
+                        ){
                             let type=this.items[a][b].type
                             this.total[a]--
                             this.items[a][b].type=1
@@ -1402,7 +1414,12 @@ class itemManager{
             case 'shop':
                 for(let a=0,la=this.items.length;a<la;a++){
                     for(let b=0,lb=this.items[a].length;b<lb;b++){
-                        if(dist(inputs.rel.x,inputs.rel.y,this.items[a][b].altPosition.x,this.items[a][b].altPosition.y)<20*this.items[a][b].size&&this.items[a][b].name!='Mundane Dust'&&this.items[a][b].type>=2&&this.up[a]){
+                        if(
+                            dist(inputs.rel.x,inputs.rel.y,this.items[a][b].altPosition.x,this.items[a][b].altPosition.y)<20*this.items[a][b].size&&
+                            this.items[a][b].name!='Mundane Dust'&&
+                            this.items[a][b].type>=2&&
+                            this.up[a]
+                        ){
                             switch(types.item[this.items[a][b].type].id){
                                 case 85:
                                     this.battle.addCurrency(50*(this.battle.relicManager.hasRelic(585,a)?5:1),a)
@@ -1425,7 +1442,8 @@ class itemManager{
     }
     onKey(scene,key,code){
         switch(scene){
-            case 'battle': case 'map': case 'shop': case 'event':
+            //case 'battle': case 'map': case 'shop': case 'event':
+            case 'battle': case 'map': case 'event':
                 if(key=='o'&&this.items[0].length>0){
                     this.up[0]=toggle(this.up[0])
                 }

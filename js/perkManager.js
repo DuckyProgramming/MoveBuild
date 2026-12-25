@@ -12,7 +12,7 @@ class perkManager{
     assemble(){
         this.getPosKey()
         this.set=[]
-        let possible=[0,1,2,17,18,19]
+        let possible=[0,1,2,17,18,29]
         if(this.player==1){
             possible.splice(possible.indexOf(this.battle.perkManagers[0].set[0]),1)
         }
@@ -39,7 +39,7 @@ class perkManager{
         Colorless Card
         */
         possible=[
-            0,9,10,20,31,35,
+            8,9,10,20,31,35,
             21,22,23,26,33,36
         ]
         /*
@@ -310,7 +310,7 @@ class perkManager{
         this.perks.forEach(perk=>perk.update())
         if(
             this.selected==4&&!this.battle.overlayManager.overlays[5][this.player].active||
-            (this.selected==5||this.selected==10||this.selected==11||this.selected==14||this.selected==24||this.selected==25||this.selected==27||this.selected==28||this.selected==30)&&!this.battle.overlayManager.overlays[3][this.player].active||
+            (this.selected==5||this.selected==10||this.selected==11||this.selected==14||this.selected==23|this.selected==24||this.selected==25||this.selected==27||this.selected==28||this.selected==30)&&!this.battle.overlayManager.overlays[3][this.player].active||
             this.selected==6&&!this.battle.overlayManager.overlays[6][this.player].active||
             this.selected==7&&!this.battle.overlayManager.overlays[9][this.player].active||
             this.selected==12&&!this.battle.overlayManager.overlays[44][this.player].active||

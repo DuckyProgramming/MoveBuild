@@ -21010,8 +21010,10 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
         case 135:
             layer.fill(60,fade)
             layer.rect(0,2,20,2)
-            layer.rect(-9,-1,2,4)
-            layer.rect(9,-1,2,4)
+            /*layer.rect(-9,-1,2,4)
+            layer.rect(9,-1,2,4)*/
+            layer.rect(-9,0,2,6)
+            layer.rect(9,0,2,6)
             layer.fill(120,fade)
             layer.rect(-3,-1,2,4)
             layer.rect(3,-1,2,4)

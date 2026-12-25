@@ -45432,48 +45432,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Surprising\nSunlight',rarity:-1,list:-8,
-        levels:[
-            {effect:[6,3,4,0],attack:2828,cost:0,target:[45],spec:[],class:9},
-            {effect:[9,3,5,0],attack:2828,cost:0,target:[45],spec:[],class:9},
-            {effect:[12,3,6,0],attack:2828,cost:0,target:[45],spec:[],class:9},
-        ],mtg:{
-            rarity:-1,list:-8,color:[4,5],
-            levels:[
-                {effect:[6,3,4,0],attack:2828,cost:[],target:[45],spec:[],class:9},
-                {effect:[9,3,5,0],attack:2828,cost:[],target:[45],spec:[],class:9},
-                {effect:[12,3,6,0],attack:2828,cost:[],target:[45],spec:[],class:9},
-            ],
-        },
-    },{
-        name:'Miraculous\nMoonlight',rarity:-1,list:-8,
-        levels:[
-            {effect:[6,3,2,0],attack:2830,cost:0,target:[45],spec:[],class:9},
-            {effect:[9,3,3,0],attack:2830,cost:0,target:[45],spec:[],class:9},
-            {effect:[12,3,3,0],attack:2830,cost:0,target:[45],spec:[],class:9},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[6,2,0],attack:10218,cost:[],target:[45],spec:[],class:9},
-                {effect:[9,3,0],attack:10218,cost:[],target:[45],spec:[],class:9},
-                {effect:[12,3,0],attack:10218,cost:[],target:[45],spec:[],class:9},
-            ],
-        },
-    },{
-        name:'Suave\nStarlight',rarity:-1,list:-8,
-        levels:[
-            {effect:[10,1,20,2,0],attack:2829,cost:0,target:[45],spec:[],class:9},
-            {effect:[15,1,30,3,0],attack:2829,cost:0,target:[45],spec:[],class:9},
-            {effect:[18,1,36,4,0],attack:2829,cost:0,target:[45],spec:[],class:9},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3],
-            levels:[
-                {effect:[10,1,20,2,0],attack:2829,cost:[],target:[45],spec:[],class:9},
-                {effect:[15,1,30,3,0],attack:2829,cost:[],target:[45],spec:[],class:9},
-                {effect:[18,1,36,4,0],attack:2829,cost:[],target:[45],spec:[],class:9},
-            ],
-        },
-    },{
         name:'Lizardfly',rarity:-1,list:-8,
         levels:[
             {effect:[1,1,2],attack:2977,cost:1,target:[2,1,6],spec:[],class:11},

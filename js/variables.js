@@ -174,7 +174,7 @@ types={
         {name:'Destructor Bot',life:81,behavior:0,spec:[19],move:{type:0,speed:3},attack:[{type:136,effect:[32]}],description:`Has no regard for its nonexistent life`},
         {name:'Assistant Fitness Officer',life:164,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:142,effect:[2,10]},{type:28,effect:[5]},{type:143,effect:[10]}],description:`Probably uses steroids`},
         {name:'Corrupt Detective',life:96,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:141,effect:[12,1]},{type:140,effect:[10,2]},{type:12,effect:[15]}],description:`Received tax benefits`},
-        {name:'Elf Archer',life:55,behavior:1,spec:[],move:{type:1,speed:1},attack:[{type:148,effect:[3,3]},{type:149,effect:[3,2]},{type:4,effect:[8]}],description:`Not actually projectile spammer`},
+        {name:'Elf Archer',life:55,behavior:1,spec:[],move:{type:1,speed:1},attack:[{type:148,effect:[4,2]},{type:19,effect:[3,2]},{type:4,effect:[8]}],description:`Not actually projectile spammer`},
         {name:'Riot Police',life:67,behavior:0,spec:[9],move:{type:0,speed:1},attack:[{type:150,effect:[6,3]},{type:9,effect:[16]}],description:`Responds to everything except riots`},
         {name:'Reichswehr',life:43,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:151,effect:[6,1]},{type:477,effect:[2]},{type:12,effect:[14]}],description:`No historical context`},
         {name:'Louse',life:17,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:153,effect:[2]},{type:79,effect:[5]},{type:6,effect:[6]},{type:1,effect:[7]}],description:`Would rather not do anything`},
@@ -426,6 +426,7 @@ types={
         //{name:'Spirit of Elegance',life:26,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[5]},{type:395,effect:[7,1]}],description:`Who needs Max Health?`},
         //{name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]},{type:539,effect:[4,'Fear']}],description:`I come to bury Caesar`},
         //{name:'Spheron',life:20,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[10]},{type:4,effect:[10]},{type:27,effect:[10,2]},{type:30,effect:[10,5]}],description:`Block strategy`},
+        //{name:'Elf Archer',life:55,behavior:1,spec:[],move:{type:1,speed:1},attack:[{type:148,effect:[3,3]},{type:149,effect:[3,2]},{type:4,effect:[8]}],description:`Not actually projectile spammer`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -1077,7 +1078,7 @@ types={
         {name:'Push / Mortal',class:1},
         {name:'All Enemy Heal / Strengthen',class:4},
         {name:'Weaken / Strengthen',class:11},//550
-        {name:'2 Tile Weaken / Strengthen',class:11},//550
+        {name:'2 Tile Weaken / Strengthen',class:11},
 
         //mark attack
     ],relic:[
@@ -1913,6 +1914,7 @@ types={
         {name:'Broken Funnel',internal:'No Attack Draw',id:753,rarity:1,list:0,mtg:1,world:[0,3],description:'When You Do Not Attack,\nDraw 1 More Card Next Turn'},
         {name:'Abacus',internal:'Shuffle Block',id:754,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Shuffle Your Draw Pile,\nAdd 6 Block'},
         {name:'Belt Buckle',internal:'No Item 6 Block',id:755,rarity:3,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 6 Block'},
+        {name:'Leafy Poultice',internal:'Transform 2 Basic',id:756,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Transform a\nStrike and a Defend'},
 
         //mark mtg mark r
     ],item:[

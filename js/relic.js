@@ -206,7 +206,8 @@ class relic{
                     displaySymbol(this.layer,7,4,4,0,0.6,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('12',-10,-2)
+                    //this.layer.text('12',-10,-2)
+                    this.layer.text('12',-10,-4)
                     this.layer.textSize(8)
                     this.layer.text('<50%',0,12)
                 break
@@ -423,11 +424,14 @@ class relic{
                     this.layer.text('100%',10,0)
                 break
                 case 'Extra Card Option':
-                    displaySymbol(this.layer,-8,0,17,0,0.5,this.fade)
-                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    /*displaySymbol(this.layer,-8,0,17,0,0.5,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)*/
+                    displaySymbol(this.layer,-9,0,17,0,0.5,this.fade)
+                    displaySymbol(this.layer,7,0,8,0,1,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('1',8,0)
+                    //this.layer.text('1',8,0)
+                    this.layer.text('1',7,0)
                 break
                 case 'Max HP Rest':
                     displaySymbol(this.layer,0,-6,10,0,0.5,this.fade)
@@ -1330,13 +1334,16 @@ class relic{
                     this.layer.text('+',11,0)
                 break
                 case 'Turn 7 Bomb':
-                    displaySymbol(this.layer,-9,0,75,0,1,this.fade)
-                    displaySymbol(this.layer,9,0,18,0,1,this.fade)
+                    //displaySymbol(this.layer,-9,0,75,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,-4,75,0,0.8,this.fade)
+                    //displaySymbol(this.layer,9,0,18,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,18,0,0.8,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('52',9,0)
-                    this.layer.fill(240,0,0,this.fade)
-                    this.layer.text('7',-9,0)
+                    this.layer.text('7',-8,10)
+                    /*this.layer.fill(240,0,0,this.fade)
+                    this.layer.text('7',-9,0)*/
                 break
                 case 'Range Damage':
                     displaySymbol(this.layer,-9,0,13,0,1.5,this.fade)
@@ -4386,8 +4393,8 @@ class relic{
                     displaySymbol(this.layer,8,0,89,0,1,this.fade)
                 break
                 case 'Upgrade Initiative':
-                    displaySymbol(this.layer,-5,0,7,0,0.5,this.fade)
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-5,0,7,0,0.5,this.fade)
                     displaySymbol(this.layer,-11,0,182,0,0.5,this.fade)
                     displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
                     this.layer.fill(0,this.fade)
@@ -5705,6 +5712,14 @@ class relic{
                     this.layer.textSize(10)
                     this.layer.text('6',9,-2)
                 break
+                case 'Transform 2 Basic':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,18,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,159,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,19,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,159,0,0.6,this.fade)
+                break
 
                 //mark p
             }
@@ -5849,6 +5864,11 @@ class relic{
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%4}/4`,0,-16)
+                    break
+                    case 'First Turn Charge': case 'First Turn Charge Mana':
+                        this.layer.fill(0,this.fade)
+                        this.layer.textSize(6)
+                        this.layer.text(detail,0,-16)
                     break
                 }
             }

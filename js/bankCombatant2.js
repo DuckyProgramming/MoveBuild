@@ -2231,7 +2231,8 @@ combatant.prototype.setupGraphics=function(direction){
                         arms:[{top:24,bottom:9,length:{top:14,bottom:14}},{top:24,bottom:9,length:{top:14,bottom:14}}]}
                     this.parts={eyeLevel:-62.5,mouth:-54.5,minor:13.5,
                         legs:[{top:{x:3.5,y:-28},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:3.5,y:-28},middle:{x:0,y:0},bottom:{x:0,y:0}}],
-                        arms:[{top:{x:4,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+                        arms:[{top:{x:6,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:6,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
+                        //arms:[{top:{x:4,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}},{top:{x:4,y:-44},middle:{x:0,y:0},bottom:{x:0,y:0}}]}
                 break
             }
             this.goal={anim:{direction:this.anim.direction}}
