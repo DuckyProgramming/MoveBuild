@@ -164,10 +164,12 @@ class optionManager{
             case 14:
                 this.finishSelection()
                 this.battle.relicManager.detail[699][this.player]++
+                this.battle.relicManager.detail[757][this.player]++
             break
             case 15:
                 this.finishSelection()
                 this.battle.relicManager.detail[700][this.player]++
+                this.battle.relicManager.detail[758][this.player]++
             break
             case 16:
                 this.finishSelection()

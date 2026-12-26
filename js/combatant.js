@@ -114,7 +114,8 @@ constants.status={
         'Pure Per Turn','Sharp Word Per Turn','Reversal Per Turn','Shining Moon Per Turn','Radiation Next Turn','Free Card Next Turn','Discard Pull','Extra Turn Energy','Extra Turn (N)','Extra Turn (W)',
         'Extra Turn (B)','Extra Turn (K)','Extra Turn (G)','Extra Turn (R)','Extra Turn (E)','Weak Strength','Vulnerable Dexterity','Free Hand','Dark Matter Next Turn','Intangible Cycle 3 1',
         'Intangible Cycle 3 2','Intangible Cycle 3 3','Temporary Offcolor Cost Up','Single Attack Frail','Counter Poison Once','Counter Poison Once Per Turn','Armor Next Turn','Armor in 2 Turns','Armor in 3 Turns','Self Health Loss Skill Cost Down',
-        'Self Health Loss Double Damage','Single Attack Vulnerable','Construct Death Draw','Temporary Draw in 3 Turns','Haste Next Turn','Divinity Next Turn','Free Skills','Enemy Debuff Block',
+        'Self Health Loss Double Damage','Single Attack Vulnerable','Construct Death Draw','Temporary Draw in 3 Turns','Haste Next Turn','Divinity Next Turn','Free Skills','Enemy Debuff Block','Unblocked Return Buffer','Construct Spike Immunity',
+        'Spike Immunity',
     ],
     behavior:[
         0,2,1,1,2,0,0,0,1,1,//1
@@ -231,7 +232,8 @@ constants.status={
         0,0,0,0,2,2,1,0,0,0,//112
         0,0,0,0,0,0,0,1,2,2,//113
         2,2,2,0,2,0,2,2,2,0,//114
-        0,0,0,2,1,1,0,
+        0,0,0,2,1,1,0,0,0,0,//115
+        1,
     ],
     /*
     0-none
@@ -357,7 +359,8 @@ constants.status={
         2,2,2,2,2,2,2,2,2,2,//112
         2,2,2,2,2,2,2,2,2,2,//113
         2,2,3,2,2,2,0,0,0,2,//114
-        2,0,2,2,2,2,2,2,
+        2,0,2,2,2,2,2,2,3,2,//115
+        2,
     ]
     /*
     0-good
@@ -4612,25 +4615,27 @@ class combatant{
                         if(preBlock>0&&this.block>0&&this.battle.relicManager.hasRelic(229,this.id)){
                             this.statusEffect('Metallicize',this.battle.relicManager.active[229][this.id+1])
                         }
-                        if(preBlock>0&&this.block<=0&&this.status.main[277]>0){
-                            this.battle.combatantManager.areaAbstract(0,[this.status.main[277],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
-                            this.status.main[277]=0
-                        }
-                        if(preBlock>0&&this.block<=0&&this.status.main[708]>0){
-                            this.status.main[708]--
-                            this.statusEffect('Stun',1)
-                            this.battle.updateTargetting()
-                        }
-                        if(preBlock>0&&this.block<=0&&this.status.main[1102]>0){
-                            this.statusEffect('Block Next Turn',this.status.main[1102])
-                            this.status.main[1102]=0
-                        }
-                        if(preBlock>0&&this.block<=0&&0<=user&&user<this.battle.players){
-                            if(this.battle.relicManager.hasRelic(124,user)){
-                                this.statusEffect('Vulnerable',2*this.battle.relicManager.active[124][user+1])
+                        if(preBlock>0&&this.block<=0){
+                            if(this.status.main[277]>0){
+                                this.battle.combatantManager.areaAbstract(0,[this.status.main[277],this.id,0],this.tilePosition,[3,this.id],[0,1],false,0)
+                                this.status.main[277]=0
                             }
-                            if(this.battle.relicManager.hasRelic(623,user)){
-                                this.statusEffect('Vulnerable',this.battle.relicManager.active[623][user+1])
+                            if(this.status.main[708]>0){
+                                this.status.main[708]--
+                                this.statusEffect('Stun',1)
+                                this.battle.updateTargetting()
+                            }
+                            if(this.status.main[1102]>0){
+                                this.statusEffect('Block Next Turn',this.status.main[1102])
+                                this.status.main[1102]=0
+                            }
+                            if(0<=user&&user<this.battle.players){
+                                if(this.battle.relicManager.hasRelic(124,user)){
+                                    this.statusEffect('Vulnerable',2*this.battle.relicManager.active[124][user+1])
+                                }
+                                if(this.battle.relicManager.hasRelic(623,user)){
+                                    this.statusEffect('Vulnerable',this.battle.relicManager.active[623][user+1])
+                                }
                             }
                         }
                     }
@@ -5206,6 +5211,9 @@ class combatant{
                         }
                         if(this.status.main[1008]>0){
                             userCombatant.statusEffect('Shock',this.status.main[1008])
+                        }
+                        if(this.status.main[1148]>0&&this.blocked>0){
+                            userCombatant.statusEffect('Buffer',this.status.main[1148])
                         }
                         if(this.status.main[50]>0){
                             this.addBlock(this.status.main[50])
@@ -7045,6 +7053,9 @@ class combatant{
     }
     getStun(){
         return this.status.main[32]>0||this.status.main[1052]>0
+    }
+    spikeImmune(){
+        return this.spec.includes(3)||this.status.main[1150]>0
     }
     randomStatusInstant(effect,classes){
         let list=[]
@@ -9485,7 +9496,7 @@ class combatant{
                                 case 0: this.layer.text('Will Turn to Face Player',40,305+ticker); break
                                 case 1: this.layer.text('Moves When You Move',40,305+ticker); break
                                 case 2: this.layer.text('Boss',40,305+ticker); break
-                                case 3: this.layer.text('Immune to Spikes and Mines',40,305+ticker); break
+                                case 3: this.layer.text('Immune to Spikes',40,305+ticker); break
                                 case 4: this.layer.text('Immune to Traps',40,305+ticker); break
                                 case 5: this.layer.text('Slimes Tiles Moved On',40,305+ticker); break
                                 case 6: this.layer.text('Spawns Slimes Every 25 HP Lost',40,305+ticker); break
@@ -9514,6 +9525,7 @@ class combatant{
                                 case 30: this.layer.text('On Survival, Heal 10 HP',40,305+ticker); break
                                 case 31: this.layer.text('Duck',40,305+ticker); break
                                 case 32: this.layer.text('On Survival, Gain a Relic',40,305+ticker); break
+                                case 33: this.layer.text('Immune to Mines',40,305+ticker); break
 
                             }
                             ticker+=this.spec[a]==19||this.spec[a]==31?0:this.spec[a]==29?16:10

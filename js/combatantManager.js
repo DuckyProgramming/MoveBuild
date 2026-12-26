@@ -837,6 +837,10 @@ class combatantManager{
             let tile=this.battle.tileManager.tiles[index]
             let buildCombatant=this.combatants[this.getPlayerCombatantIndex(builder)]
             this.addCombatantConstruct(tile.position.x,tile.position.y,tile.relativePosition.x,tile.relativePosition.y,tile.tilePosition.x,tile.tilePosition.y,type,team,direction,false,builder)
+            if(buildCombatant.getStatus('Construct Spike Immunity')>0&&!this.combatants[this.combatants.length-1].spec.includes(3)){
+                //this.combatants[this.combatants.length-1].spec.push(3)
+                this.combatants[this.combatants.length-1].statusEffect('Spike Immunity',buildCombatant.getStatus('Construct Spike Immunity'))
+            }
             this.battle.activate(1,this.combatants.length-1)
             this.battle.updateTargetting()
             this.battle.tileManager.activate()
@@ -882,6 +886,10 @@ class combatantManager{
         if(list.length>0){
             let tile=this.battle.tileManager.tiles[list[floor(random(0,list.length))]]
             let buildCombatant=this.combatants[this.getPlayerCombatantIndex(builder)]
+            if(buildCombatant.getStatus('Construct Spike Immunity')>0&&!this.combatants[this.combatants.length-1].spec.includes(3)){
+                //this.combatants[this.combatants.length-1].spec.push(3)
+                this.combatants[this.combatants.length-1].statusEffect('Spike Immunity',buildCombatant.getStatus('Construct Spike Immunity'))
+            }
             this.addCombatantConstruct(tile.position.x,tile.position.y,tile.relativePosition.x,tile.relativePosition.y,tile.tilePosition.x,tile.tilePosition.y,type,team,direction,false,builder)
             this.battle.updateTargetting()
             this.battle.tileManager.activate()

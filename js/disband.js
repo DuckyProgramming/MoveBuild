@@ -2744,7 +2744,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Steak\nSandwich',rarity:-1,list:-8,
+        name:'Dalokahs\nBar',rarity:-1,list:-8,
         levels:[
             {effect:[2,2],attack:1021,cost:1,target:[0],spec:[],class:11},
             {effect:[2,3],attack:1021,cost:1,target:[0],spec:[],class:11},
@@ -69957,6 +69957,48 @@ types.disband=[
                 {effect:[4],attack:2994,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[6],attack:2994,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[8],attack:2994,cost:[],target:[2,1,1],spec:[],class:1},
+            ],
+        },
+    },{
+        name:'Callback',rarity:-1,list:-8,
+        levels:[
+            {effect:[3,1],attack:11180,cost:1,target:[0],spec:[],class:11},
+            {effect:[4,1],attack:11180,cost:1,target:[0],spec:[],class:11},
+            {effect:[5,1],attack:11180,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[2,1],attack:11180,cost:[1],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:11180,cost:[1],target:[0],spec:[],class:11},
+                {effect:[4,1],attack:11180,cost:[1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Dumpster\nDive',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:11203,cost:0,target:[0],spec:[1],class:11},
+            {effect:[2],attack:11203,cost:0,target:[0],spec:[1],class:11},
+            {effect:[3],attack:11203,cost:0,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[1],attack:11203,cost:[],target:[0],spec:[1],class:11},
+                {effect:[2],attack:11203,cost:[],target:[0],spec:[1],class:11},
+                {effect:[3],attack:11203,cost:[],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Bioamplification',rarity:-1,list:-8,
+        levels:[
+            {effect:[10,10],attack:8663,cost:2,target:[2,1,1],spec:[0],class:1},
+            {effect:[15,15],attack:8663,cost:2,target:[2,1,1],spec:[0],class:1},
+            {effect:[18,18],attack:8663,cost:2,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[12,12],attack:8663,cost:[1,3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[18,18],attack:8663,cost:[1,3,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[22,22],attack:8663,cost:[1,3,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },

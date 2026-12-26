@@ -1126,7 +1126,7 @@ class relic{
                 break
                 case 'Energy/Electrocuted':
                     displaySymbol(this.layer,-8,0,9,0,1,this.fade)
-                    displaySymbol(this.layer,9,0,8,0,0.9,this.fade)
+                    displaySymbol(this.layer,9,0,54,0,0.9,this.fade)
                     displaySymbol(this.layer,9,0,51,0,0.9,this.fade)
                 break
                 case 'Energy/Range':
@@ -5720,6 +5720,50 @@ class relic{
                     displaySymbol(this.layer,8,0,19,0,0.6,this.fade)
                     displaySymbol(this.layer,8,0,159,0,0.6,this.fade)
                 break
+                case 'Charge Turn':
+                    displaySymbol(this.layer,-8,-6,9,0,0.8,this.fade)
+                    displaySymbol(this.layer,-12,-6,8,0,0.5,this.fade)
+                    displaySymbol(this.layer,-4,-6,8,0,0.5,this.fade)
+                    displaySymbol(this.layer,-8,8,32,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(12)
+                    this.layer.text('+1',8,-3)
+                break
+                case 'Charge Turn Mana':
+                    displayMtgManaSymbol(this.layer,-8,-6,6,0,0.6,this.fade,-1,[])
+                    displaySymbol(this.layer,-12,-6,8,0,0.5,this.fade)
+                    displaySymbol(this.layer,-4,-6,8,0,0.5,this.fade)
+                    displaySymbol(this.layer,-8,7,32,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(12)
+                    this.layer.text('+1',8,-3)
+                break
+                case 'Energy/Return Buffer':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,209,0,1,this.fade)
+                break
+                case 'Extended Starting Draw 2':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,0)
+                    this.layer.text('1-3',8,-3)
+                break
+                case 'Remove 2':
+                    displaySymbol(this.layer,0,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,0,0,16,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('2',0,0)
+                break
+                case 'Energy/Dazed':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,0.9,this.fade)
+                    displaySymbol(this.layer,9,0,51,0,0.9,this.fade)
+                break
 
                 //mark p
             }
@@ -5865,7 +5909,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%4}/4`,0,-16)
                     break
-                    case 'First Turn Charge': case 'First Turn Charge Mana':
+                    case 'First Turn Charge': case 'First Turn Charge Mana': case 'Charge Turn': case 'Charge Turn Mana':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(detail,0,-16)

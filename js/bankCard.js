@@ -12978,6 +12978,12 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12667: string+=`Put a Card in Discard\nPile on Top of\nYour Draw Pile\nGain (B) (B) (N)\nNext Turn`; break
         case 12668: string+=`Put a Card in Discard\nPile on Top of\nYour Draw Pile\nGain (E) (E) (N)\nNext Turn`; break
         case 12669: string+=`Retain Block\nFor ${effect[0]} Turn${pl(effect[0])}\nReturn and Costs 0\nWhen You Play\n${effect[1]} Defense${pl(effect[1])} in a Turn`; break
+        case 12670: string+=`Pulse in Hand:\nDraw ${effect[0]} Card${pl(effect[0])}\nAdd ${effect[1]} Primed Pulse${pl(effect[1])}\nto Hand`; break
+        case 12671: string+=`Gain ${effect[0]} Strength\nGain ${effect[1]} Vulnerable\nDiscard Your Hand`; break
+        case 12672: string+=`You and Future\nConstructs are Immune to\nSpikes This Combat`; break
+        case 12673: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${this.calculateEffect(effect[1],1)} Block\nIf This Card Costs 0,\nTrigger Follow-Up`; break
+        case 12674: string+=`Trigger Follow-Up\nExhaust a Card\nFrom Draw Pile`; break
+        case 12675: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nTrigger Follow-Up\nExhaust a Card\nFrom Draw Pile`; break
 
         //mark p
         //mark q

@@ -196,37 +196,42 @@ class turnManager{
     loadEnemyTurnsMove(){
         this.battle.combatantManager.setTargets()
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team==0&&!this.battle.combatantManager.combatants[a].getStun()&&this.battle.combatantManager.combatants[a].getStatus('Cannot Move')<=0){
-                for(let b=0,lb=this.battle.combatantManager.combatants[a].move.speed+this.battle.combatantManager.combatants[a].getStatus('Speed Up')+this.battle.combatantManager.combatants[a].getStatus('Temporary Speed Up')+this.battle.combatantManager.combatants[a].getStatus('Fragile Speed Up')+
-                (variants.speedcard&&(this.battle.combatantManager.combatants[a].move.type==0||this.battle.combatantManager.combatants[a].move.type==1||this.battle.combatantManager.combatants[a].move.type==2||this.battle.combatantManager.combatants[a].move.type==4)?1:0);b<lb;b++){
-                    this.turns.push(new turn(1,this.battle,this.battle.combatantManager.combatants[a].move.type,this.battle.combatantManager.combatants[a].move.speed,a))
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team==0&&!combatant.getStun()&&combatant.getStatus('Cannot Move')<=0){
+                for(let b=0,lb=combatant.move.speed+combatant.getStatus('Speed Up')+combatant.getStatus('Temporary Speed Up')+combatant.getStatus('Fragile Speed Up')+
+                (variants.speedcard&&(combatant.move.type==0||combatant.move.type==1||combatant.move.type==2||combatant.move.type==4)?1:0);b<lb;b++){
+                    this.turns.push(new turn(1,this.battle,combatant.move.type,combatant.move.speed,a))
                 }
             }
         }
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team>0&&(this.battle.combatantManager.combatants[a].construct||this.battle.combatantManager.combatants[a].support)&&!this.battle.combatantManager.combatants[a].getStun()&&this.battle.combatantManager.combatants[a].getStatus('Cannot Move')<=0){
-                for(let b=0,lb=this.battle.combatantManager.combatants[a].move.speed+this.battle.combatantManager.combatants[a].getStatus('Speed Up')+this.battle.combatantManager.combatants[a].getStatus('Temporary Speed Up')+this.battle.combatantManager.combatants[a].getStatus('Fragile Speed Up')+
-                (variants.speedcard&&(this.battle.combatantManager.combatants[a].move.type==0||this.battle.combatantManager.combatants[a].move.type==1||this.battle.combatantManager.combatants[a].move.type==2||this.battle.combatantManager.combatants[a].move.type==4)?1:0);b<lb;b++){
-                    this.turns.push(new turn(1,this.battle,this.battle.combatantManager.combatants[a].move.type,this.battle.combatantManager.combatants[a].move.speed,a))
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team>0&&(combatant.construct||combatant.support)&&!combatant.getStun()&&combatant.getStatus('Cannot Move')<=0){
+                for(let b=0,lb=combatant.move.speed+combatant.getStatus('Speed Up')+combatant.getStatus('Temporary Speed Up')+combatant.getStatus('Fragile Speed Up')+
+                (variants.speedcard&&(combatant.move.type==0||combatant.move.type==1||combatant.move.type==2||combatant.move.type==4)?1:0);b<lb;b++){
+                    this.turns.push(new turn(1,this.battle,combatant.move.type,combatant.move.speed,a))
                 }
             }
         }
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team==0&&!this.battle.combatantManager.combatants[a].getStun()&&this.battle.combatantManager.combatants[a].getStatus('Cannot Move')<=0&&this.battle.combatantManager.combatants[a].getStatus('End Move')>0){
-                for(let b=0,lb=this.battle.combatantManager.combatants[a].getStatus('End Move')+
-                (variants.speedcard&&(this.battle.combatantManager.combatants[a].move.type==0||this.battle.combatantManager.combatants[a].move.type==1||this.battle.combatantManager.combatants[a].move.type==2||this.battle.combatantManager.combatants[a].move.type==4)?1:0);b<lb;b++){
-                    this.turns.push(new turn(1,this.battle,this.battle.combatantManager.combatants[a].move.type,this.battle.combatantManager.combatants[a].move.speed,a))
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team==0&&!combatant.getStun()&&combatant.getStatus('Cannot Move')<=0&&combatant.getStatus('End Move')>0){
+                for(let b=0,lb=combatant.getStatus('End Move')+
+                (variants.speedcard&&(combatant.move.type==0||combatant.move.type==1||combatant.move.type==2||combatant.move.type==4)?1:0);b<lb;b++){
+                    this.turns.push(new turn(1,this.battle,combatant.move.type,combatant.move.speed,a))
                 }
             }
         }
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team==0&&!this.battle.combatantManager.combatants[a].getStun()&&this.battle.combatantManager.combatants[a].getStatus('Rotate Lock')<=0){
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team==0&&!combatant.getStun()&&combatant.getStatus('Rotate Lock')<=0){
                 this.turns.push(new turn(2,this.battle,0,0,a))
             }
         }
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if((this.battle.combatantManager.combatants[a].spec.includes(17)||(this.battle.combatantManager.combatants[a].construct||this.battle.combatantManager.combatants[a].support)&&(this.battle.combatantManager.combatants[a].attack.length>1||this.battle.combatantManager.combatants[a].attack[0].type!=21))&&!this.battle.combatantManager.combatants[a].getStun()){
-                this.turns.push(new turn(this.battle.combatantManager.combatants[a].spec.includes(17)?5:2,this.battle,0,0,a))
+            let combatant=this.battle.combatantManager.combatants[a]
+            if((combatant.spec.includes(17)||(combatant.construct||combatant.support)&&(combatant.attack.length>1||combatant.attack[0].type!=21))&&!combatant.getStun()){
+                this.turns.push(new turn(combatant.spec.includes(17)?5:2,this.battle,0,0,a))
             }
         }
     }
@@ -238,9 +243,10 @@ class turnManager{
     loadEnemyPoint(point){
         this.auxiliary=true
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team==0&&!this.battle.combatantManager.combatants[a].getStun()){
-                for(let b=0,lb=this.battle.combatantManager.combatants[a].move.speed+this.battle.combatantManager.combatants[a].getStatus('Speed Up')+this.battle.combatantManager.combatants[a].getStatus('Temporary Speed Up')+this.battle.combatantManager.combatants[a].getStatus('Fragile Speed Up');b<lb;b++){
-                    this.turns.push(new turn(1,this.battle,0,this.battle.combatantManager.combatants[a].move.speed,a))
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team==0&&!combatant.getStun()){
+                for(let b=0,lb=combatant.move.speed+combatant.getStatus('Speed Up')+combatant.getStatus('Temporary Speed Up')+combatant.getStatus('Fragile Speed Up');b<lb;b++){
+                    this.turns.push(new turn(1,this.battle,0,combatant.move.speed,a))
                     this.turns[this.turns.length-1].setTarget=point
                 }
             }
@@ -248,23 +254,25 @@ class turnManager{
     }
     callInConstructs(target){
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team>0&&this.battle.combatantManager.combatants[a].construct){
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team>0&&!combatant.getStun()&&combatant.construct&&legalTargetCombatant(0,1,6,combatant,target,this.battle.tileManager.tiles)){
                 this.auxiliary=true
-                this.battle.combatantManager.combatants[a].goal.anim.direction=round(atan2(target.relativePosition.x-this.battle.combatantManager.combatants[a].relativePosition.x,target.relativePosition.y-this.battle.combatantManager.combatants[a].relativePosition.y)/60-1/2)*60+30
+                combatant.goal.anim.direction=round(atan2(target.relativePosition.x-combatant.relativePosition.x,target.relativePosition.y-combatant.relativePosition.y)/60-1/2)*60+30
                 this.turns.push(new turn(0,this.battle,
                 //this.turnsBack.push(new turn(0,this.battle,
-                    this.battle.combatantManager.combatants[a].attack[this.battle.combatantManager.combatants[a].intent].type,
-                    this.battle.combatantManager.combatants[a].attack[this.battle.combatantManager.combatants[a].intent].effect,a,false))
-                    //this.battle.combatantManager.combatants[a].attack[this.battle.combatantManager.combatants[a].intent].effect,a))
+                    combatant.attack[combatant.intent].type,
+                    combatant.attack[combatant.intent].effect,a,false))
+                    //combatant.attack[combatant.intent].effect,a))
             }
         }
         this.battle.updateTargetting()
     }
     aimInConstructs(target){
         for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
-            if(this.battle.combatantManager.combatants[a].team>0&&this.battle.combatantManager.combatants[a].construct){
-                this.battle.combatantManager.combatants[a].goal.anim.direction=round(atan2(target.relativePosition.x-this.battle.combatantManager.combatants[a].relativePosition.x,target.relativePosition.y-this.battle.combatantManager.combatants[a].relativePosition.y)/60-1/2)*60+30
-                this.battle.combatantManager.combatants[a].activate(0)
+            let combatant=this.battle.combatantManager.combatants[a]
+            if(combatant.team>0&&combatant.construct){
+                combatant.goal.anim.direction=round(atan2(target.relativePosition.x-combatant.relativePosition.x,target.relativePosition.y-combatant.relativePosition.y)/60-1/2)*60+30
+                combatant.activate(0)
             }
         }
         this.battle.updateTargetting()

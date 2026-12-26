@@ -2856,7 +2856,8 @@ function histogram(histogram){
 	}
 }
 function followup(){
-	quickAddFull('Overflowing',1,0,0)
+	//quickAddFull('Overflowing',1,0,0)
+	quickAddFull('Lonely\nHeart',1,0,0)
 }
 function edition(edition){
 	current.cardManagers[0].hand.cards[0].edition=edition
@@ -3298,7 +3299,7 @@ function checkExists(start=-1,end=-1){
 		2695,//invalid learn by example
 		2703,//invalid evening
 		2826,4579,//invalid total internal reflection
-		2828,2829,2830,//invalid three fairies
+		2828,2829,2830,10218,//invalid three fairies
 		2883,6389,7122,9239,9355,//old discus discover series
 		3018,//invalid lily of the valley
 		3080,//star, showering starlight proxy

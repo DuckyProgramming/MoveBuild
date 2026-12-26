@@ -340,7 +340,7 @@ types={
         {name:'Zenith Eye E',life:37,behavior:0,spec:[0],move:{type:2,speed:1},attack:[{type:483,effect:[8,2]}],description:`surely`},
         {name:'Zenith Eye F',life:37,behavior:0,spec:[0],move:{type:2,speed:1},attack:[{type:484,effect:[8,2]}],description:`break`},
         
-        {name:'General Duckion',life:175,behavior:11,spec:[0,3,2,31],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:39,effect:[2,'Duckforce']},{type:10,effect:[10]},{type:465,effect:[10,10]},{type:40,effect:[3]}],description:`Duck leader`},
+        {name:'General Duckion',life:175,behavior:11,spec:[0,33,2,31],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:39,effect:[2,'Duckforce']},{type:10,effect:[10]},{type:465,effect:[10,10]},{type:40,effect:[3]}],description:`Duck leader`},
         {name:'Slime Boss',life:90,behavior:0,spec:[5,6,2],move:{type:0,speed:1},attack:[{type:403,effect:[11]},{type:53,effect:[10,1,'Stuck']},{type:54,effect:[15,1,'Stuck']},{type:48,effect:[12]},{type:55,effect:[2]}],description:`Very fat slime`},
         {name:'Slow King',life:135,behavior:6,spec:[2],move:{type:0,speed:1},attack:[{type:56,effect:[6]},{type:38,effect:[18]},{type:59,effect:[7]},{type:60,effect:[10,1,'Tired']},{type:57,effect:[]}],description:`King of nothing`},
         {name:'Donu',life:75,behavior:0,spec:[0,12],move:{type:0,speed:1},attack:[{type:26,effect:[1]},{type:59,effect:[5]}],description:`Not so yummy`},
@@ -1327,7 +1327,7 @@ types={
 
         {name:'Boiler Plate',internal:'Item Card Draw',id:220,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 1 Card on Turn 1\nFor Every Item You Have'},
         {name:'Treasure Map',internal:'World 3 Currency',id:221,rarity:-3,list:0,mtg:0,world:[0,1],description:'Gain 1000 Currency if or When\nit is World 3 or Later'},
-        {name:'Expired Coupon',internal:'Energy/Enemy Buffer',id:222,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies That Hit You\nGain 1 Buffer'},
+        {name:'Active Coupon',internal:'Energy/Enemy Buffer',id:222,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies That Hit You\nGain 1 Buffer'},
         {name:'Paper Snowflake',internal:'Last Card Free',id:223,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Make the\nLast Card in Deck Free'},
         {name:'SSh36',internal:'Starting Conditioning',id:224,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Conditioning\non Turn 1'},
         {name:'Purple Leaf',internal:'Uncommon Attack Heal',id:225,rarity:-1,list:0,mtg:0,world:[0,3],description:'When You Play an Uncommon\nAttack, Heal 1 HP'},
@@ -1640,7 +1640,7 @@ types={
         {name:'Bleach',internal:'Colorless Deck',id:504,rarity:3,list:0,mtg:0,world:[0,2],description:'Replace a Card Reward\nOption With a Colorless One'},
         {name:'Bowser Phone',internal:'Heal Anytime',id:505,rarity:-1,list:0,mtg:0,world:[0,2],description:'Click to Use the Shop Food Heal Anytime'},
         {name:'Immoral Elixir',internal:'Energy/Turn 6 Health',id:506,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nLose 6 Health on Turn 6'},
-        {name:'Ochre Slime',internal:'Energy/Stuck',id:507,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 1 Stuck\nInto Draw on Turn 1'},
+        {name:'Ochre Slime',internal:'Energy/Stuck',id:507,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 1 Stuck\nInto Draw on Turn 1'},
         {name:`Prince Rupert's Drop`,internal:'Safe Energy',id:508,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nUntil You Lose Health Each Combat'},
         {name:'600-Cell',internal:'Free Innate',id:509,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken,\nMake a Card Innate and Free'},
 
@@ -1851,9 +1851,9 @@ types={
         {name:'Deluxe Dice',internal:'Unknown Currency',id:696,rarity:0,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency\nWhen You Enter an Unknown'},
         {name:'Detailed Atlas',internal:'Choose Events',id:697,rarity:2,list:0,mtg:0,world:[0,2],description:'You Can Choose Events\nFrom 2 Options'},
         {name:'Managerial Statue',internal:'Premium 10',id:698,rarity:2,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 10 More'},
-        {name:'Kerosene Lamp',internal:'First Turn Charge',id:699,rarity:2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
+        {name:'Whale Oil',internal:'First Turn Charge',id:699,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
 
-        {name:'Kerosene Lamp',internal:'First Turn Charge Mana',id:700,rarity:2,list:0,mtg:2,world:[0,2],description:'Gain (E) and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
+        {name:'Whale Oil',internal:'First Turn Charge Mana',id:700,rarity:-1,list:0,mtg:2,world:[0,2],description:'Gain (E) and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
         {name:'Red Bone',internal:'Starting Low Strength',id:701,rarity:3,list:0,mtg:0,world:[0,3],description:'Gain 3 Strength on Turn 1\nIf Your HP is Below 50%'},
         {name:'Blue Bone',internal:'Starting Low Dexterity',id:702,rarity:3,list:0,mtg:0,world:[0,3],description:'Gain 3 Dexterity on Turn 1\nIf Your HP is Below 50%'},
         {name:'Lost Wisp',internal:'Power Damage All',id:703,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Play a Power,\nDeal 8 Damage to All Enemies'},
@@ -1915,6 +1915,13 @@ types={
         {name:'Abacus',internal:'Shuffle Block',id:754,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Shuffle Your Draw Pile,\nAdd 6 Block'},
         {name:'Belt Buckle',internal:'No Item 6 Block',id:755,rarity:3,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 6 Block'},
         {name:'Leafy Poultice',internal:'Transform 2 Basic',id:756,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Transform a\nStrike and a Defend'},
+        {name:'Kerosene Lamp',internal:'Charge Turn',id:757,rarity:2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy and Draw 2 Cards\nFor 1 Turn Each Combat\nFor Each Time This Relic\nis Charged at a Rest Site'},
+        {name:'Kerosene Lamp',internal:'Charge Turn Mana',id:758,rarity:2,list:0,mtg:2,world:[0,2],description:'Gain (E) and Draw 2 Cards\nFor 1 Turn Each Combat\nFor Each Time This Relic\nis Charged at a Rest Site'},
+        {name:'Expired Coupon',internal:'Energy/Return Buffer',id:759,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies That Deal Unblocked\nDamage to You Gain 1 Buffer'},
+
+        {name:'Ring of the Drake',internal:'Extended Starting Draw 2',id:760,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 2 More Cards Per Turn\nFor the First 3 Turns'},
+        {name:'Empty Cage',internal:'Remove 2',id:761,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Remove 2 Cards'},
+        {name:'Blessed Antler',internal:'Energy/Dazed',id:762,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 3 Dazeds\nInto Draw on Turn 1'},
 
         //mark mtg mark r
     ],item:[

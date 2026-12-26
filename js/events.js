@@ -12634,7 +12634,7 @@ The planet's weather is normally very mild, but it's often
 said that sometimes, it can become very poor indeed.`,
                 option:['Embrace','Collect','Channel','Hide'],
                 optionDesc:['Add Maelstrom to Deck, Lose 15 Health','Gain an Item - Permanganic Acid','Remove 2 Cards, Add Any 2 Random Cards to Deck',''],
-                link:[1,2,3],
+                link:[1,2,3,4],
             },{
                 desc:
 `You allow the wind to surround you, absorbing its strength.

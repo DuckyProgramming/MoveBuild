@@ -59,7 +59,7 @@ class tile{
             this.combatant=this.battle.combatantManager.getCombatantIndex(this.tilePosition.x,this.tilePosition.y)
             switch(this.type[a]){
                 case 1:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             //this.battle.combatantManager.combatants[this.combatant].takeDamage(5,-1,0)
                             this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
@@ -67,7 +67,7 @@ class tile{
                     }
                 break
                 case 2:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(33)){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             this.battle.combatantManager.areaAbstract(0,[10,-1,0],this.tilePosition,[0],[0,1],false,0)
                             this.battle.particleManager.particles.push(new particle(this.layer,this.position.x,this.position.y,2,[20]))
@@ -110,7 +110,7 @@ class tile{
                     }
                 break
                 case 7:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             if(this.battle.combatantManager.combatants[this.combatant].team>0&&!this.battle.combatantManager.combatants[a].construct&&!this.battle.combatantManager.combatants[a].support&&this.battle.combatantManager.combatants[this.combatant].id<this.battle.players&&!this.battle.modded(136)){
                                 this.battle.addCurrency(10,this.battle.combatantManager.combatants[this.combatant].id)
@@ -158,7 +158,7 @@ class tile{
                     }
                 break
                 case 12:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             this.battle.combatantManager.combatants[this.combatant].takeDamage(25,-1,0)
                         }
@@ -253,7 +253,7 @@ class tile{
                     }
                 break
                 case 27:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             if(this.battle.combatantManager.combatants[this.combatant].team!=0){
                                 this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1)
@@ -282,7 +282,7 @@ class tile{
                     }
                 break
                 case 30:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spec.includes(3)){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             //this.battle.combatantManager.combatants[this.combatant].takeDamage(5,-1,0)
                             //this.battle.combatantManager.combatants[this.combatant].statusEffect(`Take Per Turn`,5)

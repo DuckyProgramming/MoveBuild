@@ -11732,20 +11732,6 @@ types.invalid=[
             ],
         },
     },{
-        name:'Poke',rarity:-1,list:-8,
-        levels:[
-            {effect:[3,1],attack:496,cost:0,target:[2,1,1],spec:[],class:1},
-            {effect:[5,1],attack:496,cost:0,target:[2,1,1],spec:[],class:1},
-            {effect:[7,1],attack:496,cost:0,target:[2,1,1],spec:[],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3],
-            levels:[
-                {effect:[4,1],attack:496,cost:[],target:[2,1,1],spec:[],class:1},
-                {effect:[5,2],attack:496,cost:[],target:[2,1,1],spec:[],class:1},
-                {effect:[5,3],attack:496,cost:[],target:[2,1,1],spec:[],class:1},
-            ],
-        },
-    },{
         name:'Sunny\nSunlight',rarity:-1,list:-8,
         levels:[
             {effect:[6,3,4],attack:8354,cost:3,target:[0],spec:[],class:9},
@@ -13619,6 +13605,90 @@ types.invalid=[
                 {effect:[10,1,20,2,0],attack:2829,cost:[],target:[45],spec:[],class:9},
                 {effect:[15,1,30,3,0],attack:2829,cost:[],target:[45],spec:[],class:9},
                 {effect:[18,1,36,4,0],attack:2829,cost:[],target:[45],spec:[],class:9},
+            ],
+        },
+    },{
+        name:'Overflowing',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,1],attack:496,cost:1,target:[2,1,1],spec:[0,71],class:1},
+            {effect:[10,1],attack:496,cost:1,target:[2,1,1],spec:[0,71],class:1},
+            {effect:[13,1],attack:496,cost:1,target:[2,1,1],spec:[0,71],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[3,1],attack:496,cost:[3,-1],target:[2,1,1],spec:[0,71],class:1},
+                {effect:[4,2],attack:496,cost:[3,-1],target:[2,1,1],spec:[0,71],class:1},
+                {effect:[4,3],attack:496,cost:[3,-1],target:[2,1,1],spec:[0,71],class:1},
+            ],
+        },
+    },{
+        name:'Long\nSlice',rarity:-1,list:-8,
+        levels:[
+            {effect:[9],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[14],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[18],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[14],attack:1,cost:[1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[21],attack:1,cost:[1,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[25],attack:1,cost:[-1,-1],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Cardinal\nSin',rarity:-1,list:-8,
+        levels:[
+            {effect:[4,1,1],attack:7892,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[6,2,1],attack:7892,cost:1,target:[2,1,1],spec:[0],class:1},
+            {effect:[6,3,1],attack:7892,cost:1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[8,1,1],attack:7892,cost:[8,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[12,2,1],attack:7892,cost:[8,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[12,3,1],attack:7892,cost:[8,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Feeding\nFrenzy',rarity:-1,list:-8,
+        levels:[
+            {effect:[5],attack:278,cost:0,target:[0],spec:[],class:11},
+            {effect:[7],attack:278,cost:0,target:[0],spec:[],class:11},
+            {effect:[9],attack:278,cost:0,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[5],attack:278,cost:[],target:[0],spec:[],class:11},
+                {effect:[7],attack:278,cost:[],target:[0],spec:[],class:11},
+                {effect:[9],attack:278,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Last\nCall',rarity:-1,list:-8,
+        levels:[
+            {effect:[30,1],attack:12507,cost:3,target:[0],spec:[0],class:1},
+            {effect:[30,1],attack:12507,cost:3,target:[0],spec:[0,71],class:1},
+            {effect:[37,1],attack:12507,cost:3,target:[0],spec:[0,71],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[32,1],attack:12507,cost:[3,3,-1,-1,-1],target:[0],spec:[0],class:1},
+                {effect:[32,1],attack:12507,cost:[3,3,-1,-1,-1],target:[0],spec:[0,71],class:1},
+                {effect:[40,1],attack:12507,cost:[3,3,-1,-1,-1],target:[0],spec:[0,71],class:1},
+            ],
+        },
+    },{
+        name:'Pulse\nWalker',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:3,cost:1,target:[1,1,1],spec:[0],class:3},
+            {effect:[2],attack:3,cost:1,target:[1,1,2],spec:[0],class:3},
+            {effect:[3],attack:3,cost:1,target:[1,1,3],spec:[0],class:3},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[1],attack:3,cost:[1,-1],target:[1,1,1],spec:[0],class:3},
+                {effect:[2],attack:3,cost:[1,-1],target:[1,1,2],spec:[0],class:3},
+                {effect:[3],attack:3,cost:[1,-1],target:[1,1,3],spec:[0],class:3},
             ],
         },
     },

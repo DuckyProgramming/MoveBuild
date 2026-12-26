@@ -138,7 +138,7 @@ attack.prototype.update=function(){
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
         case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617: case 12619: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658:
-        case 12664:
+        case 12664: case 12673:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -752,7 +752,7 @@ attack.prototype.update=function(){
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
         case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581: case 12598: case 12623: case 12624:
-        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656: case 12669:
+        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656: case 12669: case 12672:
             //mark 4
             if(
                 this.timer==1&&(
@@ -1115,7 +1115,7 @@ attack.prototype.update=function(){
         case 11667: case 11668: case 11669: case 11670: case 11701: case 11761: case 11887: case 11908: case 11922: case 11923:
         case 11954: case 12025: case 12026: case 12027: case 12035: case 12036: case 12068: case 12273: case 12275: case 12280:
         case 12301: case 12405: case 12426: case 12427: case 12460: case 12498: case 12499: case 12556: case 12572: case 12603:
-        case 12628: case 12629: case 12651:
+        case 12628: case 12629: case 12651: case 12671:
             //mark 6
             if(
                 this.type==1322&&this.userCombatant.energyParity(this.energy)==0||
@@ -3251,7 +3251,7 @@ attack.prototype.update=function(){
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
         case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432: case 12434: case 12435: case 12448:
         case 12462: case 12473: case 12503: case 12518: case 12576: case 12592: case 12605: case 12606: case 12634: case 12638:
-        case 12665: case 12666: case 12667: case 12668:
+        case 12665: case 12666: case 12667: case 12668: case 12670:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -5324,7 +5324,7 @@ attack.prototype.update=function(){
         case 12023: case 12024: case 12062: case 12166: case 12167: case 12168: case 12169: case 12214: case 12222: case 12234:
         case 12240: case 12256: case 12257: case 12278: case 12279: case 12358: case 12359: case 12365: case 12406: case 12429:
         case 12441: case 12467: case 12475: case 12513: case 12516: case 12526: case 12542: case 12555: case 12563: case 12564:
-        case 12602: case 12611: case 12612: case 12618: case 12630:
+        case 12602: case 12611: case 12612: case 12618: case 12630: case 12674: case 12675:
             //mark 12
             if(this.type==2265&&this.userManager.exhaust.cards.length<5){
                 this.remove=true
