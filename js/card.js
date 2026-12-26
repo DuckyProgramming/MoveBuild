@@ -8300,7 +8300,7 @@ class card{
         }
         if(type==1&&!this.nonCalc){
             if(
-                userCombatant.getStatus('Free Card')>0&&this.class!=13||
+                (userCombatant.getStatus('Free Card')>0||userCombatant.getStatus('Temporary Free Card'))&&this.class!=13||
                 userCombatant.getStatus('Free 1 Cost Card')>0&&this.getCost([0])==1||
                 (userCombatant.getStatus('Free Attack')>0||userCombatant.getStatus('Cycle Attack')>0)&&this.class==1||
                 (userCombatant.getStatus('Free Defense')>0||userCombatant.getStatus('Cycle Defense')>0)&&this.class==2||
@@ -8341,7 +8341,7 @@ class card{
     }
     free(){
         let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
-        return userCombatant.getStatus('Free Card')>0&&this.class!=13||
+        return (userCombatant.getStatus('Free Card')>0||userCombatant.getStatus('Temporary Free Card')>0)&&this.class!=13||
             userCombatant.getStatus('Free 1 Cost Card')>0&&this.getCost([0])==1||
             (userCombatant.getStatus('Free Attack')>0||userCombatant.getStatus('Cycle Attack')>0)&&this.class==1||
             (userCombatant.getStatus('Free Defense')>0||userCombatant.getStatus('Cycle Defense')>0)&&this.class==2||

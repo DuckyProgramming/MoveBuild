@@ -12572,6 +12572,20 @@ types.invalid=[
             ],
         },
     },{
+        name:'Beckon',rarity:-1,list:-8,
+        levels:[
+            {effect:[6],attack:-160,cost:1,target:[0],spec:[],class:5},
+            {effect:[12],attack:-160,cost:1,target:[0],spec:[],class:5},
+            {effect:[18],attack:-160,cost:1,target:[0],spec:[],class:5},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+1],
+            levels:[
+                {effect:[6],attack:-160,cost:[-1],target:[0],spec:[],class:5},
+                {effect:[12],attack:-160,cost:[-1],target:[0],spec:[],class:5},
+                {effect:[18],attack:-160,cost:[-1],target:[0],spec:[],class:5},
+            ],
+        },
+    },{
         name:'Downriver',rarity:-1,list:-8,
         levels:[
             {effect:[2],attack:3,cost:1,target:[1,1,2],spec:[0],class:3},

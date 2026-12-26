@@ -1421,7 +1421,7 @@ types={
         {name:'Shop Relic Voucher',internal:'Shop Relic Discount',id:305,rarity:3,list:0,mtg:0,world:[0,1],description:'Shop Relics in the\nShop Cost 50% Less'},
         {name:'Broken Stapler',internal:'Energy/Staple',id:306,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nStaple the Last Card Drawn Each Turn'},
         {name:'Favored Trades',internal:'Sell Value',id:307,rarity:3,list:0,mtg:0,world:[0,2],description:'Selling Relics Gives\n50% More Currency'},
-        {name:'Seltzer',internal:'Rest 10 Turn Block',id:308,rarity:3,list:0,mtg:0,world:[0,2],description:'Gain 10 Block Each Turn For 10 Turns,\nOnly Resets After Each Rest Site'},
+        {name:'Seltzer',internal:'Rest 10 Turn Block',id:308,rarity:3,list:0,mtg:0,world:[0,2],description:'Gain 10 Block Each Turn For 10 Turns,\nRefills After Each Rest Site'},
         {name:'Flemish Parasol',internal:'Turn 2 Temporary Strength/Turn 2 Temporary Dexterity',id:309,rarity:-1,list:0,mtg:0,world:[0,3],description:'On Turn 2, Gain 5 Temporary Strength\nand 5 Temporary Dexterity'},
 
         {name:'Bedroll',internal:'Rest Free Card',id:310,rarity:1,list:0,mtg:0,world:[0,2],description:'Gain a Card Reward\nWhenever You Rest'},
@@ -1442,7 +1442,7 @@ types={
         {name:'Dharmatic Sutra',internal:'Click For Energy',id:324,rarity:-3,list:0,mtg:1,world:[0,3],description:'Click to Gain 2 Energy\n1 Use Per Encounter'},
         {name:'Ducky Donka Voucher',internal:'Rest 2 Max HP',id:325,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Rest Site'},
         {name:'Ducky McDuff Voucher',internal:'Shop 2 Max HP',id:326,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Max HP When\nEntering a Shop'},
-        {name:'Bottled Firefly',internal:'6 Card 3 Damage All',id:327,rarity:-3,list:0,mtg:0,world:[0,3],description:'Deal 3 Damage to All Enemies\nAfter Playing 6 Cards,\nTriggers Once Per Turn'},
+        {name:'Bottled Firefly',internal:'6 Card 3 Damage All',id:327,rarity:-3,list:0,mtg:0,world:[0,3],description:'Deal 3 Damage to All Enemies\nAfter Playing the 6th Card Each Turn'},
         {name:'Death Butterflies',internal:'First Enemy Mortal',id:328,rarity:-3,list:0,mtg:0,world:[0,3],description:'The First Enemy\nYou Attack Each Combat\nGains 3 Mortal'},
         {name:'Postblade',internal:'First Enemy Remove Block',id:329,rarity:-1,list:0,mtg:0,world:[0,3],description:'The First Enemy With Block\nYou Attack Each Combat\nLoses All Block'},
 
@@ -1938,6 +1938,16 @@ types={
         {name:'Dragon Eye',internal:'Click For Turn',id:775,rarity:-1,list:0,mtg:0,world:[0,3],description:'Click to Take Another Turn\n1 Use Per Encounter'},
         {name:'Flesh Growth',internal:'Energy/Starting 2',id:776,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nLose 1 Energy on Turns 1 and 2'},
         {name:'Legion Hand',internal:'3 Turn Double Damage',id:777,rarity:-1,list:0,mtg:1,world:[0,3],description:'Every 3 Turns,\nNext Attack Deals Double Damage'},
+        {name:'Burning Cocoa',internal:'First Turn 4 Energy',id:778,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy\non Turn 1'},
+        {name:'Destructive Soup',internal:'Shiny Free Strikes',id:779,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, All Strikes\nBecome Free and Shiny'},
+
+        {name:'Toasty Mittens',internal:'Turn Strength/Turn Exhaust',id:780,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every Turn, Exhaust 1 Card\nand Gain 1 Strength'},
+        {name:'Big Hug',internal:'Remove 4/Hurt',id:781,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Remove 4 Cards\nWhen You Shuffle Your Draw Pile,\nShuffle a Hurt into Draw Pile'},
+        {name:'Golden Seal',internal:'Buy Energy',id:782,rarity:-1,list:0,mtg:1,world:[0,2],description:'Each Turn,\nSpend 5 Currency to Gain 1 Energy'},
+        {name:'Pumpkin Candle',internal:'Stored Energy',id:783,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy Each Turn For 5 Combats\nRefills After Each Rest Site'},
+        {name:'Diamond Diadem',internal:'Starting Block and Retain',id:784,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 20 Block on Turn 1 and\nRetain Block For 1 Turn'},
+        {name:'Brilliant Scarf',internal:'6th Card Free',id:785,rarity:-1,list:0,mtg:1,world:[0,3],description:'The 6th Card You Play\nEach Turn is Free'},
+        {name:'Delicate Frond',internal:'Endless Items',id:786,rarity:-1,list:0,mtg:1,world:[0,3],description:'Each Combat, Fill All Item Slots'},
 
         //mark mtg mark r
     ],item:[

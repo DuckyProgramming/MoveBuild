@@ -12818,6 +12818,17 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.ellipse(0,0,12,12)
             layer.line(-3*constants.sqrt2,3*constants.sqrt2,3*constants.sqrt2,-3*constants.sqrt2)
         break
+        case 1151:
+            layer.fill(150,fade)
+            layer.rect(0,0,7.5,10,2)
+            layer.rect(-6,0,3,3)
+            if(variants.mtg){
+                displayMtgManaSymbol(layer,0,0,0,0,0.3,fade,-1,[])
+            }else{
+                layer.fill(200,255,255,fade)
+                layer.quad(-3.2,0,0,-4,3.2,0,0,4)
+            }
+        break
 
     }
     //mark s

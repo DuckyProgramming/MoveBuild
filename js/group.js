@@ -3391,6 +3391,12 @@ class group{
                         return
                     }
                 break
+                case 95:
+                    if(this.cards[a].getBasic(args[0])){
+                        this.cards[a].setCost(2,[args[1]])
+                        this.cards[a].edition=args[2]
+                    }
+                break
                 //mark allargs
             }
         }
@@ -5918,6 +5924,8 @@ class group{
                     userCombatant.status.main[findList('Free Skill',userCombatant.status.name)]--
                 }else if(calculatoryCost==1&&userCombatant.getStatus('Free 1 Cost Card')>0){
                     userCombatant.status.main[findList('Free 1 Cost Card',userCombatant.status.name)]--
+                }else if(calculatoryCost!=0&&cardClass!=13&&userCombatant.getStatus('Temporary Free Card')>0){
+                    userCombatant.status.main[findList('Temporary Free Card',userCombatant.status.name)]--
                 }else if(calculatoryCost!=0&&cardClass!=13&&userCombatant.getStatus('Free Card')>0){
                     userCombatant.status.main[findList('Free Card',userCombatant.status.name)]--
                 }else if(calculatoryCost!=0&&spec.includes(11)){

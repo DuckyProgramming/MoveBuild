@@ -5875,6 +5875,77 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('3',7,1)
                 break
+                case 'First Turn 4 Energy':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Shiny Free Strikes':
+                    displaySymbol(this.layer,0,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,0,0,82,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,18,0,1.2,this.fade)
+                break
+                case 'Turn Strength/Turn Exhaust':
+                    displaySymbol(this.layer,-8,0,11,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,54,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.text('1',8,0)
+                break
+                case 'Remove 4/Hurt':
+                    displaySymbol(this.layer,-9,0,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,-9,0,16,0,0.7,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,51,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-9,0)
+                break
+                case 'Buy Energy':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,28,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('-5',9,0)
+                break
+                case 'Stored Energy':
+                    displaySymbol(this.layer,7,0,9,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,-9,-4,3,0,0.4,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',7,0)
+                    this.layer.text('5',-9,10)
+                break
+                case 'Starting Block and Retain':
+                    displaySymbol(this.layer,-8,0,74,0,0.9,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('20',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case '6th Card Free':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,62,0,1.5,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                    this.layer.text('1',9,0)
+                break
+                case 'Endless Items':
+                    displaySymbol(this.layer,-9,0,30,0,0.6,this.fade)
+                    displaySymbol(this.layer,-9,0,64,0,0.36,this.fade)
+                    displaySymbol(this.layer,7,-4,3,0,0.4,this.fade)
+                    displaySymbol(this.layer,7,9,4,0,0.6,this.fade)
+                break
 
                 //mark p
             }
@@ -5963,7 +6034,7 @@ class relic{
                     case 'Rest 10 Turn Block':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
-                        this.layer.text(`${10-detail}/10`,0,-16)
+                        this.layer.text(`${constrain(10-detail,0,10)}/10`,0,-16)
                     break
                     case '6 Turn Turn': case '6 Turn Control': case '6 Turn Intangible': case '6 Turn Energy': case '6 Turn Mana': case '6 Turn Draw': case '6 Turn Draw 3':
                         this.layer.fill(0,this.fade)
@@ -6024,6 +6095,11 @@ class relic{
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(detail,0,-16)
+                    break
+                    case 'Stored Energy':
+                        this.layer.fill(0,this.fade)
+                        this.layer.textSize(6)
+                        this.layer.text(`${constrain(5-detail,0,5)}/5`,0,-16)
                     break
                 }
             }

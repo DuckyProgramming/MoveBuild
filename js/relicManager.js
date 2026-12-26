@@ -114,7 +114,7 @@ class relicManager{
                 case 569: case 625: case 626: case 634: case 638: case 639: case 645: case 646: case 647: case 648:
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
                 case 712: case 713: case 714: case 716: case 717: case 718: case 724: case 730: case 734: case 736:
-                case 741: case 742: case 751: case 753: case 757: case 758: case 775: case 777:
+                case 741: case 742: case 751: case 753: case 757: case 758: case 775: case 777: case 783:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -1000,7 +1000,7 @@ class relicManager{
                 this.battle.overlayManager.overlays[197][player].active=true
                 this.battle.overlayManager.overlays[197][player].activate([0,0])
             break
-            case 612:
+            case 612: case 781:
                 this.battle.overlayManager.overlays[15][player].active=true
                 this.battle.overlayManager.overlays[15][player].activate([])
                 this.battle.overlayManager.overlays[15][player].args[1]=4
@@ -1118,6 +1118,9 @@ class relicManager{
                 for(let a=0,la=6;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,2,[0])
                 }
+            break
+            case 779:
+                this.battle.cardManagers[player].deck.allEffectArgs(95,[1,0,1])
             break
 
             //mark a
@@ -1608,7 +1611,7 @@ class relicManager{
             case 610:
                 this.battle.cardManagers[player].deck.unDoubleEffect(1)
             break
-            case 621:
+            case 612: case 781:
                 for(let a=0,la=4;a<la;a++){
                     this.battle.cardManagers[player].deck.unRemove()
                 }
@@ -1717,6 +1720,9 @@ class relicManager{
                 for(let a=0,la=6;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,3,[0])
                 }
+            break
+            case 779:
+                this.battle.cardManagers[player].deck.allEffectArgs(95,[1,1,0])
             break
 
             //mark l
@@ -2031,6 +2037,15 @@ class relicManager{
                             }
                             if(this.active[766][a+1]>0&&(args[1]==1||args[1]==2)){
                                 this.getPlayer(a).statusEffect('Strength',2*this.active[766][a+1])
+                            }
+                            if(this.active[784][a+1]>0){
+                                this.getPlayer(a).addBlock(20*this.active[784][a+1])
+                                this.getPlayer(a).statusEffect('Retain Block',this.active[784][a+1])
+                            }
+                            if(this.active[786][a+1]>0){
+                                for(let b=0,lb=this.battle.itemManager.items[a].length;b<lb;b++){
+                                    this.battle.itemManager.addRandomItem(a)
+                                }
                             }
                         }
                         if(this.active[96][0]>0&&args[1]==1){
@@ -2375,6 +2390,9 @@ class relicManager{
                     if(this.active[755][a+1]>0&&this.battle.itemManager.total[a]==0){
                         this.getPlayer(a).addBlock(this.active[755][a+1]*6)
                     }
+                    if(this.active[780][a+1]>0){
+                        this.getPlayer(a).statusEffect('Strength',this.active[780][a+1])
+                    }
                 }
                 if(this.active[450][a+1]>0){
                     if(args[0]>1&&this.detail[450][a]==0){
@@ -2433,6 +2451,9 @@ class relicManager{
                         for(let b=0,lb=this.active[737][a+1];b<lb;b++){
                             this.battle.cardManagers[a].randomEffect(0,2,[0])
                         }
+                    }
+                    if(this.active[783][a+1]>0&&this.detail[783][a]<5){
+                        this.detail[783][a]++
                     }
                     if(this.battle.modded(224)){
                         this.getPlayer(a).loseMaxHP(1)
@@ -2712,6 +2733,9 @@ class relicManager{
                         }
                         if(this.active[776][args[1]+1]>0){
                             this.battle.loseEnergy(this.active[776][args[1]+1],args[1])
+                        }
+                        if(this.active[778][args[1]+1]>0){
+                            this.battle.addSpecificEnergy(this.active[778][args[1]+1]*4,args[1],6)
                         }
                         if(this.battle.modded(62)){
                             for(let a=0,la=3;a<la;a++){
@@ -3116,6 +3140,16 @@ class relicManager{
                         this.getPlayer(args[1]).statusEffect('Double Damage',this.active[777][a+1])
                     }
                 }
+                if(this.active[780][args[1]+1]>0){
+                    this.battle.cardManagers[args[1]].hand.exhaust(this.active[780][args[1]+1])
+                }
+                if(this.active[782][args[1]+1]>0&&this.battle.getCurrency(args[1])>=5*this.active[782][args[1]+1]){
+                    this.battle.addSpecificEnergy(this.active[782][args[1]+1],args[1],6)
+                    this.battle.loseCurrency(5*this.active[782][args[1]+1],args[1])
+                }
+                if(this.active[783][args[1]+1]>0&&this.detail[783][args[1]]<5){
+                    this.battle.addSpecificEnergy(this.active[783][args[1]+1],args[1],6)
+                }
                 if(this.battle.modded(143)){
                     this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)
                 }
@@ -3359,6 +3393,9 @@ class relicManager{
                 }
                 if(this.active[752][args[1]+1]>0&&args[2].getCost(0)>=3){
                     this.battle.addEnergy(this.active[752][args[1]+1],args[1])
+                }
+                if(this.active[785][args[1]+1]>0&&args[3][0]==5){
+                    pl.statusEffect('Temporary Free Card',this.active[785][args[1]+1])
                 }
                 switch(args[0]){
                     case 1:
@@ -3858,6 +3895,9 @@ class relicManager{
                             if(this.active[690][a+1]>0){
                                 this.getPlayer(a).gainMaxHP(this.active[690][a+1])
                             }
+                            if(this.active[783][a+1]>0&&this.detail[783][a]>0){
+                                this.detail[783][a]=0
+                            }
                             if(this.battle.modded(183)){
                                 this.getPlayer(a).loseHealth(10)
                             }
@@ -4168,13 +4208,18 @@ class relicManager{
                         this.battle.cardManagers[args[1]].hand.add(findName('Miracle',types.card),0,0)
                     }
                 }
-                if(this.active[480][args[1]+1]>0){
+                if(this.active[480][args[1]+1]>0&&args[0]==1){
                     this.battle.combatantManager.randomEnemyEffect(3,[5*this.active[480][args[1]+1],this.getPlayer(args[1]).id])
                 }
-                if(this.active[754][args[1]+1]>0){
+                if(this.active[754][args[1]+1]>0&&args[0]==1){
                     this.getPlayer(args[1]).addBlock(6*this.active[754][args[1]+1])
                 }
-                if(game.ascend>=24){
+                if(this.active[781][args[1]+1]>0&&args[0]==1){
+                    for(let a=0,la=this.active[781][args[1]+1];a<la;a++){
+                        this.battle.dropDrawShuffle(floor(random(0,this.battle.players)),findName('Hurt',types.card),0,constants.playerNumber+1)
+                    }
+                }
+                if(game.ascend>=24&&args[0]==1){
                     this.battle.cardManagers[args[1]].fatigue(false,true)
                 }
             break
