@@ -1014,7 +1014,7 @@ class relicManager{
             case 631:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(3)
             break
-            case 661:
+            case 661: case 792:
                 this.battle.cardManagers[player].drawAmount+=2
             break
             case 699: case 757:
@@ -1121,6 +1121,19 @@ class relicManager{
             break
             case 779:
                 this.battle.cardManagers[player].deck.allEffectArgs(95,[1,0,1])
+            break
+            case 790:
+                this.battle.overlayManager.overlays[15][player].active=true
+                this.battle.overlayManager.overlays[15][player].activate([])
+                this.battle.overlayManager.overlays[15][player].args[1]=4
+                this.battle.cardManagers[player].deck.add(findName('Folly',types.card),0,constants.playerNumber+2)
+            break
+            case 793:
+                this.battle.addEnergyBase(player)
+                this.battle.cardManagers[player].deck.add(findName('Enthralled',types.card),0,constants.playerNumber+2)
+            break
+            case 794:
+                this.battle.optionManagers[player].addOption(17)
             break
 
             //mark a
@@ -1625,7 +1638,7 @@ class relicManager{
             case 631:
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(3)
             break
-            case 661:
+            case 661: case 792:
                 this.battle.cardManagers[player].drawAmount-=2
             break
             case 699: case 757:
@@ -1723,6 +1736,20 @@ class relicManager{
             break
             case 779:
                 this.battle.cardManagers[player].deck.allEffectArgs(95,[1,1,0])
+            break
+            case 790:
+                for(let a=0,la=4;a<la;a++){
+                    this.battle.cardManagers[player].deck.unRemove()
+                }
+                //this.battle.cardManagers[player].deck.removeAbstract(1,[findName('Folly',types.card)])
+                //can't remove folly lol
+            break
+            case 793:
+                this.battle.loseEnergyBase(player)
+                this.battle.cardManagers[player].deck.removeAbstract(1,[findName('Enthralled',types.card)])
+            break
+            case 794:
+                this.battle.optionManagers[player].removeOption(17)
             break
 
             //mark l
@@ -2455,6 +2482,9 @@ class relicManager{
                     if(this.active[783][a+1]>0&&this.detail[783][a]<5){
                         this.detail[783][a]++
                     }
+                    if(this.active[787][a+1]>0){
+                        this.getPlayer(a).heal(12*this.active[787][a+1])
+                    }
                     if(this.battle.modded(224)){
                         this.getPlayer(a).loseMaxHP(1)
                     }
@@ -2736,6 +2766,13 @@ class relicManager{
                         }
                         if(this.active[778][args[1]+1]>0){
                             this.battle.addSpecificEnergy(this.active[778][args[1]+1]*4,args[1],6)
+                        }
+                        if(this.active[789][args[1]+1]>0){
+                            this.battle.cardManagers[args[1]].hand.duplicateSelect(this.active[789][args[1]+1])
+                        }
+                        if(this.active[795][args[1]+1]>0){
+                            this.battle.overlayManager.overlays[10][args[1]].active=true
+                            this.battle.overlayManager.overlays[10][args[1]].activate([0,[0,0],57,[5],[]])
                         }
                         if(this.battle.modded(62)){
                             for(let a=0,la=3;a<la;a++){
@@ -3149,6 +3186,13 @@ class relicManager{
                 }
                 if(this.active[783][args[1]+1]>0&&this.detail[783][args[1]]<5){
                     this.battle.addSpecificEnergy(this.active[783][args[1]+1],args[1],6)
+                }
+                if(this.active[788][args[1]+1]>0){
+                    this.battle.overlayManager.overlays[10][args[1]].active=true
+                    this.battle.overlayManager.overlays[10][args[1]].activate([0,[0,0],57,[0],[[1,1]]])
+                }
+                if(this.active[792][a+1]>0){
+                    this.getPlayer(a).statusEffect('No Draw',1)
                 }
                 if(this.battle.modded(143)){
                     this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)

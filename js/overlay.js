@@ -1705,7 +1705,7 @@ class overlay{
                                                     last(this.cards).spec.push(1)
                                                     last(this.cards).additionalSpec.push(1)
                                                 }
-                                                if(!last(this.cards).spec.includes(2)&&!last(this.cards).spec.includes(4)){
+                                                if(!args[3].includes(5)&&!last(this.cards).spec.includes(2)&&!last(this.cards).spec.includes(4)){
                                                     last(this.cards).spec.push(4)
                                                     last(this.cards).additionalSpec.push(4)
                                                 }
@@ -1736,7 +1736,7 @@ class overlay{
                                                     last(this.cards).spec.push(1)
                                                     last(this.cards).additionalSpec.push(1)
                                                 }
-                                                if(!last(this.cards).spec.includes(2)&&!last(this.cards).spec.includes(4)){
+                                                if(!args[3].includes(5)&&!last(this.cards).spec.includes(2)&&!last(this.cards).spec.includes(4)){
                                                     last(this.cards).spec.push(4)
                                                     last(this.cards).additionalSpec.push(4)
                                                 }

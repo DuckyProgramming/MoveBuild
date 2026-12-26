@@ -13705,6 +13705,20 @@ types.invalid=[
                 {effect:[3],attack:3,cost:[1,-1],target:[1,1,3],spec:[0],class:3},
             ],
         },
+    },{
+        name:'Wish',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:29,cost:0,target:[0],spec:[1],class:11},
+            {effect:[],attack:29,cost:0,target:[0],spec:[1,2],class:11},
+            {effect:[],attack:29,cost:0,target:[0],spec:[1,2,62],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[],attack:29,cost:[],target:[0],spec:[1],class:11},
+                {effect:[],attack:29,cost:[],target:[0],spec:[1,2],class:11},
+                {effect:[],attack:29,cost:[],target:[0],spec:[1,2,62],class:11},
+            ],
+        },
     },
 
     //mark er

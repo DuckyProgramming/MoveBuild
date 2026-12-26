@@ -283,6 +283,20 @@ class option{
                 this.layer.textSize(24)
                 this.layer.text('Heal Ally',0,60-this.player*120)
             break
+            case 17:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.rect(-15,0,60,30)
+                this.layer.line(-45,8,15,8)
+                this.layer.rect(30,-9,30,12)
+                this.layer.strokeWeight(5)
+                this.layer.point(-36,-6)
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(24)
+                this.layer.text('Cook',0,60-this.player*120)
+            break
         }
         this.layer.pop()
     }

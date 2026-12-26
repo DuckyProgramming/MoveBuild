@@ -1948,6 +1948,16 @@ types={
         {name:'Diamond Diadem',internal:'Starting Block and Retain',id:784,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 20 Block on Turn 1 and\nRetain Block For 1 Turn'},
         {name:'Brilliant Scarf',internal:'6th Card Free',id:785,rarity:-1,list:0,mtg:1,world:[0,3],description:'The 6th Card You Play\nEach Turn is Free'},
         {name:'Delicate Frond',internal:'Endless Items',id:786,rarity:-1,list:0,mtg:1,world:[0,3],description:'Each Combat, Fill All Item Slots'},
+        {name:'Black Blood',internal:'Quick Heal 12',id:787,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 12 HP at\nthe End of Combat'},
+        {name:'Crossbow',internal:'Turn Discover Attack',id:788,rarity:-1,list:0,mtg:0,world:[0,1],description:'Every Turn, Discover an Attack, It Costs 0'},
+        {name:'Throwing Axe',internal:'Starting Copy',id:789,rarity:-1,list:0,mtg:0,world:[0,1],description:'At the Start of Combat,\nMake 1 Copy of a Card in Hand'},
+
+        {name:'Preserved Fog',internal:'Remove 4/Folly',id:790,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Remove 4 Cards and\nAdd a Folly to Your Deck'},
+        {name:'Ultimate Voucher',internal:'Forced Buy',id:791,rarity:-1,list:0,mtg:0,world:[0,1],description:'Everything at the Shop is\nAutomatically Purchased For Free'},
+        {name:'Fiddle',internal:'Basic Draw 2/No More',id:792,rarity:-1,list:0,mtg:1,world:[0,3],description:'Draw 2 More Cards Every Turn,\nBut You Cannot Draw Additional Cards'},
+        {name:'Bloody Rose',internal:'Energy/Enthralled',id:793,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAdd an Enthralled to Deck'},
+        {name:'Meat Cleaver',internal:'Cook Rest',id:794,rarity:-1,list:0,mtg:0,world:[0,2],description:'You Can Remove 2 Cards and\nGain 5 Max Health When Resting'},
+        {name:'Choices Paradox',internal:'Starting Discover Retain',id:795,rarity:-1,list:0,mtg:0,world:[0,1],description:'On Turn 1, Discover a Card, It Retains'},
 
         //mark mtg mark r
     ],item:[

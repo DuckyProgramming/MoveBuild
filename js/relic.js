@@ -1064,8 +1064,8 @@ class relic{
                 break
                 case 'Energy/Curses':
                     displaySymbol(this.layer,-8,0,9,0,1,this.fade)
-                    displaySymbol(this.layer,8,0,8,0,0.75,this.fade)
-                    displaySymbol(this.layer,8,0,40,0,0.6,this.fade)
+                    /*displaySymbol(this.layer,8,0,8,0,0.75,this.fade)
+                    displaySymbol(this.layer,8,0,40,0,0.6,this.fade)*/
                 break
                 case 'Energy/Currency':
                     displaySymbol(this.layer,-8,0,9,0,1,this.fade)
@@ -4299,7 +4299,8 @@ class relic{
                     }else{
                         displaySymbol(this.layer,-8,0,9,0,0.6,this.fade)
                     }
-                    displaySymbol(this.layer,8,8,4,0,0.4,this.fade)
+                    //displaySymbol(this.layer,8,8,4,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('0',-8,0)
@@ -5945,6 +5946,83 @@ class relic{
                     displaySymbol(this.layer,-9,0,64,0,0.36,this.fade)
                     displaySymbol(this.layer,7,-4,3,0,0.4,this.fade)
                     displaySymbol(this.layer,7,9,4,0,0.6,this.fade)
+                break
+                case 'Quick Heal 12':
+                    displaySymbol(this.layer,-10,0,2,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-4,3,0,0.4,this.fade)
+                    displaySymbol(this.layer,7,9,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('12',-10,0)
+                break
+                case 'Turn Discover Attack':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,18,0,0.8,this.fade)
+                    if(variants.mtg){
+                        displayMtgManaSymbol(this.layer,-8,0,-1,0,0.4,this.fade,-1,[])
+                    }else{
+                        displaySymbol(this.layer,-8,0,9,0,0.6,this.fade)
+                    }
+                    displaySymbol(this.layer,8,-4,5,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,4,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('0',-8,0)
+                break
+                case 'Starting Copy':
+                    displaySymbol(this.layer,-8,0,89,0,1,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Remove 4/Folly':
+                    displaySymbol(this.layer,-9,0,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,-9,0,16,0,0.7,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,40,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-9,0)
+                break
+                case 'Forced Buy':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,1,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,0,28,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('0',8,1)
+                break
+                case 'Basic Draw 2/No More':
+                    displaySymbol(this.layer,-12,-2,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,0,-2,8,0,0.7,this.fade)
+                    displaySymbol(this.layer,12,-2,8,0,0.5,this.fade)
+                    displaySymbol(this.layer,12,-2,16,0,0.5,this.fade)
+                    displaySymbol(this.layer,0,10,4,0,0.6,this.fade)
+                break
+                case 'Energy/Enthralled':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,40,0,0.8,this.fade)
+                    displaySymbol(this.layer,9,0,9,0,0.4,this.fade)
+                break
+                case 'Cook Rest':
+                    displaySymbol(this.layer,-8,-4,10,0,0.4,this.fade)
+                    displaySymbol(this.layer,5,-4,8,0,0.4,this.fade)
+                    displaySymbol(this.layer,12,-4,8,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,-4,16,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,10,32,0,1,this.fade)
+                break
+                case 'Starting Discover Retain':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,-3,49,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,3,17,0,0.3,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
                 break
 
                 //mark p

@@ -15,6 +15,7 @@ class purchase{
         this.upSize=false
         this.costFollow=true
         this.anim={usable:1,unusable:0,afford:0}
+        this.time=0
         let roll=0
         this.formerCost=copyArray(this.cost)
         switch(this.type){
@@ -111,66 +112,69 @@ class purchase{
                 cancel=true
             }
             if(!cancel){
-                this.battle.cardManagers[purchaser].allEffectArgs(0,46,[this])
-                this.battle.loseCurrency(round(this.cost[purchaser]),purchaser)
-                this.usable=false
-                this.deSize=true
-                this.battle.relicManager.activate(13,[purchaser])
-                switch(this.type){
-                    case 1:
-                        this.battle.cardManagers[purchaser].deck.add(this.card.type,constrain(this.battle.relicManager.active[110][purchaser+1],0,types.card[this.card.type].levels.length-1),this.card.color,this.card.edition)
-                        if(this.battle.relicManager.hasRelic(118,purchaser)&&this.cost[purchaser]>0){
-                            this.battle.purchaseManager.bogo(purchaser,1)
-                        }
-                    break
-                    case 2:
-                        this.battle.overlayManager.overlays[127][purchaser].active=true
-                        this.battle.overlayManager.overlays[127][purchaser].activate()
-                        /*this.battle.overlayManager.overlays[6][purchaser].active=true
-                        this.battle.overlayManager.overlays[6][purchaser].activate()*/
-                    break
-                    case 3:
-                        this.battle.relicManager.addRelic(this.relic.type,purchaser)
-                        if(this.battle.relicManager.hasRelic(118,purchaser)&&this.cost[purchaser]>0&&this.battle.relicManager.detail[118][purchaser]==0){
-                            this.battle.purchaseManager.bogo(purchaser,3)
-                            this.battle.relicManager.detail[118][purchaser]=1
-                        }
-                    break
-                    case 4:
-                        this.battle.cardManagers[purchaser].deck.add(this.card.type,constrain(this.battle.relicManager.active[110][purchaser+1]+this.card.level,0,types.card[this.card.type].levels.length-1),this.card.color,this.card.edition)
-                        this.battle.cardManagers[purchaser].deck.removeBypassAbstract(0,[this.baseID])
-                    break
-                    case 5:
-                        this.battle.overlayManager.overlays[3][purchaser].active=true
-                        this.battle.overlayManager.overlays[3][purchaser].activate([0,3,[14,15,16,25][this.args[0]]])
-                    break
-                    case 6:
-                        this.battle.itemManager.addItem(this.item.type,purchaser)
-                        if(this.battle.relicManager.hasRelic(118,purchaser)&&this.cost[purchaser]>0&&this.battle.relicManager.detail[118][purchaser]==0){
-                            this.battle.purchaseManager.bogo(purchaser,6)
-                            this.battle.relicManager.detail[118][purchaser]=1
-                        }
-                    break
+                this.purchase(purchaser)
+            }
+        }
+    }
+    purchase(purchaser){
+        this.battle.cardManagers[purchaser].allEffectArgs(0,46,[this])
+        this.battle.loseCurrency(round(this.cost[purchaser]),purchaser)
+        this.usable=false
+        this.deSize=true
+        this.battle.relicManager.activate(13,[purchaser])
+        switch(this.type){
+            case 1:
+                this.battle.cardManagers[purchaser].deck.add(this.card.type,constrain(this.battle.relicManager.active[110][purchaser+1],0,types.card[this.card.type].levels.length-1),this.card.color,this.card.edition)
+                if(this.battle.relicManager.hasRelic(118,purchaser)&&this.cost[purchaser]>0){
+                    this.battle.purchaseManager.bogo(purchaser,1)
                 }
-                if(this.battle.relicManager.hasRelic(583,purchaser)){
-                    switch(this.tag){
-                        case 3:
-                            this.battle.purchaseManager.bogoTag(purchaser,1)
-                        break
-                        case 6:
-                            this.battle.purchaseManager.bogoTag(purchaser,4)
-                        break
-                        case 9:
-                            this.battle.purchaseManager.bogoTag(purchaser,7)
-                        break
-                        case 16:
-                            this.battle.purchaseManager.bogoTag(purchaser,14)
-                        break
-                        case 22:
-                            this.battle.purchaseManager.bogoTag(purchaser,20)
-                        break
-                    }
+            break
+            case 2:
+                this.battle.overlayManager.overlays[127][purchaser].active=true
+                this.battle.overlayManager.overlays[127][purchaser].activate()
+                /*this.battle.overlayManager.overlays[6][purchaser].active=true
+                this.battle.overlayManager.overlays[6][purchaser].activate()*/
+            break
+            case 3:
+                this.battle.relicManager.addRelic(this.relic.type,purchaser)
+                if(this.battle.relicManager.hasRelic(118,purchaser)&&this.cost[purchaser]>0&&this.battle.relicManager.detail[118][purchaser]==0){
+                    this.battle.purchaseManager.bogo(purchaser,3)
+                    this.battle.relicManager.detail[118][purchaser]=1
                 }
+            break
+            case 4:
+                this.battle.cardManagers[purchaser].deck.add(this.card.type,constrain(this.battle.relicManager.active[110][purchaser+1]+this.card.level,0,types.card[this.card.type].levels.length-1),this.card.color,this.card.edition)
+                this.battle.cardManagers[purchaser].deck.removeBypassAbstract(0,[this.baseID])
+            break
+            case 5:
+                this.battle.overlayManager.overlays[3][purchaser].active=true
+                this.battle.overlayManager.overlays[3][purchaser].activate([0,3,[14,15,16,25][this.args[0]]])
+            break
+            case 6:
+                this.battle.itemManager.addItem(this.item.type,purchaser)
+                if(this.battle.relicManager.hasRelic(118,purchaser)&&this.cost[purchaser]>0&&this.battle.relicManager.detail[118][purchaser]==0){
+                    this.battle.purchaseManager.bogo(purchaser,6)
+                    this.battle.relicManager.detail[118][purchaser]=1
+                }
+            break
+        }
+        if(this.battle.relicManager.hasRelic(583,purchaser)){
+            switch(this.tag){
+                case 3:
+                    this.battle.purchaseManager.bogoTag(purchaser,1)
+                break
+                case 6:
+                    this.battle.purchaseManager.bogoTag(purchaser,4)
+                break
+                case 9:
+                    this.battle.purchaseManager.bogoTag(purchaser,7)
+                break
+                case 16:
+                    this.battle.purchaseManager.bogoTag(purchaser,14)
+                break
+                case 22:
+                    this.battle.purchaseManager.bogoTag(purchaser,20)
+                break
             }
         }
     }
@@ -593,6 +597,7 @@ class purchase{
         }
     }
     update(){
+        this.time++
         if(this.deSize&&this.size>0||!this.upSize&&this.size>1){
             this.size=round(this.size*5-1)/5
         }else if(!this.deSize&&(this.size<1||this.upSize&&this.size<1.5)){
@@ -637,6 +642,14 @@ class purchase{
             case 6:
                 this.item.update(true,0,this.usable?{rel:{x:inputs.rel.x-this.position.x,y:inputs.rel.y-this.position.y}}:{rel:{x:-100,y:-100}},false)
             break
+        }
+        if(this.time>30){
+            for(let a=0,la=this.battle.players;a<la;a++){
+                if(this.battle.relicManager.hasRelic(791,a)&&this.usable&&(this.player==a||this.player==-1)){
+                    this.cost=this.cost.map(a=>0)
+                    this.purchase(a)
+                }
+            }
         }
     }
     onClick(){
