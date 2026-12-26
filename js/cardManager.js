@@ -331,6 +331,12 @@ class cardManager{
             }
         }
     }
+    getListing(type){
+        switch(type){
+            case 0:
+                return variants.ultraprism?copyArrayStack(this.listing.all):variants.prism?copyArrayStack(this.listing.allPlayerCard):variants.mtg?copyArrayStack(this.listing.mtg[0]):variants.junk?quadroArray(copyArray(this.listing.junk[constants.playerNumber+1])):copyArrayStack(this.listing.card[this.battle.player[this.player]])
+        }
+    }
     initialDeck(){
         this.deck.initialCards(this.battle.deck[this.player],this.battle.player[this.player])
         if(variants.inventor){

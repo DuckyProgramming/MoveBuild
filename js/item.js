@@ -1356,6 +1356,13 @@ class item{
                 case 'Divinity':
                     displaySymbol(this.layer,0,0,207,0,2,this.fade)
                 break
+                case '2 Relic Voucher':
+                    displaySymbol(this.layer,-10,0,1,0,0.5,this.fade)
+                    displaySymbol(this.layer,8,0,35,0,0.25,this.fade)
+                    this.layer.fill(0)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-10,0)
+                break
 
                 //mark b
 
@@ -1648,6 +1655,11 @@ class item{
                 break
                 case 'Bonus Money':
                     displaySymbol(this.layer,0,0,208,0,1,this.fade)
+                break
+                case 'Polychrome Rewards':
+                    displaySymbol(this.layer,-12,0,80,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,0,80,0,0.8,this.fade)
+                    displaySymbol(this.layer,12,0,80,0,0.8,this.fade)
                 break
 
                 //mark p

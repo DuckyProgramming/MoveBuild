@@ -996,6 +996,9 @@ class itemManager{
             case 177:
                 userCombatant.enterStance(5)
             break
+            case 179:
+                this.battle.overlayManager.overlays[3][player].editionKey=4
+            break
 
             //mark p
 
@@ -1246,6 +1249,13 @@ class itemManager{
                 case 2:
                     switch(types.item[this.items[player][a].type].id){
                         case 68:
+                            reward.push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
+                            this.items[player][a].type=1
+                            this.items[player][a].refresh()
+                            this.total[player]--
+                        break
+                        case 178:
+                            reward.push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             reward.push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
                             this.items[player][a].type=1
                             this.items[player][a].refresh()

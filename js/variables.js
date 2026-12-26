@@ -1156,7 +1156,7 @@ types={
         {name:'Orchid',internal:'12 Attack Energy',id:64,rarity:0,list:0,mtg:1,world:[0,3],description:'Every 12 Attacks Played,\nGain 1 Energy'},
         {name:'Cheese Sauce',internal:'Better Rest Heal',id:65,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 10 More\nHealth When Resting'},
         {name:'Poisoned Potato',internal:'Cancel Curse',id:66,rarity:0,list:0,mtg:0,world:[0,2],description:'Remove the Next\nCurse Added'},
-        {name:'Recursive Pouch',internal:'Large Bag',id:67,rarity:0,list:0,mtg:0,world:[0,2],description:'When Taken,\nAdd 2 Item Slots'},
+        {name:'Recursive Pouch',internal:'2 Item Slots',id:67,rarity:0,list:0,mtg:0,world:[0,2],description:'When Taken,\nGain 2 Item Slots'},
         {name:'Orichalcum',internal:'Base Block',id:68,rarity:0,list:0,mtg:0,world:[0,3],description:'If You End Your Turn\nWith No Block, Add 6 Block'},
         {name:'Wire Cutter',internal:'Block Damage',id:69,rarity:0,list:0,mtg:0,world:[0,3],description:'Deal 4 More Damage\nto Enemies With Block'},
 
@@ -1230,7 +1230,7 @@ types={
         {name:'Concave Star',internal:'Energy/Card Choice',id:131,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Have 1\nLess Card to Choose From'},
         {name:'Coffee Filter',internal:'Energy/Rest Heal',id:132,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nCannot Heal at Rest'},
         {name:'Diffused Anvil',internal:'Energy/Rest Upgrade',id:133,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nCannot Upgrade at Rest'},
-        {name:'Darkstone',internal:'Energy/Curses',id:134,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAdd 2 Curses to Deck'},
+        {name:'Darkstone',internal:'Energy/Curses',id:134,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAdd 2 Random Curses to Deck'},
         {name:'Bilingual Print',internal:'Energy/Currency',id:135,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nGain 50% Less Currency'},
         {name:'Red-Tinted Glasses',internal:'Energy/Intent',id:136,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nCannot See Enemy Intent Values'},
         {name:`Philosopher's Stone`,internal:'Energy/Strength',id:137,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Start Combat With 2 Strength'},
@@ -1922,6 +1922,22 @@ types={
         {name:'Ring of the Drake',internal:'Extended Starting Draw 2',id:760,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 2 More Cards Per Turn\nFor the First 3 Turns'},
         {name:'Empty Cage',internal:'Remove 2',id:761,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Remove 2 Cards'},
         {name:'Blessed Antler',internal:'Energy/Dazed',id:762,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 3 Dazeds\nInto Draw on Turn 1'},
+        {name:'Royal Stamp',internal:'Innate Retain Card',id:763,rarity:-1,list:0,mtg:0,world:[1,3],description:'When Taken, Make a Card\nInnate and Retain'},
+        {name:'Wing Charm',internal:'Negative Rewards',id:764,rarity:-1,list:0,mtg:0,world:[1,3],description:'Every Card Reward\nOffers a Negative Option'},
+        {name:'Cauldron',internal:'Random Items',id:765,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Fill All Item Slots'},
+        {name:'Sling of Courage',internal:'Difficulty Strength',id:766,rarity:-1,list:0,mtg:0,world:[0,2],description:'At the Start of Elite and Boss Combats,\nGain 2 Strength'},
+        {name:'Arcane Scroll',internal:'Random Rare Card',id:767,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Add a Random\nRare Card to Deck'},
+        {name:'Golden Pearl',internal:'300 Currency',id:768,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken,\nGain 300 Currency'},
+        {name:'Cursed Pearl',internal:'600 Cursed Currency',id:769,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Gain 600 Currency\nand Add a Random Curse to Deck'},
+
+        {name:'Large Capsule',internal:'2 Relics/Basics',id:770,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Gain 2 Relics and\nAdd a Strike and Defend to Deck'},
+        {name:'Whale Bones',internal:'2 Relics/Curse',id:771,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Gain 2 Relics and\nAdd a Random Curse to Deck'},
+        {name:'Old Leaf',internal:'Upgrade 2 Basic',id:772,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Upgrade a\nStrike and a Defend'},
+        {name:'Alchemical Coffer',internal:'4 Filled Item Slots',id:773,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Gain 4 Item\nSlots With Random Items'},
+        {name:'Sandcastle',internal:'Upgrade Random Cards',id:774,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Upgrade\n6 Random Cards'},
+        {name:'Dragon Eye',internal:'Click For Turn',id:775,rarity:-1,list:0,mtg:0,world:[0,3],description:'Click to Take Another Turn\n1 Use Per Encounter'},
+        {name:'Flesh Growth',internal:'Energy/Starting 2',id:776,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nLose 1 Energy on Turns 1 and 2'},
+        {name:'Legion Hand',internal:'3 Turn Double Damage',id:777,rarity:-1,list:0,mtg:1,world:[0,3],description:'Every 3 Turns,\nNext Attack Deals Double Damage'},
 
         //mark mtg mark r
     ],item:[
@@ -2121,6 +2137,8 @@ types={
         {name:`Soldier's Soup`,internal:'Strength Per Attack',id:175,rarity:-2,list:-1,menu:false,temp:false,mtg:0,description:'Gain 1 Strength Per Attack in Your Hand'},
         {name:'Tree Sapling',internal:'4 Strength in 3 Turns/4 Dexterity in 3 Turns',id:176,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'In 3 Turns, Gain 4 Strength\nand 4 Dexterity'},
         {name:'Ambrosia',internal:'Divinity',id:177,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Enter Divinity'},
+        {name:'Lava Rock',internal:'2 Relic Voucher',id:178,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 2 Relics and Destroys itself\nAfter a Completed Boss Combat'},
+        {name:'Silken Tress',internal:'Polychrome Rewards',id:179,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'The Next Card Reward is Polychrome'},
 
         //mark n
 
@@ -9498,7 +9516,8 @@ If evoked on yourself, take 4 damage. Otherwise, cannot harm yourself.`,
 `On evoke, draw 2 cards.
 Unaffected by focus.`,
         },{name:'Dark Orb',mtg:1,basic:false,desc:
-`On evoke, applies 2 Mortal.`,
+//`On evoke, applies 2 Mortal.`,
+`On evoke, applies 4 Mortal.`,
         },{name:'Flame Orb',mtg:0,basic:false,desc:
 `On evoke, applies 3 Burn.
 Unaffected by focus.`,

@@ -1211,6 +1211,18 @@ class group{
                     case 1:
                         this.cards[a]=this.battle.cardManagers[this.player].transformCard(this.cards[a])
                         return this.cards[a]
+                    case 2:
+                        if(this.cards[a].level==0){
+                            this.cards[a]=upgradeCard(this.cards[a])
+                            return this.cards[a]
+                        }
+                    break
+                    case 3:
+                        if(this.cards[a].level>0){
+                            this.cards[a]=unupgradeCard(this.cards[a])
+                            return this.cards[a]
+                        }
+                    break
                 }
             }
         }
@@ -3371,6 +3383,12 @@ class group{
                     if(this.cards[a].getBasic(-1)&&!this.cards[a].spec.includes(args[0])){
                         this.cards[a].spec.push(args[0])
                         this.cards[a].additionalSpec.push(args[0])
+                    }
+                break
+                case 94:
+                    if(this.cards[a].rarity==args[0]){
+                        this.remove(a)
+                        return
                     }
                 break
                 //mark allargs
@@ -5686,7 +5704,8 @@ class group{
                     type==6&&args[0].includes(this.cards[a].class)||
                     type==7&&this.cards[a].getBasicMultiple(args[0])||
                     type==8&&args[0]==this.cards[a].rarity&&args[1]==this.cards[a].level||
-                    type==9&&args[0]==this.cards[a].id
+                    type==9&&args[0]==this.cards[a].id||
+                    type==10&&this.cards[a].getBasic(args[0])
                 )&&this.removable(a)
             ){
                 if(this.id==0&&type!=9){
@@ -5699,7 +5718,7 @@ class group{
                     a--
                     la--
                 }
-                if(type==1||type==2||type==3||type==4||type==5){
+                if(type==1||type==2||type==3||type==4||type==5||type==10){
                     a=la
                 }
             }
@@ -5749,6 +5768,18 @@ class group{
             if(this.cards[a].additionalSpec.includes(3)&&(cardClass==-1||this.cards[a].class==cardClass)){
                 this.cards[a].spec.splice(this.cards[a].spec.indexOf(3),1)
                 this.cards[a].additionalSpec.splice(this.cards[a].additionalSpec.indexOf(3),1)
+            }
+        }
+    }
+    unInnateRetain(cardClass){
+        for(let a=0,la=this.cards.length;a<la;a++){
+            if(this.cards[a].additionalSpec.includes(3)&&(cardClass==-1||this.cards[a].class==cardClass)){
+                this.cards[a].spec.splice(this.cards[a].spec.indexOf(3),1)
+                this.cards[a].additionalSpec.splice(this.cards[a].additionalSpec.indexOf(3),1)
+                if(this.cards[a].additionalSpec.includes(2)){
+                    this.cards[a].spec.splice(this.cards[a].spec.indexOf(2),1)
+                    this.cards[a].additionalSpec.splice(this.cards[a].additionalSpec.indexOf(2),1)
+                }
             }
         }
     }

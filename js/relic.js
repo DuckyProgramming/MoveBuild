@@ -574,7 +574,8 @@ class relic{
                     displaySymbol(this.layer,0,0,40,0,1,this.fade)
                     displaySymbol(this.layer,0,0,16,0,1.2,this.fade)
                 break
-                case 'Large Bag':
+                //case 'Large Bag':
+                case '2 Item Slots':
                     displaySymbol(this.layer,-8,0,30,0,0.6,this.fade)
                     displaySymbol(this.layer,8,0,30,0,0.6,this.fade)
                 break
@@ -1423,8 +1424,9 @@ class relic{
                     this.layer.text('1',0,0)
                 break
                 case 'Go Into Debt':
-                    displaySymbol(this.layer,0,0,40,0,3,this.fade)
-                    displaySymbol(this.layer,0,0,28,0,1.2,this.fade)
+                    //displaySymbol(this.layer,0,0,40,0,3,this.fade)
+                    displaySymbol(this.layer,0,0,28,0,1,this.fade)
+                    //displaySymbol(this.layer,0,0,28,0,1.2,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('-200',0,0)
@@ -1793,9 +1795,10 @@ class relic{
                 break
                 case 'Sell Relic':
                     displaySymbol(this.layer,0,0,1,0,1,this.fade)
-                    this.layer.fill(0,this.fade)
+                    displaySymbol(this.layer,0,0,17,0,0.4,this.fade)
+                    /*this.layer.fill(0,this.fade)
                     this.layer.textSize(15)
-                    this.layer.text('+',0,1)
+                    this.layer.text('+',0,1)*/
                 break
                 case 'Starting Draw Retain':
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
@@ -5019,14 +5022,11 @@ class relic{
                     this.layer.text('1',9,0)
                 break
                 case 'Boss Strength':
-                    displaySymbol(this.layer,-8,0,35,0,0.25,this.fade)
-                    displaySymbol(this.layer,-8,0,11,0,0.5,this.fade)
-                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,35,0,0.2,this.fade)
+                    displaySymbol(this.layer,8,0,11,0,1,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
-                    this.layer.text('2',-8,0)
-                    this.layer.textSize(15)
-                    this.layer.text('1',8,-3)
+                    this.layer.text('2',8,0)
                 break
                 case '6 Turn Draw 3':
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
@@ -5764,6 +5764,117 @@ class relic{
                     displaySymbol(this.layer,9,0,8,0,0.9,this.fade)
                     displaySymbol(this.layer,9,0,51,0,0.9,this.fade)
                 break
+                case 'Innate Retain Card':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,49,0,1.2,this.fade)
+                    displaySymbol(this.layer,0,0,58,1.5,this.fade)
+                break
+                case 'Negative Rewards':
+                    displaySymbol(this.layer,-12,0,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,0,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,12,0,81,0,0.8,this.fade)
+                break
+                case 'Random Items':
+                    displaySymbol(this.layer,-12,0,30,0,0.45,this.fade)
+                    displaySymbol(this.layer,0,0,30,0,0.45,this.fade)
+                    displaySymbol(this.layer,12,0,30,0,0.45,this.fade)
+                break
+                case 'Difficulty Strength':
+                    displaySymbol(this.layer,-8,0,35,0,0.25,this.fade)
+                    displaySymbol(this.layer,-8,0,11,0,0.5,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Random Rare Card':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,-5,17,0,0.4,this.fade)
+                    displaySymbol(this.layer,0,5,85,0,0.6,this.fade)
+                break
+                case '300 Currency':
+                    displaySymbol(this.layer,0,0,28,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('300',0,0)
+                break
+                case '600 Cursed Currency':
+                    displaySymbol(this.layer,0,0,40,0,2.5,this.fade)
+                    displaySymbol(this.layer,0,0,28,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('600',0,0)
+                break
+                case '2 Relics/Basics':
+                    displaySymbol(this.layer,-8,-4,1,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,-4,17,0,0.24,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,108,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,10)
+                break
+                case '2 Relics/Curse':
+                    displaySymbol(this.layer,-8,-4,1,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,-4,17,0,0.24,this.fade)
+                    displaySymbol(this.layer,9,0,40,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',-8,10)
+                break
+                case 'Upgrade 2 Basic':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,18,0,0.6,this.fade)
+                    displaySymbol(this.layer,-8,0,7,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,19,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,7,0,0.6,this.fade)
+                break
+                case '4 Filled Item Slots':
+                    displaySymbol(this.layer,-7,-7,30,0,0.5,this.fade)
+                    displaySymbol(this.layer,7,-7,30,0,0.5,this.fade)
+                    displaySymbol(this.layer,-7,7,30,0,0.5,this.fade)
+                    displaySymbol(this.layer,7,7,30,0,0.5,this.fade)
+                    displaySymbol(this.layer,-7,-7,64,0,0.3,this.fade)
+                    displaySymbol(this.layer,7,-7,64,0,0.3,this.fade)
+                    displaySymbol(this.layer,-7,7,64,0,0.3,this.fade)
+                    displaySymbol(this.layer,7,7,64,0,0.3,this.fade)
+                break
+                case 'Upgrade Random Cards':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,-6,7,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,6,64,0,0.3,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-7,0)
+                break
+                case 'Click For Turn':
+                    displaySymbol(this.layer,-6,0,75,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,120,0,1.2,this.fade)
+                break
+                case 'Energy/Starting 2':
+                    displaySymbol(this.layer,-9,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,8,-9,9,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,10,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('-1',8,-9)
+                    this.layer.textSize(8)
+                    this.layer.text('1-2',8,2)
+                break
+                case '3 Turn Double Damage':
+                    displaySymbol(this.layer,-8,0,39,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
 
                 //mark p
             }
@@ -5824,7 +5935,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%16}/16`,0,-16)
                     break
-                    case '3 Turn Draw': case '3 Turn Duplicate': case 'Green Mana/3 Turn Dodge': case 'Green Mana/3 Turn Strength': case '3 Turn Temporary Strength': case '3 Turn Defense Draw': case '3 Turn Counter':
+                    case '3 Turn Draw': case '3 Turn Duplicate': case 'Green Mana/3 Turn Dodge': case 'Green Mana/3 Turn Strength': case '3 Turn Temporary Strength': case '3 Turn Defense Draw': case '3 Turn Counter': case '3 Turn Double Damage':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%3+1}/3`,0,-16)
@@ -5859,7 +5970,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%6+1}/6`,0,-16)
                     break
-                    case 'Click to Swap': case 'Click to Block': case 'Click For Energy': case 'Click For Mana': case 'Click to Move':
+                    case 'Click to Swap': case 'Click to Block': case 'Click For Energy': case 'Click For Mana': case 'Click to Move': case 'Click For Turn':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${active-detail}/${active}`,0,-16)
@@ -5968,7 +6079,7 @@ class relic{
             switch(scene){
                 case 'battle':
                     switch(this.internal){
-                        case 'Click to Swap': case 'Click to Block': case 'Click For Energy': case 'Click For Mana': case 'Click to Move':
+                        case 'Click to Swap': case 'Click to Block': case 'Click For Energy': case 'Click For Mana': case 'Click to Move': case 'Click For Turn':
                             if(battle.relicManager.detail[this.type][this.player]<battle.relicManager.active[this.type][this.player+1]&&battle.turn.main==this.player){
                                 battle.relicManager.detail[this.type][this.player]++
                                 switch(this.internal){
@@ -5987,6 +6098,9 @@ class relic{
                                     break
                                     case 'Click to Move':
                                         battle.cardManagers[this.player].drawAbstract(1,0,0,[[3]])
+                                    break
+                                    case 'Click For Turn':
+                                        battle.combatantManager.combatants[battle.combatantManager.getPlayerCombatantIndex(this.player)].statusEffect('Extra Turn',1)
                                     break
                                 }
                             }

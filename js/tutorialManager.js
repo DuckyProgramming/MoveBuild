@@ -619,9 +619,10 @@ Orbs can be evoked in other ways, such as through cards.`,
 `When an orb is evoked because you are out of slots, it evokes on yourself.
 Most evoking cards let you choose between yourself and some enemies.`,
 `The effect of an orb when evoked varies by type of orb.
-Some do damage, some give block, some are buffs, some are nerfs.
-The following are the types of orbs:`,
-`The basic orb does 12 damage.
+Some do damage, some give block, some are buffs, some are nerfs.`,
+//The following are the types of orbs:`,
+`The following are the two most basic of the many orb types:
+The basic orb does 12 damage.
 The shield orb adds 16 block.`,
 `When you find the other orbs in-game, you can check their
 effects by looking through their entries in the dictionary.`,

@@ -17,7 +17,7 @@ function setup(){
             current.overlayManager=new overlayManager(current.layer,current,1)*/
 
         current.menu.combatant=[26]
-        current.menu.deck=[-1]
+        current.menu.deck=[0]
 
             //variants.mtg=true
 
@@ -98,14 +98,15 @@ function setup(){
 
             /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(762+a,0)
+                quickRelic(777+a,0)
+                //quickRelic(types.relic.length-la+a,0)
             }*/
             //current.overlayManager.closeAll()
 
-            /*current.itemManager.addItemSlots(5,0)
-            for(let a=0,la=8;a<la;a++){
-                //current.itemManager.addItem(129+a,0)
-                current.itemManager.addItem(types.item.length-la+a,0)
+            //current.itemManager.addItemSlots(5,0)
+            /*for(let a=0,la=1;a<la;a++){
+                current.itemManager.addItem(179+a,0)
+                //current.itemManager.addItem(types.item.length-la+a,0)
             }*/
 
             /*stage.scene='map'
