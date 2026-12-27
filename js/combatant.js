@@ -979,11 +979,12 @@ class combatant{
             case 'Mirror Shield+':
                 this.statusEffect('Reflect',2)
             break
-            case 'Metal Box+':
+            /*case 'Metal Box+':
                 this.statusEffect('Hold Metal',1)
-            break
+            break*/
             case 'Teleporter Start+': case 'Teleporter End+':
-                this.statusEffect('Block on Death',6)
+                //this.statusEffect('Block on Death',6)
+                this.statusEffect('Block on Death',8)
             break
             case 'L':
                 this.statusEffect('Numeric Explode on Death',6)
@@ -5227,17 +5228,19 @@ class combatant{
                             this.status.main[618]=0
                         }
                     }
-                    if(this.status.main[44]>0&&this.life<=0){
-                        userCombatant.statusEffect('Weak',this.status.main[44])
-                    }
-                    if(this.status.main[45]>0&&this.life<=0){
-                        userCombatant.statusEffect('Vulnerable',this.status.main[45])
-                    }
-                    if(this.status.main[608]>0&&this.life<=0){
-                        userCombatant.statusEffect('Frail',this.status.main[608])
-                    }
-                    if(this.status.main[660]>0&&this.life<=0){
-                        userCombatant.statusEffect('Dodge',this.status.main[660])
+                    if(this.life<=0){
+                        if(this.status.main[44]>0){
+                            userCombatant.statusEffect('Weak',this.status.main[44])
+                        }
+                        if(this.status.main[45]>0){
+                            userCombatant.statusEffect('Vulnerable',this.status.main[45])
+                        }
+                        if(this.status.main[608]>0){
+                            userCombatant.statusEffect('Frail',this.status.main[608])
+                        }
+                        if(this.status.main[660]>0){
+                            userCombatant.statusEffect('Dodge',this.status.main[660])
+                        }
                     }
                 }
                 if(this.status.main[213]>0&&this.life<=0){
@@ -9867,6 +9870,7 @@ class combatant{
             this.fade=smoothAnim(this.fade,this.life>0&&this.status.main[51]<=0&&this.status.main[374]<=0,0,1,15)
             this.infoAnim.life=smoothAnim(this.infoAnim.life,this.life>0,0,1,5)
             if(this.life<=0&&!this.dead){
+            //if(this.life<=this.status.main[770]&&!this.dead){
                 this.dead=true
                 this.battle.tileManager.activate()
                 if(this.name!='Prisoner Informant'&&this.name!='Gangster Machinegunner Informant'&&this.name!='Walker Driver Informant'){

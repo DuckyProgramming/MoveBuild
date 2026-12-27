@@ -1356,91 +1356,92 @@ class battle{
     playCard(card,player,mode){
         let cardClass=card.spec.includes(12)?card.class[mode]:card.class
         let userCombatant=this.combatantManager.combatants[this.combatantManager.getPlayerCombatantIndex(player)]
-        if(card.spec.includes(54)&&userCombatant.getStatus('Discus Flip Top')>0){
+        let spec=card.spec.includes(12)?card.reality[mode]:card.spec
+        if(spec.includes(54)&&userCombatant.getStatus('Discus Flip Top')>0){
             for(let a=0,la=userCombatant.getStatus('Discus Flip Top');a<la;a++){
                 if(this.cardManagers[player].discard.cards.length>a){
                     this.cardManagers[player].discard.send(this.cardManagers[player].hand.cards,this.cardManagers[player].discard.cards.length-1-a,this.cardManagers[player].discard.cards.length-a,1)
                 }
             }
         }
-        if(card.spec.includes(86)&&userCombatant.getStatus('Wheel Flip Top')>0){
+        if(spec.includes(86)&&userCombatant.getStatus('Wheel Flip Top')>0){
             for(let a=0,la=userCombatant.getStatus('Wheel Flip Top');a<la;a++){
                 if(this.cardManagers[player].discard.cards.length>a){
                     this.cardManagers[player].discard.send(this.cardManagers[player].hand.cards,this.cardManagers[player].discard.cards.length-1-a,this.cardManagers[player].discard.cards.length-a,1)
                 }
             }
         }
-        if(card.spec.includes(0)||card.spec.includes(12)&&card.reality[mode].includes(0)){
+        if(spec.includes(0)){
             this.cardManagers[player].fatigue()
         }
-        if(card.spec.includes(16)||card.spec.includes(12)&&card.reality[mode].includes(16)){
+        if(spec.includes(16)){
             this.cardManagers[player].fatigue(true)
             this.cardManagers[player].fatigue(true)
         }
-        if(card.spec.includes(14)||card.spec.includes(12)&&card.reality[mode].includes(14)){
+        if(spec.includes(14)){
             this.cardManagers[player].fatigue(true)
             this.cardManagers[player].fatigue(true)
             this.cardManagers[player].fatigue(true)
         }
-        if(card.spec.includes(18)||card.spec.includes(12)&&card.reality[mode].includes(18)){
+        if(spec.includes(18)){
             for(let a=0,la=4;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(46)||card.spec.includes(12)&&card.reality[mode].includes(45)){
+        if(spec.includes(46)){
             for(let a=0,la=6;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(45)||card.spec.includes(12)&&card.reality[mode].includes(44)){
+        if(spec.includes(45)){
             for(let a=0,la=8;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(44)||card.spec.includes(12)&&card.reality[mode].includes(43)){
+        if(spec.includes(44)){
             for(let a=0,la=10;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(51)||card.spec.includes(12)&&card.reality[mode].includes(51)){
+        if(spec.includes(51)){
             for(let a=0,la=16;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(50)||card.spec.includes(12)&&card.reality[mode].includes(50)){
+        if(spec.includes(50)){
             for(let a=0,la=20;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(49)||card.spec.includes(12)&&card.reality[mode].includes(49)){
+        if(spec.includes(49)){
             for(let a=0,la=24;a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(19)||card.spec.includes(12)&&card.reality[mode].includes(19)){
+        if(spec.includes(19)){
             this.cardManagers[player].heavyFatigue(true)
         }
-        if(card.spec.includes(17)||card.spec.includes(12)&&card.reality[mode].includes(17)){
+        if(spec.includes(17)){
             for(let a=0,la=this.getEnergy(player);a<la;a++){
                 this.cardManagers[player].fatigue(true)
             }
         }
-        if(card.spec.includes(22)||card.spec.includes(12)&&card.reality[mode].includes(22)){
+        if(spec.includes(22)){
             this.cardManagers[player].draw(1)
         }
-        if(card.spec.includes(24)||card.spec.includes(12)&&card.reality[mode].includes(24)){
+        if(spec.includes(24)){
             this.cardManagers[player].draw(2)
         }
-        if(card.spec.includes(32)||card.spec.includes(12)&&card.reality[mode].includes(32)){
+        if(spec.includes(32)){
             this.quickReinforce('Inconsistent')
         }
-        if(card.spec.includes(76)||card.spec.includes(12)&&card.reality[mode].includes(76)){
+        if(spec.includes(76)){
             this.cardManagers[player].hand.discard(1)
         }
-        if(card.spec.includes(77)||card.spec.includes(12)&&card.reality[mode].includes(77)){
+        if(spec.includes(77)){
             userCombatant.addBlock(userCombatant.diceRoll(1,6))
         }
-        if(card.spec.includes(78)||card.spec.includes(12)&&card.reality[mode].includes(78)){
+        if(spec.includes(78)){
             userCombatant.statusEffect('Cycle Skill',1)
         }
         if(this.modded(101)){
@@ -1661,7 +1662,7 @@ class battle{
                 }
             break
             case 9:
-                if(!card.spec.includes(55)&&userCombatant.getStatus('Ally Block')>0){
+                if(!spec.includes(55)&&userCombatant.getStatus('Ally Block')>0){
                     userCombatant.addBlock(userCombatant.getStatus('Ally Block'))
                 }
             break
@@ -1677,7 +1678,7 @@ class battle{
                 }
             break
             case 12:
-                if(!card.spec.includes(60)&&userCombatant.getStatus('Wish Miracle')>0){
+                if(!spec.includes(60)&&userCombatant.getStatus('Wish Miracle')>0){
                     for(let a=0,la=userCombatant.getStatus('Wish Miracle');a<la;a++){
                         this.cardManagers[player].hand.add(findName('Miracle',types.card),0,0)
                     }
@@ -1768,7 +1769,7 @@ class battle{
         if(card.rarity==0&&userCombatant.getStatus('Common Temporary Strength')>0){
             userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Common Temporary Strength'))
         }
-        if(card.spec.includes(25)){
+        if(spec.includes(25)){
             userCombatant.turnStatus[8]++
             if(userCombatant.getStatus('Gun Temporary Strength')>0){
                 userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Gun Temporary Strength'))
@@ -1786,10 +1787,10 @@ class battle{
         if(userCombatant.getStatus('Play Limit Combat')>0&&this.cardManagers[player].hand.turnPlayed[0]>=userCombatant.getStatus('Play Limit Combat')){
             this.cardManagers[player].allEffect(2,2)
         }
-        if(card.spec.includes(20)&&userCombatant.getStatus('Claw Draw')>0){
+        if(spec.includes(20)&&userCombatant.getStatus('Claw Draw')>0){
             this.cardManagers[player].draw(userCombatant.getStatus('Claw Draw'))
         }
-        if(card.spec.includes(35)&&userCombatant.getStatus('Countdown Chain')>0){
+        if(spec.includes(35)&&userCombatant.getStatus('Countdown Chain')>0){
             this.cardManagers[player].hand.randomEffect(26,[userCombatant.getStatus('Countdown Chain')])
         }
         if(this.cardManagers[player].hand.totalPlayed[0]%5==0){
@@ -1824,29 +1825,29 @@ class battle{
             if(userCombatant.getStatus('Basic (E)')>0){
                 this.addSpecificEnergy(userCombatant.getStatus('Basic (E)'),player,6)
             }
-        }
-        if(card.getBasic(1)){
-            //if((card.name=='Strike'||card.name=='Strike-'||card.name=='Strefend')&&userCombatant.getStatus('Strike Block')>0){
-            if(userCombatant.getStatus('Strike Block')>0){
-                userCombatant.addBlock(userCombatant.getStatus('Strike Block'))
-            }
-            //if((card.name=='Strike'||card.name=='Strike-'||card.name=='Strefend')&&userCombatant.getStatus('Strike Lock On')>0){
-            if(userCombatant.getStatus('Strike Lock On')>0){
-                switch(this.attackManager.attacks[this.attackManager.attacks.length-1].type){
-                    case 1:
-                        this.attackManager.attacks[this.attackManager.attacks.length-1].type=5117
-                        this.attackManager.attacks[this.attackManager.attacks.length-1].effect.push(userCombatant.getStatus('Strike Lock On'))
-                    break
-                    case 5045:
-                        this.attackManager.attacks[this.attackManager.attacks.length-1].type=5165
-                        this.attackManager.attacks[this.attackManager.attacks.length-1].effect.push(userCombatant.getStatus('Strike Lock On'))
-                    break
+            if(card.getBasic(1)){
+                //if((card.name=='Strike'||card.name=='Strike-'||card.name=='Strefend')&&userCombatant.getStatus('Strike Block')>0){
+                if(userCombatant.getStatus('Strike Block')>0){
+                    userCombatant.addBlock(userCombatant.getStatus('Strike Block'))
+                }
+                //if((card.name=='Strike'||card.name=='Strike-'||card.name=='Strefend')&&userCombatant.getStatus('Strike Lock On')>0){
+                if(userCombatant.getStatus('Strike Lock On')>0){
+                    switch(this.attackManager.attacks[this.attackManager.attacks.length-1].type){
+                        case 1:
+                            this.attackManager.attacks[this.attackManager.attacks.length-1].type=5117
+                            this.attackManager.attacks[this.attackManager.attacks.length-1].effect.push(userCombatant.getStatus('Strike Lock On'))
+                        break
+                        case 5045:
+                            this.attackManager.attacks[this.attackManager.attacks.length-1].type=5165
+                            this.attackManager.attacks[this.attackManager.attacks.length-1].effect.push(userCombatant.getStatus('Strike Lock On'))
+                        break
+                    }
                 }
             }
-        }
-        if(card.getBasic(2)){
-            if(userCombatant.getStatus('Defend Splash')>0){
-                this.combatantManager.areaAbstract(0,[userCombatant.getStatus('Defend Splash'),userCombatant.id,0],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
+            if(card.getBasic(2)){
+                if(userCombatant.getStatus('Defend Splash')>0){
+                    this.combatantManager.areaAbstract(0,[userCombatant.getStatus('Defend Splash'),userCombatant.id,0],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
+                }
             }
         }
         if(userCombatant.getStatus('Card Delay Exhaust')>0){
@@ -1857,7 +1858,7 @@ class battle{
             this.cardManagers[player].draw(userCombatant.getStatus('Card Delay Draw'))
             userCombatant.status.main[findList('Card Delay Draw',userCombatant.status.name)]=0
         }
-        if(card.spec.includes(54)){
+        if(spec.includes(54)){
             if(userCombatant.getStatus('Discus Temporary Strength')>0){
                 userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Discus Temporary Strength'))
             }
@@ -1871,7 +1872,7 @@ class battle{
                 this.cardManagers[player].draw(userCombatant.getStatus('Discus Draw'))
             }
         }
-        if(card.spec.includes(86)){
+        if(spec.includes(86)){
             if(userCombatant.getStatus('Wheel Temporary Strength')>0){
                 userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Wheel Temporary Strength'))
             }
@@ -1949,10 +1950,10 @@ class battle{
                 }
             break
         }
-        if(card.spec.includes(70)&&userCombatant.getStatus('Shiv Block')>0){
+        if(spec.includes(70)&&userCombatant.getStatus('Shiv Block')>0){
             userCombatant.addBlock(userCombatant.getStatus('Shiv Block'))
         }
-        if((card.name.includes('Silver')||card.spec.includes(52))){
+        if((card.name.includes('Silver')||spec.includes(52))){
             if(userCombatant.getStatus('Silver Block')>0){
                 userCombatant.addBlock(userCombatant.getStatus('Silver Block'))
             }
@@ -1966,7 +1967,7 @@ class battle{
                 userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Silver Temporary Strength'))
             }
         }
-        if(card.spec.includes(52)){
+        if(spec.includes(52)){
             if(userCombatant.getStatus('Mineral Block')>0){
                 userCombatant.addBlock(userCombatant.getStatus('Mineral Block'))
             }
@@ -1977,7 +1978,7 @@ class battle{
         if(userCombatant.getStatus('Temporary Card Play Temporary Strength')>0){
             userCombatant.statusEffect('Temporary Strength',userCombatant.getStatus('Temporary Card Play Temporary Strength'))
         }
-        if(card.spec.includes(84)){
+        if(spec.includes(84)){
             userCombatant.gainCaffeine(1)
             if(userCombatant.getStatus('Coffee Draw')>0){
                 this.cardManagers[player].draw(userCombatant.getStatus('Coffee Draw'))
@@ -1992,7 +1993,7 @@ class battle{
                 userCombatant.statusEffect('Temporary Dexterity',userCombatant.getStatus('Coffee Temporary Dexterity'))
             }
         }
-        if(card.spec.includes(91)){
+        if(spec.includes(91)){
             if(userCombatant.getStatus('Process Draw')>0){
                 this.cardManagers[player].draw(userCombatant.getStatus('Process Draw'))
             }

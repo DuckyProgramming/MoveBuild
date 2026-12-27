@@ -451,7 +451,8 @@ class relic{
                     displaySymbol(this.layer,-8,0,16,0,0.8,this.fade)
                     displaySymbol(this.layer,-8,0,8,0,0.8,this.fade)
                     displaySymbol(this.layer,-8,0,17,0,0.4,this.fade)
-                    displaySymbol(this.layer,10,0,10,0,0.5,this.fade)
+                    //displaySymbol(this.layer,10,0,10,0,0.5,this.fade)
+                    displaySymbol(this.layer,10,0,10,0,0.4,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('2',10,0)
@@ -6024,6 +6025,12 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('1',8,-3)
                 break
+                case 'Skip Card Relic':
+                    displaySymbol(this.layer,-8,0,16,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,0,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,0,17,0,0.4,this.fade)
+                    displaySymbol(this.layer,11,0,1,0,0.5,this.fade)
+                break
 
                 //mark p
             }
@@ -6064,7 +6071,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%8}/8`,0,-16)
                     break
-                    case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash': case '3 Attack 6 Block': case '3 Reward Power':
+                    case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash': case '3 Attack 6 Block': case '3 Reward Power': case 'Skip Card Relic':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%3}/3`,0,-16)
