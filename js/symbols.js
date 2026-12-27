@@ -21921,6 +21921,28 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.rect(1.5,1.5,7,7)
             layer.triangle(5.5,0,5.5,3,8,1.5)
         break
+        case 210:
+            layer.stroke(120,fade)
+            layer.strokeWeight(1.5)
+            layer.rect(0,0,12,16,2)
+            layer.strokeWeight(1)
+            layer.arc(-1,-4.4,6,7.2,-90,90)
+            layer.arc(1,-3.6,6,8.8,-90,90)
+            layer.arc(-1,3.6,6,8.8,90,270)
+            layer.arc(1,4.4,6,7.2,90,270)
+        break
+        case 211:
+            layer.stroke(120,fade)
+            layer.strokeWeight(1.5)
+            layer.rect(0,0,12,16,2)
+            layer.strokeWeight(1)
+            for(let a=0,la=5;a<la;a++){
+                layer.line(-1.5,-3,-1.5+3*lsin(a/la*360),-3+3*lcos(a/la*360))
+                layer.line(-1.5+3*lsin(a/la*360),-3+3*lcos(a/la*360),-1.5+3*lsin((a+1)/la*360),-3+3*lcos((a+1)/la*360))
+                layer.line(1.5,3,1.5+3*lsin(a/la*360),3-3*lcos(a/la*360))
+                layer.line(1.5+3*lsin(a/la*360),3-3*lcos(a/la*360),1.5+3*lsin((a+1)/la*360),3-3*lcos((a+1)/la*360))
+            }
+        break
         //mark g
     }
     layer.pop()
@@ -22131,4 +22153,6 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 207-Divinity
 208-Bowler
 209-Return Buffer
+210-Wavy Card
+211-Golden Card
 */

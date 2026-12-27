@@ -6215,17 +6215,17 @@ types.card=[
             ],
         },
     },{
-        name:'Garden\nFork',rarity:1,list:2,
+        name:'Gardening\nFork',rarity:1,list:2,
         levels:[
-            {effect:[8,4,1],attack:8280,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,4,1],attack:8280,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,4,1],attack:8280,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,4,1],attack:8280,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,4,1],attack:8280,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:2,color:[3,4],
             levels:[
-                {effect:[16,4,1],attack:8280,cost:[14,14],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,4,1],attack:8280,cost:[14,14],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,4,1],attack:8280,cost:[14,14],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,4,1],attack:8280,cost:[14,14],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,4,1],attack:8280,cost:[14,14],target:[2,2,2],spec:[0],class:1},
+                {effect:[42,4,1],attack:8280,cost:[14,14],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -8252,15 +8252,15 @@ types.card=[
     },{
         name:'Trident',rarity:1,list:3,
         levels:[
-            {effect:[8,4,1],attack:8278,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,4,1],attack:8278,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,4,1],attack:8278,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,4,1],attack:8278,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,4,1],attack:8278,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:3,color:[3,5],
             levels:[
-                {effect:[16,4,1],attack:8278,cost:[15,15],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,4,1],attack:8278,cost:[15,15],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,4,1],attack:8278,cost:[15,15],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,4,1],attack:8278,cost:[15,15],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,4,1],attack:8278,cost:[15,15],target:[2,2,2],spec:[0],class:1},
+                {effect:[42,4,1],attack:8278,cost:[15,15],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -28463,15 +28463,15 @@ types.card=[
     },{
         name:'Toasting\nFork',rarity:1,list:12,
         levels:[
-            {effect:[8,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:12,color:[3,5],
             levels:[
-                {effect:[16,2,1],attack:8290,cost:[15,15],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,2,1],attack:8290,cost:[15,15],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,2,1],attack:8290,cost:[15,15],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,2,1],attack:8290,cost:[15,15],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,2,1],attack:8290,cost:[15,15],target:[2,2,2],spec:[0],class:1},
+                {effect:[42,2,1],attack:8290,cost:[15,15],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -33441,15 +33441,15 @@ types.card=[
     },{
         name:'Pitchfork',rarity:1,list:14,
         levels:[
-            {effect:[8,4,1],attack:8277,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,4,1],attack:8277,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,4,1],attack:8277,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,4,1],attack:8277,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,4,1],attack:8277,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:14,color:[1,4],
             levels:[
-                {effect:[16,4,1],attack:8277,cost:[9,9],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,4,1],attack:8277,cost:[9,9],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,4,1],attack:8277,cost:[9,9],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,4,1],attack:8277,cost:[9,9],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,4,1],attack:8277,cost:[9,9],target:[2,2,2],spec:[0],class:1},
+                {effect:[42,4,1],attack:8277,cost:[9,9],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -42081,15 +42081,15 @@ types.card=[
     },{
         name:'Carving\nFork',rarity:1,list:18,
         levels:[
-            {effect:[8,2,1],attack:8279,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,2,1],attack:8279,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,2,1],attack:8279,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,2,1],attack:8279,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,2,1],attack:8279,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:18,color:[2,3],
             levels:[
-                {effect:[16,2,1],attack:8279,cost:[11,11],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,2,1],attack:8279,cost:[11,11],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,2,1],attack:8279,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,2,1],attack:8279,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,2,1],attack:8279,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[40,2,1],attack:8279,cost:[11,11],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -52879,20 +52879,6 @@ types.card=[
             ],
         },
     },{
-        name:'Poetic\nSpark',rarity:2,list:23,
-        levels:[
-            {effect:[30],attack:7250,cost:2,target:[0],spec:[0],class:1},
-            {effect:[36],attack:7250,cost:2,target:[0],spec:[0,71],class:1},
-            {effect:[45],attack:7250,cost:2,target:[0],spec:[0,71],class:1},
-        ],mtg:{
-            rarity:2,list:23,color:[2,4],
-            levels:[
-                {effect:[36],attack:7250,cost:[-1,-1,-1],target:[0],spec:[0],class:1},
-                {effect:[43],attack:7250,cost:[-1,-1,-1],target:[0],spec:[0,71],class:1},
-                {effect:[54],attack:7250,cost:[-1,-1,-1],target:[0],spec:[0,71],class:1},
-            ],
-        },
-    },{
         name:'Unrelenting',rarity:2,list:23,
         levels:[
             {effect:[16,1],attack:7251,cost:2,target:[2,1,1],spec:[0,71],class:1},
@@ -53371,15 +53357,15 @@ types.card=[
     },{
         name:'Forktail',rarity:1,list:23,
         levels:[
-            {effect:[8,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:23,color:[2,3],
             levels:[
-                {effect:[16,2,1],attack:8276,cost:[11,11],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,2,1],attack:8276,cost:[11,11],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,2,1],attack:8276,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,2,1],attack:8276,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,2,1],attack:8276,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[42,2,1],attack:8276,cost:[11,11],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -53411,17 +53397,17 @@ types.card=[
             ],
         },
     },{
-        name:'Sleep\nTalk',rarity:1,list:23,
+        name:'Pulse of\nSleep',rarity:1,list:23,
         levels:[
-            {effect:[6],attack:7132,cost:2,target:[2,1,1],spec:[0],class:1},
-            {effect:[9],attack:7132,cost:2,target:[2,1,1],spec:[0],class:1},
-            {effect:[11],attack:7132,cost:2,target:[2,1,1],spec:[0],class:1},
+            {effect:[5],attack:7132,cost:2,target:[2,1,1],spec:[0],class:1},
+            {effect:[8],attack:7132,cost:2,target:[2,1,1],spec:[0],class:1},
+            {effect:[10],attack:7132,cost:2,target:[2,1,1],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:23,color:[3,4],
             levels:[
-                {effect:[8],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[12],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[15],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[7],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[11],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[14],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
             ],
         },
     },{
@@ -53441,15 +53427,15 @@ types.card=[
     },{
         name:'One For\nOne',rarity:1,list:23,
         levels:[
-            {effect:[15],attack:8570,cost:2,target:[2,1,1],spec:[0],class:1},
-            {effect:[23],attack:8570,cost:2,target:[2,1,1],spec:[0],class:1},
-            {effect:[28],attack:8570,cost:2,target:[2,1,1],spec:[0],class:1},
+            {effect:[15],attack:8570,cost:2,target:[2,1,1],spec:[0,71],class:1},
+            {effect:[23],attack:8570,cost:2,target:[2,1,1],spec:[0,71],class:1},
+            {effect:[28],attack:8570,cost:2,target:[2,1,1],spec:[0,71],class:1},
         ],mtg:{
             rarity:1,list:23,color:[2,3],
             levels:[
-                {effect:[18],attack:8570,cost:[2,3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[28],attack:8570,cost:[2,3,-1],target:[2,1,1],spec:[0],class:1},
-                {effect:[32],attack:8570,cost:[11,-1,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[18],attack:8570,cost:[2,3,-1],target:[2,1,1],spec:[0,71],class:1},
+                {effect:[28],attack:8570,cost:[2,3,-1],target:[2,1,1],spec:[0,71],class:1},
+                {effect:[32],attack:8570,cost:[11,-1,-1],target:[2,1,1],spec:[0,71],class:1},
             ],
         },
     },{
@@ -53971,17 +53957,17 @@ types.card=[
             ],
         },
     },{
-        name:'Protospark',rarity:1,list:23,
+        name:'Protopulse',rarity:1,list:23,
         levels:[
-            {effect:[8,2],attack:11194,cost:2,target:[0],spec:[0],class:1},
-            {effect:[8,4],attack:11194,cost:2,target:[0],spec:[0],class:1},
-            {effect:[12,4],attack:11194,cost:2,target:[0],spec:[0],class:1},
+            {effect:[6,2],attack:11194,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[6,4],attack:11194,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[8,4],attack:11194,cost:2,target:[0],spec:[0,71],class:1},
         ],mtg:{
             rarity:1,list:23,color:[4,5],
             levels:[
-                {effect:[6,2],attack:11194,cost:[4,5],target:[0],spec:[0],class:1},
-                {effect:[6,4],attack:11194,cost:[4,5],target:[0],spec:[0],class:1},
-                {effect:[8,4],attack:11194,cost:[16,-1],target:[0],spec:[0],class:1},
+                {effect:[4,2],attack:11194,cost:[4,5],target:[0],spec:[0,71],class:1},
+                {effect:[4,4],attack:11194,cost:[4,5],target:[0],spec:[0,71],class:1},
+                {effect:[6,4],attack:11194,cost:[16,-1],target:[0],spec:[0,71],class:1},
             ],
         },
     },{
@@ -54167,17 +54153,17 @@ types.card=[
             ],
         },
     },{
-        name:'Struggle',rarity:1,list:23,
+        name:'Liquid\nStruggle',rarity:1,list:23,
         levels:[
-            {effect:[10],attack:8862,cost:2,target:[0],spec:[0],class:1},
-            {effect:[15],attack:8862,cost:2,target:[0],spec:[0],class:1},
-            {effect:[19],attack:8862,cost:2,target:[0],spec:[0],class:1},
+            {effect:[9],attack:8862,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[14],attack:8862,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[18],attack:8862,cost:2,target:[0],spec:[0,71],class:1},
         ],mtg:{
             rarity:1,list:-1,color:[2,5],
             levels:[
-                {effect:[16],attack:8862,cost:[2,5,-1,-1],target:[0],spec:[0],class:1},
-                {effect:[24],attack:8862,cost:[2,5,-1,-1],target:[0],spec:[0],class:1},
-                {effect:[26],attack:8862,cost:[13,-1,-1,-1],target:[0],spec:[0],class:1},
+                {effect:[14],attack:8862,cost:[2,5,-1,-1],target:[0],spec:[0,71],class:1},
+                {effect:[21],attack:8862,cost:[2,5,-1,-1],target:[0],spec:[0,71],class:1},
+                {effect:[24],attack:8862,cost:[13,-1,-1,-1],target:[0],spec:[0,71],class:1},
             ],
         },
     },{
@@ -54430,6 +54416,20 @@ types.card=[
                 {effect:[],attack:12674,cost:[14,-1],target:[0],spec:[],class:11},
                 {effect:[1],attack:12675,cost:[14,-1],target:[0],spec:[],class:11},
                 {effect:[2],attack:12675,cost:[14,-1],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Passionate\nMemories',rarity:2,list:23,
+        levels:[
+            {effect:[14,1],attack:12679,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[20,1],attack:12679,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[20,1],attack:12679,cost:2,target:[0],spec:[0,71],class:1},
+        ],mtg:{
+            rarity:2,list:23,color:[3,5],
+            levels:[
+                {effect:[17],attack:12680,cost:[3,5,-1],target:[0],spec:[0,71],class:1},
+                {effect:[24],attack:12680,cost:[3,5,-1],target:[0],spec:[0,71],class:1},
+                {effect:[26],attack:12681,cost:[3,5,-1],target:[0],spec:[0,71],class:1},
             ],
         },
     },
@@ -55809,17 +55809,17 @@ types.card=[
             ],
         },
     },{
-        name:'Road\nFork',rarity:1,list:24,
+        name:'Fork in\nthe Road',rarity:1,list:24,
         levels:[
-            {effect:[8,2,1],attack:8431,cost:1,target:[2,2,2],spec:[0],class:1},
-            {effect:[14,2,1],attack:8431,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[12,2,1],attack:8431,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[20,2,1],attack:8431,cost:1,target:[2,2,2],spec:[0],class:1},
+            {effect:[26,2,1],attack:8431,cost:1,target:[2,2,2],spec:[0],class:1},
         ],mtg:{
             rarity:1,list:24,color:[2,3],
             levels:[
-                {effect:[16,2,1],attack:8431,cost:[11,11],target:[2,2,2],spec:[0],class:1},
-                {effect:[26,2,1],attack:8431,cost:[11,11],target:[2,2,2],spec:[0],class:1},
-                {effect:[34,2,1],attack:8431,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[20,2,1],attack:8431,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[32,2,1],attack:8431,cost:[11,11],target:[2,2,2],spec:[0],class:1},
+                {effect:[42,2,1],attack:8431,cost:[11,11],target:[2,2,2],spec:[0],class:1},
             ],
         },
     },{
@@ -66685,34 +66685,6 @@ types.card=[
     //mark 30
 
     {
-        name:'Incantation',rarity:3,list:constants.playerNumber+5,
-        levels:[
-            {effect:[1,4],attack:10954,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,5],attack:10954,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,6],attack:10954,cost:1,target:[0],spec:[15],limit:1,class:11},
-        ],mtg:{
-            rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
-            levels:[
-                {effect:[1,4],attack:10954,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,5],attack:10954,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,6],attack:10954,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-            ],
-        },
-    },{
-        name:'Familiar',rarity:3,list:constants.playerNumber+5,
-        levels:[
-            {effect:[1,3],attack:10955,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,4],attack:10955,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,5],attack:10955,cost:1,target:[0],spec:[15],limit:1,class:11},
-        ],mtg:{
-            rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
-            levels:[
-                {effect:[1,3],attack:10955,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,4],attack:10955,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,5],attack:10955,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-            ],
-        },
-    },{
         name:'Grim',rarity:3,list:constants.playerNumber+5,
         levels:[
             {effect:[1,2],attack:10956,cost:1,target:[0],spec:[15],limit:1,class:11},
@@ -66769,6 +66741,20 @@ types.card=[
             ],
         },
     },{
+        name:'Alkaid',rarity:3,list:constants.playerNumber+5,
+        levels:[
+            {effect:[1],attack:12677,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1],attack:12677,cost:1,target:[0],spec:[15],limit:2,class:11},
+            {effect:[1],attack:12677,cost:1,target:[0],spec:[15],limit:3,class:11},
+        ],mtg:{
+            rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[1],attack:12677,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1],attack:12677,cost:[-1,-1],target:[0],spec:[15],limit:2,class:11},
+                {effect:[1],attack:12677,cost:[-1,-1],target:[0],spec:[15],limit:3,class:11},
+            ],
+        },
+    },{
         name:'Ankh',rarity:3,list:constants.playerNumber+5,
         levels:[
             {effect:[1],attack:10966,cost:1,target:[0],spec:[15],limit:1,class:11},
@@ -66811,6 +66797,20 @@ types.card=[
             ],
         },
     },{
+        name:'Familiar',rarity:3,list:constants.playerNumber+5,
+        levels:[
+            {effect:[1,4],attack:12678,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,5],attack:12678,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,6],attack:12678,cost:1,target:[0],spec:[15],limit:1,class:11},
+        ],mtg:{
+            rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[1,4],attack:12678,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,5],attack:12678,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,6],attack:12678,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+            ],
+        },
+    },{
         name:'Promotion',rarity:3,list:constants.playerNumber+5,
         levels:[
             {effect:[1],attack:10969,cost:1,target:[0],spec:[15],limit:1,class:11},
@@ -66850,20 +66850,6 @@ types.card=[
                 {effect:[1],attack:10972,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
                 {effect:[1],attack:10972,cost:[-1,-1],target:[0],spec:[15],limit:2,class:11},
                 {effect:[1],attack:10972,cost:[-1,-1],target:[0],spec:[15],limit:3,class:11},
-            ],
-        },
-    },{
-        name:'Capsule',rarity:3,list:constants.playerNumber+5,
-        levels:[
-            {effect:[1,1],attack:10973,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,2],attack:10973,cost:1,target:[0],spec:[15],limit:1,class:11},
-            {effect:[1,3],attack:10973,cost:1,target:[0],spec:[15],limit:1,class:11},
-        ],mtg:{
-            rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
-            levels:[
-                {effect:[1,1],attack:10973,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,2],attack:10973,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
-                {effect:[1,3],attack:10973,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
             ],
         },
     },{
@@ -67018,6 +67004,20 @@ types.card=[
                 {effect:[1],attack:11825,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
                 {effect:[1],attack:11825,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
                 {effect:[1],attack:11825,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+            ],
+        },
+    },{
+        name:'Capsule',rarity:3,list:constants.playerNumber+5,
+        levels:[
+            {effect:[1,1],attack:10973,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,2],attack:10973,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,3],attack:10973,cost:1,target:[0],spec:[15],limit:1,class:11},
+        ],mtg:{
+            rarity:3,list:constants.playerNumber+5,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[1,1],attack:10973,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,2],attack:10973,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,3],attack:10973,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
             ],
         },
     },

@@ -1247,7 +1247,7 @@ types={
         {name:'Tweezlers',internal:'Block Break 2 Vulnerable',id:124,rarity:-1,list:0,mtg:0,world:[0,3],description:`When You Break an Enemy's\nBlock, Apply 2 Vulnerable`},
         {name:'Waffle',internal:'10 Max HP Full Heal',id:125,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Gain 10 Max\nHP and Heal All HP'},
         {name:'Napkin Rng',internal:'Starting Colorless',id:126,rarity:-1,list:0,mtg:0,world:[0,3],description:'Choose 1 Common Colorless Card\nto Add to Hand on Turn 1'},
-        {name:'Rock of Duckontonlek',internal:'Relic Pack',id:127,rarity:3,list:0,mtg:0,world:[0,3],description:'When Taken, Gain 3 Relics\nand Become Cursed - Hoarding'},
+        {name:'Rock of Duckontonlek',internal:'Relic Pack',id:127,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Gain 3 Relics\nand Become Cursed - Hoarding'},
         {name:'Card Rack',internal:'Card Hold',id:128,rarity:-1,list:0,mtg:0,world:[0,3],description:'All Cards\nHave Retain'},
         {name:'Mechanical Eye',internal:'View Draw',id:129,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw Pile Cards Are\nViewed in Order'},
 
@@ -1307,8 +1307,8 @@ types={
         {name:'Violet Flower',internal:'Extra Energy Temporary Strength',id:179,rarity:-1,list:0,mtg:1,world:[0,3],description:'Extra Energy is Converted\nto Temporary Strength'},
 
         {name:'Glow Up',internal:'More Editions',id:180,rarity:4,list:0,mtg:1,world:[0,2],description:'Cards are 4x More\nLikely to Have Editions'},
-        {name:'Shiny Pack',internal:'3 Random Shinies',id:181,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 3\nRandom Cards Shiny'},
-        {name:'Foil Pack',internal:'3 Random Foils',id:182,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 3\nRandom Cards Foil'},
+        {name:'Shiny Pack',internal:'2 Random Shinies',id:181,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 2\nRandom Cards Shiny'},
+        {name:'Foil Pack',internal:'2 Random Foils',id:182,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 2\nRandom Cards Foil'},
         {name:'Holographic Pack',internal:'2 Random Holographics',id:183,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 2\nRandom Cards Holographic'},
         {name:'Polychrome Pack',internal:'1 Random Polychrome',id:184,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 1\nRandom Card Polychrome'},
         {name:'Negative Pack',internal:'1 Random Negative',id:185,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 1\nRandom Card Negative'},
@@ -1922,7 +1922,7 @@ types={
         {name:'Astrolabe',internal:'Transform and Upgrade 3',id:738,rarity:-1,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 3 Cards'},
         {name:'Transformer 200',internal:'Transform 4',id:739,rarity:-1,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 4 Cards'},
 
-        {name:'Cartomancer',internal:'Arcana',id:740,rarity:3,list:0,mtg:0,world:[0,3],description:'When Taken, Choose an\nArcana to Add to Deck'},
+        {name:'Cartomancer',internal:'Arcana',id:740,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Choose an\nArcana to Add to Deck'},
         {name:'Lasting Candy',internal:'3 Reward Power',id:741,rarity:1,list:0,mtg:0,world:[0,2],description:'Every 3 Card Rewards,\nReceive an Extra Power Option'},
         {name:'Call Button',internal:'Click to Move',id:742,rarity:-3,list:0,mtg:0,world:[0,3],description:'Click to Draw 1 Movement\n1 Use Per Encounter'},
         {name:'10 Foot Pole',internal:'Event Reduction',id:743,rarity:2,list:0,mtg:0,world:[0,2],description:'Events Cause You to Lose\n50% Less Health and Max health'},
@@ -1984,6 +1984,9 @@ types={
         {name:'Meat Cleaver',internal:'Cook Rest',id:794,rarity:-1,list:0,mtg:0,world:[0,2],description:'You Can Remove 2 Cards and\nGain 5 Max Health When Resting'},
         {name:'Choices Paradox',internal:'Starting Discover Retain',id:795,rarity:-1,list:0,mtg:0,world:[0,1],description:'On Turn 1, Discover a Card, It Retains'},
         {name:`Pael's Wing`,internal:'Skip Card Relic',id:796,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain a Relic Every 3 Times\nYou Skip a Card'},
+        {name:'Wavy Pack',internal:'2 Random Wavies',id:797,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 2\nRandom Cards Wavy'},
+        {name:'Golden Pack',internal:'1 Random Golden',id:798,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken, Make 1\nRandom Card Golden'},
+        {name:'Prismatic Gem',internal:'Energy/Prism',id:799,rarity:-1,list:0,mtg:0,world:[1,3],description:'Gain 1 Base Energy,\nEnable Prism Mode'},
 
         //mark mtg mark r
     ],item:[

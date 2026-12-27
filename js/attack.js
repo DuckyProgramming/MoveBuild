@@ -6950,7 +6950,8 @@ class attack{
                             for(let a=0,la=list6837.length;a<la;a++){
                                 for(let b=0,lb=list6837[a].length;b<lb;b++){
                                     if(list6837[a][b].id==this.id){
-                                        list6837[a][b].edition=floor(random(0,7))
+                                        //list6837[a][b].edition=floor(random(0,7))
+                                        list6837[a][b].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                     }
                                 }
                             }
@@ -50192,6 +50193,16 @@ class attack{
                         this.battle.overlayManager.overlays[3][this.player].active=true
                         //this.battle.overlayManager.overlays[3][this.player].activate([this.level,3,17,3,-1,2])
                         this.battle.overlayManager.overlays[3][this.player].activate([this.level,3,63,3,-1,2])
+                    break
+                    case 12677:
+                        this.userCombatant.loseMaxHP(++this.userManager.spectral*this.effect[0])
+                        this.battle.overlayManager.overlays[218][this.player].active=true
+                        this.battle.overlayManager.overlays[218][this.player].activate([])
+                    break
+                    case 12678:
+                        this.userCombatant.loseMaxHP(++this.userManager.spectral*this.effect[0])
+                        this.battle.overlayManager.overlays[14][this.player].active=true
+                        this.battle.overlayManager.overlays[14][this.player].activate([])
                     break
                 }
             break

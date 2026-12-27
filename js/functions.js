@@ -3005,7 +3005,10 @@ function oracleOrder(list=-1){
 	options.attack=true
 	options.tooltip=false
 }
-function rOracle(){
+function rOracle(rarity=0){
+	if(rarity!=0){
+		current.overlayManager.overlays[142][0].args[1]=[rarity]
+	}
 	current.overlayManager.overlays[142][0].active=true
     current.overlayManager.overlays[142][0].activate()
 	options.tooltip=false
@@ -3267,6 +3270,7 @@ function checkExists(start=-1,end=-1){
 		1098,//invalid ii - the priestess
 		1122,2318,7187,12172,12173,12174,//nothings cards (deprecated subcard)
 		1123,//invalid nothings
+		1133,6862,//invalid baseball cards, using invalid subcard of worthless baseball card
 		1192,1194,1195,8319,//invalid tutorial cards
 		1250,//invalid magic switch
 		1266,//invalid dice blaster

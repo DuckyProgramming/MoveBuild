@@ -1067,6 +1067,8 @@ class relic{
                     displaySymbol(this.layer,-8,0,9,0,1,this.fade)
                     /*displaySymbol(this.layer,8,0,8,0,0.75,this.fade)
                     displaySymbol(this.layer,8,0,40,0,0.6,this.fade)*/
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,40,0,0.8,this.fade)
                 break
                 case 'Energy/Currency':
                     displaySymbol(this.layer,-8,0,9,0,1,this.fade)
@@ -1388,17 +1390,17 @@ class relic{
                     this.layer.textSize(10)
                     this.layer.text('4x',0,12)
                 break
-                case '3 Random Shinies':
+                case '2 Random Shinies':
                     displaySymbol(this.layer,0,0,82,0,1.6,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(15)
-                    this.layer.text('3',0,0)
+                    this.layer.text('2',0,0)
                 break
-                case '3 Random Foils':
+                case '2 Random Foils':
                     displaySymbol(this.layer,0,0,78,0,1.6,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(15)
-                    this.layer.text('3',0,0)
+                    this.layer.text('2',0,0)
                 break
                 case '2 Random Holographics':
                     displaySymbol(this.layer,0,0,79,0,1.6,this.fade)
@@ -6031,6 +6033,23 @@ class relic{
                     displaySymbol(this.layer,-8,0,17,0,0.4,this.fade)
                     displaySymbol(this.layer,11,0,1,0,0.5,this.fade)
                 break
+                case '2 Random Wavies':
+                    displaySymbol(this.layer,0,0,210,0,1.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('2',0,0)
+                break
+                case '1 Random Golden':
+                    displaySymbol(this.layer,0,0,211,0,1.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',0,0)
+                break
+                case 'Energy/Prism':
+                    displaySymbol(this.layer,-8,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,114,0,0.8,this.fade)
+                break
 
                 //mark p
             }
@@ -6221,7 +6240,7 @@ class relic{
                 case 2:
                     this.layer.text('Rare',100+pos*50,290)
                 break
-                case 3:
+                case 3: case 5:
                     this.layer.text('Shop',100+pos*50,290)
                 break
                 case 4:

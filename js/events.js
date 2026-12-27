@@ -2431,7 +2431,7 @@ the Management's time when they search for it.`,
             },
         ],
     },{
-        name:'The Backdoors',id:65,list:0,
+        name:'The Backdoors',id:65,list:-1,
         pages:[
             {
                 desc:
@@ -4185,9 +4185,9 @@ You wish the Fairy of Winter would actually do something...`,
 `In the midst of a clearing in the darkened night forest,
 you spot a cloud of fireflies buzzing around seemingly nothing.
 They don't notice as you approach their position.`,
-                option:['Collect One','Watch Them','Eat Them'],
-                optionDesc:['Gain a Relic - Bottled Firefly','Add a Rare Card','Gain 5 Max Health'],
-                link:[1,2,3],
+                option:['Collect One','Watch Them','Eat Them','Leave'],
+                optionDesc:['Gain a Relic - Bottled Firefly','Add a Rare Card','Gain 5 Max Health',''],
+                link:[1,2,3,4],
             },{
                 desc:
 `With a swift hand you pinch one and place it in a bottle.
@@ -4207,6 +4207,13 @@ It wasn't much, but for some reason, you feel enlightened, in a way.`,
                 desc:
 `You manage to grab a few before the rest scatter.
 They're surprisingly tasty.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You walk away from the cloud of fireflies and let
+them continue without you. Why disturb them at this hour?`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
@@ -7165,7 +7172,7 @@ He doesn't follow.`,
         pages:[
             {
                 desc:
-`You stumble upon a unique scene - an unknown man is travelli. ,ng
+`You stumble upon a unique scene - an unknown man is travelling
 and talking on his phone, followed by another man with a gun.
 The second man creeps up behind the first and raises his weapon...`,
                 option:['Help the Victim','Call Out the Murderer','Run'],
@@ -13316,6 +13323,50 @@ But even with him gone, you choose not to eat it.`,
 Handing it over, you receive the box, full of things.
 But you really wanted to eat that donut....`,
                 option:['Take the Contents'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'The Doorman',id:366,list:0,
+        pages:[
+            {
+                desc:
+`You encounter three backdoors seeming floating in space,
+each one opened and revealing a space-like dimension beyond.
+The left one shimmers in a pristine white, the right one
+is completely dark, and the middle one can't decide.
+A well-dressed doorman appears from nowhere.
+"A visitor! Choose a door, my friend!"
+What kind of place have you just entered?`,
+                option:['Enter the Light Door','Enter the Flashing Door','Enter the Dark Door','Punch Him'],
+                optionDesc:['Make a Card Golden','Make a Card Erratic','Make a Card Negative',''],
+                link:[1,1,1,3],
+            },{
+                desc:
+`Entering the door, everything fades to black.
+Stars appear in all directions, then disappear.
+After a little time wandering in this dimension,
+you see another door in space, and waste no
+time leaving this strange world.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Entering the door, everything fades to black.
+Around you, you see nothing but tiny explosions in every
+which way, slowly approaching you with no way out.
+Another door appears as they near you, and you
+take your opportunity to escape.`,
+                option:['Leave'],
+                optionDesc:['Become Cursed - Backfire'],
+                link:[-1],
+            },{
+                desc:
+`As your punch him, everything disappears.
+You're back where you were before.`,
+                option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
             },

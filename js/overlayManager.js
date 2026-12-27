@@ -150,7 +150,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[94])],//flip draw card to top
                     [new overlay(this.layer,this.battle,0,2,[4,1,4])],//remove card, return through relic (vitrine),140
                     [new overlay(this.layer,this.battle,0,22,[1,[0,1],0])],//all common and uncommon relics, no return
-                    [new overlay(this.layer,this.battle,0,22,[0,[0,1,2,3,4],1])],//all relics, no return
+                    [new overlay(this.layer,this.battle,0,33,[0,[0,1,2,3,4],1])],//all relics, no return
                     [new overlay(this.layer,this.battle,0,2,[95])],//bring in foil copy of draw card, no return
                     [new overlay(this.layer,this.battle,0,23,[])],//save prompt
                     [new overlay(this.layer,this.battle,0,24,[])],//dictionary
@@ -201,7 +201,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[126])],//make common, no return, 190
                     [new overlay(this.layer,this.battle,0,2,[127])],//bring in draw card as foil, no return
                     [new overlay(this.layer,this.battle,0,2,[128,0,1,20])],//bring in discard card with spec
-                    [new overlay(this.layer,this.battle,0,17,[2,2])],//dual card choice, prayer
+                    [new overlay(this.layer,this.battle,0,17,[2,2])],//dual card choice, invocation
                     [new overlay(this.layer,this.battle,0,2,[19,1])],//bring in discard card to draw, no return
                     [new overlay(this.layer,this.battle,0,2,[129])],//polychrome edition and double duplicate, no return
                     [new overlay(this.layer,this.battle,0,2,[131,0,2])],//bring in quantity discard cards, no return
@@ -226,6 +226,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[7,1,1])],//transform and upgrade number cards, no return
                     [new overlay(this.layer,this.battle,0,2,[141])],//bring in deck card as free, no return
                     [new overlay(this.layer,this.battle,0,2,[142])],//make card innate and retain
+                    [new overlay(this.layer,this.battle,0,2,[143])],//golden edition, no return
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

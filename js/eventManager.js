@@ -5211,6 +5211,29 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             this.battle.cardManagers[this.player].deck.add(findName('Regret',types.card),0,constants.playerNumber+2)
                         }
                     break
+                    case 366:
+                        if(this.page==0&&a==0){
+                            this.battle.overlayManager.overlays[218][this.player].active=true
+                            this.battle.overlayManager.overlays[218][this.player].activate()
+                            if(floor(random(0,2))==0){
+                                tempPage++
+                            }
+                        }else if(this.page==0&&a==1){
+                            this.battle.overlayManager.overlays[88][this.player].active=true
+                            this.battle.overlayManager.overlays[88][this.player].activate()
+                            if(floor(random(0,2))==0){
+                                tempPage++
+                            }
+                        }else if(this.page==0&&a==2){
+                            this.battle.overlayManager.overlays[52][this.player].active=true
+                            this.battle.overlayManager.overlays[52][this.player].activate()
+                            if(floor(random(0,2))==0){
+                                tempPage++
+                            }
+                        }else if(this.page==2){
+                            this.battle.cardManagers[this.player].deck.add(findName('Backfire',types.card),0,constants.playerNumber+2)
+                        }
+                    break
                     
                 }
                 if(!cut){

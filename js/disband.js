@@ -14016,20 +14016,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Depreciating\nBaseball Card',rarity:-1,list:-8,
-        levels:[
-            {effect:[10],attack:1133,cost:1,target:[2,1,2],spec:[0,1],class:1},
-            {effect:[5],attack:1133,cost:1,target:[2,1,2],spec:[0,1],class:1},
-            {effect:[2],attack:1133,cost:1,target:[2,1,2],spec:[0,1],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3,5],
-            levels:[
-                {effect:[8],attack:1133,cost:[15],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[4],attack:1133,cost:[15],target:[2,1,1],spec:[0,1],class:1},
-                {effect:[1],attack:1133,cost:[15],target:[2,1,1],spec:[0,1],class:1},
-            ],
-        },
-    },{
         name:'Wimble',rarity:-1,list:-8,
         levels:[
             {effect:[9,1,4],attack:6300,cost:1,target:[0],spec:[],class:2},
@@ -14716,7 +14702,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Emotional\nSurge',rarity:-1,list:-8,
+        name:'Emotional\nCollapse',rarity:-1,list:-8,
         levels:[
             {effect:[14],attack:6765,cost:2,target:[0],spec:[0,71],class:1},
             {effect:[20],attack:6765,cost:2,target:[0],spec:[0,71],class:1},
@@ -16603,34 +16589,6 @@ types.disband=[
                 {effect:[],attack:1134,cost:[-1],target:[0],spec:[15],limit:1,class:11},
                 {effect:[],attack:1134,cost:[],target:[0],spec:[15],limit:1,class:11},
                 {effect:[],attack:1134,cost:[],target:[0],spec:[15,22],limit:1,class:11},
-            ],
-        },
-    },{
-        name:'Worthless\nBaseball Card',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:0,cost:0,target:[0],spec:[5],class:8},
-            {effect:[],attack:0,cost:0,target:[0],spec:[5],class:8},
-            {effect:[],attack:0,cost:0,target:[0],spec:[5],class:8},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3,5],
-            levels:[
-                {effect:[],attack:0,cost:[],target:[0],spec:[5],class:8},
-                {effect:[],attack:0,cost:[],target:[0],spec:[5],class:8},
-                {effect:[],attack:0,cost:[],target:[0],spec:[5],class:8},
-            ],
-        },
-    },{
-        name:'Splitting\nBaseball Card',rarity:-1,list:-8,
-        levels:[
-            {effect:[10],attack:6862,cost:1,target:[2,1,1],spec:[0,15],limit:10,class:1},
-            {effect:[16],attack:6862,cost:1,target:[2,1,1],spec:[0,15],limit:10,class:1},
-            {effect:[20],attack:6862,cost:1,target:[2,1,1],spec:[0,15],limit:10,class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3,5],
-            levels:[
-                {effect:[8],attack:6862,cost:[15],target:[2,1,1],spec:[0,15],limit:10,class:1},
-                {effect:[13],attack:6862,cost:[15],target:[2,1,1],spec:[0,15],limit:10,class:1},
-                {effect:[16],attack:6862,cost:[15],target:[2,1,1],spec:[0,15],limit:10,class:1},
             ],
         },
     },{
@@ -54574,7 +54532,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Alkaid',rarity:-1,list:-8,
+        name:'Hodge\nConjecture',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:8212,cost:1,target:[0],spec:[15],limit:1,class:11},
             {effect:[1],attack:8212,cost:1,target:[0],spec:[15],limit:2,class:11},
@@ -69946,7 +69904,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Callback',rarity:-1,list:-8,
+        name:'Callforward',rarity:-1,list:-8,
         levels:[
             {effect:[3,1],attack:11180,cost:1,target:[0],spec:[],class:11},
             {effect:[4,1],attack:11180,cost:1,target:[0],spec:[],class:11},
@@ -69999,6 +69957,48 @@ types.disband=[
                 {effect:[1],attack:1958,cost:[],target:[5],spec:[],class:11},
                 {effect:[1],attack:1958,cost:[],target:[5],spec:[2],class:11},
                 {effect:[2],attack:1958,cost:[],target:[5],spec:[2],class:11},
+            ],
+        },
+    },{
+        name:'Incantation',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,4],attack:10954,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,5],attack:10954,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,6],attack:10954,cost:1,target:[0],spec:[15],limit:1,class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[1,4],attack:10954,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,5],attack:10954,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,6],attack:10954,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+            ],
+        },
+    },{
+        name:'Familiar\nMemories',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,3],attack:10955,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,4],attack:10955,cost:1,target:[0],spec:[15],limit:1,class:11},
+            {effect:[1,5],attack:10955,cost:1,target:[0],spec:[15],limit:1,class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+5],
+            levels:[
+                {effect:[1,3],attack:10955,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,4],attack:10955,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+                {effect:[1,5],attack:10955,cost:[-1,-1],target:[0],spec:[15],limit:1,class:11},
+            ],
+        },
+    },{
+        name:'Poetic\nSpark',rarity:-1,list:-8,
+        levels:[
+            {effect:[30],attack:7250,cost:2,target:[0],spec:[0],class:1},
+            {effect:[36],attack:7250,cost:2,target:[0],spec:[0,71],class:1},
+            {effect:[45],attack:7250,cost:2,target:[0],spec:[0,71],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[2,4],
+            levels:[
+                {effect:[36],attack:7250,cost:[-1,-1,-1],target:[0],spec:[0],class:1},
+                {effect:[43],attack:7250,cost:[-1,-1,-1],target:[0],spec:[0,71],class:1},
+                {effect:[54],attack:7250,cost:[-1,-1,-1],target:[0],spec:[0,71],class:1},
             ],
         },
     },

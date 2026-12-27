@@ -67,8 +67,9 @@ class relicManager{
     initialListing(){
         for(let a=0,la=5;a<la;a++){
             for(let b=0,lb=types.relic.length;b<lb;b++){
+                let effectiveRarity=types.relic[b].rarity==5?3:types.relic[b].rarity
                 if(
-                    types.relic[b].rarity==a&&
+                    effectiveRarity==a&&
                     (types.relic[b].list==0||this.battle.player.includes(types.relic[b].list))&&
                     (types.relic[b].mtg==0||types.relic[b].mtg==1&&!variants.mtg||types.relic[b].mtg==2&&variants.mtg)
                 ){
@@ -616,12 +617,12 @@ class relicManager{
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(1)
             break
             case 181:
-                for(let a=0,la=3;a<la;a++){
+                for(let a=0,la=2;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,30,[1])
                 }
             break
             case 182:
-                for(let a=0,la=3;a<la;a++){
+                for(let a=0,la=2;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,30,[2])
                 }
             break
@@ -1135,6 +1136,18 @@ class relicManager{
             case 794:
                 this.battle.optionManagers[player].addOption(17)
             break
+            case 797:
+                for(let a=0,la=2;a<la;a++){
+                    this.battle.cardManagers[player].randomEffect(0,30,[10])
+                }
+            break
+            case 798:
+                this.battle.cardManagers[player].randomEffect(0,30,[9])
+            break
+            case 799:
+                this.battle.addEnergyBase(player)
+                variants.prism=true
+            break
 
             //mark a
         }
@@ -1292,12 +1305,12 @@ class relicManager{
                 this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(1)
             break
             case 181:
-                for(let a=0,la=3;a<la;a++){
+                for(let a=0,la=2;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,31,[1])
                 }
             break
             case 182:
-                for(let a=0,la=3;a<la;a++){
+                for(let a=0,la=2;a<la;a++){
                     this.battle.cardManagers[player].randomEffect(0,31,[2])
                 }
             break
@@ -1750,6 +1763,18 @@ class relicManager{
             break
             case 794:
                 this.battle.optionManagers[player].removeOption(17)
+            break
+            case 797:
+                for(let a=0,la=2;a<la;a++){
+                    this.battle.cardManagers[player].randomEffect(0,31,[10])
+                }
+            break
+            case 798:
+                this.battle.cardManagers[player].randomEffect(0,31,[9])
+            break
+            case 799:
+                this.battle.loseEnergyBase(player)
+                variants.prism=false
             break
 
             //mark l
@@ -4496,6 +4521,19 @@ class relicManager{
                     }
                 }
             break
+            case 'allLarge':
+                position=0
+                for(let a=0,la=this.allRelics.length;a<la;a++){
+                    if(args[0].includes(this.allRelics[a].rarity)&&(args[1]==1||this.active[this.allRelics[a].type][args[2]+1]<=0&&!this.relics.some(relic=>relic.type==this.allRelics[a].type&&relic.player==args[2])||args[3]==this.allRelics[a].type)){
+                        this.allRelics[a].display(la-1,1,{x:this.layer.width/2-270+position%10*60,y:this.layer.height/2-150+floor(position/10)*60},false)
+                        position++
+                        if(position>=60){
+                            position-=60
+                        }
+                        this.allRelics[a].displayInfo()
+                    }
+                }
+            break
         }
     }
     selfCall(type,args){
@@ -4553,6 +4591,23 @@ class relicManager{
                     if(args[2].includes(this.allRelics[a].rarity)&&(args[3]==1||this.active[this.allRelics[a].type][args[4]+1]<=0&&!this.relics.some(relic=>relic.type==this.allRelics[a].type&&relic.player==args[4])||args[5]==this.allRelics[a].type)){
                         if(index>=args[1]*30&&index<args[1]*30+30){
                             this.allRelics[a].update(args[0],this.overTotal[this.allRelics[a].player],inputs,{x:this.layer.width/2-150+position%6*60,y:this.layer.height/2-120+floor(position/6)*60})
+                            position++
+                        }else{
+                            this.allRelics[a].update(false,this.overTotal[this.allRelics[a].player],inputs,{x:-10000,y:0})
+                        }
+                        index++
+                    }else{
+                        this.allRelics[a].update(false,this.overTotal[this.allRelics[a].player],inputs,{x:-10000,y:0})
+                    }
+                }
+            break
+            case 'allLarge':
+                position=0
+                index=0
+                for(let a=0,la=this.allRelics.length;a<la;a++){
+                    if(args[2].includes(this.allRelics[a].rarity)&&(args[3]==1||this.active[this.allRelics[a].type][args[4]+1]<=0&&!this.relics.some(relic=>relic.type==this.allRelics[a].type&&relic.player==args[4])||args[5]==this.allRelics[a].type)){
+                        if(index>=args[1]*60&&index<args[1]*60+60){
+                            this.allRelics[a].update(args[0],this.overTotal[this.allRelics[a].player],inputs,{x:this.layer.width/2-270+position%10*60,y:this.layer.height/2-150+floor(position/10)*60})
                             position++
                         }else{
                             this.allRelics[a].update(false,this.overTotal[this.allRelics[a].player],inputs,{x:-10000,y:0})

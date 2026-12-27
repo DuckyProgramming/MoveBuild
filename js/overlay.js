@@ -86,7 +86,7 @@ class overlay{
             case 20: case 29:
                 this.card=new card(this.layer,this.battle,this.player,-100,-100,0,0,variants.mtg?[]:0,0)
             break
-            case 22:
+            case 22: case 33:
                 this.page=0
                 if(this.battle.relicManager!=undefined){
                     this.battle.relicManager.allRelics.forEach(relic=>relic.fade=0)
@@ -219,7 +219,7 @@ class overlay{
                     case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107:
                     case 108: case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 122: case 123:
                     case 125: case 126: case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138:
-                    case 139: case 140: case 141: case 142:
+                    case 139: case 140: case 141: case 142: case 143:
                         this.battle.cardManagers[this.player].deck.resetAnim()
                     break
                     case 12: case 97:
@@ -2379,7 +2379,7 @@ class overlay{
                     break
                 }
             break
-            case 22:
+            case 22: case 33:
                 this.got=0
             break
             case 25:
@@ -3772,6 +3772,7 @@ class overlay{
                     case 140: this.title='Triple Effect of an Attack or Defense'; break
                     case 141: this.title='Put a Card From Deck in Hand and Make it Cost 0'; break
                     case 142: this.title='Make a Card Innate and Retain'; break
+                    case 143: this.title='Make a Card Golden'; break
                     default: this.title=''; break
                 }
                 this.layer.fill(160,this.fade*0.8)
@@ -3810,7 +3811,7 @@ class overlay{
                     case 109: case 110: case 111: case 112: case 113: case 114: case 115: case 116: case 117: case 118:
                     case 119: case 120: case 121: case 122: case 123: case 124: case 125: case 126: case 127: case 128:
                     case 129: case 130: case 131: case 132: case 133: case 134: case 135: case 136: case 137: case 138:
-                    case 139: case 140: case 141: case 142:
+                    case 139: case 140: case 141: case 142: case 143:
                         this.layer.text('Skip',this.layer.width/2,this.layer.height/2+225); break
                 }
                 switch(this.args[0]){
@@ -3825,7 +3826,7 @@ class overlay{
                     case 29: case 32: case 33: case 35: case 37: case 38: case 43: case 51: case 57: case 64:
                     case 65: case 68: case 69: case 70: case 72: case 76: case 78: case 83: case 86: case 87:
                     case 90: case 91: case 106: case 107: case 108: case 109: case 110: case 113: case 116: case 117:
-                    case 118: case 125: case 126: case 129: case 133: case 141: case 142:
+                    case 118: case 125: case 126: case 129: case 133: case 141: case 142: case 143:
                         this.battle.cardManagers[this.player].deck.display('overlay',[1,this.page]); break
                     case 9: this.battle.cardManagers[this.player].reserve.display('overlay',[1,this.page]); break
                     case 12: case 97: 
@@ -4712,6 +4713,19 @@ class overlay{
                     }
                 }
             break
+            case 33:
+                this.layer.fill(160,this.fade*0.8)
+                this.layer.rect(this.layer.width/2,this.layer.height/2,610,370,10)
+                this.layer.rect(this.layer.width/2-335,this.layer.height/2,40,40,10)
+                this.layer.rect(this.layer.width/2+335,this.layer.height/2,40,40,10)
+                this.layer.rect(this.layer.width/2,this.layer.height/2+210,120,40,10)
+                this.layer.fill(0,this.fade*0.8)
+                regTriangle(this.layer,this.layer.width/2-332.5,this.layer.height/2,15,15,30)
+                regTriangle(this.layer,this.layer.width/2+332.5,this.layer.height/2,15,15,-30)
+                this.layer.textSize(20)
+                this.layer.text('Close',this.layer.width/2,this.layer.height/2+210)
+                this.battle.relicManager.display('allLarge',[this.args[1],this.args[2],this.player,this.got])
+            break
             
         }
     }
@@ -4772,7 +4786,7 @@ class overlay{
                         case 64: case 65: case 66: case 67: case 68: case 69: case 70: case 72: case 76: case 78:
                         case 83: case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106:
                         case 107: case 108: case 109: case 110: case 113: case 116: case 117: case 118: case 125: case 126:
-                        case 129: case 133: case 134: case 135: case 137: case 138: case 141: case 142:
+                        case 129: case 133: case 134: case 135: case 137: case 138: case 141: case 142: case 143:
                             this.page=constrain(this.page,0,ceil(this.battle.cardManagers[this.player].deck.cards.length/15)-1)
                         break
                         case 12: case 97:
@@ -4824,7 +4838,7 @@ class overlay{
                         case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107:
                         case 108: case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125:
                         case 126: case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139:
-                        case 140: case 141: case 142:
+                        case 140: case 141: case 142: case 143:
                             this.battle.cardManagers[this.player].deck.update('overlay',[this.page])
                         break
                         case 12: case 97:
@@ -4861,7 +4875,7 @@ class overlay{
                         case 86: case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107:
                         case 108: case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125:
                         case 126: case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139:
-                        case 140: case 141: case 142:
+                        case 140: case 141: case 142: case 143:
                             for(let a=0,la=this.battle.cardManagers[this.player].deck.cards.length;a<la;a++){
                                 this.battle.cardManagers[this.player].deck.cards[a].size=constrain(this.battle.cardManagers[this.player].deck.cards[a].size,0,this.fade)
                             }
@@ -5122,6 +5136,9 @@ class overlay{
                         }
                     }
                 break
+                case 33:
+                    this.battle.relicManager.update('allLarge',[this.active,this.page,this.args[1],this.args[2],this.player,this.got])
+                break
             }
         }else if(!this.active){
             switch(this.type){
@@ -5213,7 +5230,7 @@ class overlay{
                                 this.args[0]==91||this.args[0]==106||this.args[0]==107||this.args[0]==108||this.args[0]==109||
                                 this.args[0]==110||this.args[0]==113||this.args[0]==116||this.args[0]==117||this.args[0]==118||
                                 this.args[0]==120||this.args[0]==125||this.args[0]==126||this.args[0]==129||this.args[0]==133||
-                                this.args[0]==141||this.args[0]==142
+                                this.args[0]==141||this.args[0]==142||this.args[0]==143
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].exhaust.cards.length/15)-1&&(
                                 this.args[0]==12||this.args[0]==97
@@ -5278,7 +5295,7 @@ class overlay{
                         case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107: case 108:
                         case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125: case 126:
                         case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139: case 140:
-                        case 141: case 142:
+                        case 141: case 142: case 143:
                             switch(this.args[0]){
                                 case 3: case 17: case 43: case 75: case 89: case 91: case 116: case 117: case 130: case 139:
                                 case 140:
@@ -5342,7 +5359,8 @@ class overlay{
                                                     this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[7238])
                                                 }
                                                 if(this.args[0]==17&&this.battle.relicManager.hasRelic(233,this.player)&&base.edition==0){
-                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                                    //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                                 }
                                                 if(this.battle.relicManager.hasRelic(477,this.player)){
                                                     this.battle.addCurrency(20*this.battle.relicManager.active[477][this.player+1],this.player)
@@ -5455,7 +5473,8 @@ class overlay{
                                             complete=false
                                         break
                                         case 29: case 50:
-                                            base.edition=floor(random(1,7))
+                                            //base.edition=floor(random(1,7))
+                                            base.edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                         break
                                         case 32:
                                             base.edition=1
@@ -5564,7 +5583,8 @@ class overlay{
                                         case 78:
                                             this.battle.cardManagers[this.player].deck.cards[a]=upgradeCard(upgradeCard(this.battle.cardManagers[this.player].transformCardPrism(base)))
                                             this.battle.cardManagers[this.player].deck.cards[a].callUpgradeEffect()
-                                            this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                            //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                            this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                             this.battle.cardManagers[this.player].deck.cards[a].callAddEffect()
                                             this.battle.cardManagers[this.player].deck.cards.forEach(card=>card.callAnotherAddEffect())
                                             this.battle.collectionManager.activate(this.battle.cardManagers[this.player].deck.cards[a].name)
@@ -5772,6 +5792,9 @@ class overlay{
                                                     }
                                                 }
                                             }
+                                        break
+                                        case 143:
+                                            base.edition=9
                                         break
 
                                     }
@@ -7006,6 +7029,44 @@ class overlay{
                         }
                     }
                 break
+                case 33:
+                    let finalTotal33=0
+                    for(let a=0,la=this.args[1].length;a<la;a++){
+                        finalTotal33+=this.battle.relicManager.allTotal[this.args[1][a]]
+                    }
+                    if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2-335,y:this.layer.height/2},width:40,height:40})&&this.page>0){
+                        this.page--
+                    }else if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2+335,y:this.layer.height/2},width:40,height:40})&&this.page<ceil((finalTotal33-1)/60)-1){
+                        this.page++
+                    }else if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2,y:this.layer.height/2+210},width:120,height:40})){
+                        this.active=false
+                    }else{
+                        let got
+                        switch(this.args[0]){
+                            case 1:
+                                got=this.battle.relicManager.onClick('all',[this.page,this.args[1],this.args[2],this.player])
+                                if(got>=1){
+                                    this.active=false
+                                    this.got=got
+                                    this.battle.relicManager.addRelic(got,this.player)
+                                    this.battle.relicManager.detail[468][this.player]=got
+                                }
+                            break
+                            case 2:
+                                got=this.battle.relicManager.onClick('all',[this.page,this.args[1],this.args[2],this.player])
+                                if(got>=1){
+                                    this.active=false
+                                    this.got=got
+                                    /*this.battle.relicManager.addRelic(658,this.player)
+                                    this.battle.relicManager.detail[658][this.player].push(got)*/
+                                    this.battle.relicManager.addRelic(735,this.player)
+                                    this.battle.relicManager.detail[735][this.player].push([1,got])
+                                    this.battle.relicManager.delist(this.got)
+                                }
+                            break
+                        }
+                    }
+                break
             
             }
         }
@@ -7078,7 +7139,7 @@ class overlay{
                                 this.args[0]==91||this.args[0]==106||this.args[0]==107||this.args[0]==108||this.args[0]==109||
                                 this.args[0]==110||this.args[0]==113||this.args[0]==116||this.args[0]==117||this.args[0]==118||
                                 this.args[0]==120||this.args[0]==125||this.args[0]==126||this.args[0]==129||this.args[0]==133||
-                                this.args[0]==141||this.args[0]==142
+                                this.args[0]==141||this.args[0]==142||this.args[0]==143
                             )||
                             this.page<ceil(this.battle.cardManagers[this.player].exhaust.cards.length/15)-1&&(
                                 this.args[0]==12||this.args[0]==97
@@ -7143,7 +7204,7 @@ class overlay{
                         case 87: case 89: case 90: case 91: case 92: case 93: case 98: case 106: case 107: case 108:
                         case 109: case 110: case 113: case 115: case 116: case 117: case 118: case 123: case 125: case 126:
                         case 129: case 130: case 133: case 134: case 135: case 136: case 137: case 138: case 139: case 140:
-                        case 141: case 142:
+                        case 141: case 142: case 143:
                             switch(this.args[0]){
                                 case 3: case 17: case 43: case 75: case 89: case 91: case 116: case 117: case 130: case 139:
                                 case 140:
@@ -7207,7 +7268,8 @@ class overlay{
                                                     this.battle.cardManagers[this.player].trueAllGroupEffectArgs(65,[7238])
                                                 }
                                                 if(this.args[0]==17&&this.battle.relicManager.hasRelic(233,this.player)&&base.edition==0){
-                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                                    //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                                 }
                                                 if(this.battle.relicManager.hasRelic(477,this.player)){
                                                     this.battle.addCurrency(20*this.battle.relicManager.active[477][this.player+1],this.player)
@@ -7311,7 +7373,8 @@ class overlay{
                                             complete=false
                                         break
                                         case 29: case 50:
-                                            base.edition=floor(random(1,7))
+                                            //base.edition=floor(random(1,7))
+                                            base.edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                         break
                                         case 32:
                                             base.edition=1
@@ -7420,7 +7483,8 @@ class overlay{
                                         case 78:
                                             this.battle.cardManagers[this.player].deck.cards[a]=upgradeCard(upgradeCard(this.battle.cardManagers[this.player].transformCardPrism(base)))
                                             this.battle.cardManagers[this.player].deck.cards[a].callUpgradeEffect()
-                                            this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                            //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
+                                            this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
                                             this.battle.cardManagers[this.player].deck.cards[a].callAddEffect()
                                             this.battle.cardManagers[this.player].deck.cards.forEach(card=>card.callAnotherAddEffect())
                                             this.battle.collectionManager.activate(this.battle.cardManagers[this.player].deck.cards[a].name)
@@ -7627,6 +7691,9 @@ class overlay{
                                                     }
                                                 }
                                             }
+                                        break
+                                        case 143:
+                                            base.edition=9
                                         break
 
                                     }
@@ -8849,6 +8916,19 @@ class overlay{
                             this.timer=0
                             this.battle.cardManagers[this.player].deck.add(this.cards[a].type,this.cards[a].level,this.cards[a].color,this.cards[a].edition)
                         }
+                    }
+                break
+                case 33:
+                    let finalTotal33=0
+                    for(let a=0,la=this.args[1].length;a<la;a++){
+                        finalTotal33+=this.battle.relicManager.allTotal[this.args[1][a]]
+                    }
+                    if(code==LEFT_ARROW&&this.page>0){
+                        this.page--
+                    }else if(code==RIGHT_ARROW&&this.page<ceil((finalTotal33-1)/60)-1){
+                        this.page++
+                    }else if(code==ENTER||code==ESCAPE){
+                        this.active=false
                     }
                 break
             }

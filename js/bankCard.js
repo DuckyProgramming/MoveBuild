@@ -12985,6 +12985,11 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12674: string+=`Trigger Follow-Up\nExhaust a Card\nFrom Draw Pile`; break
         case 12675: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nTrigger Follow-Up\nExhaust a Card\nFrom Draw Pile`; break
         case 12676: string+=`Spikes Deal\n${effect[0]} More Damage`; break
+        case 12677: string+=`Lose ${effect[0]} Max Health\nPer Spectral Card\nPlayed This Run\nMake a Card Golden\nPermanently`; break
+        case 12678: string+=`Lose ${effect[0]} Max Health\nPer Spectral Card\nPlayed This Run\nMake a Card Innate\nPermanently`; break
+        case 12679: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf This Card Costs 0,\nRepeat and\nGain ${effect[1]} Energy`; break
+        case 12680: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf This Card Costs 0,\nRepeat and Gain (E)`; break
+        case 12681: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf This Card Costs 0,\nRepeat and Gain (E) (E)`; break
 
         //mark p
         //mark q

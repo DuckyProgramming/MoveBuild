@@ -8160,7 +8160,7 @@ attack.prototype.update=function(){
         case 10959: case 10960: case 10961: case 10962: case 10963: case 10964: case 10965: case 10966: case 10967:
         case 10968: case 10969: case 10970: case 10971: case 10972: case 10973: case 10981: case 11015: case 11672:
         case 11673: case 11674: case 11792: case 11793: case 11794: case 11795: case 11818: case 11819: case 11820:
-        case 11821: case 11822: case 11823: case 11824: case 11825:
+        case 11821: case 11822: case 11823: case 11824: case 11825: case 12677: case 12678:
             if(this.type==2265&&this.userManager.exhaust.cards.length<5){
                 this.remove=true
             }else{
@@ -17741,6 +17741,31 @@ attack.prototype.update=function(){
                     this.targetCombatant.moveTilePosition(this.targetCombatant.tilePosition.x*2-this.userCombatant.tilePosition.x,this.targetCombatant.tilePosition.y*2-this.userCombatant.tilePosition.y)
                     this.battle.activate(1,this.targetCombatant.id)
                     this.remove=true
+                }
+            }
+        break
+        case 12679: case 12680: case 12681:
+            if(this.timer==1){
+                this.userCombatant.startAnimation(10)
+                this.procedure[0]=(variants.mtg?this.cost.length:this.cost)==0?2:1
+            }
+            this.userCombatant.runAnimation(1/10,10)
+            if(this.timer%20==10){
+                this.battle.combatantManager.areaAbstract(0,[this.effect[0],this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
+            }else if(this.timer>=this.procedure[0]*20){
+                this.remove=true
+            }
+            if(this.timer==30){
+                switch(this.type){
+                    case 12679:
+                        this.battle.addEnergy(this.effect[1],this.player)
+                    break
+                    case 12680:
+                        this.battle.addSpecificEnergy(1,this.player,6)
+                    break
+                    case 12681:
+                        this.battle.addSpecificEnergy(2,this.player,6)
+                    break
                 }
             }
         break
