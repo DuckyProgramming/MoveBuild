@@ -10612,6 +10612,8 @@ function setupOverlay(type,layer){
 	}
 }
 function setupEdition(type,layer,width){
+	//let startTime=performance.now()
+	let gradient
 	switch(type){
 		case 0:
 			layer.noFill()
@@ -10813,7 +10815,7 @@ function setupEdition(type,layer,width){
 			}
 		break
 		case 8:
-			let gradient=[new p5.LinearGradient(-10,layer.width),new p5.LinearGradient(5,layer.width),new p5.LinearGradient(15,layer.width)]
+			gradient=[new p5.LinearGradient(-10,layer.width),new p5.LinearGradient(5,layer.width),new p5.LinearGradient(15,layer.width)]
 			gradient[0].colors(
 				0.00,color(255,255,255,0.5),
 				0.05,color(0,255,255,0.5),
@@ -10883,54 +10885,133 @@ function setupEdition(type,layer,width){
 				0.95,color(125,255,125,0.5),
 				1.00,color(125,255,255,0.5)
 			)
-			for(let a=0,la=layer.width/10+2;a<la;a++){
-				for(let b=0,lb=layer.height/3;b<lb;b++){
-					let bounce=floor(random(-10,10))
-					let length=(floor(random(0,20))==0?layer.width/5:floor(random(0,5))==0?3:floor(random(0,3))==0?2:1)
-					layer.translate(bounce,0)
-					if(floor(random(0,6))==0){
-						layer.fillGradient(gradient[floor(random(0,3))])
-						layer.rect(a*10-bounce-length%2*5,1.5+b*3,10*length,3)
+			//for(let a=0,la=layer.width/10+2;a<la;a++){
+			let glitch=false
+			let grad=0
+			for(let a=0,la=layer.height/2;a<la;a++){
+				for(let b=0,lb=layer.width/2;b<lb;b++){
+					//let bounce=floor(random(-10,10))
+					//let bounce=floor(random(-3,3))
+					//let length=(floor(random(0,20))==0?layer.width/5:floor(random(0,5))==0?3:floor(random(0,3))==0?2:1)
+					//let length=1
+					//layer.translate(bounce,0)
+					if(glitch){
+						layer.fillGradient(gradient[grad])
+						//layer.rect(a*10-bounce-length%2*5,1.5+b*3,10*length,3)
+						layer.rect(1+b*2,1+a*2,2,2)
+						if(floor(random(0,6))==0){
+							grad=(grad+1)%3
+						}
 					}
-					layer.translate(-bounce,0)
+					glitch=glitch?(floor(random(0,12))==0?false:true):(floor(random(0,24))==0?true:false)
+					//layer.translate(-bounce,0)
 				}
 			}
-			for(let a=0,la=layer.width/10*3+1;a<la;a++){
-				for(let b=0,lb=layer.height/3;b<lb;b++){
+			/*for(let a=0,la=layer.width/10*3+1;a<la;a++){
+				for(let b=0,lb=layer.height/3;b<lb;b++){*/
+			/*layer.fill(0)
+			for(let a=0,la=layer.width/2;a<la;a++){
+				for(let b=0,lb=layer.height/2;b<lb;b++){
 					if(floor(random(0,20))==0){
-						layer.fill(75+(a+b)%2*25,0.5)
-						layer.rect(a*10/3,1.5+b*3,10/3,3)
+						//layer.fill(75+(a+b)%2*25,0.5)
+						//layer.rect(a*10/3,1.5+b*3,10/3,3)
+						layer.rect(1+a*2,1+b*2,2,2)
 					}
 				}
-			}
+			}*/
 		break
 		case 9:
 			for(let a=0,la=layer.width/(5*constants.sqrt3);a<la;a++){
 				for(let b=0,lb=layer.height/5;b<lb;b++){
 					let pos=[layer.width*(a+0.5)/la,layer.height*(b+0.25+a%2*0.5)/lb]
 					let key=[random(160,200),random(40,80)]
-					layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.5)
+					//layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.5)
+					layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.4)
 					regTriangle(layer,pos[0]-5/6*constants.sqrt3*(b%2*2-1),pos[1],10/3*constants.sqrt3,10/3*constants.sqrt3,b*60+30)
 				}
 			}
 			for(let a=0,la=layer.width/15;a<la;a++){
 				for(let b=0,lb=layer.height/20;b<lb;b++){
-					let pos=[layer.width*(a+0.5+random(-0.2,0.2))/la,layer.height*(b+0.25+a%2*0.5+random(-0.2,0.2))/lb]
+					//let pos=[layer.width*(a+0.5+random(-0.2,0.2))/la,layer.height*(b+0.25+a%2*0.5+random(-0.2,0.2))/lb]
+					let pos=[layer.width*(a+0.5+random(-0.25,0.25))/la,layer.height*(b+0.25+a%2*0.5+random(-0.25,0.25))/lb]
 					let size=random(6,8)
-					let direction=random(0,72)
+					//let direction=random(0,72)
+					let direction=random(0,360)
 					let key=[random(160,200),0]
 					for(let c=0,lc=5;c<lc;c++){
-						key[1]=random(40,80)
-						layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.25)
+						key[1]=c>=1?(key[1]<60?random(60,80):random(40,60)):random(40,80)
+						//layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.25)
+						layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.6)
 						layer.triangle(pos[0],pos[1],pos[0]+size*lsin(direction+c/lc*360),pos[1]+size*lcos(direction+c/lc*360),pos[0]+size*lsin(direction+(c+1)/lc*360),pos[1]+size*lcos(direction+(c+1)/lc*360))
-						key[1]=random(40,80)
-						layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.25)
-						layer.triangle(pos[0]+size*lsin(direction+(c+0.5)/lc*360),pos[1]+size*lcos(direction+(c+0.5)/lc*360),pos[0]+size*lsin(direction+c/lc*360),pos[1]+size*lcos(direction+c/lc*360),pos[0]+size*lsin(direction+(c+1)/lc*360),pos[1]+size*lcos(direction+(c+1)/lc*360))
+						/*key[1]=random(40,80)
+						//layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.25)
+						layer.fill(key[0]+key[1],key[0]+key[1]*0.8,key[0],0.5)
+						layer.triangle(pos[0]+size*lsin(direction+(c+0.5)/lc*360),pos[1]+size*lcos(direction+(c+0.5)/lc*360),pos[0]+size*lsin(direction+c/lc*360),pos[1]+size*lcos(direction+c/lc*360),pos[0]+size*lsin(direction+(c+1)/lc*360),pos[1]+size*lcos(direction+(c+1)/lc*360))*/
 					}
 				}
 			}
 		break
+		case 10:
+			colorMode(HSB,360,255,255,1)
+			gradient=[new p5.LinearGradient(-30,layer.width*1.5),new p5.LinearGradient(60,layer.width*1.5)]
+			gradient[0].colors(...(range(0,41).map(a=>[a/40,//[
+				/*color(53,14,235,0.25),
+				color(67,50,174,0.25),
+				color(102,83,210,0.25),
+				color(110,173,240,0.25),
+				color(57,187,227,0.25)*/
+			//][a%5]
+			color(a%6*60,255,255,0.25)])).flat())
+			gradient[1].colors(...(range(0,41).map(a=>[a/40,//[
+				/*color(53,14,235,0.25),
+				color(67,50,174,0.25),
+				color(102,83,210,0.25),
+				color(110,173,240,0.25),
+				color(57,187,227,0.25)*/
+			//][a%5]
+			color(a%6*60,255,255,0.25)])).flat())
+			colorMode(RGB,255,255,255,1)
+			let part=[]
+			for(let a=0,la=layer.width/5;a<la;a++){
+				for(let b=0,lb=layer.height/5;b<lb;b++){
+					part.push({x:(a+0.5)/la*layer.width,y:(b+0.25+a%2*0.5)/lb*layer.height})
+				}
+				//part.push({x:random(0,layer.width),y:random(0,layer.height),lastX:0,lastY:0})
+			}
+			layer.translate(-80,0)
+			layer.stroke(0)
+			layer.strokeWeight(1)
+			layer.noFill()
+			let bar=1200
+			for(let a=0,la=part.length;a<la;a++){
+				layer.strokeGradient(gradient[a%2])
+				layer.beginShape()
+				for(let b=0,lb=50;b<lb;b++){
+					/*if(a==0){
+						layer.point(part[a].x,part[a].y)
+					}else{
+						layer.line(part[a].x,part[a].y,part[a].lastX,part[a].lastY)
+					}*/
+					layer.vertex(part[a].x+80,part[a].y)
+					let ff=TWO_PI/bar*round(noise(part[a].x/50,part[a].y/50)*bar)
+					/*part[a].lastX=part[a].x
+					part[a].lastY=part[a].y*/
+					part[a].x+=sin(ff*180/PI)*2
+					part[a].y+=cos(ff*180/PI)*2
+				}
+				layer.endShape()
+			}
+			layer.translate(80,0)
+			layer.noStroke()
+			layer.erase(0.5,0.5)
+			layer.fill(0,0.5)
+			layer.rect(layer.width/2,layer.height/2,layer.width,layer.height)
+		break
 	}
+	/*if(type!=0){
+		let endTime=performance.now()
+		print(`edition ${type}: ${endTime-startTime} milliseconds`)
+	}*/
 }
 function setupSingleEditionGraphic(edition,width){
 	let local=graphics.edition[edition-1]
@@ -10965,7 +11046,7 @@ function setupGraphics(){
 		setupLayer(graphics.overlays[a])
 		setupOverlay(a,graphics.overlays[a])
 	}
-	for(let a=0,la=9;a<la;a++){
+	for(let a=0,la=10;a<la;a++){
 		graphics.edition.push([[90,createGraphics(200,150)]])
 		setupLayer(graphics.edition[a][0][1])
 		setupEdition(a+1,graphics.edition[a][0][1],90)

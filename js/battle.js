@@ -179,6 +179,7 @@ class battle{
         //game.theme=0
 
         constants.collisionDamage=4
+        constants.spikeDamage=10
         constants.disabledRelicManager=new disabledRelicManager()
 
         this.players=this.player.length
@@ -511,6 +512,7 @@ class battle{
         this.first=first
 
         game.collisionDamage=constants.collisionDamage*(this.modded(68)?5:1)
+        game.spikeDamage=constants.spikeDamage
 
         this.tileManager.generateTiles(types.level[findName(effectiveEncounter.level[floor(random(0,effectiveEncounter.level.length))],types.level)])
         this.combatantManager.resetCombatants(1)
@@ -1465,6 +1467,7 @@ class battle{
         }
         this.stats.played[player][0]++
         this.stats.played[player][cardClass]++
+        //mark edition
         if(this.modded(155)){
             switch(card.edition){
                 case 1:
@@ -1472,10 +1475,12 @@ class battle{
                     if(this.relicManager.hasRelic(746,player)){
                         //userCombatant.loseHealth(1+1*this.relicManager.active[354][player+1])
                         //this.combatantManager.allEffect(7,[1+1*this.relicManager.active[354][player+1]])
-                        this.combatantManager.allEffect(7,[1+this.relicManager.active[746][player+1]])
+                        //this.combatantManager.allEffect(7,[1+this.relicManager.active[746][player+1]])
+                        this.combatantManager.allEffect(7,[3+3*this.relicManager.active[746][player+1]])
                     }else{
                         //userCombatant.loseHealth(1)
-                        this.combatantManager.allEffect(7,[1])
+                        //this.combatantManager.allEffect(7,[1])
+                        this.combatantManager.allEffect(7,[3])
                     }
                 break
                 case 2:
@@ -1511,7 +1516,11 @@ class battle{
                     this.cardManagers[player].hand.randomEffect(0,[])
                 break
                 case 9:
-                    this.loseCurrency(25,player)
+                    //this.loseCurrency(25,player)
+                    this.loseCurrency(10,player)
+                break
+                case 10:
+                    userCombatant.loseHealth(1)
                 break
             }
         }else{
@@ -1521,10 +1530,12 @@ class battle{
                     if(this.relicManager.hasRelic(746,player)){
                         //userCombatant.heal(1+1*this.relicManager.active[354][player+1])
                         //this.combatantManager.allEffect(19,[1+1*this.relicManager.active[354][player+1]])
-                        this.combatantManager.allEffect(19,[1+this.relicManager.active[746][player+1]])
+                        //this.combatantManager.allEffect(19,[1+this.relicManager.active[746][player+1]])
+                        this.combatantManager.allEffect(19,[3+3*this.relicManager.active[746][player+1]])
                     }else{
                         //userCombatant.heal(1)
-                        this.combatantManager.allEffect(19,[1])
+                        //this.combatantManager.allEffect(19,[1])
+                        this.combatantManager.allEffect(19,[3])
                     }
                 break
                 case 2:
@@ -1561,7 +1572,11 @@ class battle{
                     this.overlayManager.overlays[10][player].activate([card.level,[0,3],57,[],[]])
                 break
                 case 9:
-                    this.addCurrency(25,player)
+                    //this.addCurrency(25,player)
+                    this.addCurrency(10,player)
+                break
+                case 10:
+                    userCombatant.heal(1)
                 break
             }
         }
@@ -3903,6 +3918,47 @@ class battle{
                                 loc+=set[maximal[1]][a].num/total[maximal[1]]*(this.layer.height-margin*2)*0.5
                                 displayPlayerSymbol(this.layer,overHold[maximal[1]-1],loc,list>constants.playerNumber?list:list==constants.playerNumber?0:list+1,0,maximal[0]*8,1,false)
                             }
+                        }
+                    break
+                    case 15:
+                        set=[0,1,2,4,3]
+                        let totals=[]
+                        let lists=[]
+                        for(let a=0,la=constants.playerNumber+14;a<la;a++){
+                            totals.push(0)
+                            lists.push([0,0,0,0,0,0])
+                        }
+                        types.card.forEach(card=>{
+                            let list=this.collectionManager.overListing(card)[1]
+                            totals[list]++
+                            card.mtg.color.forEach(color=>{
+                                if(color>=0){
+                                    lists[list][color]+=1/card.mtg.color.length
+                                }
+                            })
+                        })
+                        this.layer.translate(this.layer.width/2,this.layer.height/2)
+                        this.layer.stroke(0,0.25)
+                        this.layer.strokeWeight(3)
+                        for(let a=0,la=5;a<la;a++){
+                            this.layer.line(0,0,250*lsin(a/la*360),-250*lcos(a/la*360))
+                            this.layer.line(250*lsin(a/la*360),-250*lcos(a/la*360),250*lsin((a+1)/la*360),-250*lcos((a+1)/la*360))
+                        }
+                        displayMtgManaSymbol(this.layer,0,0,0,0,1,1,-1,[])
+                        for(let a=0,la=5;a<la;a++){
+                            displayMtgManaSymbol(this.layer,250*lsin(set[a]/la*360),-250*lcos(set[a]/la*360),a+1,0,1,1,-1,[])
+                        }
+                        this.layer.noStroke()
+                        let mult=3
+                        //for(let a=0,la=totals.length;a<la;a++){
+                        for(let a=0,la=constants.playerNumber;a<la;a++){
+                            let x=0
+                            let y=0
+                            for(let b=0,lb=5;b<lb;b++){
+                                x+=lsin(set[b]/lb*360)*lists[a][b+1]*mult
+                                y-=lcos(set[b]/lb*360)*lists[a][b+1]*mult
+                            }
+                            displayPlayerSymbol(this.layer,x,y,a>constants.playerNumber?a:a==constants.playerNumber?0:a+1,0,0.5,1)
                         }
                     break
                 }

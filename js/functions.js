@@ -3913,7 +3913,8 @@ function checkUnnecessary(oracle=false,start=-99999,end=99999){
 			}
 		}
 	}
-	let ignore=[0]
+	//let ignore=[0]
+	let ignore=[]
 	let names=[]
 	for(let a=0,la=types.card.length;a<la;a++){
 		let overlap=0

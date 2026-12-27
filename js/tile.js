@@ -62,7 +62,8 @@ class tile{
                     if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             //this.battle.combatantManager.combatants[this.combatant].takeDamage(5,-1,0)
-                            this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
+                            //this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
+                            this.battle.combatantManager.combatants[this.combatant].takeDamage(game.spikeDamage,-1,0)
                         }
                     }
                 break
@@ -222,7 +223,8 @@ class tile{
                     if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].team>0&&!this.battle.combatantManager.combatants[a].construct&&!this.battle.combatantManager.combatants[a].support){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             //this.battle.combatantManager.combatants[this.combatant].takeDamage(5,-1,0)
-                            this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
+                            //this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
+                            this.battle.combatantManager.combatants[this.combatant].takeDamage(game.spikeDamage,-1,0)
                         }
                     }
                 break
@@ -268,7 +270,8 @@ class tile{
                     if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].team>0&&!this.battle.combatantManager.combatants[a].construct&&!this.battle.combatantManager.combatants[a].support){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             //this.battle.combatantManager.combatants[this.combatant].takeDamage(5,-1,0)
-                            this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
+                            //this.battle.combatantManager.combatants[this.combatant].takeDamage(10,-1,0)
+                            this.battle.combatantManager.combatants[this.combatant].takeDamage(game.spikeDamage,-1,0)
                             this.battle.combatantManager.combatants[this.combatant].statusEffect(`Vulnerable`,1)
                         }
                     }

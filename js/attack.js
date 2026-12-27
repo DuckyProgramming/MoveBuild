@@ -25511,6 +25511,9 @@ class attack{
                         this.userCombatant.statusEffect('Spike Immunity',999)
                         this.userCombatant.statusEffect('Construct Spike Immunity',999)
                     break
+                    case 12676:
+                        game.spikeDamage+=this.effect[0]
+                    break
 
                 }
                 //mark 4

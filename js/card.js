@@ -7283,7 +7283,7 @@ class card{
                     }
                 }
             }
-            if(this.edition>=1&&this.edition<=9){
+            if(this.edition>=1&&this.edition<=10){
                 if(this.width==90){
                     this.layer.image(graphics.edition[this.edition-1][0][1],-this.width/2-2.5,-this.height/2-2.5,this.width+5,this.height+5,100-this.width/2-2.5,75-this.height/2-2.5,this.width+5,this.height+5)
                     if(this.battle.relicManager.hasRelic(249,this.player)&&this.edition==4){
@@ -7934,6 +7934,21 @@ class card{
                                 }
                             }
                             this.layer.textSize(5)
+                            /*
+                            1 - shiny (5 damage to all enemies)
+                            2 - foil (5 block)
+                            3 - holographic (2 temporary strength)
+                            4 - polychrome (1 energy)
+                            5 - negative (draw 2)
+                            6 - erratic (double effect)
+                            7 - braided (discard a random card)
+                            8 - glitched (discover a card)
+                            9 - golden (10 currency)
+                            10 - wavy (1 health)
+
+                            tier 1: shiny, foil, holographic, wavy
+                            tier 2: polychrome, negative, erratic, golden
+                            */
                             if(this.battle.modded(155)){
                                 switch(this.edition){
                                     case 1:
@@ -7941,9 +7956,11 @@ class card{
                                         if(this.battle.relicManager.hasRelic(746,this.player)){
                                             //this.layer.text(`Shiny: -1(${2+2*this.battle.relicManager.active[354][this.player+1]}) Health`,0,this.height/2)
                                             this.layer.text(`Shiny: 1(${1+this.battle.relicManager.active[746][this.player+1]}) Health to All Enemies`,0,this.height/2)
+                                            this.layer.text(`Shiny: 3(${3+3*this.battle.relicManager.active[746][this.player+1]}) Health to All Enemies`,0,this.height/2)
                                         }else{
                                             //this.layer.text(`Shiny: -1 Health`,0,this.height/2)
-                                            this.layer.text(`Shiny: 1 Health to All Enemies`,0,this.height/2)
+                                            //this.layer.text(`Shiny: 1 Health to All Enemies`,0,this.height/2)
+                                            this.layer.text(`Shiny: 3 Health to All Enemies`,0,this.height/2)
                                         }
                                     break
                                     case 2:
@@ -7972,7 +7989,8 @@ class card{
                                         if(this.battle.relicManager.hasRelic(249,this.player)){
                                             this.layer.text('Erratic (and Polychrome)',0,this.height/2)
                                         }else{
-                                            this.layer.text(`Erratic: Randomly Decrease Effect 0-1x`,0,this.height/2)
+                                            //this.layer.text(`Erratic: Randomly Decrease Effect 0-1x`,0,this.height/2)
+                                            this.layer.text(`Erratic: Multiply Effect by 0`,0,this.height/2)
                                         }
                                     break
                                     case 7:
@@ -7982,7 +8000,11 @@ class card{
                                         this.layer.text(`Glitched: Discard a Random Card`,0,this.height/2)
                                     break
                                     case 9:
-                                        this.layer.text(`Golden: -25 Currency and Exhaust`,0,this.height/2)
+                                        //this.layer.text(`Golden: -25 Currency and Exhaust`,0,this.height/2)
+                                        this.layer.text(`Golden: -10 Currency`,0,this.height/2)
+                                    break
+                                    case 10:
+                                        this.layer.text(`Wavy: -1 Health`,0,this.height/2)
                                     break
                                 }
                             }else{
@@ -7992,10 +8014,12 @@ class card{
                                         if(this.battle.relicManager.hasRelic(746,this.player)){
                                             //this.layer.text(`Shiny: 1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Health`,0,this.height/2)
                                             //this.layer.text(`Shiny: 1(${2+2*this.battle.relicManager.active[349][this.player+1]}) Damage to All Enemies`,0,this.height/2)
-                                            this.layer.text(`Shiny: 1(${1+this.battle.relicManager.active[746][this.player+1]}) Damage to All Enemies`,0,this.height/2)
+                                            //this.layer.text(`Shiny: 1(${1+this.battle.relicManager.active[746][this.player+1]}) Damage to All Enemies`,0,this.height/2)
+                                            this.layer.text(`Shiny: 3(${3+3*this.battle.relicManager.active[746][this.player+1]}) Damage to All Enemies`,0,this.height/2)
                                         }else{
                                             //this.layer.text(`Shiny: 1 Health`,0,this.height/2)
-                                            this.layer.text(`Shiny: 1 Damage to All Enemies`,0,this.height/2)
+                                            //this.layer.text(`Shiny: 1 Damage to All Enemies`,0,this.height/2)
+                                            this.layer.text(`Shiny: 3 Damage to All Enemies`,0,this.height/2)
                                         }
                                     break
                                     case 2:
@@ -8024,7 +8048,8 @@ class card{
                                         if(this.battle.relicManager.hasRelic(249,this.player)){
                                             this.layer.text('Erratic (and Polychrome)',0,this.height/2)
                                         }else{
-                                            this.layer.text(`Erratic: Randomly Improve Effect 1-2x`,0,this.height/2)
+                                            //this.layer.text(`Erratic: Randomly Improve Effect 1-2x`,0,this.height/2)
+                                            this.layer.text(`Erratic: Multiply Effect by 2`,0,this.height/2)
                                         }
                                     break
                                     case 7:
@@ -8035,7 +8060,11 @@ class card{
                                         this.layer.text(`Glitched: Discover a Card`,0,this.height/2)
                                     break
                                     case 9:
-                                        this.layer.text(`Golden: 25 Currency and Exhaust`,0,this.height/2)
+                                        //this.layer.text(`Golden: 25 Currency and Exhaust`,0,this.height/2)
+                                        this.layer.text(`Golden: 10 Currency`,0,this.height/2)
+                                    break
+                                    case 10:
+                                        this.layer.text(`Wavy: 1 Health`,0,this.height/2)
                                     break
                                 }
                             }

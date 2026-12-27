@@ -145,7 +145,8 @@ class overlay{
         this.posKey=1-this.battle.players+this.player*2
     }
     rollEdition(roll){
-        return this.battle.relicManager.hasRelic(213,this.player)?0:roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:this.battle.relicManager.hasRelic(322,this.player)&&roll>=12&&roll<=11+this.battle.relicManager.active[322][this.player+1]*12?8:0
+        //return this.battle.relicManager.hasRelic(213,this.player)?0:roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:this.battle.relicManager.hasRelic(322,this.player)&&roll>=12&&roll<=11+this.battle.relicManager.active[322][this.player+1]*12?8:0
+        return this.battle.relicManager.hasRelic(213,this.player)?0:roll==0?4:roll==1?5:roll==2?6:roll==3?9:roll>=4&&roll<=6?1:roll>=7&&roll<=9?2:roll>=10&&roll<=12?3:roll>=13&&roll<=15?10:this.battle.relicManager.hasRelic(322,this.player)&&roll>=16&&roll<=15+this.battle.relicManager.active[322][this.player+1]*8?8:0
     }
     activate(args){
         if(this.battle.initialized&&!arrayIncludes(this.battle.overlayManager.priority,[this.index,this.player])){
@@ -439,7 +440,8 @@ class overlay{
                                         index=floor(random(0,list[effectiveRarity].length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
                                             list[effectiveRarity][index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,10))<this.battle.relicManager.active[219][this.player+1]?2:args[0],this.battle.standardColorize(list[effectiveRarity][index]),-1))
-                                        let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                         this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                         list[effectiveRarity].splice(index,1)
                                         positionKey+=120
@@ -471,7 +473,8 @@ class overlay{
                                         let index=floor(random(0,list[args[1]].length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
                                             list[args[1]][index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,10))<this.battle.relicManager.active[219][this.player+1]?2:args[0],this.battle.standardColorize(list[args[1]][index]),-1))
-                                        let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                         this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                         this.cards[this.cards.length-1].upSize=true
                                         list.splice(index,1)
@@ -486,7 +489,8 @@ class overlay{
                                         let index=floor(random(0,list[args[1]].length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
                                             list[args[1]][index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,10))<this.battle.relicManager.active[219][this.player+1]?2:args[0],this.battle.standardColorize(list[args[1]][index]),-1))
-                                        let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                         this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                         this.cards[this.cards.length-1].upSize=true
                                         list.splice(index,1)
@@ -503,7 +507,8 @@ class overlay{
                                         let index=floor(random(0,list[args[1]].length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
                                             list[args[1]][index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,10))<this.battle.relicManager.active[219][this.player+1]?2:args[0],this.battle.standardColorize(list[args[1]][index]),-1))
-                                        let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                         this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                         this.cards[this.cards.length-1].upSize=true
                                         list.splice(index,1)
@@ -523,7 +528,8 @@ class overlay{
                                         let index=floor(random(0,list.length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
                                             list[index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,10))<this.battle.relicManager.active[219][this.player+1]?2:args[0],this.battle.standardColorize(list[index]),-1))
-                                        let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                         this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                         this.cards[this.cards.length-1].upSize=true
                                         list.splice(index,1)
@@ -536,7 +542,8 @@ class overlay{
                                     this.battle.relicManager.detail[521][this.player]=0
                                     for(let a=0,la=this.battle.relicManager.active[521][this.player+1];a<la;a++){
                                         if(this.cards.length>0){
-                                            let roll=floor(random(0,12))
+                                            //let roll=floor(random(0,12))
+                                            let roll=floor(random(0,16))
                                             randin(this.cards).edition=this.rollEdition(roll)
                                         }
                                     }
@@ -681,7 +688,8 @@ class overlay{
                                 if(list[args[1]].length>0){
                                     let index=floor(random(0,list[args[1]].length))
                                     this.cards.push(new card(this.layer,this.battle,this.player,this.layer.width/2+60-la*60+a*120,this.layer.height/2+20,list[args[1]][index],floor(random(args[0]+upKey,2.5+upKey)),this.battle.standardColorize(list[args[1]][index]),-1))
-                                    let roll=floor(random(0,90*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    //let roll=floor(random(0,90*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    let roll=floor(random(0,80*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                     this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                     this.cards[this.cards.length-1].upSize=true
                                     list[args[1]].splice(index,1)
@@ -694,7 +702,8 @@ class overlay{
                                 if(list[args[1]].length>0){
                                     let index=floor(random(0,list[args[1]].length))
                                     this.cards.push(new card(this.layer,this.battle,this.player,this.layer.width/2+60-la*60+a*120,this.layer.height/2+20,list[args[1]][index],floor(random(args[0]+upKey,2.5+upKey)),0,-1))
-                                    let roll=floor(random(0,90*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    //let roll=floor(random(0,90*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    let roll=floor(random(0,80*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                     this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                     this.cards[this.cards.length-1].upSize=true
                                     list[args[1]].splice(index,1)
@@ -827,7 +836,8 @@ class overlay{
                                 if(list[args[1]].length>0){
                                     let index=floor(random(0,list[args[1]].length))
                                     this.cards.push(new card(this.layer,this.battle,this.player,this.layer.width/2+60-la*60+a*120,this.layer.height/2+20,list[args[1]][index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,20))==0?2:args[0],this.battle.standardColorize(list[args[1]][index]),-1))
-                                    let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                     this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                     this.cards[this.cards.length-1].upSize=true
                                     list[args[1]].splice(index,1)
@@ -895,7 +905,8 @@ class overlay{
                                 if(list[args[1]].length>0){
                                     let index=floor(random(0,list[args[1]].length))
                                     this.cards.push(new card(this.layer,this.battle,this.player,this.layer.width/2+60-la*60+a*120,this.layer.height/2+20,list[args[1]][index],floor(random(args[0]+upKey,2.5+upKey)),this.battle.standardColorize(list[args[1]][index]),-1))
-                                    let roll=floor(random(0,90*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    //let roll=floor(random(0,90*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                    let roll=floor(random(0,80*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                                     this.cards[this.cards.length-1].edition=this.rollEdition(roll)
                                     this.cards[this.cards.length-1].upSize=true
                                     list[args[1]].splice(index,1)
@@ -1766,7 +1777,8 @@ class overlay{
                             if(this.cards.length>0&&this.battle.relicManager.hasRelic(575,this.player)){
                                 for(let a=0,la=this.battle.relicManager.active[575][this.player+1];a<la;a++){
                                     if(this.cards.length>0){
-                                        let roll=floor(random(0,12))
+                                        //let roll=floor(random(0,12))
+                                        let roll=floor(random(0,16))
                                         randin(this.cards).edition=this.rollEdition(roll)
                                     }
                                 }

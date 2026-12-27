@@ -3710,20 +3710,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Upgrade\nMe',rarity:-1,list:-8,
-        levels:[
-            {effect:[],attack:0,cost:1,target:[0],spec:[],class:0},
-            {effect:[30],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
-            {effect:[40],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[0],
-            levels:[
-                {effect:[],attack:0,cost:[-1],target:[0],spec:[],class:0},
-                {effect:[24],attack:1,cost:[-1],target:[2,1,2],spec:[0],class:1},
-                {effect:[32],attack:1,cost:[-1],target:[2,1,2],spec:[0],class:1},
-            ],
-        },
-    },{
         name:'Index\nFund',rarity:-1,list:-8,
         levels:[
             {effect:[8,1,1],attack:1559,cost:0,target:[2,1,1],spec:[],class:1},
@@ -69999,6 +69985,20 @@ types.disband=[
                 {effect:[12,12],attack:8663,cost:[1,3,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[18,18],attack:8663,cost:[1,3,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[22,22],attack:8663,cost:[1,3,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Remote\nControl',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:1958,cost:0,target:[5],spec:[],class:11},
+            {effect:[1],attack:1958,cost:0,target:[5],spec:[2],class:11},
+            {effect:[2],attack:1958,cost:0,target:[5],spec:[2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[1],attack:1958,cost:[],target:[5],spec:[],class:11},
+                {effect:[1],attack:1958,cost:[],target:[5],spec:[2],class:11},
+                {effect:[2],attack:1958,cost:[],target:[5],spec:[2],class:11},
             ],
         },
     },

@@ -752,7 +752,7 @@ attack.prototype.update=function(){
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
         case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581: case 12598: case 12623: case 12624:
-        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656: case 12669: case 12672:
+        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656: case 12669: case 12672: case 12676:
             //mark 4
             if(
                 this.timer==1&&(

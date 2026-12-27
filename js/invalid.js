@@ -13719,6 +13719,20 @@ types.invalid=[
                 {effect:[],attack:29,cost:[],target:[0],spec:[1,2,62],class:11},
             ],
         },
+    },{
+        name:'Upgrade\nMe',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:0,cost:1,target:[0],spec:[],class:0},
+            {effect:[30],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
+            {effect:[40],attack:1,cost:1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[],attack:0,cost:[-1],target:[0],spec:[],class:0},
+                {effect:[24],attack:1,cost:[-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[32],attack:1,cost:[-1],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
     },
 
     //mark er

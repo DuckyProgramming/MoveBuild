@@ -10203,7 +10203,7 @@ When they are hit, their armor decreases by 1.`,
 }
 stage={scale:0,scene:'title',internal:{version:1.9}}
 game={player:[],deck:[],ascend:0,diff:0,id:0,timer:0,animRate:1,turnTime:0,
-    collisionDamage:4,dev:false,allMap:-1,infoOff:false}
+    collisionDamage:4,spikeDamage:10,dev:false,allMap:-1,infoOff:false}
 variants={
     mtg:false,mod:false,randomCombat:false,initiative:false,
     assault:false,business:false,domain:false,relicspam:false,
@@ -10253,7 +10253,8 @@ constants={
     gameName:`The Big 26`,
     autoExec:-1,
     playerNumber:26,orbNumber:20,
-    targetRadius:30,startEnergy:3,collisionDamage:4,
+    targetRadius:30,startEnergy:3,
+    collisionDamage:4,spikeDamage:10,
     sqrt2:0,sqrt3:0,sqrt5:0,phi:0,trig:[[],[]],
     disabledRelicManager:0,
     cycle:[0,15,40,90,140,165,180,195,220,270,320,345],

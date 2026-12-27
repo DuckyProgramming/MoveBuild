@@ -2344,11 +2344,11 @@ types.card=[
             {effect:[65],attack:11502,cost:3,target:[0],spec:[],class:11},
             {effect:[75],attack:11502,cost:3,target:[0],spec:[],class:11},
         ],mtg:{
-            rarity:1,list:0,color:[5],
+            rarity:1,list:0,color:[0],
             levels:[
-                {effect:[50],attack:11502,cost:[5,5,-1,-1],target:[0],spec:[],class:11},
-                {effect:[65],attack:11502,cost:[5,5,-1,-1],target:[0],spec:[],class:11},
-                {effect:[75],attack:11502,cost:[5,5,-1,-1],target:[0],spec:[],class:11},
+                {effect:[50],attack:11502,cost:[-1,-1,-1,-1],target:[0],spec:[],class:11},
+                {effect:[65],attack:11502,cost:[-1,-1,-1,-1],target:[0],spec:[],class:11},
+                {effect:[75],attack:11502,cost:[-1,-1,-1,-1],target:[0],spec:[],class:11},
             ],
         },
     },{
@@ -14451,20 +14451,6 @@ types.card=[
             ],
         },
     },{
-        name:'Remote\nControl',rarity:1,list:6,
-        levels:[
-            {effect:[1],attack:1958,cost:0,target:[5],spec:[],class:11},
-            {effect:[1],attack:1958,cost:0,target:[5],spec:[2],class:11},
-            {effect:[2],attack:1958,cost:0,target:[5],spec:[2],class:11},
-        ],mtg:{
-            rarity:1,list:6,color:[3],
-            levels:[
-                {effect:[1],attack:1958,cost:[],target:[5],spec:[],class:11},
-                {effect:[1],attack:1958,cost:[],target:[5],spec:[2],class:11},
-                {effect:[2],attack:1958,cost:[],target:[5],spec:[2],class:11},
-            ],
-        },
-    },{
         name:'Cogs',rarity:0,list:6,
         levels:[
             {effect:[8,4],attack:1730,cost:1,target:[2,1,1],spec:[0],class:1},
@@ -16277,11 +16263,25 @@ types.card=[
             {effect:[],attack:12672,cost:1,target:[0],spec:[],class:4},
             {effect:[],attack:12672,cost:0,target:[0],spec:[],class:4},
         ],mtg:{
+            rarity:1,list:6,color:[1,4],
+            levels:[
+                {effect:[],attack:12672,cost:[1,4,-1],target:[0],spec:[],class:4},
+                {effect:[],attack:12672,cost:[9,9],target:[0],spec:[],class:4},
+                {effect:[],attack:12672,cost:[9],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Sharp\nSpikes',rarity:1,list:6,
+        levels:[
+            {effect:[5],attack:12676,cost:2,target:[0],spec:[],class:4},
+            {effect:[8],attack:12676,cost:2,target:[0],spec:[],class:4},
+            {effect:[10],attack:12676,cost:2,target:[0],spec:[],class:4},
+        ],mtg:{
             rarity:1,list:6,color:[1],
             levels:[
-                {effect:[],attack:12672,cost:[1,1,1],target:[0],spec:[],class:4},
-                {effect:[],attack:12672,cost:[1,1],target:[0],spec:[],class:4},
-                {effect:[],attack:12672,cost:[1],target:[0],spec:[],class:4},
+                {effect:[5],attack:12676,cost:[1,1,-1],target:[0],spec:[],class:4},
+                {effect:[8],attack:12676,cost:[1,1,-1],target:[0],spec:[],class:4},
+                {effect:[10],attack:12676,cost:[1,1,-1],target:[0],spec:[],class:4},
             ],
         },
     },
@@ -36445,11 +36445,11 @@ types.card=[
             {effect:[1,1],attack:12469,cost:1,target:[0],spec:[1],class:11},
             {effect:[2,1],attack:12469,cost:1,target:[0],spec:[1],class:11},
         ],mtg:{
-            rarity:2,list:15,color:[0],
+            rarity:2,list:15,color:[2],
             levels:[
-                {effect:[1,1],attack:12469,cost:[-1,-1,-1],target:[0],spec:[1],class:11},
-                {effect:[1,1],attack:12469,cost:[-1,-1],target:[0],spec:[1],class:11},
-                {effect:[2,1],attack:12469,cost:[-1,-1],target:[0],spec:[1],class:11},
+                {effect:[1,1],attack:12469,cost:[2,-1,-1],target:[0],spec:[1],class:11},
+                {effect:[1,1],attack:12469,cost:[2,-1],target:[0],spec:[1],class:11},
+                {effect:[2,1],attack:12469,cost:[2,-1],target:[0],spec:[1],class:11},
             ],
         },
     },{
@@ -47693,7 +47693,7 @@ types.card=[
             {effect:[15,1],attack:12497,cost:0,target:[2,1,1],spec:[],class:1},
             {effect:[19,1],attack:12497,cost:0,target:[2,1,1],spec:[],class:1},
         ],mtg:{
-            rarity:2,list:20,color:[0],
+            rarity:2,list:20,color:[2,3],
             levels:[
                 {effect:[11],attack:12497,cost:[],target:[2,1,1],spec:[],class:1},
                 {effect:[18],attack:12497,cost:[],target:[2,1,1],spec:[],class:1},

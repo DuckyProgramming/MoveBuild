@@ -12984,6 +12984,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12673: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${this.calculateEffect(effect[1],1)} Block\nIf This Card Costs 0,\nTrigger Follow-Up`; break
         case 12674: string+=`Trigger Follow-Up\nExhaust a Card\nFrom Draw Pile`; break
         case 12675: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nTrigger Follow-Up\nExhaust a Card\nFrom Draw Pile`; break
+        case 12676: string+=`Spikes Deal\n${effect[0]} More Damage`; break
 
         //mark p
         //mark q
