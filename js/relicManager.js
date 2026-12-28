@@ -116,6 +116,7 @@ class relicManager{
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
                 case 712: case 713: case 714: case 716: case 717: case 718: case 724: case 730: case 734: case 736:
                 case 741: case 742: case 751: case 753: case 757: case 758: case 775: case 777: case 783: case 796:
+                case 806: case 807: case 808:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -562,7 +563,7 @@ class relicManager{
             case 281: case 282: case 284: case 285: case 286: case 287: case 288: case 289: case 306: case 335:
             case 339: case 340: case 347: case 358: case 451: case 460: case 466: case 506: case 507: case 514:
             case 523: case 609: case 616: case 617: case 692: case 731: case 732: case 744: case 759: case 762:
-            case 776:
+            case 776: case 804:
                 //mark e
                 this.battle.addEnergyBase(player)
             break
@@ -1148,6 +1149,27 @@ class relicManager{
                 this.battle.addEnergyBase(player)
                 variants.prism=true
             break
+            case 800:
+                this.battle.overlayManager.overlays[104][player].active=true
+                this.battle.overlayManager.overlays[104][player].activate([])
+                this.battle.overlayManager.overlays[104][player].args[1]=4
+            break
+            case 802:
+                this.battle.cardManagers[player].randomEffect(0,30,[4])
+                this.battle.cardManagers[player].randomEffect(0,30,[5])
+                this.battle.cardManagers[player].randomEffect(0,30,[6])
+                this.battle.cardManagers[player].randomEffect(0,30,[9])
+            break
+            case 805:
+                this.battle.overlayManager.overlays[25][player].active=true
+                this.battle.overlayManager.overlays[25][player].activate([0,[]])
+                for(let a=0,la=4;a<la;a++){
+                    this.battle.overlayManager.overlays[25][player].activate([1,[{type:1,value:[0,2,12]}]])
+                }
+            break
+            case 809:
+                this.battle.optionManagers[player].addOption(18)
+            break
 
             //mark a
         }
@@ -1257,7 +1279,7 @@ class relicManager{
             case 281: case 282: case 284: case 285: case 286: case 287: case 288: case 289: case 306: case 335:
             case 339: case 340: case 347: case 358: case 451: case 460: case 466: case 506: case 507: case 514:
             case 523: case 609: case 616: case 617: case 692: case 731: case 732: case 744: case 759: case 762:
-            case 776:
+            case 776: case 804:
                 //mark e
                 this.battle.loseEnergyBase(player)
             break
@@ -1775,6 +1797,29 @@ class relicManager{
             case 799:
                 this.battle.loseEnergyBase(player)
                 variants.prism=false
+            break
+            case 800:
+                for(let a=0,la=4;a<la;a++){
+                    if(this.battle.cardManagers[player].deck.numberAbstract(19,[2])>0){
+                        this.battle.cardManagers[player].deck.randomEffect(47,[0])
+                    }else{
+                        this.battle.cardManagers[player].deck.randomEffect(3,[0])
+                    }
+                }
+            break
+            case 802:
+                this.battle.cardManagers[player].randomEffect(0,31,[4])
+                this.battle.cardManagers[player].randomEffect(0,31,[5])
+                this.battle.cardManagers[player].randomEffect(0,31,[6])
+                this.battle.cardManagers[player].randomEffect(0,31,[9])
+            break
+            case 805:
+                for(let a=0,la=4;a<la;a++){
+                    this.battle.cardManagers[player].deck.removeAbstract(3,[2])
+                }
+            break
+            case 809:
+                this.battle.optionManagers[player].removeOption(18)
             break
 
             //mark l
@@ -2482,7 +2527,7 @@ class relicManager{
                         }
                     }
                     if(this.active[153][a+1]>0){
-                        this.getPlayer(a).heal(10*this.active[153][a+1])
+                        this.getPlayer(a).heal(8*this.active[153][a+1])
                     }
                     if(this.active[258][a+1]>0&&args[0]==1){
                         this.getPlayer(a).gainMaxHP(5*this.active[258][a+1])
@@ -2968,11 +3013,12 @@ class relicManager{
                     this.detail[206][args[1]][0]=0
                     this.detail[206][args[1]][1]=0
                 }
-                if(this.active[266][args[1]+1]>0&&args[0]%2==0){
-                    this.battle.addSpecificEnergy(this.active[266][args[1]+1],args[1],6)
-                }
-                if(this.active[266][args[1]+1]>0&&args[0]%2==1){
-                    this.battle.cardManagers[args[1]].draw(2*this.active[266][args[1]+1])
+                if(this.active[266][args[1]+1]>0){
+                    if(args[0]%2==0){
+                        this.battle.addSpecificEnergy(this.active[266][args[1]+1],args[1],6)
+                    }else{
+                        this.battle.cardManagers[args[1]].draw(2*this.active[266][args[1]+1])
+                    }
                 }
                 if(this.active[280][args[1]+1]>0&&floor(random(0,6))==0){
                     this.battle.loseEnergy(this.active[280][args[1]+1],args[1])
@@ -3218,6 +3264,22 @@ class relicManager{
                 }
                 if(this.active[792][a+1]>0){
                     this.getPlayer(a).statusEffect('No Draw',1)
+                }
+                if(this.active[803][args[1]+1]>0){
+                    if(args[0]%2==0){
+                        this.battle.addSpecificEnergy(this.active[803][args[1]+1],args[1],6)
+                    }else{
+                        this.battle.cardManagers[args[1]].draw(this.active[803][args[1]+1])
+                    }
+                }
+                if(this.active[804][args[1]+1]>0&&floor(random(0,6))==0){
+                    this.battle.loseEnergy(2*this.active[804][args[1]+1],args[1])
+                }
+                if(this.active[807][args[1]+1]>0){
+                    this.detail[807][args[1]]++
+                    if(this.detail[807]%3==2){
+                        this.getPlayer(args[1]).statusEffect('Double Damage Turn',this.active[807][a+1])
+                    }
                 }
                 if(this.battle.modded(143)){
                     this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)
@@ -4237,6 +4299,11 @@ class relicManager{
                                 args[2].push({type:1,value:[0,2,0]})
                             }
                         }
+                        if(this.active[801][args[0]+1]>0){
+                            for(let a=0,la=this.active[801][args[0]+1];a<la;a++){
+                                args[2].push({type:2,value:[this.battle.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
+                            }
+                        }
                     break
                     case 2:
                         if(this.active[342][args[0]+1]>0){
@@ -4408,6 +4475,8 @@ class relicManager{
                     if(this.active[484][a+1]>0){this.detail[484][a][1]=0}
                     if(this.active[508][a+1]>0){this.detail[508][a]=0}
                     if(this.active[775][a+1]>0){this.detail[775][a]=0}
+                    if(this.active[806][a+1]>0){this.detail[806][a]=0}
+                    if(this.active[808][a+1]>0){this.detail[808][a]=0}
                 }
             break
             case 23://general nonstandard draw [amount,player]

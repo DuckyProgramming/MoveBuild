@@ -21943,6 +21943,12 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
                 layer.line(1.5+3*lsin(a/la*360),3-3*lcos(a/la*360),1.5+3*lsin((a+1)/la*360),3-3*lcos((a+1)/la*360))
             }
         break
+        case 212:
+            layer.fill(255,50,50,fade)
+            layer.triangle(-3,-6,-5,3,-1,3)
+            layer.triangle(3,-6,5,3,1,3)
+            layer.rect(0,4,10,1)
+        break
         //mark g
     }
     layer.pop()
@@ -22155,4 +22161,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 209-Return Buffer
 210-Wavy Card
 211-Golden Card
+212-Double Damage Turn
 */

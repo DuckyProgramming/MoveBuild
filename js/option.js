@@ -297,6 +297,17 @@ class option{
                 this.layer.textSize(24)
                 this.layer.text('Cook',0,60-this.player*120)
             break
+            case 18:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.rect(-5,-5,50,70,5)
+                this.layer.rect(5,5,50,70,5)
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(24)
+                this.layer.text('Duplicate',0,60-this.player*120)
+            break
         }
         this.layer.pop()
     }

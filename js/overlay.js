@@ -3676,7 +3676,7 @@ class overlay{
                     case 29: this.title='Edition a Card'; break
                     case 30: case 45: this.title='Exhaust a Card From Draw Pile'; break
                     case 31: case 46: this.title='Exhaust a Card From Discard Pile'; break
-                    case 32: this.title='Make a Card Silver'; break
+                    case 32: this.title='Make a Card Shiny'; break
                     case 33: this.title='Make a Card Polychrome'; break
                     case 34: this.title='Put a Card From Draw Pile in Hand and Become Confused'; break
                     case 35: this.title='Make a Card Negative'; break

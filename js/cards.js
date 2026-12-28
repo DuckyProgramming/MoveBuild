@@ -7253,15 +7253,15 @@ types.card=[
     },{
         name:'Bricklaying',rarity:1,list:2,
         levels:[
-            {effect:[12,2,1],attack:12484,cost:1,target:[0],spec:[1],class:2},
-            {effect:[12,2,1.5],attack:12484,cost:1,target:[0],spec:[1],class:2},
-            {effect:[12,2,2],attack:12484,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,2,1],attack:12484,cost:1,target:[0],spec:[],class:2},
+            {effect:[12,2,1.5],attack:12484,cost:1,target:[0],spec:[],class:2},
+            {effect:[12,2,2],attack:12484,cost:1,target:[0],spec:[],class:2},
         ],mtg:{
             rarity:1,list:2,color:[1,2],
             levels:[
-                {effect:[12,2,2],attack:12484,cost:[1,2],target:[0],spec:[1],class:2},
-                {effect:[12,2,3],attack:12484,cost:[1,2],target:[0],spec:[1],class:2},
-                {effect:[12,2,4],attack:12484,cost:[1,2],target:[0],spec:[1],class:2},
+                {effect:[12,2,2],attack:12484,cost:[1,2],target:[0],spec:[],class:2},
+                {effect:[12,2,3],attack:12484,cost:[1,2],target:[0],spec:[],class:2},
+                {effect:[12,2,4],attack:12484,cost:[1,2],target:[0],spec:[],class:2},
             ],
         },
     },{
@@ -11701,15 +11701,15 @@ types.card=[
     },{
         name:'Iron\nTower',rarity:1,list:4,
         levels:[
-            {effect:[4,1,1],attack:12486,cost:1,target:[0],spec:[1],class:2},
-            {effect:[6,1,1.5],attack:12486,cost:1,target:[0],spec:[1],class:2},
-            {effect:[8,1,2],attack:12486,cost:1,target:[0],spec:[1],class:2},
+            {effect:[4,1,1],attack:12486,cost:1,target:[0],spec:[],class:2},
+            {effect:[6,1,1.5],attack:12486,cost:1,target:[0],spec:[],class:2},
+            {effect:[8,1,2],attack:12486,cost:1,target:[0],spec:[],class:2},
         ],mtg:{
             rarity:1,list:4,color:[4,5],
             levels:[
-                {effect:[2,1,2],attack:12486,cost:[4,5],target:[0],spec:[1],class:2},
-                {effect:[3,1,3],attack:12486,cost:[4,5],target:[0],spec:[1],class:2},
-                {effect:[4,1,4],attack:12486,cost:[4,5],target:[0],spec:[1],class:2},
+                {effect:[2,1,2],attack:12486,cost:[4,5],target:[0],spec:[],class:2},
+                {effect:[3,1,3],attack:12486,cost:[4,5],target:[0],spec:[],class:2},
+                {effect:[4,1,4],attack:12486,cost:[4,5],target:[0],spec:[],class:2},
             ],
         },
     },{
@@ -29695,15 +29695,15 @@ types.card=[
     },{
         name:'Machine\nLearning',rarity:1,list:12,
         levels:[
-            {effect:[12,1,1],attack:12485,cost:1,target:[0],spec:[1],class:2},
-            {effect:[18,1,1.5],attack:12485,cost:1,target:[0],spec:[1],class:2},
-            {effect:[24,1,2],attack:12485,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,1,1],attack:12485,cost:1,target:[0],spec:[],class:2},
+            {effect:[18,1,1.5],attack:12485,cost:1,target:[0],spec:[],class:2},
+            {effect:[24,1,2],attack:12485,cost:1,target:[0],spec:[],class:2},
         ],mtg:{
             rarity:1,list:12,color:[3,4],
             levels:[
-                {effect:[2,,12],attack:12485,cost:[14,-1],target:[0],spec:[1],class:2},
-                {effect:[3,,13],attack:12485,cost:[14,-1],target:[0],spec:[1],class:2},
-                {effect:[4,,14],attack:12485,cost:[14,-1],target:[0],spec:[1],class:2},
+                {effect:[2,,12],attack:12485,cost:[14,-1],target:[0],spec:[],class:2},
+                {effect:[3,,13],attack:12485,cost:[14,-1],target:[0],spec:[],class:2},
+                {effect:[4,,14],attack:12485,cost:[14,-1],target:[0],spec:[],class:2},
             ],
         },
     },{
@@ -38559,15 +38559,15 @@ types.card=[
     },{
         name:'Stone\nStacking',rarity:1,list:16,
         levels:[
-            {effect:[6,3,1],attack:12487,cost:1,target:[0],spec:[1],class:2},
-            {effect:[9,4,1.5],attack:12487,cost:1,target:[0],spec:[1],class:2},
-            {effect:[12,5,2],attack:12487,cost:1,target:[0],spec:[1],class:2},
+            {effect:[6,3,1],attack:12487,cost:1,target:[0],spec:[],class:2},
+            {effect:[9,4,1.5],attack:12487,cost:1,target:[0],spec:[],class:2},
+            {effect:[12,5,2],attack:12487,cost:1,target:[0],spec:[],class:2},
         ],mtg:{
             rarity:1,list:16,color:[1,2],
             levels:[
-                {effect:[2,2,2],attack:12487,cost:[1,2,-1],target:[0],spec:[1],class:2},
-                {effect:[3,3,3],attack:12487,cost:[1,2,-1],target:[0],spec:[1],class:2},
-                {effect:[4,4,4],attack:12487,cost:[1,2,-1],target:[0],spec:[1],class:2},
+                {effect:[2,2,2],attack:12487,cost:[1,2,-1],target:[0],spec:[],class:2},
+                {effect:[3,3,3],attack:12487,cost:[1,2,-1],target:[0],spec:[],class:2},
+                {effect:[4,4,4],attack:12487,cost:[1,2,-1],target:[0],spec:[],class:2},
             ],
         },
     },{
@@ -47675,15 +47675,15 @@ types.card=[
     },{
         name:'Real\nGains',rarity:1,list:20,
         levels:[
-            {effect:[12,10,1],attack:12488,cost:1,target:[0],spec:[1],class:2},
-            {effect:[18,10,1.5],attack:12488,cost:1,target:[0],spec:[1],class:2},
-            {effect:[24,10,2],attack:12488,cost:1,target:[0],spec:[1],class:2},
+            {effect:[12,10,1],attack:12488,cost:1,target:[0],spec:[],class:2},
+            {effect:[18,10,1.5],attack:12488,cost:1,target:[0],spec:[],class:2},
+            {effect:[24,10,2],attack:12488,cost:1,target:[0],spec:[],class:2},
         ],mtg:{
             rarity:1,list:20,color:[1,3],
             levels:[
-                {effect:[2,10,2],attack:12488,cost:[8,-1],target:[0],spec:[1],class:2},
-                {effect:[3,10,3],attack:12488,cost:[8,-1],target:[0],spec:[1],class:2},
-                {effect:[4,10,4],attack:12488,cost:[8,-1],target:[0],spec:[1],class:2},
+                {effect:[2,10,2],attack:12488,cost:[8,-1],target:[0],spec:[],class:2},
+                {effect:[3,10,3],attack:12488,cost:[8,-1],target:[0],spec:[],class:2},
+                {effect:[4,10,4],attack:12488,cost:[8,-1],target:[0],spec:[],class:2},
             ],
         },
     },{

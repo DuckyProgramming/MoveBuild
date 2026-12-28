@@ -195,6 +195,10 @@ class optionManager{
                 this.battle.overlayManager.overlays[15][this.player].args[1]=2
                 userCombatant.gainMaxHP(5)
             break
+            case 18:
+                this.battle.overlayManager.overlays[12][this.player].active=true
+                this.battle.overlayManager.overlays[12][this.player].activate()
+            break
         }
     }
     reset(){
@@ -221,7 +225,8 @@ class optionManager{
             this.selected==10&&!this.battle.overlayManager.overlays[62][this.player].active||
             this.selected==12&&!this.battle.overlayManager.overlays[28][this.player].active||
             this.selected==13&&!this.battle.overlayManager.overlays[9][this.player].active||
-            this.selected==17&&!this.battle.overlayManager.overlays[15][this.player].active
+            this.selected==17&&!this.battle.overlayManager.overlays[15][this.player].active||
+            this.selected==18&&!this.battle.overlayManager.overlays[12][this.player].active
         ){
             this.finishSelection()
         }
