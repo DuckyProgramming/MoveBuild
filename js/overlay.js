@@ -401,6 +401,12 @@ class overlay{
                                     effectiveOptions+=this.battle.relicManager.active[741][this.player+1]
                                 }
                             }
+                            if(this.battle.relicManager.active[818][this.player+1]>0){
+                                this.battle.relicManager.detail[818][this.player]++
+                                if(this.battle.relicManager.detail[818][this.player]%3==0){
+                                    effectiveOptions+=this.battle.relicManager.active[818][this.player+1]
+                                }
+                            }
                             //this.battle.relicManager.active[503][this.player+1]
                             let list2=[]
                             if(this.args[0]==0){
@@ -524,6 +530,22 @@ class overlay{
                                         list=copyArrayStack(this.battle.cardManagers[this.player].listing.card[this.battle.player[this.player]])[3]
                                         list=list.filter(card=>variants.mtg&&types.card[card].mtg.levels[args[0]].class==4||!variants.mtg&&types.card[card].levels[args[0]].class==4)
                                     }
+                                    if(list.length>0){
+                                        let index=floor(random(0,list.length))
+                                        this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
+                                            list[index],this.battle.relicManager.hasRelic(219,this.player)&&floor(random(0,10))<this.battle.relicManager.active[219][this.player+1]?2:args[0],this.battle.standardColorize(list[index]),-1))
+                                        //let roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        let roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
+                                        this.cards[this.cards.length-1].edition=this.rollEdition(roll)
+                                        this.cards[this.cards.length-1].upSize=true
+                                        list.splice(index,1)
+                                        positionKey+=120
+                                    }
+                                }
+                            }
+                            if(this.battle.relicManager.active[818][this.player+1]>0&&this.battle.relicManager.detail[818][this.player]%3==0){
+                                for(let a=0,la=this.battle.relicManager.active[818][this.player+1];a<la;a++){
+                                    list=copyArrayStack(this.battle.cardManagers[this.player].listing.card[this.battle.player[this.player]])[2]
                                     if(list.length>0){
                                         let index=floor(random(0,list.length))
                                         this.cards.push(new card(this.layer,this.battle,this.player,positionKey,this.layer.height/2+20,
@@ -5307,7 +5329,7 @@ class overlay{
                                 if(pointInsideBox({position:inputs.rel},base)&&base.size>0.5&&base.select&&!base.spec.includes(81)&&
                                     !((this.args[0]==3||this.args[0]==17||this.args[0]==26||this.args[0]==91)&&(base.spec.includes(37)||base.spec.includes(80)))&&
                                     !(this.args[0]==3&&base.level>=1&&!base.spec.includes(53)&&!base.spec.includes(83))&&
-                                    !(this.args[0]==4&&this.args[2]==4&&base.spec.includes(15))&&
+                                    !(this.args[0]==4&&(this.args[2]==4||this.args[2]==6)&&base.spec.includes(15))&&
                                     !((this.args[0]==10||this.args[0]==53||this.args[0]==54||this.args[0]==55||this.args[0]==56||this.args[0]==61)&&(base.spec.includes(3)||base.spec.includes(12)))&&
                                     !(this.args[0]==17&&base.level>=2&&!base.spec.includes(53)&&!base.spec.includes(83))&&
                                     !((this.args[0]==43||this.args[0]==116)&&base.base.cost<=0)&&
@@ -5360,7 +5382,7 @@ class overlay{
                                                 }
                                                 if(this.args[0]==17&&this.battle.relicManager.hasRelic(233,this.player)&&base.edition==0){
                                                     //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
-                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=randomEdition()
                                                 }
                                                 if(this.battle.relicManager.hasRelic(477,this.player)){
                                                     this.battle.addCurrency(20*this.battle.relicManager.active[477][this.player+1],this.player)
@@ -5371,7 +5393,7 @@ class overlay{
                                             }
                                         break
                                         case 4: case 67: case 81: case 87: case 92: case 98:
-                                            if(this.args[2]==4){
+                                            if(this.args[2]==4||this.args[2]==6){
                                                 this.base=copyCard(base)
                                             }
                                             if(this.battle.cardManagers[this.player].deck.remove(a)){
@@ -5404,6 +5426,9 @@ class overlay{
                                                             this.battle.overlayManager.overlays[3][this.player].active=true
                                                             this.battle.overlayManager.overlays[3][this.player].activate([0,[15,['Filler','Strike','Defend','Step','Bash','Shield']],57,[],[]])
                                                         }
+                                                    break
+                                                    case 6:
+                                                        this.battle.relicManager.detail[828][this.player].push(this.base.save())
                                                     break
                                                 }
                                             }else{
@@ -5474,7 +5499,7 @@ class overlay{
                                         break
                                         case 29: case 50:
                                             //base.edition=floor(random(1,7))
-                                            base.edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                                            base.edition=randomEdition()
                                         break
                                         case 32:
                                             base.edition=1
@@ -5584,7 +5609,7 @@ class overlay{
                                             this.battle.cardManagers[this.player].deck.cards[a]=upgradeCard(upgradeCard(this.battle.cardManagers[this.player].transformCardPrism(base)))
                                             this.battle.cardManagers[this.player].deck.cards[a].callUpgradeEffect()
                                             //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
-                                            this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                                            this.battle.cardManagers[this.player].deck.cards[a].edition=randomEdition()
                                             this.battle.cardManagers[this.player].deck.cards[a].callAddEffect()
                                             this.battle.cardManagers[this.player].deck.cards.forEach(card=>card.callAnotherAddEffect())
                                             this.battle.collectionManager.activate(this.battle.cardManagers[this.player].deck.cards[a].name)
@@ -5809,7 +5834,7 @@ class overlay{
                                     if(pointInsideBox({position:inputs.rel},base)&&base.size>0.5&&this.active&&!base.spec.includes(81)&&
                                         !((this.args[0]==3||this.args[0]==17||this.args[0]==26||this.args[0]==91)&&(base.spec.includes(37)||base.spec.includes(80)))&&
                                         !(this.args[0]==3&&base.level>=1&&!base.spec.includes(53)&&!base.spec.includes(83))&&
-                                        !(this.args[0]==4&&this.args[2]==4&&base.spec.includes(15))&&
+                                        !(this.args[0]==4&&(this.args[2]==4||this.args[2]==6)&&base.spec.includes(15))&&
                                         !((this.args[0]==10||this.args[0]==53||this.args[0]==54||this.args[0]==55||this.args[0]==56||this.args[0]==61)&&(base.spec.includes(3)||base.spec.includes(12)))&&
                                         !(this.args[0]==17&&base.level>=2&&!base.spec.includes(53)&&!base.spec.includes(83))&&
                                         !(this.args[0]==36&&base.rarity!=0)&&
@@ -7216,7 +7241,7 @@ class overlay{
                                 if(key==inputs.hexadec[base.relIndex%15]&&base.size>0.5&&base.select&&!base.spec.includes(81)&&
                                     !((this.args[0]==3||this.args[0]==17||this.args[0]==26||this.args[0]==91)&&(base.spec.includes(37)||base.spec.includes(80)))&&
                                     !(this.args[0]==3&&base.level>=1&&!base.spec.includes(53)&&!base.spec.includes(83))&&
-                                    !(this.args[0]==4&&this.args[2]==4&&base.spec.includes(15))&&
+                                    !(this.args[0]==4&&(this.args[2]==4||this.args[2]==6)&&base.spec.includes(15))&&
                                     !((this.args[0]==10||this.args[0]==53||this.args[0]==54||this.args[0]==55||this.args[0]==56||this.args[0]==61)&&(base.spec.includes(3)||base.spec.includes(12)))&&
                                     !(this.args[0]==17&&base.level>=2&&!base.spec.includes(53)&&!base.spec.includes(83))&&
                                     !(this.args[0]==36&&base.rarity!=0)&&
@@ -7269,7 +7294,7 @@ class overlay{
                                                 }
                                                 if(this.args[0]==17&&this.battle.relicManager.hasRelic(233,this.player)&&base.edition==0){
                                                     //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
-                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                                                    this.battle.cardManagers[this.player].deck.cards[a].edition=randomEdition()
                                                 }
                                                 if(this.battle.relicManager.hasRelic(477,this.player)){
                                                     this.battle.addCurrency(20*this.battle.relicManager.active[477][this.player+1],this.player)
@@ -7280,7 +7305,7 @@ class overlay{
                                             }
                                         break
                                         case 4: case 67: case 81: case 87: case 92: case 98:
-                                            if(this.args[2]==4){
+                                            if(this.args[2]==4||this.args[2]==6){
                                                 this.base=copyCard(base)
                                             }
                                             if(this.battle.cardManagers[this.player].deck.remove(a)){
@@ -7304,6 +7329,18 @@ class overlay{
                                                     break
                                                     case 4:
                                                         this.battle.relicManager.detail[465][this.player][1]=this.base.save()
+                                                    break
+                                                    case 5:
+                                                        if(base.rarity>=0&&base.rarity<=3&&base.list>=0){
+                                                            this.battle.overlayManager.overlays[3][this.player].active=true
+                                                            this.battle.overlayManager.overlays[3][this.player].activate([0,[14,base.list,base.rarity],57,[],[]])
+                                                        }else if(base.rarity==-2){
+                                                            this.battle.overlayManager.overlays[3][this.player].active=true
+                                                            this.battle.overlayManager.overlays[3][this.player].activate([0,[15,['Filler','Strike','Defend','Step','Bash','Shield']],57,[],[]])
+                                                        }
+                                                    break
+                                                    case 6:
+                                                        this.battle.relicManager.detail[828][this.player].push(this.base.save())
                                                     break
                                                 }
                                             }else{
@@ -7374,7 +7411,7 @@ class overlay{
                                         break
                                         case 29: case 50:
                                             //base.edition=floor(random(1,7))
-                                            base.edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                                            base.edition=randomEdition()
                                         break
                                         case 32:
                                             base.edition=1
@@ -7484,7 +7521,7 @@ class overlay{
                                             this.battle.cardManagers[this.player].deck.cards[a]=upgradeCard(upgradeCard(this.battle.cardManagers[this.player].transformCardPrism(base)))
                                             this.battle.cardManagers[this.player].deck.cards[a].callUpgradeEffect()
                                             //this.battle.cardManagers[this.player].deck.cards[a].edition=floor(random(1,7))
-                                            this.battle.cardManagers[this.player].deck.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                                            this.battle.cardManagers[this.player].deck.cards[a].edition=randomEdition()
                                             this.battle.cardManagers[this.player].deck.cards[a].callAddEffect()
                                             this.battle.cardManagers[this.player].deck.cards.forEach(card=>card.callAnotherAddEffect())
                                             this.battle.collectionManager.activate(this.battle.cardManagers[this.player].deck.cards[a].name)
@@ -7708,7 +7745,7 @@ class overlay{
                                     if(key==inputs.hexadec[base.relIndex%15]&&base.size>0.5&&this.active&&!base.spec.includes(81)&&
                                         !((this.args[0]==3||this.args[0]==17||this.args[0]==26||this.args[0]==91)&&(base.spec.includes(37)||base.spec.includes(80)))&&
                                         !(this.args[0]==3&&base.level>=1&&!base.spec.includes(53)&&!base.spec.includes(83))&&
-                                        !(this.args[0]==4&&this.args[2]==4&&base.spec.includes(15))&&
+                                        !(this.args[0]==4&&(this.args[2]==4||this.args[2]==6)&&base.spec.includes(15))&&
                                         !((this.args[0]==10||this.args[0]==53||this.args[0]==54||this.args[0]==55||this.args[0]==56||this.args[0]==61)&&(base.spec.includes(3)||base.spec.includes(12)))&&
                                         !(this.args[0]==17&&base.level>=2&&!base.spec.includes(53)&&!base.spec.includes(83))&&
                                         !(this.args[0]==36&&base.rarity!=0)&&

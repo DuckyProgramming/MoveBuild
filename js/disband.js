@@ -19532,7 +19532,7 @@ types.disband=[
             ],
         },
     },{
-        name:'Passionate\nMemories',rarity:-1,list:-8,
+        name:'Passionate\nPrism',rarity:-1,list:-8,
         levels:[
             {effect:[6,6],attack:6853,cost:1,target:[2,1,1],spec:[0],class:1},
             {effect:[9,9],attack:6853,cost:1,target:[2,1,1],spec:[0],class:1},

@@ -2111,7 +2111,7 @@ class group{
                 case 123:
                     if(this.cards[a].edition==0){
                         //this.cards[a].edition=floor(random(1,7))
-                        this.cards[a].edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                        this.cards[a].edition=randomEdition()
                     }
                 break
                 case 124:
@@ -4587,7 +4587,7 @@ class group{
             break
             case 3753: case 3754: case 4048: case 5992: case 12596:
                 //card.edition=floor(random(1,7))
-                card.edition=randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+                card.edition=randomEdition()
             break
             case 3910: case 6430:
                 if(variants.mtg){

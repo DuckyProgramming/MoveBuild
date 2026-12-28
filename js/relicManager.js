@@ -116,7 +116,7 @@ class relicManager{
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
                 case 712: case 713: case 714: case 716: case 717: case 718: case 724: case 730: case 734: case 736:
                 case 741: case 742: case 751: case 753: case 757: case 758: case 775: case 777: case 783: case 796:
-                case 806: case 807: case 808:
+                case 806: case 807: case 808: case 810: case 818: case 821: case 825: case 830: case 831:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -128,7 +128,7 @@ class relicManager{
                         this.detail[this.detail.length-1].push([0,0])
                     }
                 break
-                case 458: case 493: case 657: case 658: case 735:
+                case 458: case 493: case 657: case 658: case 735: case 828:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push([])
@@ -467,13 +467,13 @@ class relicManager{
     get(type,player){
         switch(type){
             case 5:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(6)
+                this.getPlayer(player).gainMaxHP(6)
             break
             case 16:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(10)
+                this.getPlayer(player).gainMaxHP(10)
             break
             case 29:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(16)
+                this.getPlayer(player).gainMaxHP(16)
             break
             case 30:
                 this.battle.addCurrency(600,player)
@@ -531,7 +531,7 @@ class relicManager{
                 this.battle.overlayManager.overlays[12][player].activate([])
             break
             case 125:
-                let owner=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)]
+                let owner=this.getPlayer(player)
                 owner.gainMaxHP(10)
                 owner.heal(owner.base.life)
             break
@@ -563,7 +563,7 @@ class relicManager{
             case 281: case 282: case 284: case 285: case 286: case 287: case 288: case 289: case 306: case 335:
             case 339: case 340: case 347: case 358: case 451: case 460: case 466: case 506: case 507: case 514:
             case 523: case 609: case 616: case 617: case 692: case 731: case 732: case 744: case 759: case 762:
-            case 776: case 804:
+            case 776: case 804: case 815: case 816: case 820:
                 //mark e
                 this.battle.addEnergyBase(player)
             break
@@ -573,7 +573,7 @@ class relicManager{
             break
             case 143:
                 this.battle.addEnergyBase(player)
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(10)
+                this.getPlayer(player).loseMaxHP(10)
             break
             case 150:
                 for(let a=0,la=this.battle.cardManagers[player].deck.cards.length;a<la;a++){
@@ -603,19 +603,19 @@ class relicManager{
             case 159:
                 this.battle.itemManager.addSetItem(2,player)
                 this.battle.addCurrency(300,player)
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(10)
+                this.getPlayer(player).gainMaxHP(10)
                 this.battle.overlayManager.overlays[3][player].active=true
                 this.battle.overlayManager.overlays[3][player].activate([0,2,0])
                 this.battle.cardManagers[player].randomEffect(0,2,[0])
             break
             case 160:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(50)
+                this.getPlayer(player).gainMaxHP(50)
             break
             case 166:
                 this.battle.eventManagers[player].listing.event.push(findName('Great Recession',types.event))
             break
             case 168:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(1)
+                this.getPlayer(player).gainMaxHP(1)
             break
             case 181:
                 for(let a=0,la=2;a<la;a++){
@@ -847,7 +847,7 @@ class relicManager{
             case 410:
                 this.battle.addSpecificEnergyBase(player,4)
                 this.battle.cardManagers[player].mtgListing()
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(10)
+                this.getPlayer(player).gainMaxHP(10)
             break
             case 411:
                 this.battle.addSpecificEnergyBase(player,4)
@@ -875,7 +875,7 @@ class relicManager{
             break
             case 425:
                 this.battle.addCurrency(200,player)
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(5)
+                this.getPlayer(player).gainMaxHP(5)
                 this.battle.cardManagers[player].randomEffect(0,2,[0])
             break
             case 454:
@@ -919,7 +919,7 @@ class relicManager{
                 this.battle.overlayManager.overlays[119][player].args[1]=10
             break
             case 511:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(10)
+                this.getPlayer(player).gainMaxHP(10)
                 this.addSetRelic(4,player)
             break
             case 512:
@@ -979,7 +979,7 @@ class relicManager{
                 this.battle.optionManagers[player].addOption(13)
             break
             case 584:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(2)
+                this.getPlayer(player).gainMaxHP(2)
             break
             case 597:
                 this.battle.overlayManager.overlays[78][player].active=true
@@ -1008,15 +1008,15 @@ class relicManager{
                 this.battle.overlayManager.overlays[15][player].args[1]=4
             break
             case 622:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(40)
+                this.getPlayer(player).gainMaxHP(40)
             break
             case 624:
                 this.battle.loseEnergyBase(player)
             break
             case 631:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(3)
+                this.getPlayer(player).gainMaxHP(3)
             break
-            case 661: case 792:
+            case 661: case 792: case 827:
                 this.battle.cardManagers[player].drawAmount+=2
             break
             case 699: case 757:
@@ -1170,6 +1170,13 @@ class relicManager{
             case 809:
                 this.battle.optionManagers[player].addOption(18)
             break
+            case 828:
+                this.battle.overlayManager.overlays[219][player].active=true
+                this.battle.overlayManager.overlays[219][player].activate([])
+            break
+            case 829:
+                this.battle.optionManagers[player].addOption(19)
+            break
 
             //mark a
         }
@@ -1185,13 +1192,13 @@ class relicManager{
     lose(type,player){
         switch(type){
             case 5:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(6)
+                this.getPlayer(player).loseMaxHP(6)
             break
             case 16:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(10)
+                this.getPlayer(player).loseMaxHP(10)
             break
             case 29:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(16)
+                this.getPlayer(player).loseMaxHP(16)
             break
             case 30:
                 //this.battle.currency.money[player]-=500
@@ -1250,7 +1257,7 @@ class relicManager{
                 this.battle.cardManagers[player].deck.unDuplicate()
             break
             case 125:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(10)
+                this.getPlayer(player).loseMaxHP(10)
             break
             case 127:
                 for(let a=0,la=3;a<la;a++){
@@ -1279,7 +1286,7 @@ class relicManager{
             case 281: case 282: case 284: case 285: case 286: case 287: case 288: case 289: case 306: case 335:
             case 339: case 340: case 347: case 358: case 451: case 460: case 466: case 506: case 507: case 514:
             case 523: case 609: case 616: case 617: case 692: case 731: case 732: case 744: case 759: case 762:
-            case 776: case 804:
+            case 776: case 804: case 815: case 816: case 820:
                 //mark e
                 this.battle.loseEnergyBase(player)
             break
@@ -1289,7 +1296,7 @@ class relicManager{
             break
             case 143:
                 this.battle.loseEnergyBase(player)
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].gainMaxHP(10)
+                this.getPlayer(player).gainMaxHP(10)
             break
             case 151:
                 for(let a=0,la=6;a<la;a++){
@@ -1311,12 +1318,12 @@ class relicManager{
             case 159:
                 this.battle.itemManager.loseRandomRelic(player)
                 this.battle.loseCurrency(300,player)
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(10)
+                this.getPlayer(player).loseMaxHP(10)
                 this.battle.cardManagers[player].deck.removeAbstract(3,[2])
                 this.battle.cardManagers[player].randomEffect(0,3,[0])
             break
             case 160:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(50)
+                this.getPlayer(player).loseMaxHP(50)
             break
             case 166:
                 if(this.battle.eventManagers[player].listing.event.includes(findName('Great Recession',types.event))){
@@ -1324,7 +1331,7 @@ class relicManager{
                 }
             break
             case 168:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(1)
+                this.getPlayer(player).loseMaxHP(1)
             break
             case 181:
                 for(let a=0,la=2;a<la;a++){
@@ -1560,7 +1567,7 @@ class relicManager{
             case 410:
                 this.battle.loseSpecificEnergyBase(player,4)
                 this.battle.cardManagers[player].mtgListing()
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(10)
+                this.getPlayer(player).loseMaxHP(10)
             break
             case 411:
                 this.battle.loseSpecificEnergyBase(player,4)
@@ -1584,7 +1591,7 @@ class relicManager{
             break
             case 425:
                 this.battle.loseCurrency(200,player)
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(5)
+                this.getPlayer(player).loseMaxHP(5)
                 this.battle.cardManagers[player].randomEffect(0,3,[0])
             break
             case 454:
@@ -1614,7 +1621,7 @@ class relicManager{
                 }
             break
             case 511:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(10)
+                this.getPlayer(player).loseMaxHP(10)
                 this.loseSetRelic(4,player)
             break
             case 512:
@@ -1636,7 +1643,7 @@ class relicManager{
                 this.battle.optionManagers[player].removeOption(13)
             break
             case 584:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(2)
+                this.getPlayer(player).loseMaxHP(2)
             break
             case 586:
                 this.battle.cardManagers[player].deck.copySelf(this.battle.cardManagers[player].deck.cards.length-1)
@@ -1665,15 +1672,15 @@ class relicManager{
                 }
             break
             case 622:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(40)
+                this.getPlayer(player).loseMaxHP(40)
             break
             case 624:
                 this.battle.addEnergyBase(player)
             break
             case 631:
-                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(player)].loseMaxHP(3)
+                this.getPlayer(player).loseMaxHP(3)
             break
-            case 661: case 792:
+            case 661: case 792: case 827:
                 this.battle.cardManagers[player].drawAmount-=2
             break
             case 699: case 757:
@@ -1821,6 +1828,14 @@ class relicManager{
             case 809:
                 this.battle.optionManagers[player].removeOption(18)
             break
+            case 828:
+                for(let a=0,la=3;a<la;a++){
+                    this.battle.cardManagers[player].deck.unRemove()
+                }
+            break
+            case 829:
+                this.battle.optionManagers[player].removeOption(19)
+            break
 
             //mark l
         }
@@ -1926,38 +1941,39 @@ class relicManager{
                 switch(args[0]){
                     case 1:
                         for(let a=0,la=this.battle.players;a<la;a++){
+                            let pl=this.getPlayer(a)
                             if(this.active[6][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',this.active[6][a+1])
+                                pl.statusEffect('Strength',this.active[6][a+1])
                             }
                             if(this.active[7][a+1]>0){
-                                this.getPlayer(a).statusEffect('Dexterity',this.active[7][a+1])
+                                pl.statusEffect('Dexterity',this.active[7][a+1])
                             }
                             if(this.active[21][a+1]>0){
-                                this.getPlayer(a).statusEffect('Buffer',this.active[21][a+1])
+                                pl.statusEffect('Buffer',this.active[21][a+1])
                             }
                             if(this.active[31][a+1]>0){
-                                this.getPlayer(a).statusEffect('Vigor',8*this.active[31][a+1])
+                                pl.statusEffect('Vigor',8*this.active[31][a+1])
                             }
                             if(this.active[36][a+1]>0){
-                                this.getPlayer(a).addBlock(10*this.active[36][a+1])
+                                pl.addBlock(10*this.active[36][a+1])
                             }
                             if(this.active[45][a+1]>0&&args[1]==2){
-                                this.getPlayer(a).heal(this.getPlayer(a).base.life)
+                                pl.heal(pl.base.life)
                             }
                             if(this.active[57][a+1]>0){
-                                this.getPlayer(a).statusEffect('Armor',6*this.active[57][a+1])
+                                pl.statusEffect('Armor',6*this.active[57][a+1])
                             }
                             if(this.active[60][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',this.detail[60][a])
+                                pl.statusEffect('Strength',this.detail[60][a])
                             }
                             if(this.active[61][a+1]>0){
-                                this.getPlayer(a).statusEffect('Counter All Combat',3*this.active[61][a+1])
+                                pl.statusEffect('Counter All Combat',3*this.active[61][a+1])
                             }
                             if(this.active[86][a+1]>0){
-                                this.getPlayer(a).statusEffect('Free Attack',this.active[86][a+1])
+                                pl.statusEffect('Free Attack',this.active[86][a+1])
                             }
                             if(this.active[89][a+1]>0){
-                                this.getPlayer(a).statusEffect('Take Half Damage',2*this.active[89][a+1])
+                                pl.statusEffect('Take Half Damage',2*this.active[89][a+1])
                             }
                             if(this.active[111][a+1]>0&&args[1]!=2){
                                 this.detail[111][a]++
@@ -1969,30 +1985,30 @@ class relicManager{
                                 }
                             }
                             if(this.active[149][a+1]>0){
-                                this.getPlayer(a).statusEffect('Free Card',6*this.active[149][a+1])
+                                pl.statusEffect('Free Card',6*this.active[149][a+1])
                             }
                             if(this.active[188][a+1]>0){
                                 if(floor(random(0,10))==0){
                                     this.loseRelic(188,a)
                                 }else{
-                                    this.getPlayer(a).statusEffect('Strength',3*this.active[188][a+1])
+                                    pl.statusEffect('Strength',3*this.active[188][a+1])
                                 }
                             }
                             if(this.active[200][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',this.active[200][a+1]*floor(this.total[a]/10))
+                                pl.statusEffect('Strength',this.active[200][a+1]*floor(this.total[a]/10))
                             }
                             if(this.active[201][a+1]>0&&this.detail[201][a]>0){
-                                this.getPlayer(a).statusEffect('Vigor',this.detail[201][a])
+                                pl.statusEffect('Vigor',this.detail[201][a])
                                 this.detail[201][a]--
                             }
                             if(this.active[209][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',2*this.active[209][a+1]*floor(this.battle.currency.money[a]/500))
+                                pl.statusEffect('Strength',2*this.active[209][a+1]*floor(this.battle.currency.money[a]/500))
                             }
                             if(this.active[222][a+1]>0){
-                                this.getPlayer(a).statusEffect('Return Buffer',this.active[222][a+1])
+                                pl.statusEffect('Return Buffer',this.active[222][a+1])
                             }
                             if(this.active[224][a+1]>0){
-                                this.getPlayer(a).statusEffect('Conditioning',this.active[224][a+1])
+                                pl.statusEffect('Conditioning',this.active[224][a+1])
                             }
                             if(this.active[239][a+1]>0){
                                 for(let b=0,lb=this.active[239][a+1];b<lb;b++){
@@ -2000,149 +2016,161 @@ class relicManager{
                                 }
                             }
                             if(this.active[242][a+1]>0){
-                                this.getPlayer(a).statusEffect('Miss',2*this.active[242][a])
+                                pl.statusEffect('Miss',2*this.active[242][a])
                             }
                             if(this.active[228][a+1]>0){
-                                this.getPlayer(a).statusEffect('Anti-Control',this.active[228][a+1])
+                                pl.statusEffect('Anti-Control',this.active[228][a+1])
                             }
                             if(this.active[256][a+1]>0){
-                                this.getPlayer(a).statusEffect('Fragile Damage Up',this.active[256][a+1]*2)
+                                pl.statusEffect('Fragile Damage Up',this.active[256][a+1]*2)
                             }
                             if(this.active[320][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',this.active[320][a+1]*this.battle.cardManagers[a].deck.numberAbstract(4,[[6]]))
+                                pl.statusEffect('Strength',this.active[320][a+1]*this.battle.cardManagers[a].deck.numberAbstract(4,[[6]]))
                             }
                             if(this.active[328][a+1]>0){
-                                this.getPlayer(a).statusEffect('Single Attack Mortal',3*this.active[328][a+1])
+                                pl.statusEffect('Single Attack Mortal',3*this.active[328][a+1])
                             }
                             if(this.active[329][a+1]>0){
-                                this.getPlayer(a).statusEffect('Single Attack Remove Block',this.active[329][a+1])
+                                pl.statusEffect('Single Attack Remove Block',this.active[329][a+1])
                             }
                             if(this.active[334][a+1]>0){
-                                this.getPlayer(a).statusEffect('Free Defense',this.active[334][a+1])
+                                pl.statusEffect('Free Defense',this.active[334][a+1])
                             }
                             if(this.active[355][a+1]>0){
-                                this.getPlayer(a).statusEffect('Double Damage',this.active[355][a+1])
+                                pl.statusEffect('Double Damage',this.active[355][a+1])
                             }
                             if(this.active[358][a+1]>0){
-                                this.getPlayer(a).statusEffect('Colorless Cost Up',this.active[358][a+1])
+                                pl.statusEffect('Colorless Cost Up',this.active[358][a+1])
                             }
                             if(this.active[400][a+1]>0){
-                                this.getPlayer(a).statusEffect('Free Card',this.active[400][a+1])
+                                pl.statusEffect('Free Card',this.active[400][a+1])
                             }
                             if(this.active[408][a+1]>0){
-                                this.getPlayer(a).statusEffect('Triple Damage',this.active[408][a])
+                                pl.statusEffect('Triple Damage',this.active[408][a])
                             }
                             if(this.active[412][a+1]>0){
-                                this.getPlayer(a).statusEffect('Armor',3*this.active[412][a+1])
+                                pl.statusEffect('Armor',3*this.active[412][a+1])
                             }
                             if(this.active[418][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',2*this.active[418][a+1])
+                                pl.statusEffect('Strength',2*this.active[418][a+1])
                             }
                             if(this.active[382][a+1]>0){
-                                this.getPlayer(a).statusEffect('Skill Cost Down',this.active[382][a+1])
+                                pl.statusEffect('Skill Cost Down',this.active[382][a+1])
                             }
                             if(this.active[435][a+1]>0){
-                                this.getPlayer(a).statusEffect('Colorless Neutral Convert',999)
+                                pl.statusEffect('Colorless Neutral Convert',999)
                             }
                             if(this.active[436][a+1]>0){
-                                this.getPlayer(a).statusEffect('Block Up',2*this.active[436][a+1])
+                                pl.statusEffect('Block Up',2*this.active[436][a+1])
                             }
                             if(this.active[445][a+1]>0){
-                                this.getPlayer(a).statusEffect('Single Attack Weak',2*this.active[445][a+1])
+                                pl.statusEffect('Single Attack Weak',2*this.active[445][a+1])
                             }
                             if(this.active[455][a+1]>0){
-                                this.getPlayer(a).statusEffect('Lasting Single Counter',12*this.active[455][a+1])
+                                pl.statusEffect('Lasting Single Counter',12*this.active[455][a+1])
                             }
                             if(this.active[460][a+1]>0){
-                                this.getPlayer(a).statusEffect('Damage Down',this.active[460][a+1])
-                                this.getPlayer(a).statusEffect('Block Down',this.active[460][a+1])
+                                pl.statusEffect('Damage Down',this.active[460][a+1])
+                                pl.statusEffect('Block Down',this.active[460][a+1])
                             }
                             if(this.active[502][a+1]>0){
                                 if(floor(random(0,3))==0){
-                                    this.getPlayer(a).statusEffect('Strength',3*this.active[502][a+1])
+                                    pl.statusEffect('Strength',3*this.active[502][a+1])
                                 }else if(floor(random(0,2))==0){
-                                    this.getPlayer(a).statusEffect('Armor',10*this.active[502][a+1])
+                                    pl.statusEffect('Armor',10*this.active[502][a+1])
                                 }else{
                                     this.battle.addCurrency(50*this.active[502][a+1],a)
                                 }
                             }
                             if(this.active[520][a+1]>0){
-                                this.getPlayer(a).statusEffect('Vigor',ceil((this.getPlayer(a).base.life-this.getPlayer(a).life)*0.5*this.active[520][a+1]))
+                                pl.statusEffect('Vigor',ceil((pl.base.life-pl.life)*0.5*this.active[520][a+1]))
                             }
                             if(this.active[535][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',3*this.active[535][a+1])
+                                pl.statusEffect('Strength',3*this.active[535][a+1])
                             }
                             if(this.active[536][a+1]>0){
-                                this.getPlayer(a).statusEffect('Dexterity',3*this.active[536][a+1])
+                                pl.statusEffect('Dexterity',3*this.active[536][a+1])
                             }
                             if(this.active[537][a+1]>0){
-                                this.getPlayer(a).statusEffect('Single Attack No Block',this.active[537][a+1])
+                                pl.statusEffect('Single Attack No Block',this.active[537][a+1])
                             }
                             if(this.active[122][a+1]>0){
-                                this.getPlayer(a).statusEffect('Control',this.active[122][a+1])
+                                pl.statusEffect('Control',this.active[122][a+1])
                             }
                             if(this.active[564][a+1]>0){
-                                this.getPlayer(a).statusEffect('Retain Hand',this.active[564][a+1])
+                                pl.statusEffect('Retain Hand',this.active[564][a+1])
                             }
                             if(this.active[574][a+1]>0){
-                                this.getPlayer(a).addBlock(2*this.active[574][a+1])
+                                pl.addBlock(2*this.active[574][a+1])
                             }
                             if(this.active[577][a+1]>0){
-                                this.getPlayer(a).statusEffect('Free Power',this.active[577][a+1])
+                                pl.statusEffect('Free Power',this.active[577][a+1])
                             }
                             if(this.active[578][a+1]>0){
-                                this.getPlayer(a).statusEffect('Strength',2*this.active[578][a+1])
+                                pl.statusEffect('Strength',2*this.active[578][a+1])
                             }
                             if(this.active[609][a+1]>0){
-                                this.getPlayer(a).statusEffect('Power Cost Up',this.active[609][a+1])
+                                pl.statusEffect('Power Cost Up',this.active[609][a+1])
                             }
                             if(this.active[613][a+1]>0){
-                                this.getPlayer(a).statusEffect('Fatigue Cost Down',this.active[613][a+1])
+                                pl.statusEffect('Fatigue Cost Down',this.active[613][a+1])
                             }
                             if(this.active[630][a+1]>0){
-                                this.getPlayer(a).addBlock(4*this.active[630][a+1])
+                                pl.addBlock(4*this.active[630][a+1])
                             }
                             if(this.active[637][a+1]>0){
-                                this.getPlayer(a).statusEffect('Vigor',4*this.active[637][a+1])
+                                pl.statusEffect('Vigor',4*this.active[637][a+1])
                             }
                             if(this.active[640][a+1]>0){
-                                this.getPlayer(a).statusEffect('Counter All Combat',this.active[640][a+1])
+                                pl.statusEffect('Counter All Combat',this.active[640][a+1])
                             }
                             if(this.active[670][a+1]>0&&args[1]==2){
-                                this.getPlayer(a).statusEffect('Strength',2*this.active[670][a+1])
+                                pl.statusEffect('Strength',2*this.active[670][a+1])
                             }
                             if(this.active[674][a+1]>0){
-                                this.getPlayer(a).statusEffect('Single Attack Frail',this.active[674][a+1])
+                                pl.statusEffect('Single Attack Frail',this.active[674][a+1])
                             }
                             if(this.active[686][a+1]>0){
-                                this.getPlayer(a).statusEffect('Lasting Single Counter',5*this.active[686][a+1])
+                                pl.statusEffect('Lasting Single Counter',5*this.active[686][a+1])
                             }
-                            if(this.active[701][a+1]>0&&this.getPlayer(a).life<this.getPlayer(a).base.life/2){
-                                this.getPlayer(a).statusEffect('Strength',3*this.active[701][a+1])
+                            if(this.active[701][a+1]>0&&pl.life<pl.base.life/2){
+                                pl.statusEffect('Strength',3*this.active[701][a+1])
                             }
-                            if(this.active[702][a+1]>0&&this.getPlayer(a).life<this.getPlayer(a).base.life/2){
-                                this.getPlayer(a).statusEffect('Dexterity',3*this.active[702][a+1])
+                            if(this.active[702][a+1]>0&&pl.life<pl.base.life/2){
+                                pl.statusEffect('Dexterity',3*this.active[702][a+1])
                             }
                             if(this.active[715][a+1]>0){
-                                this.getPlayer(a).statusEffect('Armor',4*this.active[715][a+1])
+                                pl.statusEffect('Armor',4*this.active[715][a+1])
                             }
                             if(this.active[719][a+1]>0){
-                                this.getPlayer(a).statusEffect('Vigil',12*this.active[719][a+1])
+                                pl.statusEffect('Vigil',12*this.active[719][a+1])
                             }
                             if(this.active[733][a+1]>0){
-                                this.getPlayer(a).statusEffect('Single Attack Vulnerable',2*this.active[733][a+1])
+                                pl.statusEffect('Single Attack Vulnerable',2*this.active[733][a+1])
                             }
                             if(this.active[766][a+1]>0&&(args[1]==1||args[1]==2)){
-                                this.getPlayer(a).statusEffect('Strength',2*this.active[766][a+1])
+                                pl.statusEffect('Strength',2*this.active[766][a+1])
                             }
                             if(this.active[784][a+1]>0){
-                                this.getPlayer(a).addBlock(20*this.active[784][a+1])
-                                this.getPlayer(a).statusEffect('Retain Block',this.active[784][a+1])
+                                pl.addBlock(20*this.active[784][a+1])
+                                pl.statusEffect('Retain Block',this.active[784][a+1])
                             }
                             if(this.active[786][a+1]>0){
                                 for(let b=0,lb=this.battle.itemManager.items[a].length;b<lb;b++){
                                     this.battle.itemManager.addRandomItem(a)
                                 }
+                            }
+                            if(this.active[811][a+1]>0){
+                                pl.statusEffect('Strength',this.active[811][a+1])
+                                pl.statusEffect('Dexterity',this.active[811][a+1])
+                            }
+                            if(this.active[817][a+1]>0){
+                                pl.addBlock(40*this.active[817][a+1])
+                                pl.statusEffect('Retain Block',2*this.active[817][a+1])
+                            }
+                            if(this.active[822][a+1]>0){
+                                pl.statusEffect('Armor',12*this.active[822][a+1])
+                                pl.statusEffect('Counter All Combat',6*this.active[822][a+1])
                             }
                         }
                         if(this.active[96][0]>0&&args[1]==1){
@@ -2237,47 +2265,56 @@ class relicManager{
                         if(this.active[759][a+1]>0){
                             this.getPlayer(a).statusEffect('Unblocked Return Buffer',this.active[759][a+1])
                         }
+                        if(this.active[814][a+1]>0){
+                            this.getPlayer(a).statusEffect('Damage Taken Down',5*this.active[814][a+1])
+                        }
+                        if(this.active[816][0]>0&&args[1]==2){
+                            this.battle.combatantManager.allEffect(3,[this.active[816][0]*5])
+                        }
+                        if(this.active[820][a+1]>0){
+                            this.getPlayer(a).statusEffect('Mortal',this.active[820][a+1])
+                        }
                         if(this.battle.modded(11)){
                             this.battle.combatantManager.fullAllEffect(3,[3])
                         }
                         if(this.battle.modded(113)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect(['Weak','Vulnerable'][floor(random(0,2))],2)
+                                this.getPlayer(a).statusEffect(['Weak','Vulnerable'][floor(random(0,2))],2)
                             }
                         }
                         if(this.battle.modded(133)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Weak',floor(this.battle.currency.money[a]/100))
+                                this.getPlayer(a).statusEffect('Weak',floor(this.battle.currency.money[a]/100))
                             }
                         }
                         if(this.battle.modded(157)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('No Damage',1)
+                                this.getPlayer(a).statusEffect('No Damage',1)
                             }
                         }
                         if(this.battle.modded(158)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('No Block',1)
+                                this.getPlayer(a).statusEffect('No Block',1)
                             }
                         }
                         if(this.battle.modded(206)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Damage Down',1)
+                                this.getPlayer(a).statusEffect('Damage Down',1)
                             }
                         }
                         if(this.battle.modded(209)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Block Down',1)
+                                this.getPlayer(a).statusEffect('Block Down',1)
                             }
                         }
                         if(this.battle.modded(253)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Miss',1)
+                                this.getPlayer(a).statusEffect('Miss',1)
                             }
                         }
                         if(this.battle.modded(264)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                         if(this.battle.modded(194)){
@@ -2298,7 +2335,7 @@ class relicManager{
                         }
                         if(this.battle.modded(265)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                     break
@@ -2319,7 +2356,7 @@ class relicManager{
                         }
                         if(this.battle.modded(266)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                     break
@@ -2332,7 +2369,7 @@ class relicManager{
                         }
                         if(this.battle.modded(267)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                     break
@@ -2366,7 +2403,7 @@ class relicManager{
                         }
                         if(this.battle.modded(268)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                     break
@@ -2378,7 +2415,7 @@ class relicManager{
                         }
                         if(this.battle.modded(269)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                     break
@@ -2388,7 +2425,7 @@ class relicManager{
                         }
                         if(this.battle.modded(270)){
                             for(let a=0,la=this.battle.players;a<la;a++){
-                                this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(a)].statusEffect('Cannot Move',1)
+                                this.getPlayer(a).statusEffect('Cannot Move',1)
                             }
                         }
                     break
@@ -2490,6 +2527,27 @@ class relicManager{
                     if(this.active[780][a+1]>0){
                         this.getPlayer(a).statusEffect('Strength',this.active[780][a+1])
                     }
+                    if(this.active[812][a+1]>0){
+                        this.getPlayer(a).statusEffect('Control',this.active[812][a+1])
+                    }
+                    if(this.active[815][a+1]>0&&this.getPlayer(a).getStatus('Half Block')<this.active[815][a+1]){
+                        this.getPlayer(a).statusEffect('Half Block',this.active[815][a+1]-this.getPlayer(a).getStatus('Half Block'))
+                    }
+                    if(this.active[828][a+1]>0&&args[0]<=this.detail[828][a].length){
+                        let base=this.detail[828][a][args[0]-1]
+                        this.battle.cardManagers[a].hand.cards.push(new card(
+                            this.layer,this.battle,base.player,base.position.x,base.position.y,
+                            findName(base.name,types.card),base.level,base.color,base.id,base.cost,
+                            base.additionalSpec,base.name,base.list,base.effect,base.attack,
+                            base.target,base.spec,base.cardClass,base.limit,undefined,
+                            false,base.colorful,base.edition,base.base.cost,base.drawn,
+                            base.fuel,base.edited.cost,base.edited.costComplete,base.nonCalc,base.costDownTrigger,
+                            base.costUpTrigger,base.baseCostDownTrigger,base.baseCostUpTrigger,base.debut,base.evolve,
+                            base.rewinding
+                        ))
+                        last(this.battle.cardManagers[a].hand.cards).position.x=1200
+                        last(this.battle.cardManagers[a].hand.cards).position.y=500
+                    }
                 }
                 if(this.active[450][a+1]>0){
                     if(args[0]>1&&this.detail[450][a]==0){
@@ -2554,6 +2612,9 @@ class relicManager{
                     }
                     if(this.active[787][a+1]>0){
                         this.getPlayer(a).heal(12*this.active[787][a+1])
+                    }
+                    if(this.active[825][a+1]>0&&this.detail[825][a]<5){
+                        this.detail[825][a]++
                     }
                     if(this.battle.modded(224)){
                         this.getPlayer(a).loseMaxHP(1)
@@ -3281,8 +3342,35 @@ class relicManager{
                         this.getPlayer(args[1]).statusEffect('Double Damage Turn',this.active[807][a+1])
                     }
                 }
+                if(this.active[810][args[1]+1]>0){
+                    if(args[0]>1&&this.detail[810][args[1]]==0){
+                        this.battle.addSpecificEnergy(this.active[810][args[1]+1],args[1],6)
+                    }
+                    this.detail[810][args[1]]=0
+                }
+                if(this.active[813][args[1]+1]>0&&args[0]<=5){
+                    this.battle.addEnergy(this.active[813][args[1]+1],args[1])
+                    this.battle.cardManagers[args[1]].draw(this.active[813][args[1]+1])
+                }
+                if(this.active[819][args[1]+1]>0&&this.getPlayer(args[1]).life>=this.getPlayer(args[1]).base.life*0.5){
+                    this.battle.addSpecificEnergy(this.active[819][args[1]+1],args[1],6)
+                }
+                if(this.active[823][args[1]+1]>0&&this.battle.combatantManager.numberAbstract(4,[1])>0){
+                    this.battle.addSpecificEnergy(this.active[823][args[1]+1],args[1],6)
+                }
+                if(this.active[825][args[1]+1]>0&&this.detail[825][args[1]]<5){
+                    this.battle.addSpecificEnergy(this.active[825][args[1]+1],args[1],6)
+                }
+                if(this.active[826][args[1]+1]>0){
+                    this.battle.cardManagers[args[1]].drawAbstract(this.active[826][args[1]+1],1,0,[0])
+                }
+                if(this.active[827][args[1]+1]>0){
+                    for(let a=0,la=this.active[827][args[1]+1]*2;a<la;a++){
+                        this.battle.drop(args[1],findName('Dazed',types.card),0,constants.playerNumber+1)
+                    }
+                }
                 if(this.battle.modded(143)){
-                    this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(args[1])].statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)
+                    this.getPlayer(args[1]).statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)
                 }
                 if(this.battle.modded(176)){
                     this.battle.cardManagers[args[1]].randomEffect(2,43,[])
@@ -3528,6 +3616,12 @@ class relicManager{
                 if(this.active[785][args[1]+1]>0&&args[3][0]==5){
                     pl.statusEffect('Temporary Free Card',this.active[785][args[1]+1])
                 }
+                if(this.active[821][args[1]+1]>0){
+                    this.detail[821][args[1]]++
+                    if(this.detail[821][args[1]]%12==0){
+                        this.battle.addSpecificEnergy(this.active[821][args[1]],args[1],6)
+                    }
+                }
                 switch(args[0]){
                     case 1:
                         if(this.active[37][args[1]+1]>0&&this.detail[37][args[1]]==0){
@@ -3735,6 +3829,18 @@ class relicManager{
                                 //pl.statusEffect('Conditioning',this.active[751][args[1]])
                             }
                         }
+                        if(this.active[830][args[1]+1]>0){
+                            this.detail[830][args[1]]++
+                            if(this.detail[830][args[1]]%12==0){
+                                this.battle.addSpecificEnergy(this.active[830][args[1]],args[1],6)
+                            }
+                        }
+                        if(this.active[831][args[1]+1]>0){
+                            this.detail[831][args[1]]++
+                            if(this.detail[831][args[1]]%8==0){
+                                this.battle.addSpecificEnergy(this.active[831][args[1]],args[1],6)
+                            }
+                        }
                     break
                     case 3:
                         if(this.active[557][args[1]+1]>0){
@@ -3824,6 +3930,9 @@ class relicManager{
                             if(this.detail[714][args[1]]%6==0){
                                 pl.addBlock(6*this.active[714][args[1]+1])
                             }
+                        }
+                        if(this.active[810][args[1]+1]>0&&this.detail[810][args[1]]==0){
+                            this.detail[810][args[1]]=1
                         }
                     break
                 }
@@ -3989,6 +4098,11 @@ class relicManager{
                         }
                     }
                     switch(args[0]){
+                        case 1://elite
+                            if(this.active[825][a+1]>0&&this.detail[825][a]>0){
+                                this.detail[825][a]=0
+                            }
+                        break
                         case 3://rest
                             if(this.active[38][a+1]>0&&this.detail[38][a]==0){
                                 this.detail[38][a]=1

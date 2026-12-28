@@ -1175,7 +1175,7 @@ types={
         {name:'Mortar and Pestle',internal:'Remove Rest',id:59,rarity:2,list:0,mtg:0,world:[0,2],description:'Can Remove Cards\nWhen Resting'},
 
         {name:'Dumbbell',internal:'Strength Rest',id:60,rarity:2,list:0,mtg:0,world:[0,2],description:'Can Gain Strength\nWhen Resting, 3 Uses'},
-        {name:'Tiny Cactus',internal:'Always Counter',id:61,rarity:0,list:0,mtg:0,world:[0,3],description:'Counter 3 All\nAt All Times'},
+        {name:'Tiny Cactus',internal:'Always Counter',id:61,rarity:0,list:0,mtg:0,world:[0,3],description:'Counter 3 All\nat All Times'},
         {name:'Dreamcatcher',internal:'Card Rest',id:62,rarity:1,list:0,mtg:0,world:[0,2],description:'Can Add a Rare Card\nWhen Resting'},
         {name:'Shuriken',internal:'12 Attack Damage',id:63,rarity:0,list:0,mtg:0,world:[0,3],description:'Every 12th Attack Played\nDeals Double Damage'},
         {name:'Orchid',internal:'12 Attack Energy',id:64,rarity:0,list:0,mtg:1,world:[0,3],description:'Every 12 Attacks Played,\nGain 1 Energy'},
@@ -1270,7 +1270,7 @@ types={
         {name:'Purple Cape',internal:'Energy/Range',id:145,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nYou Can Only Attack at Range 1'},
         {name:'Euphorbia',internal:'Energy/Counter',id:146,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAll Enemies Counter 1 All'},
         {name:'Magnifying Glass',internal:'Energy/Enemy Health',id:147,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies Have 20% More Health'},
-        {name:'Absinthe',internal:'Energy/Dexterity',id:148,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nLose 1 Dexterity Every Turn'},
+        {name:'Lunch Special',internal:'Energy/Dexterity',id:148,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nLose 1 Dexterity Every Turn'},
         {name:'Aquamarine',internal:'6 Free Cards',id:149,rarity:4,list:0,mtg:1,world:[0,3],description:'The First 6 Cards Played\nEvery Combat are Free'},
 
         {name:'Carnelian',internal:'Avoidance',id:150,rarity:-1,list:0,mtg:1,world:[0,3],description:'You May Move\nThrough Obstructions\nReplace Step With Swap'},
@@ -1417,7 +1417,7 @@ types={
         {name:'Black Armor',internal:'Fatigue Block',id:279,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 3 Block When\nYou Play a Fatigue'},
 
         {name:'Shiny Die',internal:'Energy/Chance',id:280,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\n1/6 Chance to Lose 1 Energy Each Turn'},
-        {name:'Sparkler',internal:'Energy/Hard Elites',id:281,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy, Enemies in Elite\nCombats Start Combat With 5 Strength'},
+        {name:'Sparkler',internal:'Energy/Hard Elites',id:281,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy, Enemies in Elite\nCombats Start Combat With 5 Strength'},
         {name:'Darkened Sunglasses',internal:'Energy/Blind',id:282,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy, Cannot See\nMore Than 3 Map Nodes Ahead'},
         {name:'Calcite Rod',internal:'Energy/Immediate Currency',id:283,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nWhen Taken, Lose 600 Currency'},
         {name:'Tobasco Sauce',internal:'Energy/Healing',id:284,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nAll Healing is 50% Less Effective'},
@@ -1478,7 +1478,7 @@ types={
         {name:'Questions and Replies',internal:'First Defense Free',id:334,rarity:1,list:0,mtg:0,world:[0,3],description:'The First Defense\nEach Combat is Free'},
         {name:'Lævateinn',internal:'Energy/Power Vulnerable',id:335,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nGain 1 Vulnerable When\nYou Play a Power'},
         {name:'5D Multiverse Time Travel',internal:'Backwards Move',id:336,rarity:2,list:0,mtg:0,world:[0,2],description:'You Can Move Backwards on the Map\n3 Uses'},
-        {name:'The Solo',internal:'Energy/Duplicate Cards',id:337,rarity:4,list:0,mtg:1,world:[2,3],description:'Gain 1 Base Energy, Remove\nAll Duplicate Non-Basic Cards in Deck\nRemove All Future Added Duplicate Cards'},
+        {name:'The Solo',internal:'Energy/Duplicate Cards',id:337,rarity:-1,list:0,mtg:1,world:[2,3],description:'Gain 1 Base Energy, Remove\nAll Duplicate Non-Basic Cards in Deck\nRemove All Future Added Duplicate Cards'},
         {name:'Jankman',internal:'Special Draw',id:338,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 2 Cards When You\nPlay an Arcana or Spectral Card'},
         {name:'Chainlink',internal:'Energy/Event Options',id:339,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nCan Only Choose First Option in Events'},
         
@@ -1506,7 +1506,7 @@ types={
 
         {name:'Lantern',internal:'First Turn Mana',id:360,rarity:0,list:0,mtg:2,world:[0,3],description:'Gain (K) (K) on\nTurn 1'},
         {name:'Silver Rng',internal:'5 Turn Mana',id:361,rarity:-1,list:0,mtg:2,world:[0,3],description:'Gain (G) (G) Every 5th Turn'},
-        {name:'Sickle',internal:'Death Boost (M)',id:362,rarity:2,list:0,mtg:2,world:[0,3],description:'When an Enemy Dies,\nGain (R) (R) and Draw 1 Card'},
+        {name:'Sickle',internal:'Death Boost (M)',id:362,rarity:-1,list:0,mtg:2,world:[0,3],description:'When an Enemy Dies,\nGain (R) (R) and Draw 1 Card'},
         {name:'Glass Sphere',internal:'Retain Mana',id:363,rarity:1,list:0,mtg:2,world:[0,3],description:'1 Random Mana Can be\nRetained Between Turns'},
         {name:'Soda Bottle',internal:'No Attack Mana',id:364,rarity:1,list:0,mtg:2,world:[0,3],description:'When You Do Not Attack,\nGain (B) (B) Next Turn'},
         {name:'Regal Pillow',internal:'Rest Mana',id:365,rarity:0,list:0,mtg:2,world:[0,2],description:'Gain (W) (B) (K) (G) (R)\nAfter Resting'},
@@ -1605,8 +1605,8 @@ types={
 
         {name:'Anaglyph Glasses',internal:'No Attack Temporary Strength',id:450,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Do Not Attack,\nGain 5 Temporary Strength\nNext Turn'},
         {name:'Craggleroot',internal:'Energy/Random Cost',id:451,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEach Turn, a Random\nCard Costs 1 More'},
-        {name:'Lilial',internal:'8 Defense Energy',id:452,rarity:0,list:0,mtg:1,world:[0,3],description:'Every 8 Defenses Played,\nGain 1 Energy'},
-        {name:'Lilial',internal:'6 Defense Mana',id:453,rarity:0,list:0,mtg:2,world:[0,3],description:'Every 6 Defenses Played,\nGain (E)'},
+        {name:'Lilial',internal:'8 Defense Energy',id:452,rarity:-1,list:0,mtg:1,world:[0,3],description:'Every 8 Defenses Played,\nGain 1 Energy'},
+        {name:'Lilial',internal:'6 Defense Mana',id:453,rarity:-1,list:0,mtg:2,world:[0,3],description:'Every 6 Defenses Played,\nGain (E)'},
         {name:'Sea Salt Ice Cream',internal:'Double Common Relic',id:454,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Gain 2 Copies\nof a Random Common Relic'},
         {name:'Pocket Mushroom',internal:'Lasting Counter Once',id:455,rarity:0,list:0,mtg:0,world:[0,3],description:'Counter the First Attack\nEach Combat For 12 Damage'},
         {name:'Curious Eye',internal:'Starting Search',id:456,rarity:2,list:0,mtg:0,world:[0,3],description:'On Turn 1,\nPut a Card in Your\nDraw Pile in Your Hand'},
@@ -1619,7 +1619,7 @@ types={
         {name:'Means and Motive',internal:'Starting Attack',id:462,rarity:-1,list:0,mtg:0,world:[0,1],description:'On Turn 1, Add a Random Attack to Hand\nIt Costs 0 Temporary and\nHas Exhaust and Ethereal'},
         {name:'Hubris',internal:'Death Temporary Strength',id:463,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 5 Temporary Strength'},
         {name:'Refills',internal:'Empty Items',id:464,rarity:-3,list:0,mtg:0,world:[0,2],description:'Gain an Item at the Start of Combat\nIf You Have No Items'},
-        {name:'Vitrine',internal:'Store Card',id:465,rarity:3,list:0,mtg:0,world:[1,2],description:'When Taken, Remove a Card\nYou May Add it to\nHand Once Per Combat'},
+        {name:'Miniature Milky Way',internal:'Store Card',id:465,rarity:-1,list:0,mtg:0,world:[1,2],description:'When Taken, Remove a Card\nYou May Add it to\nHand Once Per Combat'},
         {name:'Press F',internal:'Energy/Power Limit',id:466,rarity:-1,list:0,mtg:1,world:[0,3],description:`Gain 1 Base Energy,\nWhen You Play a Power,\nDiscard a Random Card`},
         {name:'Plated Vent',internal:'Power Block',id:467,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Play a Power, Add 6 Block'},
         {name:'Backslash',internal:'Any Common or Uncommon Relic',id:468,rarity:2,list:0,mtg:0,world:[0,3],description:'When Taken, Choose and Gain\nAny Common or Uncommon Relic'},
@@ -1682,7 +1682,7 @@ types={
 
         {name:'Accusatory Arrow',internal:'Missing Health Vigor',id:520,rarity:-1,list:0,mtg:0,world:[0,3],description:'At the Start of Combat,\nGain Vigor Equal to Half\nof Your Missing Health'},
         {name:'Archducal Hat',internal:'Skip Edition',id:521,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Skip a Card Reward,\nThe Next Card Reward Will Have an Edition'},
-        {name:'Cosmic Gown',internal:'Nonfull Health Energy',id:522,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy Each Turn\nIf You Are Below 90% Health'},
+        {name:'Sparkling Gown',internal:'Nonfull Health Energy',id:522,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy Each Turn\nIf You Are Below 90% Health'},
         {name:'Firing Beacon',internal:'Energy/Bombed',id:523,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nA Target Zone is Placed\non You For 10 Damage\nEvery 3 Turns'},
         {name:'Smashed Mirror',internal:'Duplicate Attack',id:524,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken,\nDuplicate an Attack'},
         {name:'Barricaded Mirror',internal:'Duplicate Defense',id:525,rarity:3,list:0,mtg:0,world:[1,3],description:'When Taken,\nDuplicate a Defense'},
@@ -1875,7 +1875,7 @@ types={
         {name:'Hard Bandage',internal:'Exhaust Block',id:695,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Exhaust a Card,\nAdd 1 Block'},
         {name:'Deluxe Dice',internal:'Unknown Currency',id:696,rarity:0,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency\nWhen You Enter an Unknown'},
         {name:'Detailed Atlas',internal:'Choose Events',id:697,rarity:2,list:0,mtg:0,world:[0,2],description:'You Can Choose Events\nFrom 2 Options'},
-        {name:'Managerial Statue',internal:'Premium 10',id:698,rarity:2,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 10 More'},
+        {name:'Managerial Statue',internal:'Premium 10',id:698,rarity:-1,list:0,mtg:0,world:[0,2],description:'Whenever You Gain\nCurrency, Gain 10 More'},
         {name:'Whale Oil',internal:'First Turn Charge',id:699,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
 
         {name:'Whale Oil',internal:'First Turn Charge Mana',id:700,rarity:-1,list:0,mtg:2,world:[0,2],description:'Gain (E) and Draw 1 Card on Turn 1\nFor Each Time This Relic\nis Charged at a Rest Site'},
@@ -1890,7 +1890,7 @@ types={
         {name:'Steel Sickle',internal:'Death Energy',id:709,rarity:1,list:0,mtg:1,world:[0,3],description:'When an Enemy Dies,\nGain 1 Energy'},
 
         {name:'Steel Sickle',internal:'Death Mana',id:710,rarity:1,list:0,mtg:2,world:[0,3],description:'When an Enemy Dies,\nGain (R) (R)'},
-        {name:'Steel Hammer',internal:'Death Draw',id:711,rarity:0,list:0,mtg:1,world:[0,3],description:'When an Enemy Dies,\nDraw 1 Card'},
+        {name:'Steel Hammer',internal:'Death Draw',id:711,rarity:0,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nDraw 1 Card'},
         {name:'Letter Opener',internal:'6 Skill Splash',id:712,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 6 Skills Played,\nDeal 5 Splash Damage'},
         {name:'Ladle',internal:'6 Skill Draw',id:713,rarity:2,list:0,mtg:0,world:[0,3],description:'Every 6 Skills Played,\nDraw 2 Cards'},
         {name:'Vambrace',internal:'6 Skill Block',id:714,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 6 Skills Played,\nAdd 6 Block'},
@@ -1918,7 +1918,7 @@ types={
         {name:'Octahedron',internal:'4 Card Draw',id:734,rarity:4,list:0,mtg:1,world:[0,3],description:'Every 4 Cards Played,\nDraw 1 Card'},
         {name:'Order Slip',internal:'World 3 Order',id:735,rarity:-3,list:0,mtg:0,world:[0,3],description:'Receive Something in World 3'},
         {name:'Spinelily Core',internal:'3 Turn Counter',id:736,rarity:-3,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nCounter 15 All'},
-        {name:'War Hammer',internal:'Elite Upgrade Random',id:737,rarity:2,list:0,mtg:0,world:[0,2],description:'After Each Elite Combat,\nUpgrade a Random Cad'},
+        {name:'War Hammer',internal:'Elite Upgrade Random',id:737,rarity:2,list:0,mtg:0,world:[0,2],description:'After Each Elite Combat,\nUpgrade a Random Card'},
         {name:'Transformer 200',internal:'Transform and Upgrade 3',id:738,rarity:-1,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 3 Cards'},
         {name:'Astrolabe',internal:'Transform 4',id:739,rarity:4,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 4 Cards'},
 
@@ -1950,7 +1950,7 @@ types={
         {name:'Royal Stamp',internal:'Innate Retain Card',id:763,rarity:-1,list:0,mtg:0,world:[1,3],description:'When Taken, Make a Card\nInnate and Retain'},
         {name:'Wing Charm',internal:'Negative Rewards',id:764,rarity:-1,list:0,mtg:0,world:[1,3],description:'Every Card Reward\nOffers a Negative Option'},
         {name:'Cauldron',internal:'Random Items',id:765,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Fill All Item Slots'},
-        {name:'Sling of Courage',internal:'Difficulty Strength',id:766,rarity:-1,list:0,mtg:0,world:[0,2],description:'At the Start of Elite and Boss Combats,\nGain 2 Strength'},
+        {name:'Sling of Courage',internal:'Difficulty Strength',id:766,rarity:3,list:0,mtg:0,world:[0,2],description:'At the Start of Elite and Boss Combats,\nGain 2 Strength'},
         {name:'Arcane Scroll',internal:'Random Rare Card',id:767,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Add a Random\nRare Card to Deck'},
         {name:'Golden Pearl',internal:'300 Currency',id:768,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken,\nGain 300 Currency'},
         {name:'Cursed Pearl',internal:'600 Cursed Currency',id:769,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken, Gain 600 Currency\nand Add a Random Curse to Deck'},
@@ -1970,7 +1970,7 @@ types={
         {name:'Big Hug',internal:'Remove 4/Hurt',id:781,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Remove 4 Cards\nWhen You Shuffle Your Draw Pile,\nShuffle a Hurt into Draw Pile'},
         {name:'Golden Seal',internal:'Buy Energy',id:782,rarity:4,list:0,mtg:1,world:[0,2],description:'Each Turn,\nSpend 5 Currency to Gain 1 Energy'},
         {name:'Pumpkin Candle',internal:'Stored Energy',id:783,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy Each Turn For 5 Combats\nRefills After Each Rest Site'},
-        {name:'Diamond Diadem',internal:'Starting Block and Retain',id:784,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 20 Block on Turn 1 and\nRetain Block For 1 Turn'},
+        {name:'Broken Diadem',internal:'Starting Block and Retain',id:784,rarity:-1,list:0,mtg:0,world:[0,3],description:'Add 20 Block on Turn 1 and\nRetain Block For 1 Turn'},
         {name:'Brilliant Scarf',internal:'6th Card Free',id:785,rarity:-1,list:0,mtg:1,world:[0,3],description:'The 6th Card You Play\nEach Turn is Free'},
         {name:'Delicate Frond',internal:'Endless Items',id:786,rarity:4,list:0,mtg:1,world:[0,3],description:'Each Combat, Fill All Item Slots'},
         {name:'Black Blood',internal:'Quick Heal 12',id:787,rarity:-1,list:0,mtg:0,world:[0,2],description:'Heal 12 HP at\nthe End of Combat'},
@@ -1998,6 +1998,32 @@ types={
         {name:'Red Hand',internal:'3 Turn Double Damage Turn',id:807,rarity:4,list:0,mtg:1,world:[0,3],description:'Every 3 Turns,\nDeal Double Damage'},
         {name:'Scream Whistle',internal:'Click to Stun',id:808,rarity:4,list:0,mtg:0,world:[0,3],description:'Click to Apply 1 Stun to Any Enemy\n1 Use Per Encounter'},
         {name:'Petri Dish',internal:'Duplicate Rest',id:809,rarity:4,list:0,mtg:0,world:[0,3],description:'Can Duplicate at Rest Sites'},
+
+        {name:'Nob Head',internal:'No Skill Energy',id:810,rarity:-1,list:0,mtg:1,world:[0,3],description:'When You Play No Skills,\nGain 1 Energy Next Turn'},
+        {name:'Mixed Marble',internal:'Starting Strength/Dexterity',id:811,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength and 1 Dexterity\non Turn 1'},
+        {name:'Gem-Studded Goblet',internal:'Turn Control',id:812,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Control\nEvery Turn'},
+        {name:'Starry Fruit',internal:'Extended Starting Boost',id:813,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy and Draw 1 More Card\nFor the First 5 Turns'},
+        {name:'Weather Sash',internal:'Damage Reduction',id:814,rarity:4,list:0,mtg:0,world:[0,3],description:'Reduce All Damage You Take by 5'},
+        {name:'Revelation Armor',internal:'Energy/Half Block',id:815,rarity:4,list:0,mtg:0,world:[0,3],description:'Gain 1 Base Energy,\nHalve the First Time\nYou Gain Block Each Turn'},
+        {name:'Cap of Confidence',internal:'Energy/Hard Bosses',id:816,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Base Energy, Enemies in Boss\nCombats Start Combat With 5 Strength'},
+        {name:'Diamond Diadem',internal:'Starting 40 Block and Retain',id:817,rarity:4,list:0,mtg:0,world:[0,3],description:'Add 40 Block on Turn 1 and\nRetain Block For 2 Turns'},
+        {name:'Carrot Necklace',internal:'3 Reward Rare',id:818,rarity:2,list:0,mtg:0,world:[0,2],description:'Every 3 Card Rewards,\nReceive an Extra Rare Option'},
+        {name:'Cosmic Gown',internal:'Decent Health Energy',id:819,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy Each Turn\nIf You Are Above 50% Health'},
+
+        {name:'Black Ink',internal:'Energy/Mortal',id:820,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nGain 1 Mortal at the Start of Combat'},
+        {name:'Dew Collector',internal:'12 Card Energy',id:821,rarity:4,list:0,mtg:1,world:[0,3],description:'Every 12 Cards Played,\nGain 1 Energy'},
+        {name:'Crown of Roses',internal:'12 Armor/Counter 6 All',id:822,rarity:4,list:0,mtg:0,world:[0,3],description:'Gain 12 Armor at the\nStart of Combat and\nCounter 6 All at All Times'},
+        {name:'Stage Device',internal:'Reaction Energy',id:823,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy Each Turn\nIf an Enemy Will Attack'},
+        {name:'Luxury Perfume',internal:'Shop Editions',id:824,rarity:4,list:0,mtg:1,world:[0,2],description:'All Shop Cards Have Editions'},
+        {name:'Juliana Bracelet',internal:'Elite Stored Energy',id:825,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy Each Turn For 5 Combats\nRefills After Each Elite'},
+        {name:'Grilled Miso',internal:'0 Cost Draw',id:826,rarity:-1,list:0,mtg:1,world:[0,3],description:'Draw 1 More 0 Cost\nCard Every Turn'},
+        {name:'Comet Accelerator',internal:'Basic Draw 2/Dazed',id:827,rarity:-1,list:0,mtg:1,world:[0,3],description:'Draw 2 More Cards and Add 2\nDazed to Discard Pile Every Turn'},
+        {name:'Vitrine',internal:'Store 3 Cards',id:828,rarity:4,list:0,mtg:0,world:[1,2],description:'When Taken, Remove 3 Cards\nOn the First 3 Turns of Combat,\nAdd Them Back in That Order'},
+        {name:'Chemistry Set',internal:'Chemistry Rest',id:829,rarity:-1,list:0,mtg:0,world:[0,2],description:'You Can Transform a Card and\nFill All Item Slots When Resting'},
+
+        {name:'Barley Barrel',internal:'12 Defense Energy',id:830,rarity:0,list:0,mtg:1,world:[0,3],description:'Every 12 Defenses Played,\nGain 1 Energy'},
+        {name:'Barley Barrel',internal:'8 Defense Mana',id:831,rarity:0,list:0,mtg:2,world:[0,3],description:'Every 8 Defenses Played,\nGain (E)'},
+        //452-453
 
         //mark mtg mark r
     ],item:[

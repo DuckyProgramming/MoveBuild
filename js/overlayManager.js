@@ -227,6 +227,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[141])],//bring in deck card as free, no return
                     [new overlay(this.layer,this.battle,0,2,[142])],//make card innate and retain
                     [new overlay(this.layer,this.battle,0,2,[143])],//golden edition, no return
+                    [new overlay(this.layer,this.battle,0,2,[4,3,6])],//remove card, return through relic (vitrine updated)
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

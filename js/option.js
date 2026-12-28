@@ -308,6 +308,27 @@ class option{
                 this.layer.textSize(24)
                 this.layer.text('Duplicate',0,60-this.player*120)
             break
+            case 19:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.line(-10,-35,-12,-40)
+                this.layer.line(-10,-35,-10,-5)
+                this.layer.line(-10,-5,-30,35)
+                this.layer.line(10,-35,12,-40)
+                this.layer.line(10,-35,10,-5)
+                this.layer.line(10,-5,30,35)
+                this.layer.ellipse(0,-40,24,8)
+                this.layer.arc(0,35,60,20,0,180)
+                this.layer.line(0,-15,10,-15)
+                this.layer.line(2.5,0,12.5,0)
+                this.layer.line(10,15,20,15)
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(24)
+                this.layer.text('Chemistry',0,60-this.player*120)
+            break
+            //mark p
         }
         this.layer.pop()
     }

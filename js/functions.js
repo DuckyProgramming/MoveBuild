@@ -2249,6 +2249,9 @@ function uniqueArray(array){
 		}
 	}
 }
+function randomEdition(){
+	return randin([1,1,1,2,2,2,3,3,3,10,10,10,4,5,6,9])
+}
 //mark mech
 function mtgPlayerColor(player){
 	/*
