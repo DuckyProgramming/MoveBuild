@@ -752,7 +752,7 @@ attack.prototype.update=function(){
         case 12270: case 12271: case 12290: case 12292: case 12314: case 12321: case 12327: case 12328: case 12329: case 12335: case 12336: case 12337: case 12339: case 12340: case 12354: case 12355: case 12363: case 12369: case 12370:
         case 12372: case 12373: case 12374: case 12375: case 12393: case 12394: case 12397: case 12398: case 12399: case 12400: case 12401: case 12402: case 12446: case 12447: case 12451: case 12452: case 12453: case 12454: case 12461:
         case 12524: case 12528: case 12529: case 12531: case 12535: case 12557: case 12558: case 12561: case 12562: case 12571: case 12573: case 12575: case 12578: case 12579: case 12580: case 12581: case 12598: case 12623: case 12624:
-        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656: case 12669: case 12672: case 12676:
+        case 12625: case 12631: case 12645: case 12646: case 12647: case 12648: case 12656: case 12669: case 12672: case 12676: case 12691: case 12692:
             //mark 4
             if(
                 this.timer==1&&(
@@ -893,7 +893,7 @@ attack.prototype.update=function(){
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
         case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428: case 12464: case 12469: case 12470: case 12471: case 12476: case 12480: case 12489: case 12490:
         case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541: case 12550: case 12559: case 12560: case 12570: case 12595: case 12597: case 12600: case 12601:
-        case 12627: case 12643: case 12644: case 12649: case 12662: case 12663: case 12687:
+        case 12627: case 12643: case 12644: case 12649: case 12662: case 12663: case 12687: case 12693: case 12697:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -3252,7 +3252,7 @@ attack.prototype.update=function(){
         case 12217: case 12218: case 12219: case 12281: case 12320: case 12330: case 12331: case 12332: case 12342: case 12352:
         case 12353: case 12364: case 12388: case 12423: case 12430: case 12431: case 12432: case 12434: case 12435: case 12448:
         case 12462: case 12473: case 12503: case 12518: case 12576: case 12592: case 12605: case 12606: case 12634: case 12638:
-        case 12665: case 12666: case 12667: case 12668: case 12670:
+        case 12665: case 12666: case 12667: case 12668: case 12670: case 12694: case 12710:
             //mark 11
             if(
                 this.type==1935&&this.userCombatant.energyParity(this.energy)!=0||
@@ -4077,7 +4077,7 @@ attack.prototype.update=function(){
         case 3635: case 4105: case 4857: case 5114: case 5757: case 6168: case 6175: case 6396: case 6732: case 6743:
         case 6865: case 6971: case 7132: case 7346: case 7396: case 7404: case 7636: case 7637: case 7638: case 7639:
         case 7879: case 8003: case 8218: case 8266: case 8357: case 8386: case 8568: case 8614: case 8791: case 9108:
-        case 9508: case 9963: case 10065: case 10120: case 10121: case 10174: case 10217: case 11235: case 11333:
+        case 9508: case 9963: case 10065: case 10120: case 10121: case 10174: case 10217: case 11235: case 11333: case 12695:
             if(
                 this.type==1815&&this.energy!=0||
                 this.type==4857&&this.mtgEnergy.length!=0
@@ -4219,6 +4219,9 @@ attack.prototype.update=function(){
                                 if(this.targetCombatant.blocked<=1){
                                     this.targetCombatant.statusEffect('Vulnerable',this.effect[1])
                                 }
+                            break
+                            case 12695:
+                                this.userCombatant.statusEffect('Vigor Next Turn',this.effect[1])
                             break
                         }
                     }else if(this.timer==15*this.targetDistance+3){
@@ -8230,13 +8233,13 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 2553: case 2617: case 10162:
+        case 2553: case 2617: case 10162: case 12696:
             if(variants.nobasicanim){
                 this.selfCall(1)
                 this.selfCall(1)
                 this.remove=true
             }else{
-                if(this.timer==1){
+                if(this.timer==1||this.timer==21){
                     this.userCombatant.startAnimation(1)
                 }
                 this.userCombatant.runAnimation(1/20,1)
@@ -8246,6 +8249,9 @@ attack.prototype.update=function(){
                         switch(this.type){
                             case 10162:
                                 this.userCombatant.statusEffect('Temporary Resonance',this.effect[1])
+                            break
+                            case 12696:
+                                this.userCombatant.statusEffect('Vigil Next Turn',this.effect[1])
                             break
                         }
                     }
@@ -17645,6 +17651,8 @@ attack.prototype.update=function(){
             }
         break
         case 12585: case 12586: case 12587: case 12588: case 12589: case 12590: case 12591: case 12635: case 12636: case 12637:
+        case 12698: case 12699: case 12700: case 12701: case 12702: case 12703: case 12704: case 12705: case 12706: case 12707:
+        case 12708: case 12709:
             if(this.timer==1){
                 this.userCombatant.startAnimation(47)
             }
@@ -17687,6 +17695,64 @@ attack.prototype.update=function(){
                     case 12637:
                         this.userCombatant.statusEffect('Armor',this.effect[0])
                         this.userCombatant.statusEffect('Control',this.effect[1])
+                    break
+                    case 12698:
+                        this.userManager.draw(this.effect[0])
+                        if(this.debut){
+                            this.userCombatant.heal(this.effect[1])
+                        }
+                    break
+                    case 12699:
+                        this.userManager.draw(this.effect[0])
+                        if(this.debut){ 
+                            this.userCombatant.statusEffect('Buffer',this.effect[1])
+                        }
+                    break
+                    case 12700:
+                        this.battle.combatantManager.allEffect(48,['Mortal',this.effect[0]])
+                    break
+                    case 12701:
+                        this.battle.combatantManager.allEffect(48,['Weak',this.effect[0]])
+                    break
+                    case 12702:
+                        this.battle.combatantManager.allEffect(48,['Vulnerable',this.effect[0]])
+                    break
+                    case 12703:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('Energy in 2 Turns',this.effect[1])
+                    break
+                    case 12704:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('(K) in 2 Turns',2)
+                        this.userCombatant.statusEffect('(N) in 2 Turns',1)
+                    break
+                    case 12705:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('(E) in 2 Turns',1)
+                        this.userCombatant.statusEffect('(K) in 2 Turns',2)
+                        this.userCombatant.statusEffect('(N) in 2 Turns',1)
+                    break
+                    case 12706:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('(E) in 2 Turns',1)
+                        this.userCombatant.statusEffect('(K) in 2 Turns',3)
+                        this.userCombatant.statusEffect('(N) in 2 Turns',1)
+                    break
+                    case 12707:
+                        this.userManager.draw(this.effect[0])
+                        if(this.userManager.hand.turnPlayed[0]<=1){
+                            this.battle.combatantManager.areaAbstract(0,[this.effect[1],this.user,0],this.userCombatant.tilePosition,[3,this.userCombatant.id],[0,1],false,0)
+                        }
+                    break
+                    case 12708:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Strength',this.effect[1])
+                        this.userCombatant.statusEffect('Block Next Turn',this.effect[2])
+                    break
+                    case 12709:
+                        this.userManager.draw(this.effect[0])
+                        this.userCombatant.statusEffect('Temporary Dexterity',this.effect[1])
+                        this.userCombatant.statusEffect('Damage Highest',this.effect[2])
                     break
                 }
             }else if(this.timer>=30){

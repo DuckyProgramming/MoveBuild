@@ -2268,7 +2268,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Accelerated\nCoffee',rarity:-1,list:-8,
+        name:'Rushed\nCoffee',rarity:-1,list:-8,
         levels:[
             {effect:[10,1,1],attack:8701,cost:0,target:[0],spec:[84],class:1},
             {effect:[15,1,1],attack:8701,cost:0,target:[0],spec:[84],class:1},
@@ -12572,7 +12572,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Beckon',rarity:-1,list:-8,
+        name:'Reckoner',rarity:-1,list:-8,
         levels:[
             {effect:[6],attack:-160,cost:1,target:[0],spec:[],class:5},
             {effect:[12],attack:-160,cost:1,target:[0],spec:[],class:5},
@@ -13342,7 +13342,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Dumpster\nDrag',rarity:-1,list:-8,
+        name:'Dumpster\nDrop',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:7141,cost:0,target:[0],spec:[],class:11},
             {effect:[],attack:7141,cost:0,target:[0],spec:[],class:11},
@@ -13510,7 +13510,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Primed\nPulse',rarity:-1,list:-8,
+        name:'Primal\nPulse',rarity:-1,list:-8,
         levels:[
             {effect:[20],attack:1,cost:2,target:[2,1,1],spec:[0,1,2],class:1},
             {effect:[30],attack:1,cost:2,target:[2,1,1],spec:[0,1,2],class:1},
@@ -13538,7 +13538,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Next to\nNone',rarity:-1,list:-8,
+        name:'Next\nto All',rarity:-1,list:-8,
         levels:[
             {effect:[1],attack:6973,cost:2,target:[2,1,3],spec:[2],class:11},
             {effect:[1],attack:6973,cost:1,target:[2,1,3],spec:[2],class:11},
@@ -13790,7 +13790,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Forked\nTail',rarity:-1,list:-8,
+        name:'Cork\nTail',rarity:-1,list:-8,
         levels:[
             {effect:[8,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[14,2,1],attack:8276,cost:1,target:[2,2,2],spec:[0],class:1},
@@ -13846,7 +13846,7 @@ types.invalid=[
             ],
         },
     },{
-        name:'Toasting\nFork',rarity:-1,list:-8,
+        name:'Cooking\nFork',rarity:-1,list:-8,
         levels:[
             {effect:[8,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
             {effect:[14,2,1],attack:8290,cost:1,target:[2,2,2],spec:[0],class:1},
@@ -14109,6 +14109,118 @@ types.invalid=[
                 {effect:[],attack:4572,cost:[],target:[0],spec:[1,2],class:11},
                 {effect:[],attack:4573,cost:[],target:[0],spec:[1,2],class:11},
                 {effect:[],attack:4574,cost:[],target:[0],spec:[1,2,22],class:11},
+            ],
+        },
+    },{
+        name:'Rapid\nBuzz',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,1],attack:11376,cost:0,target:[0],spec:[84],class:11},
+            {effect:[2,1],attack:11376,cost:0,target:[0],spec:[84],class:11},
+            {effect:[3,1],attack:11376,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[1,1],attack:11376,cost:[],target:[0],spec:[84],class:11},
+                {effect:[2,1],attack:11376,cost:[],target:[0],spec:[84],class:11},
+                {effect:[3,1],attack:11376,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Void\nCoffee',rarity:-1,list:-8,
+        levels:[
+            {effect:[3],attack:11278,cost:0,target:[0],spec:[84],class:11},
+            {effect:[4],attack:11278,cost:0,target:[0],spec:[84],class:11},
+            {effect:[5],attack:11278,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[3],attack:11278,cost:[],target:[0],spec:[84],class:11},
+                {effect:[4],attack:11278,cost:[],target:[0],spec:[84],class:11},
+                {effect:[5],attack:11278,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Blank\nRed',rarity:-1,list:-8,
+        levels:[
+            {effect:[2],attack:9938,cost:0,target:[0],spec:[84],class:11},
+            {effect:[3],attack:9938,cost:0,target:[0],spec:[84],class:11},
+            {effect:[4],attack:9938,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,4],
+            levels:[
+                {effect:[2],attack:9938,cost:[],target:[0],spec:[84],class:11},
+                {effect:[3],attack:9938,cost:[],target:[0],spec:[84],class:11},
+                {effect:[4],attack:9938,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Blank\nWhite',rarity:-1,list:-8,
+        levels:[
+            {effect:[2],attack:9939,cost:0,target:[0],spec:[84],class:11},
+            {effect:[3],attack:9939,cost:0,target:[0],spec:[84],class:11},
+            {effect:[4],attack:9939,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,5],
+            levels:[
+                {effect:[2],attack:9939,cost:[],target:[0],spec:[84],class:11},
+                {effect:[3],attack:9939,cost:[],target:[0],spec:[84],class:11},
+                {effect:[4],attack:9939,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Espress\nShipping',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,2,1],attack:9928,cost:0,target:[0],spec:[84],class:11},
+            {effect:[1,3,1],attack:9928,cost:0,target:[0],spec:[84],class:11},
+            {effect:[1,4,1],attack:9928,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[1,1],attack:9929,cost:[],target:[0],spec:[84],class:11},
+                {effect:[1,1],attack:9930,cost:[],target:[0],spec:[84],class:11},
+                {effect:[1,1],attack:9931,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Accelerated\nCoffee',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,13],attack:12561,cost:0,target:[0],spec:[84],class:11},
+            {effect:[1,20],attack:12561,cost:0,target:[0],spec:[84],class:11},
+            {effect:[1,25],attack:12561,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3,5],
+            levels:[
+                {effect:[1,13],attack:12561,cost:[],target:[0],spec:[84],class:11},
+                {effect:[1,20],attack:12561,cost:[],target:[0],spec:[84],class:11},
+                {effect:[1,25],attack:12561,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Wispy\nCoffee',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,3,8],attack:12562,cost:0,target:[0],spec:[84],class:11},
+            {effect:[1,4,13],attack:12562,cost:0,target:[0],spec:[84],class:11},
+            {effect:[1,5,17],attack:12562,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,5],
+            levels:[
+                {effect:[1,3,8],attack:12562,cost:[],target:[0],spec:[84],class:11},
+                {effect:[1,4,13],attack:12562,cost:[],target:[0],spec:[84],class:11},
+                {effect:[1,5,17],attack:12562,cost:[],target:[0],spec:[84],class:11},
+            ],
+        },
+    },{
+        name:'Creamy\nCoffee',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,2],attack:12572,cost:0,target:[0],spec:[84],class:11},
+            {effect:[3,3],attack:12572,cost:0,target:[0],spec:[84],class:11},
+            {effect:[4,4],attack:12572,cost:0,target:[0],spec:[84],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,3],
+            levels:[
+                {effect:[2,2],attack:12572,cost:[],target:[0],spec:[84],class:11},
+                {effect:[3,3],attack:12572,cost:[],target:[0],spec:[84],class:11},
+                {effect:[4,4],attack:12572,cost:[],target:[0],spec:[84],class:11},
             ],
         },
     },

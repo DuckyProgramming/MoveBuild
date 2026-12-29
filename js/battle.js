@@ -2019,6 +2019,11 @@ class battle{
         if(card.spec.includes(12)&&userCombatant.getStatus('Split Card Block')>0){
             userCombatant.addBlock(userCombatant.getStatus('Split Card Block'))
         }
+        if(this.cardManagers[player].hand.turnPlayed[0]==5){
+            if(userCombatant.getStatus('5 Card Turn Splash')>0){
+                this.combatantManager.areaAbstract(0,[userCombatant.getStatus('5 Card Turn Splash'),userCombatant.id,0],userCombatant.tilePosition,[3,userCombatant.id],[0,1],false,0)
+            }
+        }
         this.combatantManager.playCardFront(cardClass,card)
         this.relicManager.activate(4,[cardClass,player,card,this.cardManagers[player].hand.turnPlayed])
         switch(this.encounter.badApple){

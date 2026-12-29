@@ -1036,7 +1036,8 @@ class cardManager{
                     this.subFatigue('Burn',bypass,reserve)
                 }
                 if(this.battle.modded(277)){
-                    this.subFatigue('Hazard',bypass,reserve)
+                    this.subFatigue('Hemorrhage',bypass,reserve)
+                    //this.subFatigue('Hazard',bypass,reserve)
                 }
             }else{
                 this.subFatigue('Fatigue',bypass,reserve)

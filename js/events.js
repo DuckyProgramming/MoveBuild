@@ -8447,7 +8447,7 @@ The hunters are gone by the time you wake up.`,
             },
         ],
     },{
-        name:'Isolated Base',id:245,list:-1,
+        name:'Isolated Rebel',id:245,list:-1,
         pages:[
             {
                 desc:

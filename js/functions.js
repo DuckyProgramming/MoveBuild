@@ -3372,6 +3372,8 @@ function checkExists(start=-1,end=-1){
 		9078,9079,9080,9081,9082,9083,9084,9085,9086,9087,
 		9088,9089,9090,9091,9134,9135,//wheel ghosts
 		9661,//invalid silverswivel
+		9928,9929,9930,9931,9938,9939,11278,11376,12561,12562,
+		12572,//old coffee animations
 		10048,10049,//invalid ramjet (became standard behavior)
 		10960,10961,10962,10963,10964,10965,11793,11794,11795,//invalid spectrals
 		11078,11079,//invalid evening

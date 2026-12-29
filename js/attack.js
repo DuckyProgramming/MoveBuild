@@ -358,7 +358,7 @@ class attack{
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
             case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658: case 12659:
-            case 12660: case 12664: case 12673: case 12682: case 12683: case 12684: case 12688: case 12689:
+            case 12660: case 12664: case 12673: case 12682: case 12683: case 12684: case 12688: case 12689: case 12695:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -25525,6 +25525,12 @@ class attack{
                     case 12676:
                         game.spikeDamage+=this.effect[0]
                     break
+                    case 12691:
+                        this.userCombatant.statusEffect('Temporary Strength',this.effect[0]*this.userManager.exhaust.cards.length)
+                    break
+                    case 12692:
+                        this.userCombatant.statusEffect('Temporary Strength',this.effect[0]*this.userManager.exhaust.cards.length+this.effect[1])
+                    break
 
                 }
                 //mark 4
@@ -32759,6 +32765,15 @@ class attack{
                     case 12687:
                         this.userManager.draw(this.effect[0],5)
                         this.userCombatant.statusEffect('Temporary Strength',this.effect[1])
+                    break
+                    case 12693:
+                        this.battle.overlayManager.overlays[5][this.player].active=true
+                        this.battle.overlayManager.overlays[5][this.player].activate([0,0,0])
+                        this.battle.attackManager.endAfter=true
+                    break
+                    case 12697:
+                        this.battle.overlayManager.overlays[181][this.player].active=true
+                        this.battle.overlayManager.overlays[181][this.player].activate(['Dual\nDiscus',0])
                     break
 
                 }
@@ -44309,6 +44324,13 @@ class attack{
                                 this.userManager.hand.add(findName('Primed\nPulse',types.card),0,0)
                             }
                         }
+                    break
+                    case 12694:
+                        this.battle.combatantManager.allEffect(48,['Vulnerable',this.effect[0]])
+                        this.userCombatant.loseHealth(this.effect[1])
+                    break
+                    case 12710:
+                        this.userCombatant.statusEffect('5 Card Turn Splash',this.effect[0])
                     break
 
                 }
