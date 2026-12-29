@@ -3622,6 +3622,9 @@ class relicManager{
                         this.battle.addSpecificEnergy(this.active[821][args[1]],args[1],6)
                     }
                 }
+                if(this.active[832][args[1]+1]>0&&args[2].getCost(0)>=3){
+                    this.battle.cardManagers[args[1]].drawAbstract(this.active[832][args[1]+1],1,0,[0])
+                }
                 switch(args[0]){
                     case 1:
                         if(this.active[37][args[1]+1]>0&&this.detail[37][args[1]]==0){

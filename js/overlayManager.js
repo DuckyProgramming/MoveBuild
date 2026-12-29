@@ -228,6 +228,7 @@ class overlayManager{
                     [new overlay(this.layer,this.battle,0,2,[142])],//make card innate and retain
                     [new overlay(this.layer,this.battle,0,2,[143])],//golden edition, no return
                     [new overlay(this.layer,this.battle,0,2,[4,3,6])],//remove card, return through relic (vitrine updated)
+                    [new overlay(this.layer,this.battle,0,2,[144])],//wavy edition, no return, 220
                 )
                 if(this.battle.players==2){
                     this.copyOverlays()

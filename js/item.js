@@ -894,14 +894,6 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('35',-8,0)
                 break
-                /*case '35 Damage/2 Riptides':
-                    displaySymbol(this.layer,-8,0,18,0,1,this.fade)
-                    displaySymbol(this.layer,10,0,173,0,1,this.fade)
-                    this.layer.fill(0,this.fade)
-                    this.layer.textSize(10)
-                    this.layer.text('35',-8,0)
-                    this.layer.text('2',10,0)
-                break*/
                 case 'Copy Card':
                     displaySymbol(this.layer,0,0,174,0,1.2,this.fade)
                 break
@@ -913,8 +905,8 @@ class item{
                     this.layer.text('2',-8,0)
                     this.layer.text('2',8,0)
                 break
-                case 'Boss Splash Damage':
-                    displaySymbol(this.layer,0,0,67,0,1,this.fade)
+                case 'Old Boss Splash Damage':
+                    displaySymbol(this.layer,0,0,67,12,1,this.fade)
                     displaySymbol(this.layer,0,0,35,0,0.3,this.fade)
                 break
                 case 'Terminate':
@@ -1363,6 +1355,39 @@ class item{
                     this.layer.textSize(10)
                     this.layer.text('2',-10,0)
                 break
+                case 'Polychrome Rewards':
+                    displaySymbol(this.layer,-12,0,80,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,0,80,0,0.8,this.fade)
+                    displaySymbol(this.layer,12,0,80,0,0.8,this.fade)
+                break
+                case '35 Damage/2 Riptides':
+                    displaySymbol(this.layer,-8,0,18,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,173,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('35',-8,0)
+                    this.layer.text('2',10,0)
+                break
+                case '35 Damage/Stride':
+                    displaySymbol(this.layer,-8,0,18,0,0.9,this.fade)
+                    displaySymbol(this.layer,10,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,13,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('35',-8,0)
+                break
+                case '35 Damage/Redraw':
+                    displaySymbol(this.layer,-8,0,18,0,0.9,this.fade)
+                    displaySymbol(this.layer,10,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,14,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('35',-8,0)
+                break
+                case 'Boss Splash Damage':
+                    displaySymbol(this.layer,0,0,67,0,1,this.fade)
+                    displaySymbol(this.layer,0,0,35,0,0.3,this.fade)
+                break
 
                 //mark b
 
@@ -1655,11 +1680,6 @@ class item{
                 break
                 case 'Bonus Money':
                     displaySymbol(this.layer,0,0,208,0,1,this.fade)
-                break
-                case 'Polychrome Rewards':
-                    displaySymbol(this.layer,-12,0,80,0,0.8,this.fade)
-                    displaySymbol(this.layer,0,0,80,0,0.8,this.fade)
-                    displaySymbol(this.layer,12,0,80,0,0.8,this.fade)
                 break
 
                 //mark p

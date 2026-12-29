@@ -6302,6 +6302,16 @@ class relic{
                     this.layer.text('8',-7,0)
                     this.layer.text('1',10,0)
                 break
+                case '3 Cost 0 Cost Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,9,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,9,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('0',8,0)
+                break
 
                 //mark p
             }

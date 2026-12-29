@@ -424,7 +424,7 @@ class itemManager{
                 }
             break
             case 35:
-                this.battle.cardManagers[player].hand.duplicate(2*effectiveNess)
+                this.battle.cardManagers[player].hand.duplicate(2*effectiveness)
             break
             case 36:
                 this.battle.cardManagers[player].draw(3*effectiveness,5)
@@ -731,7 +731,6 @@ class itemManager{
                 userCombatant.statusEffect('Free Card',effectiveness)
             break
             case 116:
-                //this.battle.cardManagers[player].hand.selfCall(6,[7962,[35*effectiveness,2*effectiveness],1,[2,1,6]])
                 this.battle.cardManagers[player].hand.selfCall(6,[9974,[35*effectiveness,effectiveness],1,[2,1,6]])
             break
             case 117:
@@ -998,6 +997,18 @@ class itemManager{
             break
             case 179:
                 this.battle.overlayManager.overlays[3][player].editionKey=4
+            break
+            case 180:
+                this.battle.cardManagers[player].hand.selfCall(6,[7962,[35*effectiveness,2*effectiveness],1,[2,1,6]])
+            break
+            case 181:
+                this.battle.cardManagers[player].hand.selfCall(6,[12688,[35*effectiveness,effectiveness],1,[2,1,6]])
+            break
+            case 182:
+                this.battle.cardManagers[player].hand.selfCall(6,[12689,[35*effectiveness],1,[2,1,6]])
+            break
+            case 183:
+                this.battle.cardManagers[player].hand.selfCall(6,[12690,[30*effectiveness,5],1,[8,1,2]])
             break
 
             //mark p

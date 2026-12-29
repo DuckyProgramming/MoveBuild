@@ -445,7 +445,7 @@ He asks you which you would like to test.`,
 has planted a bomb in the city. The locals have no
 idea how to defuse it, but you might have a guess.`,
                 option:['Cut the Red Wire','Cut the Green Wire','Cut the Blue Wire','Back Away'],
-                optionDesc:['','','',''],
+                optionDesc:['Random Effect','Random Effect','Random Effect',''],
                 link:[1,1,1,3],
             },{
                 desc:`You're thanked for preventing needless destruction.`,
@@ -1839,7 +1839,7 @@ You rest in the meantime while others gather to watch.`,
             },
         ],
     },{
-        name:'Fight Club',id:48,list:0,
+        name:'Fight Blub',id:48,list:-1,
         pages:[
             {
                 desc:
@@ -4620,7 +4620,7 @@ Besides, ghost objects aren't useful in the real world, right?`,
 by a series of lasers. It looks like it might be possible to
 get through, but there's probably another way.`,
                 option:['Sneak Through','Mess with the Electricity','Punch the Wall'],
-                optionDesc:['','','Lose 10 Health'],
+                optionDesc:['Random Effect','Random Effect','Lose 10 Health'],
                 link:[1,3,5],
             },{
                 desc:
@@ -5111,14 +5111,19 @@ to refill your bags for free.`,
 `Walking through the rebel camp, you come across an
 interesting character, $c. Maybe you could spend some
 time training alongside them?`,
-                option:['Observe Their Strikes','Observe Their Guard','Observe Their Movements'],
-                optionDesc:['Add an Attack','Add a Defense','Add a Movement'],
-                link:[1,1,1],
+                option:['Observe Their Strikes','Observe Their Guard','Observe Their Movements','Ignore Them'],
+                optionDesc:['Add an Attack','Add a Defense','Add a Movement',''],
+                link:[1,1,1,2],
             },{
                 desc:
 `You spend time observing their abilities, maybe
 learning a few tricks from what they're able to do.
 After a few hours, you decide to part ways.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You've never been their biggest fan.`,
                 option:['Leave'],
                 optionDesc:[''],
                 link:[-1],
@@ -5266,7 +5271,7 @@ but also a lot of pain....`,
             },
         ],
     },{
-        name:'Collateral Damage',id:161,list:0,
+        name:'Collateral Risks',id:161,list:-1,
         pages:[
             {
                 desc:
@@ -5810,7 +5815,7 @@ guessing it probably contains something useful.
 You doubt you can make the jump, but there's a chance
 you could make it across if you jump well.`,
                 option:['Jump','Look Around','Leave'],
-                optionDesc:['','',''],
+                optionDesc:['Random Effect','',''],
                 link:[2,1,4],
             },{
                 desc:
@@ -5819,7 +5824,7 @@ to cross nearby. Asking him if he has anything to help
 you get across, he offers to give you some materials.
 For a price, of course.`,
                 option:['Buy a Cable','Buy a Steel Beam','Refuse'],
-                optionDesc:['Lose 50 Currency','Lose 150 Currency',''],
+                optionDesc:['Lose 50 Currency, Random Effect','Lose 150 Currency, Random Effect',''],
                 link:[2,2,4],
             },{
                 desc:`
@@ -7130,7 +7135,7 @@ There is nothing here.`,
 When he notices you, he runs off. He turns the corner,
 but you still have a chance to chase him down.`,
                 option:['Run After Him','Not Worth it'],
-                optionDesc:['',''],
+                optionDesc:['Random Effect',''],
                 link:[1,2],
             },{
                 desc:`He leads you into an alley where his friends lie in wait.`,
@@ -7212,7 +7217,7 @@ faces you. "Alright, I get it, you caught me..." he says.
             },
         ],
     },{
-        name:'Purify the Energy',id:212,list:0,
+        name:'Purify the Energy',id:212,list:-1,
         pages:[
             {
                 desc:
@@ -7263,7 +7268,7 @@ You find a stack of paperwork waiting, for your taxes.`,
             },
         ],
     },{
-        name:'Leyman Brothers',id:214,list:0,
+        name:'Bank of Brothers',id:214,list:-1,
         pages:[
             {
                 desc:
@@ -7463,7 +7468,7 @@ But you really wanted the donut...`,
 `You're asked to provide some extra work protecting a local
 rebel negotiator as he travels to meet with some Management envoys.`,
                 option:['Go Ahead of Him','Stay Behind Him','Decline'],
-                optionDesc:['','',''],
+                optionDesc:['Random Effect','Random Effect',''],
                 link:[1,1,4],
             },{
                 desc:`It's easy money, an uneventful day.`,
@@ -7583,7 +7588,7 @@ But they definitely know that you don't belong here.
 His friends surround you, ready to get some information out of you.
 Things could quickly get ugly.`,
                 option:['Talk Back','Punch Him'],
-                optionDesc:['','Start Fight'],
+                optionDesc:['Random Effect','Start Fight'],
                 link:[5,-2],
             },{
                 desc:
@@ -7707,7 +7712,7 @@ made a counterweapon to their machines!"`,
             },
         ],
     },{
-        name:'Homeless Man',id:226,list:0,
+        name:'Homeless Bench',id:226,list:-1,
         pages:[
             {
                 desc:
@@ -7757,7 +7762,7 @@ but feel much worse for having done so.`,
             },
         ],
     },{
-        name:'Sensory Sphere',id:227,list:0,
+        name:'Sensory Ball',id:227,list:-1,
         pages:[
             {
                 desc:
@@ -7796,7 +7801,7 @@ the sentries spring up and attack you.`,
             },
         ],
     },{
-        name:'Furnace',id:228,list:0,
+        name:'Furnace Carrier',id:228,list:-1,
         pages:[
             {
                 desc:
@@ -7911,7 +7916,7 @@ As he continually speeds up, you begin to get worried.
 This is exacerbated when he starts swerving through traffic.
 It is at that moment you realize that the
 other cars are driving the other way.`,
-                option:['Grab the Wheel','Hope for the Best','Jump Out the Door'],
+                option:['Grab the Wheel','Hope for the Best','Jump Out of the Door'],
                 optionDesc:['Add a Random Card','Move Randomly','Lose 9 Health'],
                 link:[1,2,3],
             },{
@@ -7944,7 +7949,7 @@ dashing between cars to get off the bridge.`,
             },
         ],
     },{
-        name:'Mystery Machine',id:233,list:0,
+        name:'Random Machine',id:233,list:-1,
         pages:[
             {
                 desc:
@@ -8068,7 +8073,7 @@ Making your way to his storage vault, you find where he's been
 storing his spectral creations.
 Suddenly, you hear him approaching. There's little time.`,
                 option:['Take a Spectral Cube','Take a Jar of Spectral Dust','Run'],
-                optionDesc:['Open a Spectral Pack','Add 2 Random Spectral Cards to Deck',''],
+                optionDesc:['Add a Spectral Card','Add 2 Random Spectral Cards',''],
                 link:[1,2,3],
             },{
                 desc:
@@ -8077,7 +8082,7 @@ Suddenly, you hear him approaching. There's little time.`,
 The jar of dust is still on the table next to you,
 and you see that one of the windows is still open.`,
                 option:['Keep Stealing','Escape'],
-                optionDesc:['Add 2 Random Spectral Cards to Deck',''],
+                optionDesc:['Add 2 Random Spectral Cards',''],
                 link:[4,5],
             },{
                 desc:
@@ -8086,7 +8091,7 @@ and you see that one of the windows is still open.`,
 The spectral cube is still on the table next to you,
 and you see that one of the windows is still open.`,
                 option:['Keep Stealing','Escape'],
-                optionDesc:['Open a Spectral Pack',''],
+                optionDesc:['Add a Spectral Card',''],
                 link:[4,5],
             },{
                 desc:`You manage to escape through the door before he arrives.`,
@@ -8171,7 +8176,7 @@ Something about that place, it doesn't smell right.`,
             },{
                 desc:`You attempt to practice your aim at one of the game machines.`,
                 option:['Try','Decline'],
-                optionDesc:['Lose 25 Currency',''],
+                optionDesc:['Lose 25 Currency, Random Effect',''],
                 link:[4,6],
             },{
                 desc:`You hit the target.`,
@@ -8240,7 +8245,7 @@ returning to the air.`,
 From his insignia, you can tell he's a fairly low-ranking officer.
 At this distance, you can't even tell if he's armed.`,
                 option:['Attack Him','Ignore Him'],
-                optionDesc:['',''],
+                optionDesc:['Random Effect',''],
                 link:[1,3],
             },{
                 desc:
@@ -8356,7 +8361,7 @@ He's distracted, talking to someone on the radio.`,
 Examining the body, his name tag reads CPL. Ray Earle,
 and a bag lies on his back, making a beeping sound.`,
                 option:['Steal From Him','Leave Him Alone'],
-                optionDesc:['',''],
+                optionDesc:['Random Effect',''],
                 link:[2,4],
             },{
                 desc:
@@ -8385,11 +8390,16 @@ HVM can't help itself from using such underhanded tactics.`,
 a drop site. He waits there, and soon enough, the drop arrives.`,
                 option:['Take it','Leave'],
                 optionDesc:['Gain 100 Currency, Start Fight',''],
-                link:[-2,-1],
+                link:[-2,6],
+            },{
+                desc:`Fearing reinforcements, you back away.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
             },
         ],
     },{
-        name:'Dangerous Game',id:244,list:0,
+        name:'Dishonest Game',id:244,list:-1,
         pages:[
             {
                 desc:
@@ -8437,7 +8447,7 @@ The hunters are gone by the time you wake up.`,
             },
         ],
     },{
-        name:'Isolated Post',id:245,list:0,
+        name:'Isolated Base',id:245,list:-1,
         pages:[
             {
                 desc:
@@ -8555,7 +8565,7 @@ as she's sitting in the center and talking loudly.
 You're probably not welcome, but while they're all distracted
 you might be able to steal something through the portal...`,
                 option:['Grab Some Butterflies','Grab a Weapon','Grab a Ghost','It`s Too Risky'],
-                optionDesc:['','','',''],
+                optionDesc:['Random Effect','Random Effect','Random Effect',''],
                 link:[1,2,3,5],
             },{
                 desc:
@@ -8713,7 +8723,7 @@ and sure enough, you get a keycard free of charge.
 As you wait in the elevator to the top floor, however,
 you feel a little unsettled, as if something is watching you.`,
                 option:['Check the Vents','Sweep for Bugs',`Don't Worry About it`],
-                optionDesc:['Start Fight','Lose 50 Currency',''],
+                optionDesc:['Start Fight','Lose 50 Currency, Random Effect',''],
                 link:[-2,1,2],
             },{
                 desc:
@@ -8748,16 +8758,19 @@ You make it out safely, but lose many of your belongings.`,
 `The Operator approaches you with bad news:
 according to his sources, $c is
 looking to switch sides and is planning to meet
-with Management officers. He offers a good`,
+with Management officers. He offers some info
+on the meeting and asks if you can handle it.`,
                 option:['Take the Mission','Investigate','Decline'],
                 optionDesc:['Gain 200 Currency, Start Fight','Lose 100 Currency, Add 3 $c Cards',''],
                 link:[-2,1,2],
             },{
                 desc:
-`It sounds like a Management plot to get you to turn
+/*`It sounds like a Management plot to get you to turn
 against your allies. You aren't too trusting of the
-information you have and want to take a closer look.
-Ultimately, you decide not to go after them.`,
+information you have and want to take a closer look.*/
+`You aren't too trusting of the information the
+Operator gave you and want to take a closer look yourself.
+Ultimately, you decide not to go after $c.`,
                 option:['Exit'],
                 optionDesc:[''],
                 link:[-1],
@@ -8928,7 +8941,7 @@ in the underground air for so long definitely wasn't healthy.`,
             },
         ],
     },{
-        name:'Monkey Surprise',id:257,list:0,
+        name:'Monkey Surprise',id:257,list:-1,
         pages:[
             {
                 desc:
@@ -8987,7 +9000,7 @@ spotted a bunch of ducks at the nearby lake.`,
             },
         ],
     },{
-        name:'Sharks',id:259,list:0,
+        name:'Shark Island',id:259,list:-1,
         pages:[
             {
                 desc:
@@ -9359,7 +9372,7 @@ to do, yet he wears a uniform that can only mean one thing:
 This man was once a colonel in the Management army.
 WIth some convincing, he might be wiling to help you.`,
                 option:['Try to Convince Him','Bribe Him','Ignore Him'],
-                optionDesc:['','Lose 50 currency',''],
+                optionDesc:['Random Effect','Lose 50 currency',''],
                 link:[1,2,3],
             },{
                 desc:`He's not at all convinced by your speech.`,
@@ -10076,7 +10089,7 @@ have done before. How many of them there must have been...`,
             },
         ],
     },{
-        name:'Rare Seed',id:286,list:0,
+        name:'Prism Seed',id:286,list:-1,
         pages:[
             {
                 desc:
@@ -10785,7 +10798,7 @@ Sure enough, you notice a poorly concealed weapon inside one's
 trenchcoat, and the other ones probably all have them as well.
 It seems that they have you surrounded and unprepared.`,
                 option:['Attack Them','Jump out of the Window','Act Normal'],
-                optionDesc:['Start Fight','Lose 7 Health',''],
+                optionDesc:['Start Fight','Lose 7 Health','Random Effect'],
                 link:[-2,1,2],
             },{
                 desc:
@@ -10902,7 +10915,7 @@ even as you tire out in real time.`,
             },
         ],
     },{
-        name:'Take Out the Trash',id:306,list:0,
+        name:'Take Them Out',id:306,list:-1,
         pages:[
             {
                 desc:
@@ -11299,7 +11312,7 @@ The investment will pay off at some point, right?`,
             },
         ],
     },{
-        name:'Darkest Sorcerer',id:316,list:0,
+        name:'The Darkest Sorcerer',id:316,list:-1,
         pages:[
             {
                 desc:
@@ -12239,7 +12252,7 @@ to confirm his identity.\n
 But then, out of the corner of your eye, you see the
 bartender approaching behind Bart. You realize everything...`,
                 option:['Stop Him','Try to Rob Bart','Get Out of There'],
-                optionDesc:['Start Fight','',''],
+                optionDesc:['Start Fight','Random Effect',''],
                 link:[-2,1,3],
             },{
                 desc:
@@ -12682,7 +12695,7 @@ only being freed as it passes.`,
 The field is covered in bodies from both sides.
 You can barely even tell who the victor of the combat was.`,
                 option:['Pay Respects','Collect Parts','Rob the Bodies'],
-                optionDesc:['Lose 1 Currency','Lose 10 Health, Gain an Item - Broken Parts','Gain 200 Currency'],
+                optionDesc:['Lose 1 Currency','Lose 10 Health, Gain an Item - Broken Parts','Gain 200 Currency, Random Effect'],
                 link:[1,2,3],
             },{
                 desc:
@@ -13139,7 +13152,7 @@ working on a piece of hot metal on an anvil.
 here for decades. And I stick only to the classics.
 So... are you combining?"`,
                 option:['Combine Strikes','Combine Defends','Trick Him','Leave'],
-                optionDesc:[`Remove a Strike, Double a Strike's Effect`,`Remove a Defend, Double a Defend's Effect`,'Lose 1 Max health, Deluxe Upgrade a Card',''],
+                optionDesc:[`Remove a Strike, Double a Strike's Effect`,`Remove a Defend, Double a Defend's Effect`,'Lose 1 Max Health, Deluxe Upgrade a Card',''],
                 link:[1,2,3,4],
             },{
                 desc:
@@ -13367,6 +13380,662 @@ take your opportunity to escape.`,
 `As your punch him, everything disappears.
 You're back where you were before.`,
                 option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Pure Spirit',id:367,list:0,
+        pages:[
+            {
+                desc:
+`A spirit appears before you, looking you over.
+"Your way of utilizing yourself is quite inefficient,
+I must say", she remarks. "Could you allow my powers
+of purification to assist you in controlling it?`,
+                option:['Purify the Energy','Purify the Body','Purify the Mind','Decline'],
+                optionDesc:['Gain a Relic - Energized Jade','Lose 1 Max Health, Make a Card Wavy','Add Purity to Deck',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`You feel your energy becoming channeled,
+and its unique qualities seem to be fading away`,
+                option:['You are Purified'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You feel your body becoming channeled,
+and its unique qualities seem to be fading away`,
+                option:['You are Purified'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You feel your mind becoming channeled,
+and its unique qualities seem to be fading away`,
+                option:['You are Purified'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'She snickers and dissipates into the night.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Darkest Sorcerer',id:368,list:0,
+        pages:[
+            {
+                desc:
+`A cloaked man stands before you, sincerely trying
+to look intimidating but failing miserably anyway.
+You couldn't care less, almost laughing at him.
+He clears his throat.\n
+"Hello, traveller. I am the most evil man of all time.
+I have connections to the deep dark. Very strong ones,
+in fact. You could call them... both deep and dark.
+If you pay me in your lifeforce, I could cast all
+sorts of deep, dark spells to strengthen you...`,
+                option:['Teach Me!','Play Along','Watch Him','Slap Him'],
+                optionDesc:['Add Void Embrace to Deck','Lose 4 Max Health, Make a Card Negative','Unupgrade a Random Card, Make a Card Negative',''],
+                link:[1,2,3,4],
+            },{
+                desc:
+`Almost mockingly, you enthusiastically ask him to
+teach him everything you know. He falls for the bait,
+and soon enough, is explaining the inner workings
+of his "most devious" spell, "Void Embrace".`,
+                option:['Learn'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You roll your eyes and let him use his "spells" on you.
+You can feel your life draining, but not because his
+spells are working, but because of how sad the display is.
+But maybe it's not about the results?`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You refuse to volunteer yourself as test subject,
+but still show a little interest in his techniques.
+As he fumbles around, you feel like you don't learn
+a great deal. In some ways, you feel worse than before.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You slap him, knocking him back slightly.
+"You'll pay for this!" he screams. "I am the most
+evil man of all time, and I'll get my revenge!"
+You ignore him completely.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{//214
+        name:'Leyman Brothers',id:369,list:0,
+        pages:[
+            {
+                desc:
+`You walk into an unknown building. On the inside,
+the proprietor asks if you are here to invest.
+You tell him that you're a traveler,
+but he replies that his business are everywhere,
+so you'll be able to take money out anywhere.
+He tells you that his deals are always backed
+by "very credible" investment bankers, the
+so-called Leyman Brothers of "great renown".`,
+                option:['Invest in Stocks','Invest in Futures','Invest in Options','Decline'],
+                optionDesc:['Lose 100 Currency, Gain a Relic - Stocks','Lose 100 Currency, Make a Card Golden','Lose 100 Currency, Random Effect',''],
+                link:[1,2,3,6],
+            },{
+                desc:
+`You hand over your money and he adds some
+of your personal information to a list.
+He promises plenty of future dividends,
+though you remain skeptical.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hand over your money and he adds some
+of your personal information to a list.
+He promises good returns from your decision,
+though you remain skeptical.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hand over your money and he lets
+you watch your investment in real time.
+In a second, its value crashes to zero.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hand over your money and he lets
+you watch your investment in real time.
+However, absolutely nothing happens.`,
+                option:['Get Your Money Back'],
+                optionDesc:['Gain 100 Currency'],
+                link:[-1],
+            },{
+                desc:
+`You hand over your money and he lets
+you watch your investment in real time.
+In a second, its value skyrockets.`,
+                option:['Win'],
+                optionDesc:['Gain 500 Currency'],
+                link:[-1],
+            },{
+                desc:`It's too risky to be putting your money into things right now.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Fight Club',id:370,list:0,
+        pages:[
+            {
+                desc:
+`You stumble across a secret fight club hidden in
+a street corner, within the criminal underworld.
+There are multiple fights scheduled to happen today,
+but also some vacancies that you can sign up for.`,
+                option:['Join a Fight','Bet on a Fight','Ignore it'],
+                optionDesc:['Start Fight','Lose 125 Currency, Random Effect',''],
+                link:[-2,1,3],
+            },{
+                desc:
+`You win the bet and collect your winnings,
+and you also avoided getting beat up.`,
+                option:['Win'],
+                optionDesc:['Gain 250 Currency'],
+                link:[-1],
+            },{
+                desc:
+`You lose the bet and your money,
+but at least you didn't get beat up.`,
+                option:['Lose'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You leave the fight club and go somewhere else.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Collateral Damage',id:371,list:0,
+        pages:[
+            {
+                desc:
+`You are tasked with destroying a local Management office,
+but find the building to be in the center of a residential
+area. There might be some civilians around.`,
+                option:['Send Bomb Threats','Use a Weaker Bomb','Ignore the Civilians','Cancel the Plan'],
+                optionDesc:['Random Effect','Gain 100 Currency','Gain 500 Currency, Become Cursed - Guilt',''],
+                link:[1,3,4,5],
+            },{
+                desc:
+`Your bomb threats successfully scare off most of the
+civilians, and the rest of the plan goes off without a hitch.`,
+                option:['Success'],
+                optionDesc:['Gain 500 Currency'],
+                link:[-1],
+            },{
+                desc:
+`The Management is notified about the threats and
+several soldiers ambush you. You barely make it out.`,
+                option:['Failure'],
+                optionDesc:['Lose 10 Health'],
+                link:[-1],
+            },{
+                desc:
+`The smaller bomb doesn't do much damage, but there
+are no casualties among the civilians.`,
+                option:['Success'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Ignoring the civilians, you successfully carry out the bombing.
+But still, you do feel some guilt for how many of them were hurt.`,
+                option:['Success'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You abandon the plan.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Homeless Man',id:372,list:0,
+        pages:[
+            {
+                desc:
+`You encounter a homeless-looking man in a town,
+begging for money. When he sees you, he runs up to you.
+"Please, can you spare some coin?"`,
+                option:['Small Donation','Large Donation','Rob','Leave'],
+                optionDesc:['Lose 50 Currency, Random Effect','Lose 125 Currency, Gain a Relic','Gain a Relic, Random Effect',''],
+                link:[1,6,3,4],
+            },{
+                desc:
+`You hand him some of your money, but he doesn't seem impressed.
+He walks off to ask the next man along the same thing.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hand him some of your money. He seems annoyed, but
+eventually gives you a relic. You can't complain about that.`,
+                option:['Leave'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:
+`You grab the relic from his hands and start to escape.
+"Have you no shame?" He calls out.
+You have no shame.`,
+                option:['Run'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You grab the relic from his hands and start to escape.
+"Have you no shame?" He calls out.
+You have some shame.`,
+                option:['Run'],
+                optionDesc:['Become Cursed - Shame'],
+                link:[-1],
+            },{
+                desc:
+`You leave him to beg from somebody else,
+but feel much worse for having done so.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You hand him some of your money and get a relic in exchange.
+You can't complain about that.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Sensory Sphere',id:373,list:0,
+        pages:[
+            {
+                desc:
+`You discover a glowing tesseract spinning and
+shifting gently in the air. Tiny shards seem to float
+from it only to disappear in the air. As you approach,
+you suddenly feel watched, and turn around to see
+some deactivated guard robots surround you.`,
+                option:['Recall','Absorb','Smash it'],
+                optionDesc:['Add an Uncommon Colorless Card','Random Effect','Gain 3 Relics, Start Fight'],
+                link:[1,2,-2],
+            },{
+                desc:`A flash of thought jumps through your mind.`,
+                option:['Accept the Memories'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`A blast of thought jumps through your mind.`,
+                option:['Accept the Memories'],
+                optionDesc:['Add a Rare Colorless Card'],
+                link:[-1],
+            },{
+                desc:
+`A jolt of thought jumps through your mind...
+and then there's nothing.`,
+                option:[`Guess it didn't work`],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Furnace',id:374,list:0,
+        pages:[
+            {
+                desc:
+`You run into a group of engineers arguing nearby.
+"You forgot to bring any fuel!" one of them tells another,
+"and all of us are too weak to power it manually!"
+Suddenly one of them notices you and pulls you over.
+"Mind helping us start this machine up?"`,
+                option:['Power it Yourself','Reengineer it','Fumble Around','Decline'],
+                optionDesc:['Remove 2 Random Attacks, Gain 25 Currency','Remove 2 Random Defenses, Gain 25 Currency','Remove 2 Random Cards, Gain 25 Currency',''],
+                link:[1,1,1,2],
+            },{
+                desc:'One of them hands you a little money for the help.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:'You leave them to argue.',
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Mystery Machine',id:375,list:0,
+        pages:[
+            {
+                desc:
+`You find a machine discarded, marked with labels
+indicating as a training machine, but has since been
+replaced by its owner. It's barely got any battery left,
+but you may be able to use it once - if you can
+get it working safely, of course.`,
+                option:['Press the Green Button','Press the Yellow Button','Flip a Switch'],
+                optionDesc:['Upgrade a Card','Lose 4 Health, Transform a Card','Lose 8 Health, Remove a Card'],
+                link:[1,2,3],
+            },{
+                desc:
+`As you press the green button, the machine lights up,
+and you follow its instructions, for the few minutes
+before its battery runs out.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you press the yellow button, the machine lights up,
+beeping loud noises, and you follow its instructions,
+for the few minutes before its battery runs out.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`As you flip a switch, the machine lights up,
+rapidly overheating before calming down just in time,
+and you follow its instructions, for the few minutes
+before its battery runs out.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Dangerous Game',id:376,list:0,
+        pages:[
+            {
+                desc:
+`You are rudely awakened by gunshots from a nearby forest,
+along with two men talking to each other..
+Taking a look, you spot a hunter and his companion hunting... something.
+You can't really see what it is from where you are.
+It at least isn't you, is it?`,
+                option:['Join in the Game','Watch the Game','Go Back to Sleep'],
+                optionDesc:['Random Effect','Add a Card','Heal 10 Health'],
+                link:[1,3,4],
+            },{
+                desc:
+`The hunters are preoccupied,
+enough that they don't notice you following them.
+But before you get a chance to strike, 
+they call it quits and leave for the town.`,
+                option:['Leave'],
+                optionDesc:['Upgrade a Card'],
+                link:[-1],
+            },{
+                desc:
+`As you follow one of the hunters, he seems
+to notice something. You prepare to run, but
+before you can, he turns around and opens fire.`,
+                option:['Battle'],
+                optionDesc:['Start Fight'],
+                link:[-2],
+            },{
+                desc:
+`The hunters fail to catch their prey, but
+they're much more skilled than you initially believed.
+You could take this to be a learning experience, or more,
+but this is a dangerous game they're playing.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You get fairly good, albeit short rest.
+The hunters are gone by the time you wake up.`,
+                option:['Continue'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Isolated Post',id:377,list:0,
+        pages:[
+            {
+                desc:
+`You encounter an outpost in a clearing in the forest,
+manned by what seems to be a single rebel. He claims that
+he's heard from a friend that a Management raid is expected.
+He asks for your support in stopping the attack.
+The post has some light defenses, which you might need.`,
+                option:['Man the Walls','Man the Artillery','Go Elsewhere'],
+                optionDesc:['Random Effect','Lose 27 Health, Gain a Relic - SCT Parts',''],
+                link:[1,3,4],
+            },{
+                desc:
+`The Management force arrives fast, but he spots them in time.
+It's just a few auxiliaries, nothing too much for you to handle.
+They retreat once they recognize success is impossible.
+After the assault, the rebel finds something they left behind.
+Not knowing what to do, he gives it to you.`,
+                option:['Take it'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:
+`The Management force arrives before you get a chance to react.
+And when the battle starts, he doen't provide much help.
+You both get away, but not without some injuries.`,
+                option:['Leave'],
+                optionDesc:['Become Cursed - Minor Injury'],
+                link:[-1],
+            },{
+                desc:
+`You hear a distant noise that can only mean one thing.
+It's the engine of incoming Management SCT Fighters.
+Working with the other defender, you manage to shoot
+down one fighter and convince the other two to retreat.
+With the sky empty, your eyes return to crash site before
+you, where the unlucky fighter's pilot lies dead.
+You're a little injured too, but graciously alive.`,
+                option:['Collect Parts'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You leave him to fend for himself.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Rare Seed',id:378,list:0,
+        pages:[
+            {
+                desc:
+`On the ground, you find what looks to be a tiny green gem.
+You almost miss it at first, but soon become intrigued and
+return to examine it. It's a seed, surely based on how it looks,
+but you've never seen something like it before.`,
+                option:['Eat it','Plant it','Leave it There'],
+                optionDesc:['Heal 9 Health, Upgrade a Card','Make a Card Polychrome',''],
+                link:[1,2,3],
+            },{
+                desc:
+`You toss the seed in your mouth and chew it up.
+The taste is pretty nice, but your enjoyment is brief.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`When you carefully plant it into the ground and
+nourish it with a bit of water, it starts to sprout.
+You don't have the time to stick around and nurture,
+it further, but the experience has stuck with you.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You don't trust your expertise with plants.
+After all, maybe touching it could kill you.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Monkeys',id:379,list:0,
+        pages:[
+            {
+                desc:
+`You're walking through a clearing in the forest
+when you hear some rustling in the leaves
+Turning around, you're too slow to stop the monkeys
+from grabbing you as more and more appear.`,
+                option:['Fight the Monkeys','Follow Them','Throw Something Valuable'],
+                optionDesc:['Start Fight','','Lose Item - $i'],
+                link:[-2,1,4],
+            },{
+                desc:
+`You follow the monkeys to their hideout.
+There, a couple better-dressed ones confront you.
+"We'd like your protection payment," the first one says.`,
+                option:['How Much?','Attack Him'],
+                optionDesc:['','Gain 100 Currency, Start Fight'],
+                link:[2,-2],
+            },{
+                desc:`"100 bits", he answers.`,
+                option:['Pay Up','Attack Him'],
+                optionDesc:['Lose 100 Currency','Gain 100 Currency, Start Fight'],
+                link:[3,-2],
+            },{
+                desc:
+`You hand over the money.
+"Pleasure doing business", he says and scurries away.
+The rest follow, leaving you alone once again.`,
+                option:['Done'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`The monkeys run after the object you threw.`,
+                option:['Exit'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Sharks',id:380,list:0,
+        pages:[
+            {
+                desc:
+`You're aboard a boat, on your way to scout out a
+Management outpost on an island, but the boat
+is suddenly surrounded by number of sharks.`,
+                option:['Accelerate','Punch a Shark','Jump Out and Swim'],
+                optionDesc:['Remove a Random Skill, Gain a Relic','Random Effect',''],
+                link:[4,2,1],
+            },{
+                desc:`You manage to swim faster than them and escape.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`Your display of dominance doesn't impress the sharks.
+You escape, but barely.`,
+                option:['Ouch'],
+                optionDesc:['Lose 11 Health'],
+                link:[-1],
+            },{
+                desc:
+`You punch a shark, and it... explodes?
+The rest scatter, and you bring the boat
+safely to the Management outpost.`,
+                option:['Leave'],
+                optionDesc:['Gain a Relic'],
+                link:[-1],
+            },{
+                desc:
+`Managing to outrun the sharks despite their attacks
+on the boat, you dock at the island and find the outpost.
+Your heart is pounding, but you are otherwise unscathed.`,
+                option:['Leave'],
+                optionDesc:[''],
+                link:[-1],
+            },
+        ],
+    },{
+        name:'Take Out the Trash',id:381,list:0,
+        pages:[
+            {
+                desc:
+`You find your way to the waste disposal site.
+You notice several boxes and cans around you.
+While browsing, an employee suddenly notices you.
+You might be able to grab something before you run.`,
+                option:['Grab a Can','Grab a Box','Grab Two Boxes','Run'],
+                optionDesc:['Add a Random Rare Card','Gain a Common Relic','Random Effect',''],
+                link:[1,2,3,5],
+            },{
+                desc:
+`You grab a can and run off, making a clean escape.
+Once you're out of there, you find out what's inside.`,
+                option:['Run'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You grab a box and run off, making a clean escape.
+Once you're out of there, you find out what's inside.`,
+                option:['Run'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:
+`You grab two boxes and run off, barely making it out.
+Once you're out of there, you find out what's inside.`,
+                option:['Run'],
+                optionDesc:['Gain 2 Common Relics'],
+                link:[-1],
+            },{
+                desc:
+`You grab two boxes and run off, but he's catching up.
+Not wanting to be caught, you drop them both.`,
+                option:['Run'],
+                optionDesc:[''],
+                link:[-1],
+            },{
+                desc:`You get out of there.`,
+                option:['Exit'],
                 optionDesc:[''],
                 link:[-1],
             },

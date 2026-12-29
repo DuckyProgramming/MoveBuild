@@ -1660,7 +1660,7 @@ types={
         {name:'Servaic Shard',internal:'Single Cost Down',id:495,rarity:2,list:0,mtg:0,world:[1,3],description:'When Taken, Choose a Card,\nIt Costs 1 Less Permanently'},
         {name:'Invis Watch',internal:'Starting Temporary Speed Down',id:496,rarity:2,list:0,mtg:0,world:[0,3],description:'On Turn 1,\nApply 1 Temporary Speed Down\nto All Enemies'},
         {name:'Typewriter Key',internal:'Letter Card',id:497,rarity:2,list:0,mtg:0,world:[0,3],description:'When Taken, Choose and Add\nAny Card to Deck That Starts\nWith a Randomly Generated Letter'},
-        {name:'Ship of Theseus',internal:'Remove Unremove',id:498,rarity:2,list:0,mtg:0,world:[0,2],description:'When You Remove a Card,\nYou May Unremove a Card'},
+        {name:'Ship of Theseus',internal:'Remove Unremove',id:498,rarity:-1,list:0,mtg:0,world:[0,2],description:'When You Remove a Card,\nYou May Unremove a Card'},
         {name:'Sod',internal:'Unupgraded Block',id:499,rarity:0,list:0,mtg:0,world:[0,1],description:'Add 1 Block When You Play\nan Unupgraded Card'},
 
         {name:'Protectorate Projection',internal:'Starting Intangible',id:500,rarity:2,list:0,mtg:0,world:[0,3],description:'Gain 1 Intangible\non Turn 1'},
@@ -2028,7 +2028,7 @@ types={
 
         {name:'Barley Barrel',internal:'12 Defense Energy',id:830,rarity:0,list:0,mtg:1,world:[0,3],description:'Every 12 Defenses Played,\nGain 1 Energy'},
         {name:'Barley Barrel',internal:'8 Defense Mana',id:831,rarity:0,list:0,mtg:2,world:[0,3],description:'Every 8 Defenses Played,\nGain (E)'},
-        //452-453
+        {name:'Gravity Slingshot',internal:'3 Cost 0 Cost Draw',id:832,rarity:2,list:0,mtg:1,world:[0,3],description:'Cards Costing 3 or More\nDraw a 0 Cost Card'},
 
         //mark mtg mark r
     ],item:[
@@ -2159,11 +2159,10 @@ types={
         {name:'Skillful Tonic',internal:'2 Mana/Redraw Non-Skills',id:113,rarity:-1,list:0,menu:false,temp:false,mtg:2,description:'Gain (K) (K),\nRedraw All Non-Skill Cards'},
         {name:'Powerful Tonic',internal:'2 Mana/Redraw Non-Powers',id:114,rarity:-1,list:0,menu:false,temp:false,mtg:2,description:'Gain (W) (W),\nRedraw All Non-Power Cards'},
         {name:'Ceroline',internal:'Free Card',id:115,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Next Card Played is Free'},
-        //{name:'Vortex Collapse',internal:'35 Damage/2 Riptides',id:116,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Deal 35 Damage, Add 2\nRiptides to Hand\nRange 1-6'},
-        {name:'Vortex Collapse',internal:'35 Damage/Emergency Move',id:116,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Deal [35D], Add 1\nEmergency Move to Hand\nRange 1-6'},
+        {name:'Broken Glass',internal:'35 Damage/Emergency Move',id:116,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal [35D], Add 1\nEmergency Move to Hand\nRange 1-6'},
         {name:'Round Camera',internal:'Copy Card',id:117,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Make 3 Copies of\na Card in Hand'},
         {name:'Party Bottle',internal:'2 Strength/2 Dexterity',id:118,rarity:1,list:0,menu:false,temp:false,mtg:0,description:'Gain 2 Strength and 2 Dexterity'},
-        {name:'Boss Buster',internal:'Boss Splash Damage',id:119,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Deal [30S]\nDeals 5x More to Bosses\nRange 1-3'},
+        {name:'Boss Buster',internal:'Old Boss Splash Damage',id:119,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal [30S]\nDeals 5x More to Bosses\nRange 1-3'},
 
         {name:'Cheese Can',internal:'Terminate',id:120,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'If Target Has Less Than 25% Health, It Dies\nRange 1-3'},
         {name:'Surprise Coupon',internal:'3 Free Purchases',id:121,rarity:2,list:0,menu:true,temp:false,mtg:0,description:'When Sold, Make 3\nRandom Purchases Free'},
@@ -2230,6 +2229,11 @@ types={
         {name:'Ambrosia',internal:'Divinity',id:177,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Enter Divinity'},
         {name:'Lava Rock',internal:'2 Relic Voucher',id:178,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Gain 2 Relics and Destroys itself\nAfter a Completed Boss Combat'},
         {name:'Silken Tress',internal:'Polychrome Rewards',id:179,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'The Next Card Reward is Polychrome'},
+
+        {name:'Black Hole Collapse',internal:'35 Damage/2 Riptides',id:180,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal 35 Damage, Add 2\nRiptides to Hand\nRange 1-6'},
+        {name:'Negative Collapse',internal:'35 Damage/Stride',id:181,rarity:-1,list:0,menu:false,temp:false,mtg:0,description:'Deal [35D], Add a Stride to Hand\nRange 1-6'},
+        {name:'Vortex Collapse',internal:'35 Damage/Redraw',id:182,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Deal [35D] and Redraw Your Hand\nRange 1-6'},
+        {name:'Boss Buster Bomb',internal:'Boss Splash Damage',id:183,rarity:2,list:0,menu:false,temp:false,mtg:0,description:'Deal [30S]\nDeals 5x More to Bosses\nMay Target Any Tile Within Range 1-2'},
 
         //mark n
 

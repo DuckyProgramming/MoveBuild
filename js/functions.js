@@ -3283,6 +3283,7 @@ function checkExists(start=-1,end=-1){
 		1295,1397,1543,1813,//snip cards (deprecated subcard)
 		1304,3676,//lock 3 and 4, using invalid subcards
 		1307,//invalid boston bat
+		1317,1364,1516,1634,//big miracle cards (deprecated subcards)
 		1331,1332,//blood hearts
 		1369,//invalid high vis jacket
 		1461,//invalid overconfidence
@@ -3331,6 +3332,7 @@ function checkExists(start=-1,end=-1){
 		4123,9978,//old astrology animations and calculations
 		4298,//invalid shooting echo
 		4560,4561,//invalid snip
+		4569,4570,4571,4572,4573,4574,9269,//big miracles
 		5020,5021,//trying tojunkyard cards
 		5547,//invalid academia
 		5752,//invalid light it up
@@ -3376,11 +3378,12 @@ function checkExists(start=-1,end=-1){
 		12101,//invalid fresh off the burner
 		12150,//invalid virtuous circle
 
-		894,1302,1324,1537,1909,2147,3346,3347,//values
+		894,1324,1537,1909,2147,3346,3347,//values
 		945,1208,1209,1212,1213,1214,1216,1217,1219,1220,
 		1221,3762,3763,4726,//blackjack
 		1215,1218,1222,1223,3761,//cyclic draw
 		1292,//invalid techless
+		1302,1722,//direct spec access
 		1905,1906,1946,1947,1952,//stolen attack
 		2535,//invalid wraith
 		2957,//invalid deep freeze
@@ -3389,7 +3392,8 @@ function checkExists(start=-1,end=-1){
 
 		83,84,85,86,3595,7962,9974,10352,11671,11679,
 		11680,11681,11682,11975,12040,12041,12044,12049,
-		12050,12098,12440,12463,12482,12582,12583,12584,//items
+		12050,12098,12440,12463,12482,12582,12583,12584,
+		12688,12689,12690,//items
 	]
 	let total=0
 	/*let incl=[]

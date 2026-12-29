@@ -358,7 +358,7 @@ class attack{
             case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
             case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
             case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658: case 12659:
-            case 12660: case 12664: case 12673: case 12682: case 12683: case 12684:
+            case 12660: case 12664: case 12673: case 12682: case 12683: case 12684: case 12688: case 12689:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -467,7 +467,7 @@ class attack{
             case 12061: case 12063: case 12069: case 12070: case 12075: case 12077: case 12087: case 12126: case 12180: case 12225:
             case 12229: case 12344: case 12350: case 12351: case 12433: case 12436: case 12437: case 12438: case 12440: case 12441:
             case 12443: case 12444: case 12445: case 12446: case 12482: case 12493: case 12565: case 12566: case 12582: case 12613:
-            case 12642: case 12653:
+            case 12642: case 12653: case 12690:
                 //mark 3
                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
 

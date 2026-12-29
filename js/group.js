@@ -6111,7 +6111,7 @@ class group{
                 this.battle.attackManager.tilePosition.y=this.battle.combatantManager.combatants[this.battle.attackManager.user].tilePosition.y
                 this.battle.attackManager.combo=this.battle.combatantManager.combatants[this.battle.attackManager.user].combo
                 this.battle.attackManager.amplify=false
-                this.battle.attackManager.relPos=[-1,this.cards.length]
+                this.battle.attackManager.relPos=[-1,this.cards.length-1]
                 this.battle.attackManager.limit=0
                 this.battle.attackManager.id=-1
                 this.battle.attackManager.edition=-1
@@ -6974,6 +6974,7 @@ class group{
             case 5:
                 this.battle.attackManager.user=this.battle.attackManager.targetInfo[0]==74?this.battle.combatantManager.getPlayerCombatantIndex(this.battle.players-1-this.player):this.battle.combatantManager.getPlayerCombatantIndex(this.player)
                 this.battle.attackManager.energy=this.battle.getEnergy(this.player)
+                this.battle.attackManager.relPos=[-1,this.cards.length-1]
                 this.selfCall(60)
                 this.battle.attackManager.combo=this.battle.combatantManager.combatants[this.battle.attackManager.user].combo
                 this.battle.attackManager.fugue=this.battle.combatantManager.combatants[this.battle.attackManager.user].fugue

@@ -12995,9 +12995,10 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12684: string+=`Apply ${effect[0]} Anti-Control\nGain ${effect[1]} Control`; break
         case 12685: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto a Random Enemy\n2 Times\nClaw Up ${effect[1]}`; break
         case 12686: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nLose ${effect[1]} Health`; break
-
         case 12687: string+=`Draw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 0 Temporarily\nGain ${effect[1]} Temporary\nStrength`; break
-        //279
+        case 12688: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nAdd ${effect[1]} Stride${pl(effect[1])} to Hand`; break
+        case 12689: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nRedraw Your Hand`; break
+        case 12690: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nDeals ${effect[1]} Times\nMore to Bosses\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
 
         //mark p
         //mark q

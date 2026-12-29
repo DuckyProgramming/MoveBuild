@@ -7893,7 +7893,8 @@ combatant.prototype.display=function(){
                 }
                 if(this.trigger.display.overall){
                     this.layer.noStroke()
-                    this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    //this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    this.layer.fill(...this.flashColor(this.color.overall),this.fade)
                     this.layer.arc(0,-39,38,31,0,180)
                     for(let a=0,la=4;a<la;a++){
                         let direction=this.anim.direction+[-33,33,180-33,180+33][a]
@@ -17520,7 +17521,8 @@ combatant.prototype.display=function(){
                 }
                 if((this.name=='Gangster'||this.name=='Batter'||this.name=='Gangster Gunner'||this.name=='Gangster Machinegunner'||this.name=='Gangster Machinegunner Informant')&&this.trigger.display.overall){
                     this.layer.noStroke()
-                    this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    //this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    this.layer.fill(...this.flashColor(this.color.overall),this.fade)
                     this.layer.arc(0,-48,15,41,0,180)
                     for(let a=0,la=4;a<la;a++){
                         let direction=this.anim.direction-36+a*72+floor(a/2)*48
@@ -17531,7 +17533,8 @@ combatant.prototype.display=function(){
                 }
                 if(this.name=='Bartender'&&this.trigger.display.overall){
                     this.layer.noStroke()
-                    this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    //this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    this.layer.fill(...this.flashColor(this.color.overall),this.fade)
                     this.layer.arc(0,-48,15,41,0,180)
                     for(let a=0,la=4;a<la;a++){
                         let direction=this.anim.direction-48+a*96-floor(a/2)*6
@@ -17542,7 +17545,8 @@ combatant.prototype.display=function(){
                 }
                 if((this.name=='Hit Squad'||this.name=='Pinstripe')&&this.trigger.display.overall){
                     this.layer.noStroke()
-                    this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    //this.layer.fill(this.color.overall[0],this.color.overall[1],this.color.overall[2],this.fade)
+                    this.layer.fill(...this.flashColor(this.color.overall),this.fade)
                     this.layer.arc(0,-48,15,41,0,180)
                     for(let a=0,la=4;a<la;a++){
                         let direction=this.anim.direction-36+a*72+floor(a/2)*48

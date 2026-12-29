@@ -14498,7 +14498,7 @@ attack.prototype.update=function(){
                 }
             }
         break
-        case 7962: case 9974:
+        case 7962: case 9974: case 12688: case 12689:
             if(this.timer==1){
                 this.userCombatant.startAnimation(32)
                 this.selfCall(19)
@@ -14520,6 +14520,15 @@ attack.prototype.update=function(){
                         for(let a=0,la=this.effect[1];a<la;a++){
                             this.userManager.hand.add(findName('Emergency\nMove',types.card),0,0)
                         }
+                    break
+                    case 12688:
+                        for(let a=0,la=this.effect[1];a<la;a++){
+                            this.userManager.hand.add(findName('Stride',types.card),0,0)
+                        }
+                    break
+                    case 12689:
+                        this.userManager.allEffect(2,2)
+                        this.userManager.draw(this.handSize)
                     break
                 }
             }else if(this.timer>=40){
@@ -15236,7 +15245,7 @@ attack.prototype.update=function(){
             }
         break
         case 9037: case 9038: case 9039: case 9041: case 9042: case 9043: case 9044: case 9045: case 9046: case 9047:
-        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344: case 12582: case 12653:
+        case 9893: case 10269: case 11556: case 11557: case 12049: case 12050: case 12344: case 12582: case 12653: case 12690:
             if(this.timer==1){
                 this.userCombatant.startAnimation(15)
             }
@@ -15306,6 +15315,10 @@ attack.prototype.update=function(){
                     case 12582:
                         this.battle.particleManager.particles.push(new particle(this.battle.layer,this.targetTile.position.x,this.targetTile.position.y,307,[10]))
                         this.battle.combatantManager.areaAbstract(2,['Stun',this.effect[0]],this.targetTile.tilePosition,[0],[0,1],false,0)
+                    break
+                    case 12690:
+                        this.battle.particleManager.particles.push(new particle(this.battle.layer,this.targetTile.position.x,this.targetTile.position.y,10,[10]))
+                        this.battle.combatantManager.areaAbstract(15,[this.effect[0],this.user,0,this.effect[1]],this.targetTile.tilePosition,[0],[0,1],false,0)
                     break
                     default:
                         this.battle.particleManager.particles.push(new particle(this.battle.layer,this.targetTile.position.x,this.targetTile.position.y,10,[10]))
