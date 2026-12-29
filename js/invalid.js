@@ -14223,6 +14223,34 @@ types.invalid=[
                 {effect:[4,4],attack:12572,cost:[],target:[0],spec:[84],class:11},
             ],
         },
+    },{
+        name:'Express\nShipping',rarity:1,list:12,
+        levels:[
+            {effect:[1,3],attack:8689,cost:1,target:[0],spec:[1],class:11},
+            {effect:[1,5],attack:8689,cost:1,target:[0],spec:[1],class:11},
+            {effect:[1,7],attack:8689,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:1,list:12,color:[2,4],
+            levels:[
+                {effect:[1,5],attack:8689,cost:[12,-1],target:[0],spec:[1],class:11},
+                {effect:[1,8],attack:8689,cost:[12,-1],target:[0],spec:[1],class:11},
+                {effect:[1,10],attack:8689,cost:[12,-1],target:[0],spec:[1],class:11},
+            ],
+        },
+    },{
+        name:'Rawgap',rarity:-1,list:-8,
+        levels:[
+            {effect:[1,1],attack:4952,cost:1,target:[0],spec:[1],class:11},
+            {effect:[2,1],attack:4952,cost:1,target:[0],spec:[1],class:11},
+            {effect:[3,1],attack:4952,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[1],attack:4953,cost:[1,-1],target:[0],spec:[1],class:11},
+                {effect:[1],attack:4954,cost:[1,-1],target:[0],spec:[1],class:11},
+                {effect:[1],attack:4955,cost:[1,-1],target:[0],spec:[1],class:11},
+            ],
+        },
     },
 
     //mark er

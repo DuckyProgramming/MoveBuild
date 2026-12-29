@@ -9048,7 +9048,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 8686: string+=`Target Cannot Move\nFor ${effect[0]} Turn${pl(effect[0])}\nApply ${effect[1]} Freeze For\nEach Adjacent Enemy`; break
         case 8687: string+=`Add ${this.calculateEffect(effect[0],1)} Block\nWhen Drawn Innately,\nDraw ${effect[1]} Card${pl(effect[1])}`; break
         case 8688: string+=`Make a Random\nAttack in Hand\nCost 0 Temporarily:\nDeal ${this.calculateEffect(effect[0],0)} Damage\nIncreases by ${effect[1]}`; break
-        case 8689: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nDeal ${effect[1]}X Damage\nto All Enemies\nWhere X = ${effect[1]==1?`its`:`Their`} ${variants.mtg?`Total `:``}Cost${pl(effect[0])}`; break
+        case 8689: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nDeal ${effect[1]}X Damage\nto All Enemies\nWhere X = ${effect[0]==1?`its`:`Their`} ${variants.mtg?`Total `:``}Cost${pl(effect[0])}`; break
         case 8690: string+=`Next ${effect[0]!=1?`${effect[0]} `:``}Attack${pl(effect[0])}\nDeal${effect[0]==1?`s`:``} Double Damage\nGain ${effect[1]} Energy\nIf You Have Shock\nRemove Your Shock`; break
         case 8691: string+=`Next ${effect[0]!=1?`${effect[0]} `:``}Attack${pl(effect[0])}\nDeal${effect[0]==1?`s`:``} Double Damage\nGain (W) (W) (K) (K)\nIf You Have Shock\nRemove Your Shock`; break
         case 8692: string+=`Apply ${effect[0]} Shock\nMore Energy Than Base:\nGain ${effect[1]} Energy`; break

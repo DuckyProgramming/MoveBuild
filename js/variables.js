@@ -1169,7 +1169,7 @@ types={
         {name:'Empty Card',internal:'Extra Card Option',id:46,rarity:1,list:0,mtg:0,world:[0,3],description:'Card Rewards Have\n1 More Choice'},
         {name:'Muffin Mixture',internal:'Max HP Rest',id:47,rarity:-1,list:0,mtg:0,world:[0,2],description:'Can Gain 8 Max\nHP When Resting'},
         {name:'Ceramic Egg',internal:'Damage Block Next Turn',id:48,rarity:1,list:0,mtg:0,world:[0,3],description:'When You Take Damage,\nAdd 3 Block Next Turn'},
-        {name:'Serrulata',internal:'Skip Card Max HP',id:49,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 2 Max HP When\nYou Skip Adding a Card'},
+        {name:'Serrulata',internal:'Skip Card Max HP',id:49,rarity:1,list:0,mtg:0,world:[0,2],description:'Gain 2 Max HP When\nYou Skip Adding a Card'},
 
         {name:'Matchbox',internal:'Strike Damage',id:50,rarity:-1,list:0,mtg:0,world:[0,3],description:`Cards Containing 'Strike'\nDeal 2 More Damage`},
         {name:'Chaff Strip',internal:'Unplayed Card Block',id:51,rarity:1,list:0,mtg:0,world:[0,3],description:'At the End of Your Turn,\nAdd 1 Block Per Unplayed Card'},
@@ -1948,8 +1948,8 @@ types={
         {name:'Abacus',internal:'Shuffle Block',id:754,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Shuffle Your Draw Pile,\nAdd 6 Block'},
         {name:'Belt Buckle',internal:'No Item 6 Block',id:755,rarity:3,list:0,mtg:0,world:[0,3],description:'If You Start Your Turn With No Items,\nAdd 6 Block'},
         {name:'Leafy Poultice',internal:'Transform 2 Basic',id:756,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Transform a\nStrike and a Defend'},
-        {name:'Kerosene Lamp',internal:'Charge Turn',id:757,rarity:2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy and Draw 2 Cards\nFor 1 Turn Each Combat\nFor Each Time This Relic\nis Charged at a Rest Site'},
-        {name:'Kerosene Lamp',internal:'Charge Turn Mana',id:758,rarity:2,list:0,mtg:2,world:[0,2],description:'Gain (E) and Draw 2 Cards\nFor 1 Turn Each Combat\nFor Each Time This Relic\nis Charged at a Rest Site'},
+        {name:'Kerosene Lamp',internal:'Charge Turn',id:757,rarity:2,list:0,mtg:1,world:[0,2],description:'Gain 1 Energy and Draw 2 Cards\nFor Turns Equal to the Number of Times\nThis Relic is Charged at Rest Sites'},
+        {name:'Kerosene Lamp',internal:'Charge Turn Mana',id:758,rarity:2,list:0,mtg:2,world:[0,2],description:'Gain (E) and Draw 2 Cards\nFor Turns Equal to the Number of Times\nThis Relic is Charged at Rest Sites'},
         {name:'Expired Coupon',internal:'Energy/Return Buffer',id:759,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nEnemies That Deal Unblocked\nDamage to You Gain 1 Buffer'},
 
         {name:'Ring of the Drake',internal:'Extended Starting Draw 2',id:760,rarity:-1,list:0,mtg:0,world:[0,3],description:'Draw 2 More Cards Per Turn\nFor the First 3 Turns'},

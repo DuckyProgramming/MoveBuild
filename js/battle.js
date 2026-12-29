@@ -3715,7 +3715,8 @@ class battle{
                                 //this.layer.text(card.name.replaceAll(`\n`,` `),margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)+10)
                                 let name=card.name.replaceAll(`\n`,` `)
                                 this.layer.text(name,margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)-4)
-                                pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+textWidth(name)*0.6
+                                //pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+textWidth(name)*0.6
+                                pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+this.layer.textWidth(name)
                             }
                         })
                         this.layer.textAlign(CENTER,CENTER)

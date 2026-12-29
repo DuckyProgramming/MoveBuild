@@ -549,7 +549,8 @@ class collectionManager{
                         this.possible=` ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz12345678990+=-_<>,./?;':"{}`
                         //if(this.possible.includes(key)&&this.query.name.length<30){
                         this.layer.textSize(12)
-                        if(this.possible.includes(key)&&textWidth(this.query.name+key)<215){
+                        //if(this.possible.includes(key)&&textWidth(this.query.name+key)<215){
+                        if(this.possible.includes(key)&&this.layer.textWidth(this.query.name+key)<215){
                             this.query.name+=key
                             this.executeQuery()
                         }else if(code==BACKSPACE&&this.query.name.length>0){

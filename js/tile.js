@@ -159,7 +159,8 @@ class tile{
                     }
                 break
                 case 12:
-                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
+                    //if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
+                    if(this.combatant>=0&&(this.battle.combatantManager.combatants[this.combatant].team==0&&type==0||this.battle.combatantManager.combatants[this.combatant].id==id&&type==1)&&!this.battle.combatantManager.combatants[this.combatant].spikeImmune()){
                         if(!this.battle.combatantManager.combatants[this.combatant].checkTile()){
                             this.battle.combatantManager.combatants[this.combatant].takeDamage(25,-1,0)
                         }

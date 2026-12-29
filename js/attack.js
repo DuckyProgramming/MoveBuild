@@ -22501,22 +22501,22 @@ class attack{
                     case 8502:
                         this.battle.addEnergy(this.effect[0],this.player)
                         this.userManager.draw(this.effect[1])
-                        this.userCombatant.loseHealth(this.effect[2])
+                        this.userCombatant.loseMaxHP(this.effect[2])
                     break
                     case 8503:
                         this.battle.addSpecificEnergy(5,this.player,3)
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.loseHealth(this.effect[1])
+                        this.userCombatant.loseMaxHP(this.effect[1])
                     break
                     case 8504:
                         this.battle.addSpecificEnergy(5,this.player,6)
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.loseHealth(this.effect[1])
+                        this.userCombatant.loseMaxHP(this.effect[1])
                     break
                     case 8505:
                         this.battle.addSpecificEnergy(6,this.player,6)
                         this.userManager.draw(this.effect[0])
-                        this.userCombatant.loseHealth(this.effect[1])
+                        this.userCombatant.loseMaxHP(this.effect[1])
                     break
                     case 8510:
                         this.battle.addSpecificEnergy(2,this.player,1)
