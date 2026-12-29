@@ -3071,7 +3071,8 @@ class combatant{
                             this.intent=2
                         break
                         case 25:
-                            this.intent=this.battle.counter.enemy-this.battle.counter.killed==1||this.battle.combatantManager.combatants.filter(a=>a.team==this.team&&a.life>0).every(a=>a.name==this.name)?0:floor(random(1,this.attack.length))
+                            //this.intent=this.battle.counter.enemy-this.battle.counter.killed==1||this.battle.combatantManager.combatants.filter(a=>a.team==this.team&&a.life>0).every(a=>a.name==this.name)?0:floor(random(1,this.attack.length))
+                            this.intent=this.battle.counter.enemy-this.battle.counter.killed==1||this.battle.combatantManager.combatants.filter(a=>a.team==this.team&&a.life>0).every(a=>a.behavior==25)?0:floor(random(1,this.attack.length))
                             //this.intent=this.battle.counter.enemy-this.battle.counter.killed==1?0:floor(random(1,this.attack.length))
                         break
                         case 26:

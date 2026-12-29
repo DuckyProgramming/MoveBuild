@@ -1449,8 +1449,10 @@ function intentDescription(attack,user,info){
 			case 530: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nApply ${info?attack.effect[1]:`?`} Anti-Control\nRange 1-6\nNo Movement`
 			case 531: return `Move up to 3 Tiles,\nDeal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nto All Targets and Swap\nTargets Lose ${info?attack.effect[1]:`?`} ${variants.mtg?`Random Mana`:`Energy`}`
 			case 532: return `Move up to 3 Tiles,\nDeal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nto All Targets and Swap\nTargets Lose ${info?attack.effect[1]:`?`} ${variants.mtg?`Random Mana`:`Energy`} and\nDraw ${info?attack.effect[2]:`?`} Less\nCard${pl(attack.effect[2])} Next Turn`
-			case 533: return `Add ${info?calculateIntent(attack.effect[0],user,1):`?`} Block\nCreate Target Zone\nfor ${info?attack.effect[1]:`?`} Damage`
-			case 534: return `Add ${info?calculateIntent(attack.effect[0],user,1):`?`} Block\nGain ${info?attack.effect[1]:`?`} Buffer\nCreate Target Zone\nfor ${info?attack.effect[2]:`?`} Damage`
+			case 533: case 552:
+				return `Add ${info?calculateIntent(attack.effect[0],user,1):`?`} Block\nCreate Target Zone\nfor ${info?attack.effect[1]:`?`} Damage`
+			case 534: case 553:
+				return `Add ${info?calculateIntent(attack.effect[0],user,1):`?`} Block\nGain ${info?attack.effect[1]:`?`} Buffer\nCreate Target Zone\nfor ${info?attack.effect[2]:`?`} Damage`
 			case 535: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage 8 Times\nRange 1-3\nNo Movement`
 			case 536: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage 10 Times\nRange 1-3\nNo Movement`
 			case 537: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage 3 Times\nApply ${info?attack.effect[1]:`?`} Weak\n3 Tiles Wide\nRange 1-2`
@@ -3278,6 +3280,7 @@ function checkExists(start=-1,end=-1){
 		1250,//invalid magic switch
 		1266,//invalid dice blaster
 		1284,2583,3151,3152,//invalid lucky 7, edict, graphite, graphene
+		1295,1397,1543,1813,//snip cards (deprecated subcard)
 		1304,3676,//lock 3 and 4, using invalid subcards
 		1307,//invalid boston bat
 		1331,1332,//blood hearts
@@ -3327,6 +3330,7 @@ function checkExists(start=-1,end=-1){
 		3998,//invalid focus light
 		4123,9978,//old astrology animations and calculations
 		4298,//invalid shooting echo
+		4560,4561,//invalid snip
 		5020,5021,//trying tojunkyard cards
 		5547,//invalid academia
 		5752,//invalid light it up

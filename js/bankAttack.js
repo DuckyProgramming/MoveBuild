@@ -138,7 +138,7 @@ attack.prototype.update=function(){
         case 12265: case 12266: case 12272: case 12286: case 12287: case 12291: case 12315: case 12316: case 12317: case 12318: case 12325: case 12343: case 12348: case 12349: case 12356: case 12357: case 12376: case 12377: case 12378:
         case 12379: case 12384: case 12392: case 12404: case 12415: case 12417: case 12421: case 12439: case 12449: case 12459: case 12466: case 12472: case 12497: case 12500: case 12501: case 12519: case 12536: case 12537: case 12543:
         case 12547: case 12549: case 12551: case 12554: case 12569: case 12577: case 12593: case 12599: case 12608: case 12614: case 12617: case 12619: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658:
-        case 12664: case 12673:
+        case 12664: case 12673: case 12682: case 12683:
             //mark 1
             if(this.timer==1&&(this.type==2781||this.type==4024||this.type==5166||this.type==6171||this.type==7736)){
                 this.userCombatant.goal.anim.direction=directionCombatant(this.targetCombatant,this.userCombatant)
@@ -893,7 +893,7 @@ attack.prototype.update=function(){
         case 12185: case 12186: case 12187: case 12188: case 12189: case 12190: case 12203: case 12208: case 12209: case 12221: case 12223: case 12227: case 12238: case 12246: case 12252: case 12253: case 12259: case 12333: case 12341: case 12345:
         case 12366: case 12385: case 12389: case 12410: case 12411: case 12412: case 12413: case 12414: case 12418: case 12420: case 12424: case 12428: case 12464: case 12469: case 12470: case 12471: case 12476: case 12480: case 12489: case 12490:
         case 12494: case 12504: case 12509: case 12510: case 12511: case 12512: case 12525: case 12527: case 12538: case 12539: case 12540: case 12541: case 12550: case 12559: case 12560: case 12570: case 12595: case 12597: case 12600: case 12601:
-        case 12627: case 12643: case 12644: case 12649: case 12662: case 12663:
+        case 12627: case 12643: case 12644: case 12649: case 12662: case 12663: case 12687:
             //mark 5
             if(
                 (this.type==818||this.type==819)&&this.userCombatant.stance!=2||
@@ -1500,7 +1500,7 @@ attack.prototype.update=function(){
         case 9292: case 9359: case 9413: case 9445: case 9488: case 9491: case 9612: case 9669: case 9934: case 10276:
         case 10315: case 10338: case 10340: case 10561: case 10746: case 11045: case 11073: case 11074: case 11085: case 11185:
         case 11202: case 11275: case 11323: case 11337: case 11367: case 11484: case 11485: case 11696: case 11937: case 12135:
-        case 12465: case 12507: case 12508: case 12517: case 12534: case 12548:
+        case 12465: case 12507: case 12508: case 12517: case 12534: case 12548: case 12686:
             //mark 7
             if(
                 this.timer==1&&(
@@ -2264,6 +2264,7 @@ attack.prototype.update=function(){
         case 12289: case 12299: case 12300: case 12326: case 12386: case 12387: case 12390: case 12391: case 12433: case 12436:
         case 12437: case 12438: case 12440: case 12443: case 12444: case 12445: case 12458: case 12468: case 12482: case 12502:
         case 12532: case 12533: case 12583: case 12596: case 12604: case 12607: case 12616: case 12622: case 12650: case 12659:
+        case 12684:
             //mark 8
             if(
                 this.type==1162&&this.energy<3||
@@ -16958,7 +16959,7 @@ attack.prototype.update=function(){
                 this.remove=true
             }
         break
-        case 11595: case 11596: case 11645: case 12626:
+        case 11595: case 11596: case 11645: case 12626: case 12685:
             if(this.timer==1||this.timer==16){
                 this.userCombatant.startAnimation(2)
             }
@@ -16976,6 +16977,9 @@ attack.prototype.update=function(){
                     break
                     case 12626:
                         this.userManager.draw(this.effect[1])
+                    break
+                    case 12685:
+                        this.userCombatant.statusEffect('Claw Up',this.effect[1])
                     break
                 }
             }else if(this.timer>=30){

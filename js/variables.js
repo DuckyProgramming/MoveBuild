@@ -280,9 +280,9 @@ types={
         {name:'Bean Counter',life:40,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:368,effect:[6,1]},{type:329,effect:[11,1]},{type:21,effect:[]}],description:`Racking up those numbers`},
         {name:'Flanker',life:31,behavior:2,spec:[],move:{type:0,speed:1},attack:[{type:489,effect:[7]},{type:495,effect:[5]},{type:254,effect:[5,1]}],description:`Just turn around`},
         {name:'Ollie',life:43,behavior:1,spec:[0],move:{type:1,speed:2},attack:[{type:129,effect:[4]},{type:496,effect:[10,7]},{type:12,effect:[13]}],description:`He's trying his best`},
-        {name:'Defective Robot A',life:64,behavior:22,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Badly produced soldier`},
-        {name:'Defective Robot B',life:65,behavior:23,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Badly written microcode`},
-        {name:'Defective Robot C',life:66,behavior:24,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Badly planned architecture`},
+        {name:'Defective Robot A',life:64,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]}],description:`Badly produced soldier`},
+        {name:'Defective Robot B',life:65,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:20,effect:[4]}],description:`Badly written microcode`},
+        {name:'Defective Robot C',life:66,behavior:25,spec:[0,19],move:{type:0,speed:1},attack:[{type:68,effect:[]},{type:10,effect:[4]}],description:`Badly planned architecture`},
         {name:'Rusted Robot',life:81,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:27,effect:[5,2]},{type:488,effect:[2,2]},{type:10,effect:[3]}],description:`Produced far too long ago`},
         {name:'Warning Robot',life:92,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:518,effect:[6,1,'Management Robot']}],description:`We've been expecting you`},
         {name:'Ascended Soul',life:128,behavior:1,spec:[],move:{type:0,speed:2},attack:[{type:486,effect:[1]},{type:487,effect:[4,1]}],description:`Better than yours`},
@@ -373,8 +373,8 @@ types={
         {name:'-h Rewriter',life:750,behavior:0,spec:[0,2],move:{type:1,speed:1},attack:[{type:244,effect:[]},{type:72,effect:[36,2]},{type:191,effect:[8]},{type:192,effect:[18]},{type:193,effect:[32,1]},{type:194,effect:[15,3,'Dazed']},{type:195,effect:[27]},{type:189,effect:[6,'Glitch','Glitched Giant']}],description:`Reality is but an opinion`},
         {name:'-h Eternal Judge',life:666,behavior:0,spec:[0,2],move:{type:0,speed:1},attack:[{type:356,effect:[]},{type:357,effect:[5]},{type:358,effect:[13,1,'Trial']},{type:102,effect:[66]}],description:`Fine... I'll do it myself`},
 
-        {name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:18,speed:1},attack:[{type:539,effect:[4,'Fear']},{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]}],description:`I come to bury Caesar`},
-        {name:'Asshole',life:1945,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:530,effect:[50,1]},{type:532,effect:[36,2,2]},{type:534,effect:[40,2,40]},{type:536,effect:[10]},{type:538,effect:[24,2,2]},{type:540,effect:[4,'Fear',1]}],description:`The man behind the slaughter`},
+        {name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:18,speed:1},attack:[{type:539,effect:[4,'Fear']},{type:529,effect:[50]},{type:531,effect:[36,2]},{type:552,effect:[40,40]},{type:535,effect:[8]},{type:537,effect:[24,2]}],description:`I come to bury Caesar`},
+        {name:'Asshole',life:1945,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:530,effect:[50,1]},{type:532,effect:[36,2,2]},{type:553,effect:[40,2,40]},{type:536,effect:[8]},{type:538,effect:[24,2,2]},{type:540,effect:[4,'Fear',1]}],description:`The man behind the slaughter`},
 
         //{name:'Sakura',moniker:'The Creation',identifier:['Sister','Miss'],life:54,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:419,effect:[3]},{type:24,effect:[8,2]},{type:308,effect:[13]}],description:`One of the last heirs to the\npractices of the Daistilian plateaus,\nparticipant in the "Meeting of Five",\ndistrustful of the Operator but\nwith too much at stake to leave.`},
         //{name:'Certes',moniker:'The Phantasm',identifier:['Sister','Miss'],life:52,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:309,effect:[4]},{type:88,effect:[2]},{type:310,effect:[12,2,2]}],description:`Possibly the first coming of Discord,\nthe eternal enemy of the Management.\nTasked with the elimination of all\ngalactic-level systems of governance,\nbut starting where it's easy.`},
@@ -399,8 +399,9 @@ types={
         //{name:'General Duckion',life:175,behavior:0,spec:[0,3,2,31],move:{type:0,speed:1},attack:[{type:19,effect:[6]},{type:40,effect:[3]},{type:39,effect:[2,'Duckforce']},{type:41,effect:[6]},{type:465,effect:[10,10]},{type:42,effect:[6]}],description:`Duck leader`},
         //{name:'Rewriter',life:750,behavior:0,spec:[0,2],move:{type:1,speed:1},attack:[{type:244,effect:[]},{type:72,effect:[36,2]},{type:191,effect:[8]},{type:192,effect:[18]},{type:301,effect:[]},{type:193,effect:[32,1]},{type:194,effect:[15,3,'Dazed']},{type:195,effect:[27]},{type:302,effect:[]},{type:39,effect:[1,'Nil']},{type:189,effect:[6,'Glitch','Glitched Giant']}],description:`Well actually... no`},
         //{name:'Vengeful',life:70,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:211,effect:[8]},{type:212,effect:[7]},{type:213,effect:[6]},{type:214,effect:[9]},{type:210,effect:[1]}],description:`Remember last time?`},
-        //{name:'Defective Robot A',life:64,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]}],description:`Badly produced soldier`},
-        //{name:'Defective Robot B',life:65,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:20,effect:[4]}],description:`Badly written microcode`},
+        //{name:'Defective Robot A',life:64,behavior:22,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Badly produced soldier`},
+        //{name:'Defective Robot B',life:65,behavior:23,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Badly written microcode`},
+        //{name:'Defective Robot C',life:66,behavior:24,spec:[0,19],move:{type:0,speed:1},attack:[{type:6,effect:[10]},{type:20,effect:[4]},{type:10,effect:[4]}],description:`Badly planned architecture`},
         //{name:'Defective Robot C',life:66,behavior:1,spec:[0,19],move:{type:0,speed:1},attack:[{type:10,effect:[4]}],description:`Badly planned architecture`},
         //{name:'Management Custodian',life:60,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:92,effect:[1]},{type:93,effect:[1]},{type:94,effect:[1]}],description:`Cleans you up`},
         //{name:'Warning Robot',life:92,behavior:0,spec:[0,8],move:{type:0,speed:1},attack:[{type:31,effect:[2]}],description:`We've been expecting you`},
@@ -427,6 +428,8 @@ types={
         //{name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]},{type:539,effect:[4,'Fear']}],description:`I come to bury Caesar`},
         //{name:'Spheron',life:20,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:20,effect:[10]},{type:4,effect:[10]},{type:27,effect:[10,2]},{type:30,effect:[10,5]}],description:`Block strategy`},
         //{name:'Elf Archer',life:55,behavior:1,spec:[],move:{type:1,speed:1},attack:[{type:148,effect:[3,3]},{type:149,effect:[3,2]},{type:4,effect:[8]}],description:`Not actually projectile spammer`},
+        //{name:'Admiral-Manager',life:1453,behavior:0,spec:[1,2],move:{type:18,speed:1},attack:[{type:539,effect:[4,'Fear']},{type:529,effect:[50]},{type:531,effect:[36,2]},{type:533,effect:[40,40]},{type:535,effect:[10]},{type:537,effect:[24,2]}],description:`I come to bury Caesar`},
+        //{name:'Asshole',life:1945,behavior:0,spec:[1,2],move:{type:17,speed:1},attack:[{type:530,effect:[50,1]},{type:532,effect:[36,2,2]},{type:534,effect:[40,2,40]},{type:536,effect:[10]},{type:538,effect:[24,2,2]},{type:540,effect:[4,'Fear',1]}],description:`The man behind the slaughter`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -1104,6 +1107,8 @@ types={
         {name:'All Enemy Heal / Strengthen',class:4},
         {name:'Weaken / Strengthen',class:11},//550
         {name:'2 Tile Weaken / Strengthen',class:11},
+        {name:'Block / Bombing Zone',class:5},
+        {name:'Block / Buffer / Bombing Zone',class:5},
 
         //mark attack
     ],relic:[

@@ -13692,20 +13692,6 @@ types.invalid=[
             ],
         },
     },{
-        name:'Pulse\nWalker',rarity:-1,list:-8,
-        levels:[
-            {effect:[1],attack:3,cost:1,target:[1,1,1],spec:[0],class:3},
-            {effect:[2],attack:3,cost:1,target:[1,1,2],spec:[0],class:3},
-            {effect:[3],attack:3,cost:1,target:[1,1,3],spec:[0],class:3},
-        ],mtg:{
-            rarity:-1,list:-8,color:[1],
-            levels:[
-                {effect:[1],attack:3,cost:[1,-1],target:[1,1,1],spec:[0],class:3},
-                {effect:[2],attack:3,cost:[1,-1],target:[1,1,2],spec:[0],class:3},
-                {effect:[3],attack:3,cost:[1,-1],target:[1,1,3],spec:[0],class:3},
-            ],
-        },
-    },{
         name:'Wish',rarity:-1,list:-8,
         levels:[
             {effect:[],attack:29,cost:0,target:[0],spec:[1],class:11},
@@ -13913,6 +13899,104 @@ types.invalid=[
                 {effect:[8],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[12],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
                 {effect:[15],attack:7132,cost:[3,4,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Scissors',rarity:-1,list:-8,
+        levels:[
+            {effect:[10],attack:1295,cost:-1,target:[2,1,1],spec:[0],class:1},
+            {effect:[15],attack:1295,cost:-1,target:[2,1,1],spec:[0],class:1},
+            {effect:[18],attack:1295,cost:-1,target:[2,1,1],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[8],attack:1295,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[12],attack:1295,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+                {effect:[15],attack:1295,cost:[4,-1],target:[2,1,1],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Soul\nCrush',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,3],attack:1397,cost:-1,target:[2,1,2],spec:[0],class:1},
+            {effect:[10,4],attack:1397,cost:-1,target:[2,1,2],spec:[0],class:1},
+            {effect:[12,5],attack:1397,cost:-1,target:[2,1,2],spec:[0],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,4],
+            levels:[
+                {effect:[5,2],attack:1397,cost:[9,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[8,3],attack:1397,cost:[9,-1],target:[2,1,2],spec:[0],class:1},
+                {effect:[10,4],attack:1397,cost:[9,-1],target:[2,1,2],spec:[0],class:1},
+            ],
+        },
+    },{
+        name:'Master\nKey',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:1543,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:1543,cost:0,target:[0],spec:[2],class:11},
+            {effect:[],attack:1543,cost:0,target:[0],spec:[2,22],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[],attack:1543,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:1543,cost:[],target:[0],spec:[2],class:11},
+                {effect:[],attack:1543,cost:[],target:[0],spec:[2,22],class:11},
+            ],
+        },
+    },{
+        name:'Origami',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:1813,cost:0,target:[0],spec:[],class:11},
+            {effect:[],attack:1813,cost:0,target:[0],spec:[2],class:11},
+            {effect:[],attack:1813,cost:0,target:[0],spec:[2,22],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[],attack:1813,cost:[],target:[0],spec:[],class:11},
+                {effect:[],attack:1813,cost:[],target:[0],spec:[2],class:11},
+                {effect:[],attack:1813,cost:[],target:[0],spec:[2,22],class:11},
+            ],
+        },
+    },{
+        name:'Snip',rarity:-1,list:-8,
+        levels:[
+            {effect:[0],attack:41,cost:0,target:[0],spec:[1,2],class:11},
+            {effect:[0,1],attack:113,cost:0,target:[0],spec:[1,2],class:11},
+            {effect:[0,2],attack:113,cost:0,target:[0],spec:[1,2],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[0],attack:4560,cost:[],target:[0],spec:[1,2],class:11},
+                {effect:[0,1],attack:4561,cost:[],target:[0],spec:[1,2],class:11},
+                {effect:[0,2],attack:4561,cost:[],target:[0],spec:[1,2],class:11},
+            ],
+        },
+    },{
+        name:'Pain\nBox',rarity:-1,list:-8,
+        levels:[
+            {effect:[6,1],attack:12626,cost:2,target:[0],spec:[0,20],class:1},
+            {effect:[10,1],attack:12626,cost:2,target:[0],spec:[0,20],class:1},
+            {effect:[13,1],attack:12626,cost:2,target:[0],spec:[0,20],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[4],
+            levels:[
+                {effect:[7,1],attack:12626,cost:[4,-1,-1],target:[0],spec:[0,20],class:1},
+                {effect:[11,1],attack:12626,cost:[4,-1,-1],target:[0],spec:[0,20],class:1},
+                {effect:[14,1],attack:12626,cost:[4,-1,-1],target:[0],spec:[0,20],class:1},
+            ],
+        },
+    },{
+        name:'Abandoned',rarity:-1,list:-8,
+        levels:[
+            {effect:[1],attack:279,cost:1,target:[0],spec:[],class:11},
+            {effect:[2],attack:279,cost:1,target:[0],spec:[],class:11},
+            {effect:[3],attack:279,cost:1,target:[0],spec:[],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[5],
+            levels:[
+                {effect:[2],attack:279,cost:[5,-1,-1],target:[0],spec:[],class:11},
+                {effect:[2],attack:279,cost:[5,-1],target:[0],spec:[],class:11},
+                {effect:[3],attack:279,cost:[5,-1],target:[0],spec:[],class:11},
             ],
         },
     },

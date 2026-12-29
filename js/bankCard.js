@@ -12990,6 +12990,14 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12679: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf This Card Costs 0,\nRepeat and\nGain ${effect[1]} Energy`; break
         case 12680: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf This Card Costs 0,\nRepeat and Gain (E)`; break
         case 12681: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nIf This Card Costs 0,\nRepeat and Gain (E) (E)`; break
+        case 12682: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nOdd Energy:\nDraw ${effect[1]} Card${pl(effect[1])}\n${effect[1]!=1?`They Cost`:`It Costs`} 0 Temporarily\nand Become${effect[1]!=1?``:`s`} Polychrome`; break
+        case 12683: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nFor Each (G) Spent:\nDraw ${effect[1]} Card${pl(effect[1])}\n${effect[1]!=1?`They Cost`:`It Costs`} 0 Temporarily\nand Become${effect[1]!=1?``:`s`} Polychrome`; break
+        case 12684: string+=`Apply ${effect[0]} Anti-Control\nGain ${effect[1]} Control`; break
+        case 12685: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nto a Random Enemy\n2 Times\nClaw Up ${effect[1]}`; break
+        case 12686: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nin All Directions\nLose ${effect[1]} Health`; break
+
+        case 12687: string+=`Draw ${effect[0]} Card${pl(effect[0])}\n${effect[0]!=1?`They Cost`:`It Costs`} 0 Temporarily\nGain ${effect[1]} Temporary\nStrength`; break
+        //279
 
         //mark p
         //mark q

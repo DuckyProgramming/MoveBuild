@@ -19648,7 +19648,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.strokeWeight(1)
             layer.rect(0,0,6,8,1)
         break
-        case 533:
+        case 533: case 552:
             layer.fill(150,175,200,fade)
 			layer.triangle(-5,-3,5,-3,0,-6)
 			layer.arc(0,-3,10,16,0,180)
@@ -19657,7 +19657,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             layer.triangle(3,6,5,-3,1,-3)
             layer.ellipse(-8,0,3,3)
         break
-        case 534:
+        case 534: case 553:
             layer.fill(150,175,200,fade)
 			layer.triangle(-5,-3,5,-3,0,-6)
 			layer.arc(0,-3,10,16,0,180)
@@ -19916,7 +19916,7 @@ function displayIntentSymbol(layer,x,y,type,effect,direction,size,fade,info){
             case 478: case 479: case 480: case 481: case 482: case 483: case 484: case 487: case 490: case 493:
             case 496: case 498: case 500: case 502: case 503: case 506: case 511: case 513: case 514: case 516:
             case 517: case 521: case 522: case 523: case 524: case 525: case 526: case 527: case 530: case 531:
-            case 533: case 541: case 547: case 549: case 550: case 551:
+            case 533: case 541: case 547: case 549: case 550: case 551: case 552: case 553:
                 layer.text(`${effect[0]}|${effect[1]}`,0,0)
             break
             case 21:

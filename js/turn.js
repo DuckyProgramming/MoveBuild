@@ -228,7 +228,7 @@ class turn{
                                         [this.userCombatant.tilePosition.x+transformDirection(0,this.userCombatant.goal.anim.direction+60)[0]*2,this.userCombatant.tilePosition.y+transformDirection(0,this.userCombatant.goal.anim.direction+60)[1]*2]
                                     ]
                                 break
-                                case 43: case 46: case 450: case 533: case 534:
+                                case 43: case 46: case 450: case 533: case 534: case 552: case 553:
                                     this.targetIndex=[this.battle.combatantManager.getPlayerCombatantIndex(this.userCombatant.target)]
                                 break
                                 case 49: case 164: case 185: case 406: case 444: case 541:
@@ -2152,11 +2152,20 @@ class turn{
                                 this.userCombatant.statusEffect('Mortal',this.effect[1])
                             break
                             case 533:
-                                this.battle.tileManager.fireArea(0,this.effect[0],this.targetCombatant.tilePosition,this.effect[1])
+                                //this.battle.tileManager.fireArea(0,this.effect[0],this.targetCombatant.tilePosition,this.effect[1])
+                                this.battle.tileManager.fireArea(0,this.effect[1],this.targetCombatant.tilePosition,6)
                             break
                             case 534:
                                 this.userCombatant.statusEffect('Buffer',this.effect[1])
-                                this.battle.tileManager.fireArea(0,this.effect[0],this.targetCombatant.tilePosition,this.effect[2])
+                                //this.battle.tileManager.fireArea(0,this.effect[0],this.targetCombatant.tilePosition,this.effect[2])
+                                this.battle.tileManager.fireArea(0,this.effect[2],this.targetCombatant.tilePosition,6)
+                            break
+                            case 552:
+                                this.battle.tileManager.fireArea(0,this.effect[1],this.targetCombatant.tilePosition,1)
+                            break
+                            case 553:
+                                this.userCombatant.statusEffect('Buffer',this.effect[1])
+                                this.battle.tileManager.fireArea(0,this.effect[2],this.targetCombatant.tilePosition,1)
                             break
 
                         }
