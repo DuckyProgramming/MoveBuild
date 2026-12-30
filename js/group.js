@@ -5713,7 +5713,8 @@ class group{
                     type==7&&this.cards[a].getBasicMultiple(args[0])||
                     type==8&&args[0]==this.cards[a].rarity&&args[1]==this.cards[a].level||
                     type==9&&args[0]==this.cards[a].id||
-                    type==10&&this.cards[a].getBasic(args[0])
+                    type==10&&this.cards[a].getBasic(args[0])||
+                    type==11&&args[0]==this.cards[a].rarity&&args[1]==this.cards[a].color
                 )&&this.removable(a)
             ){
                 if(this.id==0&&type!=9){

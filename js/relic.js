@@ -6312,6 +6312,23 @@ class relic{
                     this.layer.text('3',-8,0)
                     this.layer.text('0',8,0)
                 break
+                case '15 Draw Energy':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-7,4,4,0,0.5,this.fade)
+                    displaySymbol(this.layer,10,0,9,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('15',-7,-2)
+                    this.layer.text('1',10,0)
+                break
+                case '3 Rare Colorless Cards':
+                    displaySymbol(this.layer,-4,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,-4,-5,85,0,0.6,this.fade)
+                    displaySymbol(this.layer,-4,5,57,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('3',12,0)
+                break
 
                 //mark p
             }
@@ -6337,7 +6354,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%5+1}/5`,0,-16)
                     break
-                    case '15 Card Draw':
+                    case '15 Card Draw': case '15 Draw Energy':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%15}/15`,0,-16)

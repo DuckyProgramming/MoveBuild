@@ -14251,6 +14251,20 @@ types.invalid=[
                 {effect:[1],attack:4955,cost:[1,-1],target:[0],spec:[1],class:11},
             ],
         },
+    },{
+        name:'III - The\nEmpress',rarity:-1,list:-8,
+        levels:[
+            {effect:[],attack:8347,cost:3,target:[0],spec:[1],class:11},
+            {effect:[],attack:8347,cost:2,target:[0],spec:[1],class:11},
+            {effect:[],attack:8347,cost:1,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[constants.playerNumber+4],
+            levels:[
+                {effect:[],attack:8347,cost:[-1,-1,-1,-1],target:[0],spec:[1],class:11},
+                {effect:[],attack:8347,cost:[-1,-1,-1],target:[0],spec:[1],class:11},
+                {effect:[],attack:8347,cost:[-1,-1],target:[0],spec:[1],class:11},
+            ],
+        },
     },
 
     //mark er

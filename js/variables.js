@@ -2002,7 +2002,7 @@ types={
         {name:'Beautiful Bracelet',internal:'Quality Editions',id:802,rarity:4,list:0,mtg:0,world:[1,3],description:'When Taken, Make 4 Random Cards\nPolychrome, Negative, Erratic,\nand Golden, Respectively'},
         {name:'NAND Gate',internal:'Energy/Draw Toggle',id:803,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Energy on Even Turns\nDraw 1 More Card on Odd Turns'},
         {name:'Runic Die',internal:'Energy/Loss Chance',id:804,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\n1/6 Chance to Lose 2 Energy Each Turn'},
-        {name:'Perpetual Library',internal:'Any 4 Rare Cards',id:805,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken, Choose and Add 4 Rare\nCards From Any Character to Deck'},
+        {name:'Wasteful Library',internal:'Any 4 Rare Cards',id:805,rarity:-1,list:0,mtg:1,world:[0,3],description:'When Taken, Choose and Add 4 Rare\nCards From Any Character to Deck'},
         {name:'Gathered Gem',internal:'Starting Click For Turn',id:806,rarity:4,list:0,mtg:0,world:[0,3],description:'Click to Take Another Turn\nCan Only be Used Before You Play Cards\n1 Use Per Encounter'},
         {name:'Red Hand',internal:'3 Turn Double Damage Turn',id:807,rarity:4,list:0,mtg:1,world:[0,3],description:'Every 3 Turns,\nDeal Double Damage'},
         {name:'Scream Whistle',internal:'Click to Stun',id:808,rarity:4,list:0,mtg:0,world:[0,3],description:'Click to Apply 1 Stun to Any Enemy\n1 Use Per Encounter'},
@@ -2033,6 +2033,8 @@ types={
         {name:'Barley Barrel',internal:'12 Defense Energy',id:830,rarity:0,list:0,mtg:1,world:[0,3],description:'Every 12 Defenses Played,\nGain 1 Energy'},
         {name:'Barley Barrel',internal:'8 Defense Mana',id:831,rarity:0,list:0,mtg:2,world:[0,3],description:'Every 8 Defenses Played,\nGain (E)'},
         {name:'Gravity Slingshot',internal:'3 Cost 0 Cost Draw',id:832,rarity:2,list:0,mtg:1,world:[0,3],description:'Cards Costing 3 or More\nDraw a 0 Cost Card'},
+        {name:'Drink Collector',internal:'15 Draw Energy',id:833,rarity:-1,list:0,mtg:1,world:[0,3],description:'Every 15 Cards Drawn\nOther Than During the Draw Step,\nGain 1 Energy'},
+        {name:'Perpetual Library',internal:'3 Rare Colorless Cards',id:834,rarity:4,list:0,mtg:1,world:[0,3],description:'When Taken, Choose 3 Rare\nColorless Cards to Add to Deck'},
 
         //mark mtg mark r
     ],item:[

@@ -66277,15 +66277,15 @@ types.card=[
     },{
         name:'III - The\nEmpress',rarity:3,list:constants.playerNumber+4,
         levels:[
-            {effect:[],attack:8347,cost:3,target:[0],spec:[1],class:11},
-            {effect:[],attack:8347,cost:2,target:[0],spec:[1],class:11},
             {effect:[],attack:8347,cost:1,target:[0],spec:[1],class:11},
+            {effect:[],attack:8347,cost:0,target:[0],spec:[1],class:11},
+            {effect:[],attack:8347,cost:0,target:[0],spec:[1,2],class:11},
         ],mtg:{
             rarity:3,list:constants.playerNumber+4,color:[constants.playerNumber+4],
             levels:[
-                {effect:[],attack:8347,cost:[-1,-1,-1,-1],target:[0],spec:[1],class:11},
-                {effect:[],attack:8347,cost:[-1,-1,-1],target:[0],spec:[1],class:11},
                 {effect:[],attack:8347,cost:[-1,-1],target:[0],spec:[1],class:11},
+                {effect:[],attack:8347,cost:[-1],target:[0],spec:[1],class:11},
+                {effect:[],attack:8347,cost:[],target:[0],spec:[1],class:11},
             ],
         },
     },{

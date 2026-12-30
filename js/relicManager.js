@@ -116,7 +116,7 @@ class relicManager{
                 case 649: case 654: case 655: case 656: case 668: case 671: case 677: case 678: case 699: case 700:
                 case 712: case 713: case 714: case 716: case 717: case 718: case 724: case 730: case 734: case 736:
                 case 741: case 742: case 751: case 753: case 757: case 758: case 775: case 777: case 783: case 796:
-                case 806: case 807: case 808: case 810: case 818: case 821: case 825: case 830: case 831:
+                case 806: case 807: case 808: case 810: case 818: case 821: case 825: case 830: case 831: case 833:
                     this.detail.push([])
                     for(let b=0,lb=this.battle.players;b<lb;b++){
                         this.detail[this.detail.length-1].push(0)
@@ -1177,6 +1177,13 @@ class relicManager{
             case 829:
                 this.battle.optionManagers[player].addOption(19)
             break
+            case 834:
+                this.battle.overlayManager.overlays[25][player].active=true
+                this.battle.overlayManager.overlays[25][player].activate([0,[]])
+                for(let a=0,la=3;a<la;a++){
+                    this.battle.overlayManager.overlays[25][player].activate([1,[{type:1,value:[0,2,1]}]])
+                }
+            break
 
             //mark a
         }
@@ -1835,6 +1842,11 @@ class relicManager{
             break
             case 829:
                 this.battle.optionManagers[player].removeOption(19)
+            break
+            case 834:
+                for(let a=0,la=3;a<la;a++){
+                    this.battle.cardManagers[player].deck.removeAbstract(11,[2,0])
+                }
             break
 
             //mark l
@@ -4600,6 +4612,13 @@ class relicManager{
                 if(this.active[481][args[1]+1]>0){
                     //this.battle.combatantManager.randomEnemyEffect(3,[this.active[481][args[1]+1]*args[0],this.getPlayer(args[1]).id])
                     this.battle.combatantManager.randomEnemyEffect(11,[this.active[481][args[1]+1]*args[0],this.getPlayer(args[1]).id,1])
+                }
+                if(this.active[833][args[1]+1]>0){
+                    this.detail[833][args[1]]+=args[0]
+                    if(this.detail[833][args[1]]>=15){
+                        this.detail[833][args[1]]-=15
+                        this.battle.addSpecificEnergy(this.active[833][args[1]],args[1],6)
+                    }
                 }
             break
             case 24://use item [item type,player]
