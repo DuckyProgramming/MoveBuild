@@ -106,6 +106,10 @@ class turn{
             this.remove=true
         }else{
             this.userCombatant=this.battle.combatantManager.combatants[this.user]
+            if(this.userCombatant.getStun()){
+                this.remove=true
+                return
+            }
         }
     }
     set(){

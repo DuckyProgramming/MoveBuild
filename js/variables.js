@@ -9885,9 +9885,9 @@ When they are hit, their armor decreases by 1.`,
         //note the comments correspond to old ascend, not to current diff id
         {name:'Base',desc:'No Changes'},//0
         {name:'More Elites',desc:'Elites are More Likely to Spawn'},//1
-        {name:'Enemy Power',desc:'Enemies Deal More Damage'},//2-4
+        {name:'Unfriendly',desc:'Random Allies Give Less Benefit'},//new
         {name:'Boss Heal',desc:'Heal Less After Boss Battles'},//5
-        {name:'Start Injured',desc:'Lose 25% of Health at Start'},//6
+        {name:'Enemy Power',desc:'Enemies Deal More Damage'},//2-4
         {name:'Enemy HP',desc:'Enemies Have More Health and Gain More Block'},//7-9
         {name:'Start Cursed',desc:'Start With Pride'},//new
         {name:'Shortage',desc:'The Shop Offers Less Options'},//new
@@ -9904,13 +9904,14 @@ When they are hit, their armor decreases by 1.`,
         {name:'Mimic',desc:'A Random Stash is an Elite'},//23
         {name:'Start More Cursed',desc:'Start With Ignominy'},//25
         {name:'Appraisal',desc:'Dropped Relics and Items are Less Likely to be Rare'},//26
-        {name:'Enemy Scaling',desc:'Enemies Scale Their Damage'},//27-29
+        {name:'Enemy Scaling',desc:'Enemies Scale Their Attacks'},//27-29
         {name:'Price Gouging',desc:'A Card in the Shop Costs Randomly More'},//new
-        {name:'Unfriendly',desc:'Random Allies Give Less Benefit'},//new
         {name:'Unfair',desc:'All Enemies Have Their Unique Strengths Enhanced'},//31
-        {name:'Brutal',desc:'Every Enemy is Buffed Heavily'},//32
+        {name:'Brutal',desc:'Enemies Deal Even More Damage'},//32
+        {name:'Rigid',desc:'Enemies Have Even More Health and Gain Even More Block'},//32
         {name:'Terminal',desc:'Face The True Final Boss'},//new
 
+        //{name:'Start Injured',desc:'Lose 25% of Health at Start'},//6
         //{name:'Expensive Shops',desc:'Shop Items Cost 10% More'},//16
         //{name:'Less Items',desc:'Lose 1 Item Slot'},//11
         //{name:'Poor Bosses',desc:'Bosses Do Not Drop Currency'},//13
