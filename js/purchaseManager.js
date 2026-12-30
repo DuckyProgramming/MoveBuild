@@ -24,13 +24,18 @@ class purchaseManager{
         switch(type){
             case 0:
                 //return variants.business?[[80,100],[180,225],[480,600]]:[[80,100],[120,150],[300,375]]
-                return variants.business?[[80,100],[160,200],[480,600]]:[[80,100],[120,150],[300,375]]
+                //return variants.business?[[80,100],[160,200],[480,600]]:[[80,100],[120,150],[300,375]]
+                return variants.business?[[60,75],[120,150],[480,600]]:[[60,75],[100,125],[300,375]]
+                //card
             case 1:
                 return variants.business?[[100,125],[240,360],[600,750]]:[[100,125],[160,200],[400,500]]
+                //colorless card
             case 2:
                 return variants.business?[[96,120],[216,270],[360,450],[168,210]]:[[96,120],[144,180],[240,300],[120,150]]
+                //standard relic
             case 3:
                 return variants.business?[[96,120],[216,270],[360,450],[168,210]]:[[96,120],[144,180],[240,300],[120,150]]
+                //antiquarian relic (identical to the above)
             case 4:
                 //return [100,160,200,80]
                 return [100,160,120,80]

@@ -24829,7 +24829,7 @@ class attack{
                     break
                     case 11527:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
-                        this.userCombatant.statusEffect('No Block',this.effect[1])
+                        this.userCombatant.statusEffect('Cannot Add Block',this.effect[1])
                     break
                     case 11530:
                         this.userCombatant.statusEffect('Armor',this.effect[0])

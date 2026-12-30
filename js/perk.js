@@ -812,6 +812,29 @@ class perk{
                 this.layer.textSize(16)
                 this.layer.text('Curse\nTransform 2',0,60-this.player*120)
             break
+            case 37:
+                this.layer.stroke(...color,this.fade)
+                this.layer.strokeWeight(3)
+                this.layer.noFill()
+                this.layer.push()
+                this.layer.scale(0.6)
+                this.layer.translate(36,24)
+                this.layer.rect(0,0,60,80,5)
+                this.layer.strokeWeight(2)
+                this.layer.line(-15,-9,0,-18)
+                this.layer.line(15,-9,0,-18)
+			    this.layer.arc(0,-9,30,48,0,180)
+                this.layer.strokeWeight(3)
+                this.layer.translate(-72,-48)
+                this.layer.rect(0,0,60,80,5)
+                this.layer.strokeWeight(2)
+                regStar(this.layer,0,0,8,18,18,10.8,10.8,0)
+                this.layer.pop()
+                this.layer.noStroke()
+                this.layer.fill(...color,this.fade*max(this.anim.complete,this.anim.description))
+                this.layer.textSize(16)
+                this.layer.text('Upgrade Basics',0,60-this.player*120)
+            break
             //mark
         }
         this.layer.pop()

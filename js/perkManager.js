@@ -12,7 +12,7 @@ class perkManager{
     assemble(){
         this.getPosKey()
         this.set=[]
-        let possible=[0,1,2,17,18,29]
+        let possible=[0,1,2,17,18,29,37]
         if(this.player==1){
             possible.splice(possible.indexOf(this.battle.perkManagers[0].set[0]),1)
         }
@@ -22,8 +22,8 @@ class perkManager{
         200 Currency
         Relic
         Weak Elite
-        Pick Boss
         Capsule
+        Upgrade Basics
         */
         possible=[4,6,7,12,19,30]
         if(this.player==1){
@@ -289,6 +289,11 @@ class perkManager{
                 this.battle.overlayManager.overlays[119][this.player].active=true
                 this.battle.overlayManager.overlays[119][this.player].activate([])
                 this.battle.overlayManager.overlays[119][this.player].args[1]=2
+            break
+            case 37:
+                this.complete=true
+                this.battle.cardManagers[this.player].deck.basicEffect(2,1)
+                this.battle.cardManagers[this.player].deck.basicEffect(2,2)
             break
         }
     }
