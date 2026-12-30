@@ -5227,7 +5227,7 @@ class relic{
                 case 'Exhaust Damage Random':
                     displaySymbol(this.layer,-8,0,8,0,0.7,this.fade)
                     displaySymbol(this.layer,-8,0,16,0,0.7,this.fade)
-                    displaySymbol(this.layer,10,0,27,0,1,this.fade)
+                    displaySymbol(this.layer,10,0,18,0,0.7,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('1',10,0)
@@ -5235,7 +5235,7 @@ class relic{
                 case 'Exhaust Block':
                     displaySymbol(this.layer,-8,0,8,0,0.7,this.fade)
                     displaySymbol(this.layer,-8,0,16,0,0.7,this.fade)
-                    displaySymbol(this.layer,10,0,18,0,0.7,this.fade)
+                    displaySymbol(this.layer,10,0,27,0,1,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('1',10,0)
@@ -6512,6 +6512,30 @@ class relic{
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(10)
                     this.layer.text('3',9,0)
+                break
+                case 'Energy Gain Block':
+                    displaySymbol(this.layer,-9,0,9,0,1,this.fade)
+                    displaySymbol(this.layer,-9,0,17,0,0.4,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',9,0)
+                break
+                case 'Mana Gain Block':
+                    displayMtgManaSymbol(this.layer,-9,0,-1,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,-9,0,17,0,0.4,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',9,0)
+                break
+                case 'Draw Block':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,4,0,0.5,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',9,0)
                 break
 
                 //mark p

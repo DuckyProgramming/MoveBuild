@@ -13011,7 +13011,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12689: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\nRedraw Your Hand`; break
         case 12690: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nDeals ${effect[1]} Times\nMore to Bosses\nMay Target Any Tile\nWithin Range ${target[1]}-${target[2]}`; break
         case 12691: string+=`Gain ${effect[0]!=1?effect[0]:``}X Temporary\nStrength Where\nX = Number of\nExhausted Cards`; break
-        case 12692: string+=`Gain ${effect[0]!=1?effect[0]:``}X${effect[1]!=0?`+${effect[1]}`:``}s Temporary\nStrength Where\nX = Number of\nExhausted Cards`; break
+        case 12692: string+=`Gain ${effect[0]!=1?effect[0]:``}X${effect[1]!=0?`+${effect[1]}`:``} Temporary\nStrength Where\nX = Number of\nExhausted Cards`; break
         case 12693: string+=`Upgrade a Card\nPermanently\nEnd Your Turn`; break
         case 12694: string+=`Apply ${effect[0]} Vulnerable\nto All Enemies\nLose ${effect[1]} Health`; break
         case 12695: string+=`Deal ${this.calculateEffect(effect[0],0)} Damage\n2 Times\nGain ${effect[1]} Vigor\nNext Turn`; break

@@ -1913,8 +1913,8 @@ types={
 
         {name:'Edgar Win Button',internal:'25 Damage Strength',id:720,rarity:-1,list:0,mtg:0,world:[0,3],description:'Gain 1 Strength When You\nDeal 25 or More Damage'},
         {name:'Fava Bean',internal:'Rare Relic Shop',id:721,rarity:3,list:0,mtg:0,world:[0,2],description:'The Shop Sells Rarer Relics'},
-        {name:'Tri-Bagel',internal:'Heal Block',id:722,rarity:0,list:0,mtg:0,world:[0,3],description:'When You Heal in Combat,\nGain 3 Block Per Health Healed'},
-        {name:'Conch',internal:'First Turn Difficulty',id:723,rarity:0,list:0,mtg:0,world:[0,3],description:'Gain 1 Energy and Draw 2 More Cards\nAt the Start of Elite and Boss Combats'},
+        {name:'Tri-Bagel',internal:'Heal Block',id:722,rarity:-1,list:0,mtg:0,world:[0,3],description:'When You Heal in Combat,\nGain 3 Block Per Health Healed'},
+        {name:'Conch',internal:'First Turn Difficulty',id:723,rarity:1,list:0,mtg:0,world:[0,3],description:'Gain 1 Energy and Draw 2 More Cards\nAt the Start of Elite and Boss Combats'},
         {name:'Fishing Rod',internal:'6 Combat Upgrade',id:724,rarity:2,list:0,mtg:0,world:[0,2],description:'Every 6 Combats Completed,\nUpgrade a Card'},
         {name:'Ancient Tears',internal:'Extra Energy Refund',id:725,rarity:4,list:0,mtg:1,world:[0,3],description:'If You End Your Turn With Extra Energy,\nGain 2 Energy Next Turn'},
         {name:'Suitcase',internal:'1500 Currency',id:726,rarity:-1,list:0,mtg:0,world:[0,2],description:'When Taken,\nGain 1500 Currency'},
@@ -2044,8 +2044,8 @@ types={
         {name:'Ladle',internal:'3 Skill Draw',id:839,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Skills Played,\nDraw 1 Card'},
 
         {name:'Century Gate',internal:'More Boss Stashes',id:840,rarity:2,list:0,mtg:0,world:[0,2],description:'Bosses Offer 2 More Relics'},
-        {name:'Smooth Rock',internal:'3 Turn Block',id:841,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 6 Block'},
-        {name:'Half Cent',internal:'3 Turn Vigor',id:842,rarity:1,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 6 Vigor'},
+        {name:'Smooth Rock',internal:'3 Turn Block',id:841,rarity:0,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 6 Block'},
+        {name:'Half Cent',internal:'3 Turn Vigor',id:842,rarity:0,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 6 Vigor'},
         {name:'Card Coupon',internal:'Free Shop Card',id:843,rarity:1,list:0,mtg:0,world:[0,2],description:'Each Shop, A Random\nCard Will be Free'},
         {name:'Golden Compass',internal:'Infinite Free Move',id:844,rarity:4,list:0,mtg:1,world:[0,3],description:'You Can Ignore Paths on the Map'},
         {name:'Septic Tank',internal:'3 Turn Temporary Dexterity',id:845,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nGain 3 Temporary Dexterity'},
@@ -2059,6 +2059,9 @@ types={
         {name:'Perpetual Library',internal:'Rainbow Mana/Rare Character Card',id:852,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (E) to Base Mana,\nWhen Taken, Choose a Rare Card\nFrom Any Character to Add to Deck',manaColor:6},
         {name:'Beautiful Bracelet',internal:'Random Mana/Base Editions',id:853,rarity:4,list:0,mtg:2,world:[0,2],description:'Gain a Random Mana Each Turn,\nWhen Taken, Make 4 Random Cards\nShiny, Foil, Holographic,\nand Wavy, Respectively',manaColor:7},
         {name:'Weather Sash',internal:'White Mana/Damage Reduction',id:854,rarity:4,list:0,mtg:2,world:[0,3],description:'Add (W) to Base Mana,\nReduce All Damage You Take by 3',manaColor:1},
+        {name:'Tri-Bagel',internal:'Energy Gain Block',id:855,rarity:1,list:0,mtg:1,world:[0,3],description:'When You Gain Energy,\nAdd 3 Block Per Energy Gained'},
+        {name:'Tri-Bagel',internal:'Mana Gain Block',id:856,rarity:1,list:0,mtg:2,world:[0,3],description:'When You Gain Mana,\nAdd 2 Block Per Mana Gained'},
+        {name:'Ice Flake',internal:'Draw Block',id:857,rarity:-1,list:0,mtg:0,world:[0,3],description:'When You Draw a Card\nOther Than During the Draw Step,\nAdd 1 Block'},
 
         //mark mtg mark r
     ],item:[

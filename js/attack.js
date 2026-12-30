@@ -2376,7 +2376,7 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0]+this.effect[1]*(this.battle.counter.enemy-this.battle.counter.killed),this.user)
                     break
                     case 3249:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.addBlock(this.effect[0])
                         }else{
                             this.targetCombatant.takeDamage(this.effect[1],this.user)
@@ -2530,7 +2530,7 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0]*(this.battle.tileManager.getAreaAll(this.targetCombatant.tilePosition,1,1).length<6?3:1),this.user)
                     break
                     case 5038:
-                        this.targetCombatant.takeDamage(this.effect[0]*(this.userCombatant.getIntentClass()==1?2:1),this.user)
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.getIntentClass()==1?2:1),this.user)
                     break
                     case 5046:
                         if(!this.targetCombatant.spec.includes(7)){
@@ -2571,7 +2571,7 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0]*(this.userManager.exhaust.randomEffect(68,[this.userManager.hand.cards,69])?2:1),this.user)
                     break
                     case 5641:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.takeDamage(this.effect[0],this.user)
                             this.userCombatant.addBlock(this.effect[1])
                         }else{
@@ -2594,7 +2594,7 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0]*this.userManager.hand.costNumber(),this.user)
                     break
                     case 6124:
-                        this.targetCombatant.takeDamage(this.effect[0]*(this.userCombatant.getIntentClass()==1?0.5:1),this.user)
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.getIntentClass()==1?0.5:1),this.user)
                     break
                     case 6132: case 6133:
                         this.targetCombatant.takeDamage(this.amplify?this.effect[0]-this.effect[1]:this.effect[0],this.user)
@@ -2878,7 +2878,7 @@ class attack{
                         this.targetCombatant.takeDamage(this.handSize,this.user)
                     break
                     case 8874:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.takeDamage(this.effect[0],this.user)
                         }
                     break
@@ -2921,7 +2921,7 @@ class attack{
                         this.targetCombatant.takeDamage(this.effect[0]*((abs(this.direction-this.targetCombatant.goal.anim.direction)<30||abs(this.direction-this.targetCombatant.goal.anim.direction-360)<30||abs(this.direction-this.targetCombatant.goal.anim.direction+360)<30)?2:1),this.user)
                     break
                     case 9418:
-                        this.targetCombatant.takeDamage(this.effect[0]*(this.userCombatant.getIntentClass()==2?0.5:1),this.user)
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.getIntentClass()==2?0.5:1),this.user)
                     break
                     case 9443:
                         this.targetCombatant.takeDamage(this.effect[0]*this.energy,this.user,this.energy>this.battle.getEnergyBase(this.player)?2:9)
@@ -3537,22 +3537,22 @@ class attack{
                         this.userCombatant.enterStance(0)
                     break
                     case 730:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.enterStance(1)
                         }
                     break
                     case 731:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.enterStance(2)
                         }
                     break
                     case 732:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.enterStance(3)
                         }
                     break
                     case 733:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.enterStance(4)
                         }
                     break
@@ -4004,7 +4004,7 @@ class attack{
                         this.userManager.draw(this.effect[2])
                     break
                     case 1569:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.statusEffect('Stun',this.effect[1])
                             this.battle.updateTargetting()
                         }
@@ -4652,7 +4652,7 @@ class attack{
                         }
                     break
                     case 2584:
-                        if(this.userCombatant.getIntentClass()!=1&&this.userCombatant.getIntentClass()!=5){
+                        if(this.targetCombatant.getIntentClass()!=1&&this.targetCombatant.getIntentClass()!=5){
                             this.userCombatant.statusEffect('Control',this.effect[1])
                         }
                     break
@@ -6481,7 +6481,7 @@ class attack{
                         this.battle.overlayManager.overlays[19][this.player].activate()
                     break
                     case 6041:
-                        if(this.userCombatant.getIntentClass()==1){
+                        if(this.targetCombatant.getIntentClass()==1){
                             this.targetCombatant.statusEffect('Vulnerable',this.effect[1])
                         }
                     break
@@ -6574,7 +6574,7 @@ class attack{
                         this.targetCombatant.setIntentClassMultiple([1,5])
                     break
                     case 6195:
-                        if(this.userCombatant.getIntentClass()==1){
+                        if(this.targetCombatant.getIntentClass()==1){
                             this.targetCombatant.statusEffect('Weak',this.effect[1])
                         }
                     break
@@ -6937,7 +6937,7 @@ class attack{
                         this.targetCombatant.statusEffect('Burn',this.effect[2])
                     break
                     case 6829:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.takeDamage(this.targetCombatant.getStatus('Bleed')*this.effect[1],-1)
                         }
                     break
@@ -7210,7 +7210,7 @@ class attack{
                         }
                     break
                     case 7368:
-                        if(this.userCombatant.getIntentClass()!=1&&this.userCombatant.getIntentClass()!=5){
+                        if(this.targetCombatant.getIntentClass()!=1&&this.targetCombatant.getIntentClass()!=5){
                             this.targetCombatant.statusEffect('Poison',this.effect[1])
                         }
                     break
@@ -9040,7 +9040,7 @@ class attack{
                         this.userCombatant.statusEffect('Cycle Movement',1)
                     break
                     case 11201:
-                        if(this.userCombatant.getIntentClass()==2){
+                        if(this.targetCombatant.getIntentClass()==2){
                             this.targetCombatant.statusEffect('Lock On',this.effect[1])
                         }
                     break
@@ -10227,7 +10227,7 @@ class attack{
                         this.userCombatant.addBlock(this.effect[0]*(this.userManager.deck.cards.length>=50?2:1))
                     break
                     case 7634:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.addBlock(this.effect[0])
                         }else{
                             this.userManager.draw(this.effect[1])
@@ -14153,7 +14153,7 @@ class attack{
                         this.userCombatant.statusEffect('(N) Next Turn',1)
                     break
                     case 10899:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.statusEffect('Retain Block',this.effect[1])
                         }
                     break
@@ -22208,7 +22208,7 @@ class attack{
                     break
                     case 8091:
                         this.userCombatant.statusEffect('Vigor',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userManager.draw(this.effect[1])
                         }
                     break
@@ -23129,7 +23129,7 @@ class attack{
                     break
                     case 9322:
                         this.userCombatant.statusEffect('Strength',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userManager.draw(this.effect[1])
                         }
                     break
@@ -24855,7 +24855,7 @@ class attack{
                     break
                     case 11586:
                         this.userCombatant.statusEffect('Dodge',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.statusEffect('Bleed',this.effect[1])
                         }
                     break
@@ -25722,7 +25722,7 @@ class attack{
                         this.userCombatant.statusEffect('Dexterity Per Turn',-this.effect[1])
                     break
                     case 305:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.statusEffect('Strength',this.effect[0])
                         }
                     break
@@ -26676,7 +26676,7 @@ class attack{
                         this.userManager.drawAbstract(this.effect[0],10,0,[5])
                     break
                     case 2410:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.statusEffect('Buffer',this.effect[0])
                         }
                     break
@@ -26836,7 +26836,7 @@ class attack{
                     break
                     case 2719:
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.statusEffect('Weak',this.effect[1])
                         }
                     break
@@ -28531,7 +28531,7 @@ class attack{
                     break
                     case 6153:
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.statusEffect('Weak',this.effect[1])
                         }
                     break
@@ -30199,7 +30199,7 @@ class attack{
                         this.userManager.hand.compactRetain(this.effect[0])
                     break
                     case 8382:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userCombatant.statusEffect('Dexterity',this.effect[0])
                         }
                     break
@@ -30665,13 +30665,13 @@ class attack{
                     break
                     case 9105:
                         this.targetCombatant.statusEffect('Weak',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.statusEffect('Vulnerable',this.effect[1])
                         }
                     break
                     case 9106:
                         this.userCombatant.heal(this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.statusEffect('Weak',this.effect[1])
                             this.targetCombatant.statusEffect('Vulnerable',this.effect[2])
                         }
@@ -32197,7 +32197,7 @@ class attack{
                         this.userCombatant.statusEffect('Cycle Skill',1)
                     break
                     case 11550:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.statusEffect('Vulnerable',this.effect[0])
                         }
                     break
@@ -35164,7 +35164,7 @@ class attack{
                     break
                     case 6317:
                         this.targetCombatant.statusEffect('Vulnerable',this.effect[0])
-                        if(this.userCombatant.getIntentClass()==1){
+                        if(this.targetCombatant.getIntentClass()==1){
                             this.userManager.draw(this.effect[1])
                         }
                     break
@@ -35347,7 +35347,7 @@ class attack{
                 switch(this.type){
                     case 38: case 1255: case 1348: case 10202:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[1])
                         }
                     break
@@ -35369,7 +35369,7 @@ class attack{
                     break
                     case 104:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()==4&&isInt(this.targetCombatant.attack[this.targetCombatant.intent].effect[0])){
+                        if(this.targetCombatant.getIntentClass()==4&&isInt(this.targetCombatant.attack[this.targetCombatant.intent].effect[0])){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[1])
                         }
                     break
@@ -35432,7 +35432,7 @@ class attack{
                     break
                     case 326:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             for(let a=0,la=this.effect[1];a<la;a++){
                                 this.userManager.hand.add(findName('Shiv',types.card),0,0)
                             }
@@ -35462,7 +35462,7 @@ class attack{
                     break
                     case 433:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()==2){
+                        if(this.targetCombatant.getIntentClass()==2){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[1])
                         }
                     break
@@ -35903,7 +35903,7 @@ class attack{
                         }
                     break
                     case 1244:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[0])
                         }
                     break
@@ -35923,7 +35923,7 @@ class attack{
                         }
                     break
                     case 1256:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[0])
                         }
                         for(let a=0,la=this.effect[2];a<la;a++){
@@ -36292,7 +36292,7 @@ class attack{
                         this.battle.updateTargetting()
                     break
                     case 1545:
-                        if(this.userCombatant.getIntentClass()!=1&&this.userCombatant.getIntentClass()!=2){
+                        if(this.targetCombatant.getIntentClass()!=1&&this.targetCombatant.getIntentClass()!=2){
                             this.targetCombatant.statusEffect('Stun',this.effect[0])
                             this.battle.updateTargetting()
                         }
@@ -36532,7 +36532,7 @@ class attack{
                     case 1879:
                         this.targetCombatant.statusEffect('Silence',this.effect[0])
                         this.userManager.draw(this.effect[1])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.takeDamage(this.effect[2],this.user)
                         }
                     break
@@ -36892,7 +36892,7 @@ class attack{
                     break
                     case 2794:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userManager.draw(this.effect[1])
                         }
                     break
@@ -37696,7 +37696,7 @@ class attack{
                     break
                     case 5197:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()!=1&&this.userCombatant.getIntentClass()!=5){
+                        if(this.targetCombatant.getIntentClass()!=1&&this.targetCombatant.getIntentClass()!=5){
                             this.userManager.draw(this.effect[1])
                         }
                     break
@@ -37854,7 +37854,7 @@ class attack{
                     case 6278:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.targetCombatant.statusEffect('Freeze',this.effect[1])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[2])
                         }
                     break
@@ -37989,7 +37989,7 @@ class attack{
                     case 6819:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
                         this.targetCombatant.statusEffect('Bleed',this.effect[1])
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[2])
                         }
                     break
@@ -38129,7 +38129,7 @@ class attack{
                     break
                     case 7550:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()!=1&&this.userCombatant.getIntentClass()!=5){
+                        if(this.targetCombatant.getIntentClass()!=1&&this.targetCombatant.getIntentClass()!=5){
                             this.userManager.randomEffect(2,0,[])
                         }
                     break
@@ -38439,7 +38439,7 @@ class attack{
                     break
                     case 8794:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[],[[1,this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5?2:1]]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[],[[1,this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5?2:1]]])
                     break
                     case 8801:
                         if(this.energy>this.battle.getEnergyBase(this.player)){
@@ -38541,7 +38541,7 @@ class attack{
                     break
                     case 9040:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[],[[1,this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5?1:2]]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,3],57,[],[[1,this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5?1:2]]])
                     break
                     case 9089:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
@@ -39367,7 +39367,7 @@ class attack{
                     break
                     case 11233:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()!=1&&this.userCombatant.getIntentClass()!=2&&this.userCombatant.getIntentClass()!=5){
+                        if(this.targetCombatant.getIntentClass()!=1&&this.targetCombatant.getIntentClass()!=2&&this.targetCombatant.getIntentClass()!=5){
                             this.targetCombatant.statusEffect('Stun',this.effect[1])
                         }
                     break
@@ -43220,14 +43220,14 @@ class attack{
                         this.userCombatant.prime(this.effect[1])
                     break
                     case 10179:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userManager.draw(this.effect[0])
                         }else{
                             this.userCombatant.addBlock(this.effect[1])
                         }
                     break
                     case 10180:
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.userManager.draw(this.effect[0])
                         }else{
                             this.battle.overlayManager.overlays[58][this.player].active=true
@@ -46716,7 +46716,7 @@ class attack{
                     break
                     case 6196:
                         this.targetCombatant.takeDamage(this.effect[0],this.user)
-                        if(this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5){
+                        if(this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5){
                             this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[1])
                         }
                     break
@@ -48985,7 +48985,7 @@ class attack{
                         }
                     break
                     case 12240:
-                        this.targetCombatant.takeDamage(this.effect[0]*(this.userCombatant.getIntentClass()==1?2:1),this.user)
+                        this.targetCombatant.takeDamage(this.effect[0]*(this.targetCombatant.getIntentClass()==1?2:1),this.user)
                         this.targetCombatant.setIntentClassMultiple([1,5])
                     break
                     case 12256:
@@ -50655,7 +50655,7 @@ class attack{
                                 this.userCombatant.statusEffect('Strength',this.effect[1])
                             break
                             case 1257:
-                                if((this.userCombatant.getIntentClass()==1||this.userCombatant.getIntentClass()==5)){
+                                if((this.targetCombatant.getIntentClass()==1||this.targetCombatant.getIntentClass()==5)){
                                     this.targetCombatant.attack[this.targetCombatant.intent].effect[0]=max(0,this.targetCombatant.attack[this.targetCombatant.intent].effect[0]-this.effect[1])
                                 }
                             break

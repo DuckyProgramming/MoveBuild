@@ -1,3 +1,1 @@
 CS 178 [ENDSIEG ULTIMATE]
-
-histogram 19 - the square (all card lists in a 100 x 100 square)

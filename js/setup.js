@@ -16,7 +16,7 @@ function setup(){
             /*stage.scene='tier'
             current.overlayManager=new overlayManager(current.layer,current,1)*/
 
-        current.menu.combatant=[15]
+        current.menu.combatant=[26]
         current.menu.deck=[0]
 
             //variants.mtg=true
@@ -96,11 +96,11 @@ function setup(){
                 current.modManager.addMod(285+a)
             }*/
 
-            /*for(let a=0,la=1;a<la;a++){
+            for(let a=0,la=2;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(854+a,0)
+                quickRelic(856+a,0)
                 //quickRelic(types.relic.length-la+a,0)
-            }*/
+            }
             //current.overlayManager.closeAll()
 
             //current.itemManager.addItemSlots(5,0)
