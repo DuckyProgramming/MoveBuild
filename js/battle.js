@@ -3546,6 +3546,27 @@ class battle{
                 let names3=['Colorless','Status','Curse','Partner','Arcana','Spectral','Subcard','Event','Reserve','Developer','Disband','Basic','Pack','Misc']
                 let q=(num)=>{return num==constants.playerNumber+10?100:num}
                 let seriesTotal=13
+                /*
+                0 - Card Listing by Series (Legacy)
+                1 - Card Listing by Class (Legacy)
+                2 - Attack Damage Over Series (1 Cost)
+                3 - Defense Block Over Series (1 Cost)
+                4 - Card Listing by Series
+                5 - Card Listing by Series (Ignoring Disband)
+                6 - Card Listing by Series (Only Character)
+                7 - Card Listing by Series (Ignoring Disband and Character)
+                8 - Card Listing by Series (Smooth)
+                9 - Card Listing by Series (Smooth, Ignoring Disband)
+                10 - Card Listing by Series (Smooth, Only Character)
+                11 - Card Listing by Class
+                12 - Card Listing by Class (Scaled)
+                13 - Attack Damage Over Series
+                14 - Defense Block Over Series
+                15 - Characters by MTG Color Wheel
+                16 - Characters by Max HP
+                17 - Characters by Attack Damage (1 Cost)
+                18 - Characters by Defense Block (1 Cost)
+                */
                 switch(graphics.test){
                     case 0: case 1:
                         this.layer.noStroke()
@@ -3858,19 +3879,32 @@ class battle{
                             let overProp=(graphics.test==11?1/la:total[a]/overTotal)*(this.layer.width-margin*2)
                             let pos=margin
                             let x=overPos+overProp*0.5
-                            if(graphics.test==4){
-                                this.layer.push()
-                                this.layer.translate(x,this.layer.height-45)
-                                this.layer.rotate(-90)
-                                this.layer.textAlign(RIGHT,CENTER)
-                                this.layer.fill(0)
-                                this.layer.textSize(10)
-                                this.layer.text(`${a*1000}s`,0,0)
-                                this.layer.pop()
-                            }else if(graphics.test==11){
-                                this.layer.fill(0)
-                                this.layer.textSize(10)
-                                this.layer.text([`None`,`Attack`,`Defense`,`Movement`,`Power`,`Status`,`Curse`,`Blueprint`,`Condition`,`Ally`,`Classless`,`Skill`,`Wish`,`Quest`,`Grand Quest`][a],x,this.layer.height-30)
+                            switch(graphics.test){
+                                case 4: case 5: case 6: case 7:
+                                    this.layer.push()
+                                    this.layer.translate(x,this.layer.height-45)
+                                    this.layer.rotate(-90)
+                                    this.layer.textAlign(RIGHT,CENTER)
+                                    this.layer.fill(0)
+                                    this.layer.textSize(10)
+                                    this.layer.text(`${a*1000}s`,0,0)
+                                    this.layer.pop()
+                                break
+                                case 11:
+                                    this.layer.fill(0)
+                                    this.layer.textSize(10)
+                                    this.layer.text([`None`,`Attack`,`Defense`,`Movement`,`Power`,`Status`,`Curse`,`Blueprint`,`Condition`,`Ally`,`Classless`,`Skill`,`Wish`,`Quest`,`Grand Quest`][a],x,this.layer.height-30)
+                                break
+                                case 12:
+                                    this.layer.push()
+                                    this.layer.translate(x,this.layer.height-45)
+                                    this.layer.rotate(-90)
+                                    this.layer.textAlign(RIGHT,CENTER)
+                                    this.layer.fill(0)
+                                    this.layer.textSize(min(overProp,8))
+                                    this.layer.text([`None`,`Attack`,`Defense`,`Movement`,`Power`,`Status`,`Curse`,`Blueprint`,`Condition`,`Ally`,`Classless`,`Skill`,`Wish`,`Quest`,`Grand Quest`][a],0,0)
+                                    this.layer.pop()
+                                break
                             }
                             for(let b=0,lb=set[a].length;b<lb;b++){
                                 let prop=set[a][b].num/total[a]*(this.layer.height-margin*2)
@@ -4002,16 +4036,22 @@ class battle{
                             displayPlayerSymbol(this.layer,x,y,a>constants.playerNumber?a:a==constants.playerNumber?0:a+1,0,0.5,1)
                         }
                     break
-                    case 16: case 17:
+                    case 16: case 17: case 18:
                         let stat=graphics.test==16?range(1,constants.playerNumber+1).map(a=>types.combatant[a].life):[]
                         switch(graphics.test){
-                            case 17:
+                            case 17: case 18:
                                 let total=range(0,constants.playerNumber).map(a=>0)
                                 let count=range(0,constants.playerNumber).map(a=>0)
                                 types.card.forEach(card=>{
-                                    if(!card.levels[0].spec.includes(12)&&card.levels[0].class==1&&card.list>0&&card.list<=constants.playerNumber&&card.levels[0].effect>0){
+                                    if(
+                                        !card.levels[0].spec.includes(12)&&
+                                        card.levels[0].class==graphics.test-16&&
+                                        card.list>0&&card.list<=constants.playerNumber&&
+                                        card.levels[0].effect.length>0&&
+                                        card.levels[0].cost>0
+                                    ){
                                         total[card.list-1]++
-                                        count[card.list-1]+=card.levels[0].effect[0]
+                                        count[card.list-1]+=card.levels[0].effect[0]/card.levels[0].cost
                                     }
                                 })
                                 stat=range(0,constants.playerNumber).map(a=>count[a]/total[a])
@@ -4019,12 +4059,20 @@ class battle{
                         }
                         //range(1,constants.playerNumber+1).map(a=>int(types.combatant[a].age=='Unknown'?0:types.combatant[a].age))
                         let max16=stat.reduce((a,c)=>max(a,c),0)
-                        data=[[],[],[],[]]
+                        data=[[],[],[],[],[]]
                         /*let mean=[]
                         let varX=[]
                         let varY=[]
                         let cov=[]
-                        let corr=[]*/
+                        let corr=[]
+                        this does nothing*/
+                        /*this.layer.stroke(100)
+                        this.layer.strokeWeight(1)
+                        for(let a=0,la=constants.playerNumber;a<la;a++){
+                            this.layer.line(margin,this.layer.height-margin-(this.layer.height-margin*2)*stat[a]/max16,this.layer.width-margin,this.layer.height-margin-(this.layer.height-margin*2)*stat[a]/max16)
+                        }
+                        this.layer.noStroke()
+                        this shows lines for each hp value*/
                         for(let a=0,la=constants.playerNumber;a<la;a++){
                             let x=margin+(this.layer.width-margin*2)*(a+0.5)/la
                             let y=this.layer.height-margin-(this.layer.height-margin*2)*stat[a]/max16
@@ -4046,6 +4094,7 @@ class battle{
                                     this.layer.fill(255)
                                 break
                             }
+                            data[4].push({x:x,y:y})
                             this.layer.ellipse(x,y,30)
                             displayPlayerSymbol(this.layer,x,y,a+1,0,0.5,1)
                         }
@@ -4059,15 +4108,15 @@ class battle{
                         this.layer.textAlign(RIGHT,CENTER)
                         this.layer.strokeWeight(3)
                         this.layer.textSize(10)
-                        for(let a=0,la=4;a<la;a++){
+                        for(let a=0,la=5;a<la;a++){
                             let denom=data[a].length*data[a].reduce((a,b)=>a+b.x**2,0)-data[a].reduce((a,b)=>a+b.x,0)**2
                             let lineA=(data[a].reduce((a,b)=>a+b.y,0)*data[a].reduce((a,b)=>a+b.x**2,0)-data[a].reduce((a,b)=>a+b.x,0)*data[a].reduce((a,b)=>a+b.x*b.y,0))/denom
                             let lineB=(data[a].length*data[a].reduce((a,b)=>a+b.x*b.y,0)-data[a].reduce((a,b)=>a+b.x,0)*data[a].reduce((a,b)=>a+b.y,0))/denom
-                            this.layer.stroke(...[[0,0,200],[255,100,200],[255,225,0],[255,255,255]][a])
+                            this.layer.stroke(...[[0,0,200],[255,100,200],[255,225,0],[255,255,255],[0,0,0]][a])
                             this.layer.line(margin,lineA+lineB*margin,this.layer.width-margin,lineA+lineB*(this.layer.width-margin))
-                            this.layer.fill(...[[0,0,200],[255,100,200],[255,225,0],[255,255,255]][a])
+                            this.layer.fill(...[[0,0,200],[255,100,200],[255,225,0],[255,255,255],[0,0,0]][a])
                             this.layer.noStroke()
-                            this.layer.text(['Men','Women','Ducks','Other'][a],margin-8,lineA+lineB*margin)
+                            this.layer.text(['Men','Women','Ducks','Other','All'][a],margin-8,lineA+lineB*margin)
                             /*this.layer.line(
                                 margin,
                                 this.layer.height-margin-(this.layer.height-margin*2)*(mean[a]-corr[a]*varY[a])/max16,
@@ -4078,9 +4127,9 @@ class battle{
                         let bar=graphics.test==16?[['StS1/2',74]]:[]
                         bar.forEach(a=>{
                             let y=this.layer.height-margin-(this.layer.height-margin*2)*a[1]/max16
-                            this.layer.stroke(50)
+                            this.layer.stroke(100)
                             this.layer.line(margin,y,this.layer.width-margin,y)
-                            this.layer.fill(50)
+                            this.layer.fill(100)
                             this.layer.noStroke()
                             this.layer.text(a[0],margin-8,y)
                         })

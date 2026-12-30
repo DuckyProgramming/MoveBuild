@@ -6868,6 +6868,7 @@ class card{
                     this.layer.stroke(100,this.fade)
                     this.layer.noFill()*/
                 }else if(variants.mtg&&colorDetail.length>=2){
+                    this.layer.fill(0)
                     if(colorDetail.length>=4){
                         //this.gradient=[new p5.LinearGradient(0,this.width-10),new p5.LinearGradient(0,this.width-10),new p5.LinearGradient(0,this.width-10)]
                         this.gradient=[new p5.LinearGradient(-45,this.width*1.6-16),new p5.LinearGradient(-45,this.width*1.6-16),new p5.LinearGradient(-45,this.width*1.6-16)]

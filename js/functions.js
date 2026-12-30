@@ -40,7 +40,7 @@ outSpec: view spec card number by character
 outSpecList: view cards that have a specific spec
 outText: view various combined text blocks on the console
 outUniqueCards: view number of cards with distinct level 1 attack ids
-outUniqueCards: view number of attack ids that are used somewhere
+outUniqueEffects: view number of attack ids that are used somewhere
 
 saveCharIcon: saves character icons
 saveItemIcon: saves item icons
@@ -4297,7 +4297,7 @@ function outItem(){
 Uncommon: ${manager.listing.item[1].length}
 Rare: ${manager.listing.item[2].length}
 
-Event: ${types.item.filter(item=>item.rarity==-2&&item.mtg!=2).length}`)
+Event: ${types.item.filter(item=>item.rarity==-2&&item.mtg!=(variants.mtg?1:2)).length}`)
 //Temp: ${manager.listing.item[3].length}
 //Event: ${types.item.filter(item=>(item.rarity==-2||item.rarity==-3)&&item.mtg!=2).length}`)
 }
@@ -4541,11 +4541,23 @@ function outMtg(){
 }
 function outMtgRelic(){
 	for(let a=0,la=types.relic.length;a<la;a++){
+		let set=[]
+		//different rarities between regular and mtg versions
 		if(types.relic[a].mtg==1&&types.relic[a].rarity!=-1&&types.relic[a].rarity!=4&&types.relic.some(relic=>relic.name==types.relic[a].name&&relic.mtg==2&&relic.rarity!=types.relic[a].rarity)){
-			print(types.relic[a].name,'A')
+			set.push('A')
 		}
 		if(types.relic[a].mtg==2&&types.relic[a].rarity!=-1&&types.relic[a].rarity!=4&&types.relic.some(relic=>relic.name==types.relic[a].name&&relic.mtg==1&&relic.rarity!=types.relic[a].rarity)){
-			print(types.relic[a].name,'B')
+			set.push('B')
+		}
+		//no corresponding version
+		if(types.relic[a].mtg==1&&types.relic[a].rarity!=-1&&types.relic[a].rarity!=4&&!types.relic.some(relic=>relic.name==types.relic[a].name&&relic.mtg==2&&relic.rarity==types.relic[a].rarity)){
+			set.push('C')
+		}
+		if(types.relic[a].mtg==2&&types.relic[a].rarity!=-1&&types.relic[a].rarity!=4&&!types.relic.some(relic=>relic.name==types.relic[a].name&&relic.mtg==1&&relic.rarity==types.relic[a].rarity)){
+			set.push('D')
+		}
+		if(set.length>0){
+			print(types.relic[a].name,`[${set.join('')}]`)
 		}
 	}
 }
@@ -4599,7 +4611,7 @@ Shop: ${manager.listing.relic[3].length}/${manager.listing.all[3].length}
 Boss: ${manager.listing.relic[4].length}/${manager.listing.all[4].length}
 Total: ${manager.listing.relic.reduce((a,c)=>a+c.length,0)}/${manager.listing.all.reduce((a,c)=>a+c.length,0)}
 
-Event: ${types.relic.filter(relic=>(relic.rarity==-2||relic.rarity==-3)&&relic.mtg!=2).length}`)
+Event: ${types.relic.filter(relic=>(relic.rarity==-2||relic.rarity==-3)&&relic.mtg!=(variants.mtg?1:2)).length}`)
 //Event: ${types.relic.filter(relic=>relic.rarity==-2&&relic.mtg!=2).length}`)
 }
 function outSpec(level=0){

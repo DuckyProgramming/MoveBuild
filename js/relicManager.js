@@ -817,7 +817,7 @@ class relicManager{
                 this.battle.addSpecificEnergyBase(player,0)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 395: case 396: case 397: case 398: case 399: case 436:
+            case 395: case 396: case 397: case 398: case 399: case 436: case 854:
                 this.battle.addSpecificEnergyBase(player,1)
                 this.battle.cardManagers[player].mtgListing()
             break
@@ -829,7 +829,7 @@ class relicManager{
                 this.battle.addSpecificEnergyBase(player,3)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 412: case 413: case 414: case 439:
+            case 412: case 413: case 414: case 439: case 851:
                 this.battle.addSpecificEnergyBase(player,4)
                 this.battle.cardManagers[player].mtgListing()
             break
@@ -837,7 +837,7 @@ class relicManager{
                 this.battle.addSpecificEnergyBase(player,5)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 420: case 422: case 423: case 424: case 431: case 441:
+            case 420: case 422: case 423: case 424: case 441:
                 this.battle.addSpecificEnergyBase(player,6)
                 this.battle.cardManagers[player].mtgListing()
             break
@@ -1187,6 +1187,26 @@ class relicManager{
                 for(let a=0,la=3;a<la;a++){
                     this.battle.overlayManager.overlays[25][player].activate([1,[{type:1,value:[0,2,1]}]])
                 }
+            break
+            case 850:
+                this.battle.addSpecificEnergyBase(player,0)
+                this.battle.cardManagers[player].mtgListing()
+                this.battle.overlayManager.overlays[104][player].active=true
+                this.battle.overlayManager.overlays[104][player].activate([])
+                this.battle.overlayManager.overlays[104][player].args[1]=2
+            break
+            case 852:
+                this.battle.addSpecificEnergyBase(player,6)
+                this.battle.cardManagers[player].mtgListing()
+                this.battle.overlayManager.overlays[25][player].active=true
+                this.battle.overlayManager.overlays[25][player].activate([0,[]])
+                this.battle.overlayManager.overlays[25][player].activate([1,[{type:1,value:[0,2,12]}]])
+            break
+            case 853:
+                this.battle.cardManagers[player].randomEffect(0,30,[1])
+                this.battle.cardManagers[player].randomEffect(0,30,[2])
+                this.battle.cardManagers[player].randomEffect(0,30,[3])
+                this.battle.cardManagers[player].randomEffect(0,30,[10])
             break
 
             //mark a
@@ -1541,31 +1561,31 @@ class relicManager{
                     this.battle.cardManagers[player].randomEffect(0,3,[0])
                 }
             break
-            case 391: case 392: case 393: case 394:
+            case 391: case 392: case 393: case 394: case 435:
                 this.battle.loseSpecificEnergyBase(player,0)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 395: case 396: case 397: case 398: case 399:
+            case 395: case 396: case 397: case 398: case 399: case 436: case 854:
                 this.battle.loseSpecificEnergyBase(player,1)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 400: case 401: case 402: case 403: case 404:
+            case 400: case 401: case 402: case 403: case 404: case 437:
                 this.battle.loseSpecificEnergyBase(player,2)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 406: case 407: case 408: case 409:
+            case 406: case 407: case 408: case 409: case 438:
                 this.battle.loseSpecificEnergyBase(player,3)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 412: case 413: case 414:
+            case 412: case 413: case 414: case 439: case 851:
                 this.battle.loseSpecificEnergyBase(player,4)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 415: case 416: case 418:
+            case 415: case 416: case 418: case 440:
                 this.battle.loseSpecificEnergyBase(player,5)
                 this.battle.cardManagers[player].mtgListing()
             break
-            case 420: case 421: case 422: case 423: case 424: case 431:
+            case 420: case 421: case 422: case 423: case 424: case 441:
                 this.battle.loseSpecificEnergyBase(player,6)
                 this.battle.cardManagers[player].mtgListing()
             break
@@ -1851,6 +1871,28 @@ class relicManager{
                 for(let a=0,la=3;a<la;a++){
                     this.battle.cardManagers[player].deck.removeAbstract(11,[2,0])
                 }
+            break
+            case 850:
+                this.battle.loseSpecificEnergyBase(player,0)
+                this.battle.cardManagers[player].mtgListing()
+                for(let a=0,la=2;a<la;a++){
+                    if(this.battle.cardManagers[player].deck.numberAbstract(19,[2])>0){
+                        this.battle.cardManagers[player].deck.randomEffect(47,[0])
+                    }else{
+                        this.battle.cardManagers[player].deck.randomEffect(3,[0])
+                    }
+                }
+            break
+            case 852:
+                this.battle.loseSpecificEnergyBase(player,6)
+                this.battle.cardManagers[player].mtgListing()
+                this.battle.cardManagers[player].deck.removeAbstract(3,[2])
+            break
+            case 853:
+                this.battle.cardManagers[player].randomEffect(0,31,[1])
+                this.battle.cardManagers[player].randomEffect(0,31,[2])
+                this.battle.cardManagers[player].randomEffect(0,31,[3])
+                this.battle.cardManagers[player].randomEffect(0,31,[10])
             break
 
             //mark l
@@ -2192,6 +2234,9 @@ class relicManager{
                                 pl.statusEffect('Armor',12*this.active[835][a+1])
                                 pl.statusEffect('Counter All Combat',12*this.active[835][a+1])
                             }
+                            if(this.active[851][a+1]>0){
+                                pl.statusEffect('Armor',6*this.active[851][a+1])
+                            }
                         }
                         if(this.active[96][0]>0&&args[1]==1){
                             this.battle.combatantManager.allEffect(1,[1-this.active[96][0]*0.2])
@@ -2293,6 +2338,9 @@ class relicManager{
                         }
                         if(this.active[820][a+1]>0){
                             this.getPlayer(a).statusEffect('Mortal',this.active[820][a+1])
+                        }
+                        if(this.active[854][a+1]>0){
+                            this.getPlayer(a).statusEffect('Damage Taken Down',3*this.active[854][a+1])
                         }
                         if(this.battle.modded(11)){
                             this.battle.combatantManager.fullAllEffect(3,[3])
@@ -3424,6 +3472,9 @@ class relicManager{
                     if(this.detail[848]%3==2){
                         this.getPlayer(args[1]).statusEffect('Double Block Turn',this.active[848][a+1])
                     }
+                }
+                if(this.active[853][args[1]+1]>0){
+                    this.battle.addSpecificEnergy(this.active[853][args[1]+1],args[1],floor(random(0,7)))
                 }
                 if(this.battle.modded(143)){
                     this.getPlayer(args[1]).statusEffect(['Burn','Freeze','Shock'][floor(random(0,3))],1)

@@ -3035,7 +3035,8 @@ class relic{
                     displaySymbol(this.layer,8,12.5,4,0,0.36,this.fade)
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(8)
-                    this.layer.text('3',8,-6)
+                    //this.layer.text('3',8,-6)
+                    this.layer.text('1',8,-6)
                     this.layer.text('1',4,7)
                     this.layer.text('3',12,7)
                 break
@@ -3160,8 +3161,10 @@ class relic{
                 break
                 case 'Rainbow Mana/Card Choice':
                     displayMtgManaSymbol(this.layer,-9,0,6,0,0.8,this.fade,-1,[])
-                    displaySymbol(this.layer,8,0,17,0,0.4,this.fade)
-                    displaySymbol(this.layer,8,0,8,0,1,this.fade)
+                    /*displaySymbol(this.layer,8,0,17,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,0,8,0,1,this.fade)*/
+                    displaySymbol(this.layer,9,0,17,0,0.35,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
                 break
                 case 'Rainbow Mana/Any Rare Card':
                     displayMtgManaSymbol(this.layer,-9,0,6,0,0.8,this.fade,-1,[])
@@ -6473,6 +6476,42 @@ class relic{
                     displaySymbol(this.layer,-8,0,8,0,1,this.fade)
                     displaySymbol(this.layer,8,0,89,0,0.9,this.fade)
                     displaySymbol(this.layer,8,0,120,0,0.9,this.fade)
+                break
+                case 'Neutral Mana/Deluxe Upgrade 2':
+                    displayMtgManaSymbol(this.layer,-9,0,0,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,6,-4,7,0,0.3,this.fade)
+                    displaySymbol(this.layer,10,-4,7,0,0.3,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(8)
+                    this.layer.text('2',8,10)
+                break
+                case 'Green Mana/6 Armor':
+                    displayMtgManaSymbol(this.layer,-9,0,4,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,9,0,37,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(8)
+                    this.layer.text('6',9,0)
+                break
+                case 'Rainbow Mana/Rare Character Card':
+                    displayMtgManaSymbol(this.layer,-9,0,6,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,-3,114,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,3,85,0,0.4,this.fade)
+                break
+                case 'Random Mana/Base Editions':
+                    displayMtgManaSymbol(this.layer,-9,0,-1,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,4,-5,82,0,0.5,this.fade)
+                    displaySymbol(this.layer,12,-5,78,0,0.5,this.fade)
+                    displaySymbol(this.layer,4,5,79,0,0.5,this.fade)
+                    displaySymbol(this.layer,12,5,210,0,0.5,this.fade)
+                break
+                case 'White Mana/Damage Reduction':
+                    displayMtgManaSymbol(this.layer,-9,0,1,0,0.8,this.fade,-1,[])
+                    displaySymbol(this.layer,9,1,213,0,1.5,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',9,0)
                 break
 
                 //mark p
