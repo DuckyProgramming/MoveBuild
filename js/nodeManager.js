@@ -51,7 +51,7 @@ class nodeManager{
     }
     load(composite){
         this.tilePosition=composite.tilePosition
-        this.edge=composite.edge
+        this.edge=composite.edge||{x:1,y:20}
         this.scroll=composite.scroll
         this.world=composite.world
         this.stashWorld=composite.stashWorld
@@ -549,21 +549,22 @@ class nodeManager{
     }
     update(){
         for(let a=0,la=this.nodes.length;a<la;a++){
+            let forced=this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1
             this.nodes[a].update(
-                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                forced||
                 this.forceX==-1&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
                     this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
                     this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(1).includes(a)||
                     this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y&&this.nodes[a].tilePosition.y<=this.tilePosition.y+2||
-                    this.tilePosition.y>=0&&this.freeMove[1]>0&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                    this.tilePosition.y>=0&&(this.freeMove[1]>0||this.battle.relicManager.hasRelic(844,-1))&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
                     this.tilePosition.y>0&&(this.nodes[a].getConnections(1).includes(this.getNodeIndex(this.tilePosition.x,this.tilePosition.y))&&this.battle.relicManager.hasRelic(336,-1))
                 ),
-                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                forced||
                 this.forceX==-1&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
                     this.tilePosition.y==-1&&this.nodes[a].tilePosition.y<=(this.battle.relicManager.hasRelic(479,-1)?1:0)||
                     this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(this.battle.relicManager.hasRelic(479,-1)?2:1).includes(a)||
                     this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y-(this.battle.relicManager.hasRelic(479,-1)?1:0)&&this.nodes[a].tilePosition.y<=(this.tilePosition.y+this.battle.relicManager.hasRelic(479,-1)?3:2)||
-                    this.tilePosition.y>=0&&this.freeMove[1]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y+1-(this.battle.relicManager.hasRelic(479,-1)?1:0)&&this.nodes[a].tilePosition.y<=(this.tilePosition.y+this.battle.relicManager.hasRelic(479,-1)?2:1)||
+                    this.tilePosition.y>=0&&(this.freeMove[1]>0||this.battle.relicManager.hasRelic(844,-1))&&this.nodes[a].tilePosition.y>=this.tilePosition.y+1-(this.battle.relicManager.hasRelic(479,-1)?1:0)&&this.nodes[a].tilePosition.y<=(this.tilePosition.y+this.battle.relicManager.hasRelic(479,-1)?2:1)||
                     this.tilePosition.y>0&&(this.nodes[a].getConnections(this.battle.relicManager.hasRelic(479,-1)?2:1).includes(this.getNodeIndex(this.tilePosition.x,this.tilePosition.y))&&this.battle.relicManager.hasRelic(336,-1))
                 ),
                 this.nodes[a].tilePosition.y<this.tilePosition.y
@@ -572,13 +573,14 @@ class nodeManager{
     }
     onClick(){
         for(let a=0,la=this.nodes.length;a<la;a++){
+            let forced=this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1
             if(dist(inputs.rel.x,inputs.rel.y,this.nodes[a].position.x,this.nodes[a].position.y)<25&&!(this.nodes[a].tilePosition.y==this.tilePosition.y&&this.nodes[a].complete)&&(
-                this.forceX>=0&&this.nodes[a].tilePosition.x==this.forceX&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                forced||
                 this.forceX==-1&&(
                     this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
                     this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].getConnections(1).includes(a)||
                     this.tilePosition.y>=0&&this.freeMove[0]>0&&this.nodes[a].tilePosition.y>=this.tilePosition.y&&this.nodes[a].tilePosition.y<=this.tilePosition.y+2||
-                    this.tilePosition.y>=0&&this.freeMove[1]>0&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
+                    this.tilePosition.y>=0&&(this.freeMove[1]>0||this.battle.relicManager.hasRelic(844,-1))&&this.nodes[a].tilePosition.y==this.tilePosition.y+1||
                     this.tilePosition.y>0&&(this.nodes[a].getConnections(1).includes(this.getNodeIndex(this.tilePosition.x,this.tilePosition.y))&&this.battle.relicManager.hasRelic(336,-1))
                 )
             )){
@@ -631,7 +633,7 @@ class nodeManager{
                 this.forceX==-1&&(
                     this.tilePosition.y==-1&&this.nodes[a].tilePosition.y==0||
                     this.tilePosition.y>=0&&this.nodes[this.getNodeIndex(this.tilePosition.x,this.tilePosition.y)].connections.includes(a)||
-                    this.tilePosition.y>=0&&(this.freeMove[0]>0||this.freeMove[1]>0)&&this.nodes[a].tilePosition.y==this.tilePosition.y+1
+                    this.tilePosition.y>=0&&(this.freeMove[0]>0||this.freeMove[1]>0||this.battle.relicManager.hasRelic(844,-1))&&this.nodes[a].tilePosition.y==this.tilePosition.y+1
                 )
             )){
                 this.total++

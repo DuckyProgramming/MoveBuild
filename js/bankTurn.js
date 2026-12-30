@@ -3402,16 +3402,9 @@ turn.prototype.update=function(){
                     this.userCombatant.runAnimation(1/15,2)
                     if(this.timer==12||this.timer==18){
                         switch(this.type){
-                            case 291:
+                            case 292:
                                 for(let a=0,la=this.targetCombatant.length;a<la;a++){
                                     this.targetCombatant[a].takeDamage(this.effect[0],this.user)
-                                }
-                            break
-                            case 520:
-                                for(let a=0,la=this.targetCombatant.length;a<la;a++){
-                                    this.targetCombatant[a].takeDamage(this.effect[0],this.user)
-                                    this.targetCombatant[a].statusEffect('Weak Next Turn',this.effect[1])
-                                    this.targetCombatant[a].statusEffect('Vulnerable Next Turn',this.effect[2])
                                 }
                             break
                         }

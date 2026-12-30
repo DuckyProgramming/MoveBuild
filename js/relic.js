@@ -6329,6 +6329,151 @@ class relic{
                     this.layer.textSize(15)
                     this.layer.text('3',12,0)
                 break
+                case '12 Armor/Counter 12 All':
+                    displaySymbol(this.layer,-7,-7,37,0,0.9,this.fade)
+                    displaySymbol(this.layer,-7,9,38,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('12',-7,-7)
+                    this.layer.text('12',-7,9)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case '12 Card Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,-4,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('12',-8,0)
+                break
+                case '3 Attack 6 Block':
+                    displaySymbol(this.layer,-7,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-7,0,18,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-7,0)
+                    this.layer.text('6',10,0)
+                break
+                case '3 Skill Splash':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,123,0,0.8,this.fade)
+                    displaySymbol(this.layer,10,0,18,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('5',10,0)
+                break
+                case '3 Skill Block':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,123,0,0.8,this.fade)
+                    displaySymbol(this.layer,9,0,27,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('6',9,0)
+                break
+                case '3 Skill Draw':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,123,0,0.8,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.text('1',9,0)
+                break
+                case 'More Boss Stashes':
+                    displaySymbol(this.layer,-8,0,35,0,0.2,this.fade)
+                    displaySymbol(this.layer,10,0,1,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('2',10,0)
+                break
+                case '3 Turn Block':
+                    displaySymbol(this.layer,-8,0,27,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
+                case '3 Turn Vigor':
+                    displaySymbol(this.layer,-8,0,29,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('6',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
+                case 'Free Shop Card':
+                    displaySymbol(this.layer,0,0,8,0,1.5,this.fade)
+                    displaySymbol(this.layer,0,0,28,0,0.75,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('0',0,1)
+                break
+                case 'Infinite Free Move':
+                    displaySymbol(this.layer,8,0,4,0,0.8,this.fade)
+                    displaySymbol(this.layer,-8,0,5,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,8,6,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,-8,7,0,0.8,this.fade)
+                    displaySymbol(this.layer,6,6,4,45,0.6,this.fade)
+                    displaySymbol(this.layer,-6,-6,5,45,0.6,this.fade)
+                    displaySymbol(this.layer,-6,6,6,45,0.6,this.fade)
+                    displaySymbol(this.layer,6,-6,7,45,0.6,this.fade)
+                break
+                case '3 Turn Temporary Dexterity':
+                    displaySymbol(this.layer,-8,0,42,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('3',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
+                case '3 Turn Take Half Damage':
+                    displaySymbol(this.layer,-8,0,47,0,1.5,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
+                case '3 Turn Counter All':
+                    displaySymbol(this.layer,-8,0,38,0,1,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('20',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
+                case '3 Turn Double Block Turn':
+                    displaySymbol(this.layer,-8,0,214,0,1.5,this.fade)
+                    displaySymbol(this.layer,7,10,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,7,-10,5,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-8,0)
+                    this.layer.textSize(15)
+                    this.layer.text('3',7,1)
+                break
+                case 'Shuffle Duplicate':
+                    displaySymbol(this.layer,-8,0,14,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,8,0,89,0,0.9,this.fade)
+                    displaySymbol(this.layer,8,0,120,0,0.9,this.fade)
+                break
 
                 //mark p
             }
@@ -6370,7 +6515,7 @@ class relic{
                         this.layer.text(`${detail%8}/8`,0,-16)
                     break
                     case '3 Attack Block': case '3 Defense Metallicize': case '3 Card Draw': case 'White Mana/3 Attack Cleanse': case '3 Attack Splash': case '3 Defense Splash': case 'Weak 3 Attack Splash': case 'Weak 3 Defense Splash': case '3 Attack 6 Block': case '3 Reward Power':
-                    case 'Skip Card Relic': case '3 Reward Rare':
+                    case 'Skip Card Relic': case '3 Reward Rare': case '3 Skill Splash': case '3 Skill Block': case '3 Skill Draw':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%3}/3`,0,-16)
@@ -6380,7 +6525,7 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail}/3`,0,-16)
                     break
-                    case '12 Attack Damage': case '12 Attack Energy': case '12 Exhaust Draw': case '12 Defense Block': case '12 Card Energy': case '12 Defense Energy':
+                    case '12 Attack Damage': case '12 Attack Energy': case '12 Exhaust Draw': case '12 Defense Block': case '12 Card Energy': case '12 Defense Energy': case '12 Card Draw':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%12}/12`,0,-16)
@@ -6390,7 +6535,8 @@ class relic{
                         this.layer.textSize(6)
                         this.layer.text(`${detail%16}/16`,0,-16)
                     break
-                    case '3 Turn Draw': case '3 Turn Duplicate': case 'Green Mana/3 Turn Dodge': case 'Green Mana/3 Turn Strength': case '3 Turn Temporary Strength': case '3 Turn Defense Draw': case '3 Turn Counter': case '3 Turn Double Damage': case '3 Turn Double Damage Turn':
+                    case '3 Turn Draw': case '3 Turn Duplicate': case 'Green Mana/3 Turn Dodge': case 'Green Mana/3 Turn Strength': case '3 Turn Temporary Strength': case '3 Turn Defense Draw': case '3 Turn Counter': case '3 Turn Double Damage': case '3 Turn Double Damage Turn': case '3 Turn Block':
+                    case '3 Turn Vigor': case '3 Turn Temporary Dexterity': case '3 Turn Take Half Damage': case '3 Turn Counter All': case '3 Turn Double Block Turn':
                         this.layer.fill(0,this.fade)
                         this.layer.textSize(6)
                         this.layer.text(`${detail%3+1}/3`,0,-16)

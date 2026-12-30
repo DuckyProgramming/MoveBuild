@@ -4132,7 +4132,7 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         }else if(this.page==0&&a==3){
                             this.harm(userCombatant,30)
                             this.battle.overlayManager.overlays[0][this.player].active=true
-                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('3 Turn Counter',types.relic)]}]])
+                            this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('3 Turn Counter All',types.relic)]}]])
                             //this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('6 Turn Draw 3',types.relic)]}]])
                         }
                     break
@@ -5029,7 +5029,8 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                             if(floor(random(0,2))==0){
                                 tempPage++
                             }
-                        }else if(this.page==3&&a==0){
+                        //}else if(this.page==3&&a==0){
+                        }else if(this.page==4&&a==0){
                             this.battle.cardManagers[this.player].deck.add(findName('Spoilage',types.card),0,constants.playerNumber+2)
                         }
                     break

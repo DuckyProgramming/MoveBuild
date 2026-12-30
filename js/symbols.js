@@ -12863,6 +12863,12 @@ function displayStatusSymbol(layer,x,y,type,direction,size,fade){
             layer.fill(200,100,200,fade)
             layer.rect(0,0,3)
         break
+        case 1154:
+            layer.fill(150,175,200,fade)
+            layer.triangle(-3,-6,-5,3,-1,3)
+            layer.triangle(3,-6,5,3,1,3)
+            layer.rect(0,4,10,1)
+        break
 
     }
     //mark s
@@ -21989,6 +21995,12 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.triangle(2,-6,4,3,0,3)
             layer.quad(-4.5,0,-3,1.5,-1.5,0,-3,-1.5)
         break
+        case 214:
+            layer.fill(150,175,200,fade)
+            layer.triangle(-3,-6,-5,3,-1,3)
+            layer.triangle(3,-6,5,3,1,3)
+            layer.rect(0,4,10,1)
+        break
         //mark g
     }
     layer.pop()
@@ -22203,4 +22215,5 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 211-Golden Card
 212-Double Damage Turn
 213-Damage Taken Down
+214-Double Block Turn
 */
