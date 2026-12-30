@@ -4096,7 +4096,7 @@ function checkZero(){
 	let exempt=[
 		'Lenin','Brezhnev','Chernenko','Gorbachev','Hua\nGuofeng','Jiang\nZemin','Hu\nJintao','Flashback','Wish-Forged\nSword','Wish-Forged\nShield',
 		'Grandfather\nClock','Escapement','Rainbow\nStar Blast','Chapter\n11','Expunger','Snip','Silverspin','Kosygin','Ryzhkov','Pavlov',
-		'Surprising\nSunlight','Miraculous\nMoonlight','Suave\nStarlight','Silverswivel','Lending','Timestamp','Influence-Forged\nSword','Influence-Forged\nShield',
+		'Surprising\nSunlight','Miraculous\nMoonlight','Suave\nStarlight','Silverswivel','Lending','Timestamp','Influence-Forged\nSword','Influence-Forged\nShield','Annoyed',
 	]
 	for(let a=0,la=types.card.length;a<la;a++){
 		if(!exempt.includes(types.card[a].name)&&(

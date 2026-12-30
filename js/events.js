@@ -11760,7 +11760,8 @@ you find an entry way toward the interior of a machine.
 You can't understand the instructions nearby, but you could
 still take a look inside, what can go wrong?`,
                 option:['Explore the Inside','Steal Something','Run'],
-                optionDesc:['Lose 13 Max Health, Upgrade and Duplicate a Card','Lose 7 Max Health, Transform and Upgrade a Card',''],
+                optionDesc:['Lose 10 Max Health, Upgrade and Duplicate a Card','Lose 5 Max Health, Transform and Upgrade a Card',''],
+                //optionDesc:['Lose 13 Max Health, Upgrade and Duplicate a Card','Lose 7 Max Health, Transform and Upgrade a Card',''],
                 link:[1,2,3],
             },{
                 desc:

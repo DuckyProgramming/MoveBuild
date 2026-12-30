@@ -8506,8 +8506,8 @@ class group{
             for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
                 if(
                     this.battle.combatantManager.combatants[a].life>0&&
-                    //this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&this.battle.combatantManager.combatants[a].construct&&
-                    a!=this.battle.attackManager.user&&
+                    this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&this.battle.combatantManager.combatants[a].construct&&
+                    //a==this.battle.attackManager.user&&this.battle.combatantManager.combatants[a].construct&&
                     this.battle.combatantManager.combatants[a].construct&&
                     dist(inputs.rel.x,inputs.rel.y,this.battle.combatantManager.combatants[a].position.x,this.battle.combatantManager.combatants[a].position.y)<constants.targetRadius){
                     this.selfCall(3,a)
@@ -8518,8 +8518,8 @@ class group{
             for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
                 if(
                     this.battle.combatantManager.combatants[a].life>0&&
-                    //this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&
-                    a!=this.battle.attackManager.user&&
+                    this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&
+                    //a==this.battle.attackManager.user&&
                     (legalTargetCombatant(0,this.battle.attackManager.targetInfo[1],(this.battle.relicManager.hasRelic(145,this.player)||this.battle.modded(64))?1:this.battle.attackManager.targetInfo[2],this.battle.combatantManager.combatants[a],this.battle.attackManager,this.battle.tileManager.tiles)||this.battle.attackManager.targetInfo[0]==5)&&
                     dist(inputs.rel.x,inputs.rel.y,this.battle.combatantManager.combatants[a].position.x,this.battle.combatantManager.combatants[a].position.y)<constants.targetRadius){
                     this.selfCall(3,a)
@@ -9003,8 +9003,8 @@ class group{
                 for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
                     if(
                         this.battle.combatantManager.combatants[a].life>0&&
-                        //this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&this.battle.combatantManager.combatants[a].construct&&
-                        a!=this.battle.attackManager.user&&
+                        this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&this.battle.combatantManager.combatants[a].construct&&
+                        //a==this.battle.attackManager.user&&this.battle.combatantManager.combatants[a].construct&&
                         this.battle.combatantManager.combatants[a].construct&&
                         this.battle.combatantManager.combatants[a].tilePosition.x==int(inputs.lastKey[0])-1+this.battle.tileManager.offset.x&&this.battle.combatantManager.combatants[a].tilePosition.y==int(inputs.lastKey[1])-1+this.battle.tileManager.offset.y){
                         this.selfCall(3,a)
@@ -9017,8 +9017,8 @@ class group{
                 for(let a=0,la=this.battle.combatantManager.combatants.length;a<la;a++){
                     if(
                         this.battle.combatantManager.combatants[a].life>0&&
-                        //this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&
-                        a!=this.battle.attackManager.user&&
+                        this.battle.combatantManager.combatants[a].team==this.battle.combatantManager.combatants[this.battle.attackManager.user].team&&
+                        //a==this.battle.attackManager.user&&
                         (legalTargetCombatant(0,this.battle.attackManager.targetInfo[1],(this.battle.relicManager.hasRelic(145,this.player)||this.battle.modded(64))?1:this.battle.attackManager.targetInfo[2],this.battle.combatantManager.combatants[a],this.battle.attackManager,this.battle.tileManager.tiles)||this.battle.attackManager.targetInfo[0]==5)&&
                         this.battle.combatantManager.combatants[a].tilePosition.x==int(inputs.lastKey[0])-1+this.battle.tileManager.offset.x&&this.battle.combatantManager.combatants[a].tilePosition.y==int(inputs.lastKey[1])-1+this.battle.tileManager.offset.y){
                         this.selfCall(3,a)

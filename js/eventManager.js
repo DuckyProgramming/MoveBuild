@@ -305,7 +305,7 @@ class eventManager{
                 !(this.listing.event[a]==323&&this.battle.currency.money[this.player]<1000)&&
                 !(this.listing.event[a]==324&&this.battle.currency.money[this.player]<1200)&&
                 !(this.listing.event[a]==326&&(userManager.deck.numberAbstract(11,[])<=0||this.battle.nodeManager.world!=0))&&
-                !(this.listing.event[a]==327&&userCombatant.base.life<14)&&
+                !(this.listing.event[a]==327&&userCombatant.base.life<11)&&
                 !(this.listing.event[a]==328&&(userManager.deck.numberAbstract(19,[1])<3||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==329&&(userCombatant.life>userCombatant.base.life-15||this.battle.currency.money[this.player]<25||this.battle.nodeManager.world!=1))&&
                 !(this.listing.event[a]==330&&(this.battle.nodeManager.tilePosition.y>=8||this.battle.currency.money[this.player]<150))&&
@@ -4655,11 +4655,13 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                     break
                     case 327:
                         if(this.page==0&&a==0){
-                            this.harmMax(userCombatant,13)
+                            //this.harmMax(userCombatant,13)
+                            this.harmMax(userCombatant,10)
                             this.battle.overlayManager.overlays[136][this.player].active=true
                             this.battle.overlayManager.overlays[136][this.player].activate()
                         }else if(this.page==0&&a==1){
-                            this.harmMax(userCombatant,7)
+                            //this.harmMax(userCombatant,7)
+                            this.harmMax(userCombatant,5)
                             this.battle.overlayManager.overlays[99][this.player].active=true
                             this.battle.overlayManager.overlays[99][this.player].activate()
                         }
