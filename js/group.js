@@ -8251,7 +8251,21 @@ class group{
                                 this.generalUpgrade(this.cards[a])
                                 this.cards[a].usable=false
                             }
-                            if(this.cards[a].usable){
+                            //if(this.cards[a].usable){
+                            if(this.cards[a].playing){
+                                this.cards[a].edition=0
+                                let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+                                if(userCombatant.getStatus('Play Evolve Time')>0&&this.cards[a].spec.includes(79)){
+                                    this.cards[a].evolve++
+                                    this.cards[a].callEvolveEffect()
+                                }
+                                if(userCombatant.getStatus('Play Evolve')>0&&this.cards[a].spec.includes(79)){
+                                    for(let a=0,la=userCombatant.getStatus('Play Evolve');a<la;a++){
+                                        this.cards[a].evolve++
+                                        this.cards[a].callEvolveEffect()
+                                    }
+                                }
+                            }else{
                                 this.battle.cardManagers[this.player].greenDiff--
                                 if(this.cards[a].usable){
                                     this.cards[a].callSpecDiscardEffect()
@@ -8270,19 +8284,6 @@ class group{
                                         a--
                                         la--
                                         continue
-                                    }
-                                }
-                            }else{
-                                this.cards[a].edition=0
-                                let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
-                                if(userCombatant.getStatus('Play Evolve Time')>0&&this.cards[a].spec.includes(79)){
-                                    this.cards[a].evolve++
-                                    this.cards[a].callEvolveEffect()
-                                }
-                                if(userCombatant.getStatus('Play Evolve')>0&&this.cards[a].spec.includes(79)){
-                                    for(let a=0,la=userCombatant.getStatus('Play Evolve');a<la;a++){
-                                        this.cards[a].evolve++
-                                        this.cards[a].callEvolveEffect()
                                     }
                                 }
                             }

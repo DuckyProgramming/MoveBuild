@@ -46737,15 +46737,15 @@ types.card=[
     },{
         name:'Gravity\nWell',rarity:0,list:20,
         levels:[
-            {effect:[1,2,1],attack:9157,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,3,1],attack:9157,cost:0,target:[0],spec:[1],class:11},
-            {effect:[1,4,1],attack:9157,cost:0,target:[0],spec:[1],class:11},
+            {effect:[1,2,1],attack:9157,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,3,1],attack:9157,cost:0,target:[0],spec:[],class:11},
+            {effect:[1,4,1],attack:9157,cost:0,target:[0],spec:[],class:11},
         ],mtg:{
             rarity:0,list:20,color:[2],
             levels:[
-                {effect:[2,1],attack:9158,cost:[],target:[0],spec:[1],class:11},
-                {effect:[3,1],attack:9158,cost:[],target:[0],spec:[1],class:11},
-                {effect:[4,1],attack:9158,cost:[],target:[0],spec:[1],class:11},
+                {effect:[2,1],attack:9158,cost:[],target:[0],spec:[],class:11},
+                {effect:[3,1],attack:9158,cost:[],target:[0],spec:[],class:11},
+                {effect:[4,1],attack:9158,cost:[],target:[0],spec:[],class:11},
             ],
         },
     },{

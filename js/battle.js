@@ -620,13 +620,16 @@ class battle{
         this.attackManager.clear()
         this.turnManager.clear()
         this.particleManager.clear()
-        if(this.encounter.class==0&&this.encounter.world!=-1&&effectiveEncounter.ally.length==0&&!this.modded(10)&&!this.tutorialManager.active){
+        //if(this.encounter.class==0&&this.encounter.world!=-1&&effectiveEncounter.ally.length==0&&!this.modded(10)&&!this.tutorialManager.active){
+        if((this.encounter.class==0||this.encounter.class==3)&&this.encounter.world!=-1&&effectiveEncounter.ally.length==0&&!this.modded(10)&&!this.tutorialManager.active){
             if(this.first){
                 let tile=this.tileManager.getRandomTilePosition()
-                this.encounter.custom=tile==-1?[0,0]:[constrain(floor(random(-3,5)),0,4),tile]
+                let late=this.nodeManager.tilePosition.y>=this.nodeManager.edge.y-3
+                this.encounter.custom=tile==-1?[0,0]:[constrain(floor(random(late?-2:-3,late?4:5)),0,4),tile]
             }
             if(this.encounter.custom[0]>0){
-                let list=['Medic','Smith','Navigator','Rich Kid']
+                //let list=['Medic','Smith','Navigator','Rich Kid']
+                let list=['Medic','Smith','Rich Kid','Navigator']
                 this.addCombatantAbstract(this.encounter.custom[1],findName(list[this.encounter.custom[0]-1],types.combatant),this.players+1,-30+floor(random(0,6))*60,false,0)
                 this.combatantManager.recount()
             }
@@ -3537,6 +3540,9 @@ class battle{
                 let total
                 let overTotal
                 let overPos
+                let mean
+                let variance
+                let data
                 let names3=['Colorless','Status','Curse','Partner','Arcana','Spectral','Subcard','Event','Reserve','Developer','Disband','Basic','Pack','Misc']
                 let q=(num)=>{return num==constants.playerNumber+10?100:num}
                 let seriesTotal=13
@@ -3632,7 +3638,7 @@ class battle{
                         let part=1000
                         let char=15 
                         let allData=[]
-                        let specData=[]
+                        //let specData=[]
                         let active=types.card.filter(card=>
                             card.levels[0].class==(graphics.test>=13?graphics.test-12:graphics.test-1)&&
                             (card.levels[0].cost==1||graphics.test>=13)&&
@@ -3650,10 +3656,10 @@ class battle{
                             //set1[series][1]+=card.levels[0].effect[0]
                             set1[series][1].push(card.levels[0].effect[0])
                             allData.push(card.levels[0].effect[0])
-                            if(card.list==char){
+                            /*if(card.list==char){
                                 specData.push(card.levels[0].effect[0])
                                 //data on a specific char, currently unused
-                            }
+                            }*/
                         })
                         /*let window=new deque(20)
                         let maxIndex=new deque(20)
@@ -3690,7 +3696,8 @@ class battle{
                             }
                         }
                         this did work but it looked bad*/
-                        let pos=range(0,graphics.test>=13?61:51).map(a=>0)
+                        //let pos=range(0,graphics.test>=13?61:51).map(a=>0)
+                        let pos=new Map()
                         this.layer.textAlign(LEFT,CENTER)
                         active.forEach((a,i,arr)=>{
                             if(a.levels[0].attack.length==2){
@@ -3698,29 +3705,56 @@ class battle{
                             }
                         })
                         active=active.sort((a,b)=>a.levels[0].attack-b.levels[0].attack)
+                        data=[[],[],[],[]]
+                        let noSpecial=true
                         active.forEach(card=>{
                             let prop=[
                                 card.levels[0].attack/maximum[0],
                                 card.levels[0].effect[0]/maximum[1],
                             ]
+                            let x=margin+prop[0]*(this.layer.width-margin*2)
+                            let y=this.layer.height-margin-prop[1]*(this.layer.height-margin*2)
+                            if(card.levels[0].cost>=0&&card.levels[0].cost<=3&&!specialCost(card.levels[0])){
+                                data[card.levels[0].cost].push({x:x,y:y})
+                            }
+                            let special=false//card.levels[0].cost==0&&!specialCost(card.levels[0])
+                            data.push(x,y)
                             this.layer.stroke(100)
+                            if(special){
+                                this.layer.stroke(200,0,0)
+                            }
                             this.layer.strokeWeight(3)
-                            this.layer.point(margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2))
+                            this.layer.point(x,y)
                             //if(prop[1]>0.5){
                             //if(card.local){
-                            if(margin+prop[0]*(this.layer.width-margin*2)>pos[card.levels[0].effect[0]]){
-                                this.layer.fill(0)
+                            //if(margin+prop[0]*(this.layer.width-margin*2)>pos[card.levels[0].effect[0]]){
+                            if(margin+prop[0]*(this.layer.width-margin*2)>(pos.has(card.levels[0].effect[0])?pos.get(card.levels[0].effect[0]):0)&&(special||noSpecial)){
+                                this.layer.fill(special?200:0,0,0)
                                 this.layer.noStroke()
                                 this.layer.textSize(6)
                                 //this.layer.text(card.name.replaceAll(`\n`,` `),margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)+10)
                                 let name=card.name.replaceAll(`\n`,` `)
-                                this.layer.text(name,margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2)-4)
+                                this.layer.text(name,x,y-4)
                                 //pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+textWidth(name)*0.6
-                                pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+this.layer.textWidth(name)
+                                //pos[card.levels[0].effect[0]]=margin+prop[0]*(this.layer.width-margin*2)+this.layer.textWidth(name)
+                                pos.set(card.levels[0].effect[0],margin+prop[0]*(this.layer.width-margin*2)+this.layer.textWidth(name)+2)
                             }
                         })
                         this.layer.textAlign(CENTER,CENTER)
-                        this.layer.stroke(255,0,0)
+                        this.layer.fill(0,0,200)
+                        this.layer.strokeWeight(3)
+                        this.layer.textSize(10)
+                        for(let a=0,la=4;a<la;a++){
+                            let denom=data[a].length*data[a].reduce((a,b)=>a+b.x**2,0)-data[a].reduce((a,b)=>a+b.x,0)**2
+                            let lineA=(data[a].reduce((a,b)=>a+b.y,0)*data[a].reduce((a,b)=>a+b.x**2,0)-data[a].reduce((a,b)=>a+b.x,0)*data[a].reduce((a,b)=>a+b.x*b.y,0))/denom
+                            let lineB=(data[a].length*data[a].reduce((a,b)=>a+b.x*b.y,0)-data[a].reduce((a,b)=>a+b.x,0)*data[a].reduce((a,b)=>a+b.y,0))/denom
+                            this.layer.stroke(0,0,200)
+                            this.layer.line(margin,lineA+lineB*margin,this.layer.width-margin,lineA+lineB*(this.layer.width-margin))
+                            this.layer.noStroke()
+                            this.layer.text(`${a} Cost`,margin-22.5,lineA+lineB*margin)
+                            this.layer.text(round(-lineB*maximum[1]*(this.layer.width-margin*2)/(this.layer.height-margin*2)*100)/100,this.layer.width-margin+15,lineA+lineB*(this.layer.width-margin))
+                        }
+                        /*this.layer.stroke(255,0,0)
                         this.layer.strokeWeight(3)
                         this.layer.noFill()
                         this.layer.beginShape()
@@ -3733,7 +3767,7 @@ class battle{
                             ]
                             this.layer.vertex(margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin-prop[1]*(this.layer.height-margin*2))
                         }
-                        this.layer.endShape()
+                        this.layer.endShape()*/
                         this.layer.stroke(0)
                         this.layer.strokeWeight(thick*2)
                         this.layer.line(margin-thick,this.layer.height-margin+thick,this.layer.width-margin,this.layer.height-margin+thick)
@@ -3748,11 +3782,12 @@ class battle{
                             ]
                             this.layer.text(`${a*part}`,margin+prop[0]*(this.layer.width-margin*2),this.layer.height-margin+25)
                         }
-                        for(let a=0,la=ceil(maximum[1]/10);a<la;a++){
+                        //for(let a=0,la=ceil(maximum[1]/10);a<la;a++){
+                        for(let a=0,la=floor(maximum[1]/10)+1;a<la;a++){
                             this.layer.text(`${a*10}`,margin-20,this.layer.height-margin-(this.layer.height-margin*2)*a*10/maximum[1])
                         }
-                        let mean=allData.reduce((a,b)=>a+b,0)/allData.length
-                        let variance=allData.reduce((a,b)=>a+(b-mean)**2,0)/allData.length
+                        mean=allData.reduce((a,b)=>a+b,0)/allData.length
+                        variance=allData.reduce((a,b)=>a+(b-mean)**2,0)/allData.length
                         this.layer.text(`Mean: ${round(mean*100)/100}\nVariance: ${round(variance*100)/100}\nn: ${allData.length}`,this.layer.width-100,100)
                         /*mean=specData.reduce((a,b)=>a+b,0)/specData.length
                         variance=specData.reduce((a,b)=>a+(b-mean)**2,0)/specData.length
@@ -3967,6 +4002,101 @@ class battle{
                             displayPlayerSymbol(this.layer,x,y,a>constants.playerNumber?a:a==constants.playerNumber?0:a+1,0,0.5,1)
                         }
                     break
+                    case 16: case 17:
+                        let stat=graphics.test==16?range(1,constants.playerNumber+1).map(a=>types.combatant[a].life):[]
+                        switch(graphics.test){
+                            case 17:
+                                let total=range(0,constants.playerNumber).map(a=>0)
+                                let count=range(0,constants.playerNumber).map(a=>0)
+                                types.card.forEach(card=>{
+                                    if(!card.levels[0].spec.includes(12)&&card.levels[0].class==1&&card.list>0&&card.list<=constants.playerNumber&&card.levels[0].effect>0){
+                                        total[card.list-1]++
+                                        count[card.list-1]+=card.levels[0].effect[0]
+                                    }
+                                })
+                                stat=range(0,constants.playerNumber).map(a=>count[a]/total[a])
+                            break
+                        }
+                        //range(1,constants.playerNumber+1).map(a=>int(types.combatant[a].age=='Unknown'?0:types.combatant[a].age))
+                        let max16=stat.reduce((a,c)=>max(a,c),0)
+                        data=[[],[],[],[]]
+                        /*let mean=[]
+                        let varX=[]
+                        let varY=[]
+                        let cov=[]
+                        let corr=[]*/
+                        for(let a=0,la=constants.playerNumber;a<la;a++){
+                            let x=margin+(this.layer.width-margin*2)*(a+0.5)/la
+                            let y=this.layer.height-margin-(this.layer.height-margin*2)*stat[a]/max16
+                            switch(types.combatant[a+1].identifier[1]){
+                                case 'Mister':
+                                    data[0].push({x:x,y:y})
+                                    this.layer.fill(0,0,200)
+                                break
+                                case 'Miss':
+                                    data[1].push({x:x,y:y})
+                                    this.layer.fill(255,100,200)
+                                break
+                                case 'Duck':
+                                    data[2].push({x:x,y:y})
+                                    this.layer.fill(255,225,0)
+                                break
+                                default:
+                                    data[3].push({x:x,y:y})
+                                    this.layer.fill(255)
+                                break
+                            }
+                            this.layer.ellipse(x,y,30)
+                            displayPlayerSymbol(this.layer,x,y,a+1,0,0.5,1)
+                        }
+                        /*data.forEach(set=>{
+                            mean.push(set.reduce((a,b)=>a+b,0)/set.length)
+                            varX.push(set.length**2/12)
+                            varY.push(set.reduce((a,b)=>a+(b-last(mean))**2,0)/set.length)
+                            cov.push(set.map((a,i)=>(a-last(mean))*(i-set.length/2+0.5)).reduce((a,b)=>a+b,0))
+                            corr.push(last(cov)/last(varX)/last(varY))
+                        })*/
+                        this.layer.textAlign(RIGHT,CENTER)
+                        this.layer.strokeWeight(3)
+                        this.layer.textSize(10)
+                        for(let a=0,la=4;a<la;a++){
+                            let denom=data[a].length*data[a].reduce((a,b)=>a+b.x**2,0)-data[a].reduce((a,b)=>a+b.x,0)**2
+                            let lineA=(data[a].reduce((a,b)=>a+b.y,0)*data[a].reduce((a,b)=>a+b.x**2,0)-data[a].reduce((a,b)=>a+b.x,0)*data[a].reduce((a,b)=>a+b.x*b.y,0))/denom
+                            let lineB=(data[a].length*data[a].reduce((a,b)=>a+b.x*b.y,0)-data[a].reduce((a,b)=>a+b.x,0)*data[a].reduce((a,b)=>a+b.y,0))/denom
+                            this.layer.stroke(...[[0,0,200],[255,100,200],[255,225,0],[255,255,255]][a])
+                            this.layer.line(margin,lineA+lineB*margin,this.layer.width-margin,lineA+lineB*(this.layer.width-margin))
+                            this.layer.fill(...[[0,0,200],[255,100,200],[255,225,0],[255,255,255]][a])
+                            this.layer.noStroke()
+                            this.layer.text(['Men','Women','Ducks','Other'][a],margin-8,lineA+lineB*margin)
+                            /*this.layer.line(
+                                margin,
+                                this.layer.height-margin-(this.layer.height-margin*2)*(mean[a]-corr[a]*varY[a])/max16,
+                                this.layer.width-margin,
+                                this.layer.height-margin-(this.layer.height-margin*2)*(mean[a]+corr[a]*varY[a])/max16
+                            )*/
+                        }
+                        let bar=graphics.test==16?[['StS1/2',74]]:[]
+                        bar.forEach(a=>{
+                            let y=this.layer.height-margin-(this.layer.height-margin*2)*a[1]/max16
+                            this.layer.stroke(50)
+                            this.layer.line(margin,y,this.layer.width-margin,y)
+                            this.layer.fill(50)
+                            this.layer.noStroke()
+                            this.layer.text(a[0],margin-8,y)
+                        })
+                        this.layer.stroke(0)
+                        this.layer.strokeWeight(thick*2)
+                        this.layer.line(margin-thick,this.layer.height-margin+thick,this.layer.width-margin,this.layer.height-margin+thick)
+                        this.layer.line(margin-thick,this.layer.height-margin+thick,margin-thick,margin-thick)
+                        this.layer.noStroke()
+                        this.layer.fill(0)
+                        bar=max16>=20?10:1
+                        for(let a=0,la=floor(max16/bar)+1;a<la;a++){
+                            this.layer.text(`${a*bar}`,margin-8,this.layer.height-margin-(this.layer.height-margin*2)*a*bar/max16)
+                        }
+                        this.layer.textAlign(CENTER,CENTER)
+                    break
+                    //mark histogram
                 }
                 noLoop()
             break
@@ -4177,7 +4307,8 @@ class battle{
                             }
                         }
                     }
-                }else if(this.counter.killed>=this.counter.enemy&&!this.result.defeat&&!transition.trigger&&!this.overlayManager.anyActive&&(!this.tutorialManager.active||this.tutorialManager.tutorial==1)){
+                //}else if(this.counter.killed>=this.counter.enemy&&!this.result.defeat&&!transition.trigger&&!this.overlayManager.anyActive&&(!this.tutorialManager.active||this.tutorialManager.tutorial==1)){
+                }else if(this.counter.killed>=this.counter.enemy&&!this.result.defeat&&!transition.trigger&&!this.overlayManager.anyNotSpecificActive(0)&&(!this.tutorialManager.active||this.tutorialManager.tutorial==1)){
                     this.result.victory=true
                     this.overlayManager.closeAll()
                     let prefered=floor(random(0,this.overlayManager.overlays[0].length))
@@ -4345,7 +4476,8 @@ class battle{
                         if(!over&&this.encounter.name!='Battle Dummy'&&this.encounter.name!='Elite Dummy'){
                             let io=a=>a<=1?1-a:a
                             reward=reward.sort((a,b)=>io(a.type)-io(b.type))
-                            this.overlayManager.overlays[0][a].activate([0,reward])
+                            //this.overlayManager.overlays[0][a].activate([0,reward])
+                            this.overlayManager.overlays[0][a].activate([1,reward])
                         }
                     }
                     this.relicManager.activate(1,[this.encounter.class])
@@ -5070,13 +5202,21 @@ class battle{
                     this.startGame()
                 }
                 if(code==LEFT_ARROW){
-                    this.menu.combatant[0]=(this.menu.combatant[0]+constants.playerNumber-2)%constants.playerNumber+1
+                    if(keyIsDown(SHIFT)){
+                        this.menu.combatant[0]=(this.menu.combatant[0]+constants.playerNumber-6)%constants.playerNumber+1
+                    }else{
+                        this.menu.combatant[0]=(this.menu.combatant[0]+constants.playerNumber-2)%constants.playerNumber+1
+                    }
                     if(variants.mtg){
                         this.setupMtgManaChoice(0)
                     }
                 }
                 if(code==RIGHT_ARROW){
-                    this.menu.combatant[0]=this.menu.combatant[0]%constants.playerNumber+1
+                    if(keyIsDown(SHIFT)){
+                        this.menu.combatant[0]=(this.menu.combatant[0]+4)%constants.playerNumber+1
+                    }else{
+                        this.menu.combatant[0]=this.menu.combatant[0]%constants.playerNumber+1
+                    }
                     if(variants.mtg){
                         this.setupMtgManaChoice(0)
                     }

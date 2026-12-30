@@ -13534,6 +13534,7 @@ function displayPlayerSymbol(layer,x,y,type,direction,size,fade,center=true){
     layer.scale(size)
     /*layer.fill(0,fade)
     layer.ellipse(0,0,60)*/
+    layer.noStroke()
     layer.fill(...playerSymbolColor(type),fade)
     if(center){
         layer.ellipse(0,0,50)

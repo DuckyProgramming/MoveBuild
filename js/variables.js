@@ -41,7 +41,7 @@ types={
             age:`8`,home:`The Diploid`,moniker:'The Paradigm',identifier:['Friend','Robot'],
         },{
             name:'Prehextorica',life:64,behavior:14,spec:[0],move:{type:0,speed:1},attack:[{type:28,effect:[33]},{type:72,effect:[28,3]},{type:21,effect:[]}],description:`The last of a near-extinct species,\nspending his last days in a state\nof sorrow over his people's fate.\nOut to attack the dominant power\njust to leave some kind of legacy behind.`,
-            age:`215`,home:`Tectonic Plain`,moniker:'The Retrospect',identifier:['Brother','Mister'],
+            age:`215`,home:`Tectonic Plain`,moniker:'The Retrospect',identifier:['Creature','Creature'],
         },{
             name:'Vincent',life:58,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:333,effect:[2,2]},{type:334,effect:[1]},{type:512,effect:[18]}],description:`Tenured professor with the Konaian\nFirst University, gave up on work after\nreceiving terrible paychecks to\ncook product instead. After being\ncaught, he quickly escaped to the rebels.`,
             age:`32`,home:`Paradigm Desert`,moniker:'The Manufacturer',identifier:['Brother','Mister'],
@@ -71,7 +71,7 @@ types={
             age:`21`,home:`Leovian Cliff`,moniker:'The Comedian',identifier:['Brother','Mister'],
         },{
             name:'Decratite',life:57,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:458,effect:[1]},{type:516,effect:[15,1]},{type:460,effect:[13,5]}],description:`Eternal guardian force of Somber Falls,\nconvinced to leave by its endless quiet.\nImagined that the rest of Konai,\nwhile decidedly not home, might\njust have something actually going on.`,
-            age:`70`,home:`Somber Falls`,moniker:'The Disciple',identifier:['Brother','Mister'],
+            age:`70`,home:`Somber Falls`,moniker:'The Disciple',identifier:['Creature','Creature'],
         },{
             name:'Dukelis',life:63,behavior:0,spec:[0,31],move:{type:0,speed:1},attack:[{type:462,effect:[11,1]},{type:463,effect:[18,1,'Worker']},{type:2,effect:[5]}],description:`Told tales of the glorious past\nrevolutions by elder duck farmers,\nhe hopes to carry on their work.\nBut with the Management clamping down,\nhe had to join with the council.`,
             age:`27`,home:`Markovo Zone`,moniker:'The Collectivist',identifier:['Duck','Duck'],
@@ -194,7 +194,7 @@ types={
         {name:'Darkblot',life:51,behavior:13,spec:[],move:{type:0,speed:1},attack:[{type:6,effect:[11]},{type:31,effect:[8]},{type:29,effect:[12]},{type:186,effect:[]}],description:`Blame the Lobster`},
         {name:'Divine Guard',life:375,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:221,effect:[12]},{type:222,effect:[10]},{type:72,effect:[15,1]}],description:`You shall not pass`},
         {name:'Avant Guard',life:390,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:223,effect:[16]},{type:224,effect:[16]},{type:72,effect:[8,2]}],description:`Behind you!`},
-        {name:'Rusty',life:23,behavior:11,spec:[0],move:{type:0,speed:1},attack:[{type:203,effect:[8]},{type:9,effect:[6]},{type:21,effect:[]}],description:`Pretty bad`},
+        {name:'Rusty',life:23,behavior:11,spec:[0],move:{type:0,speed:1},attack:[{type:3,effect:[8]},{type:9,effect:[6]},{type:21,effect:[]}],description:`Pretty bad`},
         {name:'Thornvine',life:18,behavior:1,spec:[],move:{type:0,speed:1},attack:[{type:1,effect:[5]},{type:228,effect:[1]},{type:229,effect:[2]}],description:`Back and worse`},
         {name:'Vengeful',life:70,behavior:0,spec:[0],move:{type:0,speed:1},attack:[{type:211,effect:[8]},{type:3,effect:[7]},{type:213,effect:[6]}],description:`Remember last time?`},
         {name:'Coffee Commander',life:268,behavior:0,spec:[0],move:{type:1,speed:1},attack:[{type:164,effect:[8,1,'Electrocuted']},{type:163,effect:[5,1]},{type:129,effect:[4]},{type:187,effect:[1,2]}],description:`Don't talk to him even if he's had his coffee`},
@@ -433,6 +433,7 @@ types={
         //{name:'Slimoid',life:36,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:1,effect:[12]},{type:22,effect:[6,1,'Hazard']},{type:23,effect:[2]}],description:`You thought it wouldn't split`},
         //{name:'Big Slimoid',life:54,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[18]},{type:32,effect:[9,1,'Hazard']},{type:33,effect:[2]}],description:`Recursion`},
         //{name:'General Zaroff',life:87,behavior:0,spec:[0],move:{type:2,speed:2},attack:[{type:81,effect:[10,1,'Hemorrhage']},{type:81,effect:[10,1,'Convulsive']},{type:81,effect:[10,1,'Hazard']}],description:`Loves his games`},
+        //{name:'Rusty',life:23,behavior:11,spec:[0],move:{type:0,speed:1},attack:[{type:203,effect:[8]},{type:9,effect:[6]},{type:21,effect:[]}],description:`Pretty bad`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -1927,8 +1928,8 @@ types={
         {name:'Order Slip',internal:'World 3 Order',id:735,rarity:-3,list:0,mtg:0,world:[0,3],description:'Receive Something in World 3'},
         {name:'Spinelily Core',internal:'3 Turn Counter',id:736,rarity:-3,list:0,mtg:0,world:[0,3],description:'Every 3 Turns,\nCounter 15 All'},
         {name:'War Hammer',internal:'Elite Upgrade Random',id:737,rarity:2,list:0,mtg:0,world:[0,2],description:'After Each Elite Combat,\nUpgrade a Random Card'},
-        {name:'Transformer 200',internal:'Transform and Upgrade 3',id:738,rarity:-1,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 3 Cards'},
-        {name:'Astrolabe',internal:'Transform 4',id:739,rarity:4,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 4 Cards'},
+        {name:'Astrolabe',internal:'Transform and Upgrade 3',id:738,rarity:4,list:0,mtg:1,world:[0,2],description:'When Taken, Transform\nand Upgrade 3 Cards'},
+        {name:'Transformer 200',internal:'Transform 4',id:739,rarity:-1,list:0,mtg:1,world:[0,2],description:'When Taken, Transform 4 Cards'},
 
         {name:'Cartomancer',internal:'Arcana',id:740,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Choose an\nArcana to Add to Deck'},
         {name:'Lasting Candy',internal:'3 Reward Power',id:741,rarity:1,list:0,mtg:0,world:[0,2],description:'Every 3 Card Rewards,\nReceive an Extra Power Option'},
@@ -9886,7 +9887,7 @@ When they are hit, their armor decreases by 1.`,
         {name:'Boss Heal',desc:'Heal Less After Boss Battles'},//5
         {name:'Start Injured',desc:'Lose 25% of Health at Start'},//6
         {name:'Enemy HP',desc:'Enemies Have More Health and Gain More Block'},//7-9
-        {name:'Start Cursed',desc:`Start With Pride`},//new
+        {name:'Start Cursed',desc:'Start With Pride'},//new
         {name:'Shortage',desc:'The Shop Offers Less Options'},//new
         {name:'Less Items',desc:'Items Drop Less Often'},//11
         {name:'Less Upgrades',desc:'Upgraded Cards are Less Common'},//12

@@ -31,6 +31,9 @@ class purchaseManager{
                 return variants.business?[[96,120],[216,270],[360,450],[168,210]]:[[96,120],[144,180],[240,300],[120,150]]
             case 3:
                 return variants.business?[[96,120],[216,270],[360,450],[168,210]]:[[96,120],[144,180],[240,300],[120,150]]
+            case 4:
+                //return [100,160,200,80]
+                return [100,160,120,80]
         }
     }
     setup(type){
@@ -224,7 +227,7 @@ class purchaseManager{
                                 [1040,725+a*90,660+a*90,640][shopVersion],
                                 [160+a*140,480+a*20,450+a*20,480][shopVersion],
                                 5,
-                                [(this.battle.relicManager.hasRelic([270,271,272,273][type],0)?0.5:1)*[100,160,200,80][type]],
+                                [(this.battle.relicManager.hasRelic([270,271,272,273][type],0)?0.5:1)*this.generalizedListing(4)[type]],
                                 [type],
                                 type+10
                             ))
@@ -410,8 +413,8 @@ class purchaseManager{
                                 5,
                             //this.purchases.push(new purchase(this.layer,this.battle,-1,game.diff>=7?350+a*100:400+a%2*100,game.diff>=7?320:160+floor(a/2)*140,5,
                                 [
-                                    (this.battle.relicManager.hasRelic([270,271,272,273][type],0)?0.5:1)*[100,160,200,80][type],
-                                    (this.battle.relicManager.hasRelic([270,271,272,273][type],1)?0.5:1)*[100,160,200,80][type]
+                                    (this.battle.relicManager.hasRelic([270,271,272,273][type],0)?0.5:1)*this.generalizedListing(4)[type],
+                                    (this.battle.relicManager.hasRelic([270,271,272,273][type],1)?0.5:1)*this.generalizedListing(4)[type]
                                 ],
                                 [type],
                                 type+10
@@ -820,7 +823,7 @@ class purchaseManager{
                     case 10: case 11: case 12: case 13:
                         let type=[0,0,1,2,3][floor(random(0,5))]
                         this.purchases[a]=new purchase(this.layer,this.battle,item.player,item.position.x,item.position.y,5,
-                            this.battle.player.map((a,index)=>(this.battle.relicManager.hasRelic([270,271,272,273][type],index)?0.5:1)*[100,160,200,80][type]),
+                            this.battle.player.map((a,index)=>(this.battle.relicManager.hasRelic([270,271,272,273][type],index)?0.5:1)*this.generalizedListing(4)[type]),
                             [type],
                             type+10
                         )

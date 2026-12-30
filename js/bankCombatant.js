@@ -13904,14 +13904,31 @@ combatant.prototype.display=function(){
             break
             case 'Thornvine':
                 if(this.trigger.display.body){
-                    this.layer.fill(this.flashColor(this.color[1])[0],this.flashColor(this.color[1])[1],this.flashColor(this.color[1])[2],this.fade*this.fades.body)
+                    this.layer.fill(...this.flashColor(this.color[1]),this.fade*this.fades.body)
+                    this.layer.noStroke()
+                    for(let a=0,la=14;a<la;a++){
+                        if(lcos(a*96+this.anim.direction)<=0){
+                            this.layer.ellipse(lsin(a*96+this.anim.direction)*3,-45+a*3,lcos(a*96+this.anim.direction)*4,4)
+                            this.layer.triangle(lsin(a*96+this.anim.direction)*3,-47+a*3,lsin(a*96+this.anim.direction)*3,-43+a*3,lsin(a*96+this.anim.direction)*10,-45+a*3)
+                        }
+                    }
+                    /*this.layer.fill(this.flashColor(this.color[1])[0],this.flashColor(this.color[1])[1],this.flashColor(this.color[1])[2],this.fade*this.fades.body)
                     this.layer.triangle(0,-3,0,-12,-7.5-this.anim.glow*10,-7.5)
                     this.layer.triangle(0,-12,0,-21,7.5+this.anim.glow*10,-16.5)
                     this.layer.triangle(0,-21,0,-30,-7.5-this.anim.glow*10,-25.5)
                     this.layer.triangle(0,-30,0,-39,7.5+this.anim.glow*10,-34.5)
-                    this.layer.stroke(this.flashColor(this.color[0])[0],this.flashColor(this.color[0])[1],this.flashColor(this.color[0])[2],this.fade*this.fades.body)
+                    this.layer.stroke(this.flashColor(this.color[0])[0],this.flashColor(this.color[0])[1],this.flashColor(this.color[0])[2],this.fade*this.fades.body)*/
+                    this.layer.stroke(...this.flashColor(this.color[0]),this.fade*this.fades.body)
                     this.layer.strokeWeight(6)
                     this.layer.line(0,0,0,-48)
+                    this.layer.fill(...this.flashColor(this.color[1]),this.fade*this.fades.body)
+                    this.layer.noStroke()
+                    for(let a=0,la=14;a<la;a++){
+                        if(lcos(a*96+this.anim.direction)>0){
+                            this.layer.ellipse(lsin(a*96+this.anim.direction)*3,-45+a*3,lcos(a*96+this.anim.direction)*4,4)
+                            this.layer.triangle(lsin(a*96+this.anim.direction)*3,-47+a*3,lsin(a*96+this.anim.direction)*3,-43+a*3,lsin(a*96+this.anim.direction)*10,-45+a*3)
+                        }
+                    }
                 }
             break
             case 'Wall': case 'Exploding Wall': case 'Swap Wall': case 'Swarm Wall':

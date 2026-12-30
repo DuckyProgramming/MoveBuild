@@ -59,6 +59,7 @@ class card{
         this.downSize=false
         this.upSize=false
         this.usable=true
+        this.playing=false
         this.exhaust=false
         this.purge=false
         this.vanish=false
@@ -3905,6 +3906,7 @@ class card{
         this.retain2=false
         this.debut=false
         this.rewinding=false
+        this.playing=true
     }
     anotherPlayed(card,cardClass){
         if(this.usable){

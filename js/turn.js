@@ -919,9 +919,16 @@ class turn{
                             case 0: case 4: case 6: case 8: case 9: case 15:
                                 let works=true
                                 if(this.setTarget!=-1){
-                                    this.targetCombatant=this.setTarget
+                                    //this.targetCombatant=this.setTarget
+                                    this.targetTile=this.setTarget
+                                    this.targetCombatant={relativePosition:this.targetTile.relativePosition}
                                 }else if(this.userCombatant.construct||this.userCombatant.support){
                                     this.target=[this.battle.combatantManager.getRandomNonplayerCombatantIndex()]
+                                    if(this.target[0]==-1){
+                                        this.remove=true
+                                        break
+                                        //i have no idea if this ever runs, but never bad to have a failsafe
+                                    }
                                     this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
                                     if(this.target[0]<0||this.target[0]>=this.battle.combatantManager.combatants.length){
                                         works=false
@@ -958,7 +965,7 @@ class turn{
                                     }else{
                                         this.targetTile=this.battle.tileManager.tiles[this.target[0]]
                                         if(this.targetTile.occupied>0){
-                                            if(this.type==6||this.type==8||this.battle.modded(115)){
+                                            if(this.type==6||this.type==8||this.battle.modded(115)&&this.setTarget!=-1){
                                                 this.targetClass=2
                                                 let index=this.battle.combatantManager.getCombatantIndex(this.targetTile.tilePosition.x,this.targetTile.tilePosition.y)
                                                 if(index>=0){
@@ -992,7 +999,7 @@ class turn{
                                         }else{
                                             this.targetTile=this.battle.tileManager.tiles[this.target[0]]
                                             if(this.targetTile.occupied>0){
-                                                if(this.type==6||this.type==8||this.battle.modded(115)){
+                                                if(this.type==6||this.type==8||this.battle.modded(115)&&this.setTarget!=-1){
                                                     this.targetClass=2
                                                     let index=this.battle.combatantManager.getCombatantIndex(this.targetTile.tilePosition.x,this.targetTile.tilePosition.y)
                                                     if(index>=0){
@@ -1024,7 +1031,7 @@ class turn{
                                             }else{
                                                 this.targetTile=this.battle.tileManager.tiles[this.target[0]]
                                                 if(this.targetTile.occupied>0){
-                                                    if(this.type==6||this.type==8||this.battle.modded(115)){
+                                                    if(this.type==6||this.type==8||this.battle.modded(115)&&this.setTarget!=-1){
                                                         this.targetClass=2
                                                         let index=this.battle.combatantManager.getCombatantIndex(this.targetTile.tilePosition.x,this.targetTile.tilePosition.y)
                                                         if(index>=0){
@@ -1056,7 +1063,7 @@ class turn{
                                                 }else{
                                                     this.targetTile=this.battle.tileManager.tiles[this.target[0]]
                                                     if(this.targetTile.occupied>0){
-                                                        if(this.type==6||this.type==8||this.battle.modded(115)){
+                                                        if(this.type==6||this.type==8||this.battle.modded(115)&&this.setTarget!=-1){
                                                             this.targetClass=2
                                                             let index=this.battle.combatantManager.getCombatantIndex(this.targetTile.tilePosition.x,this.targetTile.tilePosition.y)
                                                             if(index>=0){
@@ -1088,7 +1095,7 @@ class turn{
                                                     }else{
                                                         this.targetTile=this.battle.tileManager.tiles[this.target[0]]
                                                         if(this.targetTile.occupied>0){
-                                                            if(this.type==6||this.type==8||this.battle.modded(115)){
+                                                            if(this.type==6||this.type==8||this.battle.modded(115)&&this.setTarget!=-1){
                                                                 this.targetClass=2
                                                                 let index=this.battle.combatantManager.getCombatantIndex(this.targetTile.tilePosition.x,this.targetTile.tilePosition.y)
                                                                 if(index>=0){

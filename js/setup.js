@@ -39,7 +39,7 @@ function setup(){
 
 
             /*stage.scene='histogram'
-            graphics.test=15*/
+            graphics.test=17*/
 
             /*money(1000)
             quickNode(4)*/

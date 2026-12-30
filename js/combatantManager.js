@@ -1535,7 +1535,8 @@ class combatantManager{
                 list.push(a)
             }
         }
-        return list.length>0?list[floor(random(0,list.length))]:-1
+        return list.length==0?-1:randin(list)
+        //return list.length>0?list[floor(random(0,list.length))]:-1
     }
     getPlayerCombatantIndex(id){
         return this.playerCombatantIndex[id]

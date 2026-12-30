@@ -5,6 +5,7 @@ class nodeManager{
         this.nodes=[]
 
         this.tilePosition={x:0,y:-1}
+        this.edge={x:0,y:0}
         this.scroll=0
         this.world=0
         this.stashWorld=0
@@ -28,12 +29,12 @@ class nodeManager{
     }
     save(){
         let composite={
-            nodes:[
-            ],
+            nodes:[],
             listing:{
                 static:this.listing.static,
             },
             tilePosition:this.tilePosition,
+            edge:this.edge,
             scroll:this.scroll,
             world:this.world,
             stashWorld:this.stashWorld,
@@ -50,6 +51,7 @@ class nodeManager{
     }
     load(composite){
         this.tilePosition=composite.tilePosition
+        this.edge=composite.edge
         this.scroll=composite.scroll
         this.world=composite.world
         this.stashWorld=composite.stashWorld
@@ -335,6 +337,8 @@ class nodeManager{
                 }
             }
         }
+        this.edge.x=max(this.nodes.map(a=>a.tilePosition.x))
+        this.edge.y=max(this.nodes.map(a=>a.tilePosition.y))
     }
     setupTutorialMap(){
         this.nodes=[]
