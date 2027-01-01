@@ -1219,7 +1219,7 @@ types={
         {name:'Hummingbird Heart',internal:'2 Turn Half Damage',id:89,rarity:-1,list:0,mtg:0,world:[0,3],description:'Take Half Damage in\nthe First 2 Turns'},
 
         {name:'Jacked Urn',internal:'8 Turn Intangible',id:90,rarity:-1,list:0,mtg:0,world:[0,3],description:'Every 8 Turns,\nGain 1 Intangible'},
-        {name:'Swear Jar',internal:'No Shop Currency',id:91,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency Every Node\nUntil Your Enter a Shop'},
+        {name:'Complaint Jar',internal:'No Shop Currency',id:91,rarity:-1,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency Every Node\nUntil Your Enter a Shop'},
         {name:'Meatball Ticket',internal:'Shop Heal',id:92,rarity:0,list:0,mtg:0,world:[0,2],description:'Heal 10 HP When\nYou Enter a Shop'},
         {name:'Top Hat',internal:'Shop Energy',id:93,rarity:0,list:0,mtg:1,world:[0,2],description:'Gain 3 Energy After\nEntering a Shop'},
         {name:'Coal Ball',internal:'Death Strength',id:94,rarity:1,list:0,mtg:0,world:[0,3],description:'When an Enemy Dies,\nGain 1 Strength'},
@@ -2112,6 +2112,13 @@ types={
         {name:'Archducal Hat',internal:'Skip Edition Reward',id:900,rarity:2,list:0,mtg:0,world:[0,3],description:'When You Skip a Card Reward,\nThe Next Card Reward Will Have Editions'},
         {name:'Clownfish',internal:'Edition 3 Block',id:901,rarity:0,list:0,mtg:0,world:[0,3],description:'Add 3 Block When You Play\na Card With an Edition'},
         {name:'High Fidelity Headphones',internal:'Discover All Editions',id:902,rarity:3,list:0,mtg:0,world:[0,3],description:'When You Discover,\nOptions Have Editions'},
+        {name:'Swear Jar',internal:'No Spend Currency',id:903,rarity:0,list:0,mtg:0,world:[0,2],description:'Gain 20 Currency Every Node\nUntil Your Spend Currency'},
+        {name:'Orange Peel',internal:'First Fatigue',id:904,rarity:0,list:0,mtg:0,world:[0,3],description:'Exhaust the First Fatigue\nAdded Each Combat'},
+        {name:'Bellows',internal:'Starting Upgrade All',id:905,rarity:2,list:0,mtg:0,world:[0,3],description:'Upgrade Your Turn 1 Hand'},
+        {name:'Tricolor Ring',internal:'Triple Class Strength',id:906,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Strength\nWhen You Play an Attack, Defense,\nand Movement on Your Turn'},
+        {name:'Chubby Seal',internal:'Strikes to Defends',id:907,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Remove All Strikes\nAdd That Many Defends'},
+        {name:'Immunivax Injector',internal:'Max Quick Heal',id:908,rarity:2,list:0,mtg:1,world:[0,2],description:'Gain 1 Max HP at\nthe End of Combat'},
+        {name:'Razor Tooth',internal:'Upgrade All Played Card',id:909,rarity:-1,list:0,mtg:0,world:[0,3],description:'Upgrade Played Cards Temporarily'},
 
         //mark mtg mark r
     ],item:[

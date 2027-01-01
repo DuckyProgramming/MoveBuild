@@ -1983,6 +1983,8 @@ class relic{
                     this.layer.fill(0,this.fade)
                     this.layer.textSize(15)
                     this.layer.text('1',8,-3)
+                    this.layer.textSize(10)
+                    this.layer.text('4',-8,0)
                 break
                 case 'Poor Rest Heal':
                     displaySymbol(this.layer,-8,-4,28,0,0.7,this.fade)
@@ -6937,6 +6939,64 @@ class relic{
                     this.layer.text('?',-12,0)
                     this.layer.text('?',0,0)
                     this.layer.text('?',12,0)
+                break
+                case 'No Spend Currency':
+                    displaySymbol(this.layer,-9,0,28,0,0.4,this.fade)
+                    displaySymbol(this.layer,-9,0,16,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,0,28,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('20',9,0)
+                break
+                case 'First Fatigue':
+                    displaySymbol(this.layer,0,0,8,0,1.2,this.fade)
+                    displaySymbol(this.layer,0,0,51,0,1.2,this.fade)
+                    displaySymbol(this.layer,0,0,16,0,1.2,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',0,0)
+                break
+                case 'Starting Upgrade All':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,7,0,0.6,this.fade)
+                    displaySymbol(this.layer,8,8,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(15)
+                    this.layer.text('1',8,-3)
+                break
+                case 'Triple Class Strength':
+                    displaySymbol(this.layer,-12,0,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,-12,0,18,0,0.5,this.fade)
+                    displaySymbol(this.layer,0,10,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,0,10,19,0,0.5,this.fade)
+                    displaySymbol(this.layer,12,0,8,0,0.8,this.fade)
+                    displaySymbol(this.layer,12,0,20,0,0.5,this.fade)
+                    displaySymbol(this.layer,0,-8,11,0,0.8,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',0,-8)
+                break
+                case 'Strikes to Defends':
+                    displaySymbol(this.layer,-9,0,8,0,0.6,this.fade)
+                    displaySymbol(this.layer,-9,0,18,0,0.4,this.fade)
+                    displaySymbol(this.layer,-9,0,16,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,9,0,19,0,0.6,this.fade)
+                    displaySymbol(this.layer,9,0,17,0,0.4,this.fade)
+                break
+                case 'Max Quick Heal':
+                    displaySymbol(this.layer,-10,0,10,0,0.4,this.fade)
+                    displaySymbol(this.layer,7,-4,3,0,0.4,this.fade)
+                    displaySymbol(this.layer,7,9,4,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(10)
+                    this.layer.text('1',-10,0)
+                break
+                case 'Upgrade All Played Card':
+                    displaySymbol(this.layer,0,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,0,0,7,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,-14,4,0,0.6,this.fade)
+                    displaySymbol(this.layer,0,14,4,0,0.6,this.fade)
                 break
 
                 //mark p

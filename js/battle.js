@@ -2766,6 +2766,7 @@ class battle{
             }*/
             this.currency.money[player]-=round(amount)
             this.cardManagers[player].trueAllGroupEffectArgs(65,[[7240,10039],round(amount)])
+            this.relicManager.activate(26,[round(amount),player])
         }
     }
     getCurrency(player){

@@ -8224,7 +8224,7 @@ class group{
                             la--
                             this.status[5]--
                         }else{
-                            if(this.cards[a].discardEffectBuffered.includes(0)||this.battle.relicManager.hasRelic(195,this.player)&&!this.cards[a].usable&&floor(random(0,4))==0){
+                            if(this.cards[a].discardEffectBuffered.includes(0)||(this.battle.relicManager.hasRelic(195,this.player)&&floor(random(0,4))==0||this.battle.relicManager.hasRelic(909,this.player))&&this.cards[a].playing){
                                 this.cards[a]=upgradeCard(this.cards[a])
                                 this.generalUpgrade(this.cards[a])
                                 this.cards[a].usable=false

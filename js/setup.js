@@ -6,7 +6,7 @@ function setup(){
 
     current=new battle(graphics.main,game.player)
 
-    if(true){
+    if(false){
         game.dev=true
         game.tooltip=false
 
@@ -98,7 +98,7 @@ function setup(){
 
             /*for(let a=0,la=1;a<la;a++){
                 //current.relicManager.addRandomRelic(0)
-                quickRelic(902+a,0)
+                quickRelic(909+a,0)
                 //quickRelic(types.relic.length-la+a,0)
             }*/
             //current.overlayManager.closeAll()

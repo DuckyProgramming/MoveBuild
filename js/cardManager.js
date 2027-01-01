@@ -1020,6 +1020,10 @@ class cardManager{
                 this[set].cards[this[set].cards.length-1].costDown(2,[1])
                 this.drop.cards[this.drop.cards.length-1].costDown(2,[1])
             }
+            if(this.battle.relicManager.hasRelic(904,this.player)&&this.battle.relicManager.detail[904][this.player]<this.battle.relicManager.active[904][this.player+1]){
+                this.battle.relicManager.detail[904][this.player]++
+                this[set].generalExhaust(this[set].cards.length-1)
+            }
         }
     }
     fatigue(bypass=false,reserve=false){
