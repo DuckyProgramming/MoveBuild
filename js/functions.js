@@ -15,6 +15,7 @@ checkRepeats: finds card names that are substrings of other card names (deprecat
 checkReuse: finds cards that have the same attack id
 checkReuseOld: deprecated version of the above
 checkSpawns: finds enemy names in encounters that are invalid
+checkTextWidth: checks relic texts that are too long to fit in the area
 checkUnusedEncounter: finds enemy names that don't have an encounter associated with them
 checkUnusedMod: finds enemy names that don't have a mod associated with them
 checkUnnecessary: finds cards with reused attack ids
@@ -3013,6 +3014,10 @@ function oracleOrder(list=-1){
 function rOracle(rarity=0){
 	if(rarity!=0){
 		current.overlayManager.overlays[142][0].args[1]=[rarity]
+		if(rarity==-1){
+			current.relicManager.everyListing()
+			current.overlayManager.overlays[142][0].args[1]=[-3,-2,-1,0,1,2,3,4,5]
+		}
 	}
 	current.overlayManager.overlays[142][0].active=true
     current.overlayManager.overlays[142][0].activate()
@@ -3896,6 +3901,19 @@ function checkSpawns(){
 	types.encounter.forEach(encounter=>{
 		encounter.enemy.forEach(enemy=>{if(findName(enemy.name,types.combatant)==-1){print(enemy.name)}})
 		encounter.assaultReinforce.forEach(enemy=>{if(findName(enemy.name,types.combatant)==-1){print(enemy.name)}})
+	})
+}
+function checkTextWidth(){
+	textSize(8)
+	types.relic.forEach(relic=>{
+		if(textWidth(relic.description)>160){
+			print(`${relic.name} (${relic.id})`)
+		}
+	})
+	types.item.forEach(item=>{
+		if(textWidth(item.description)>160){
+			print(`${item.name} (${item.id})`)
+		}
 	})
 }
 function checkUnusedEncounter(){

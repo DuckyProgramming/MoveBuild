@@ -3301,7 +3301,7 @@ class battle{
                     this.layer.rect(26+a*(this.layer.width-136),580,32*this.anim.sell[a],20*this.anim.sell[a],5*this.anim.sell[a])
                     /*this.layer.strokeWeight(3*this.anim.food[a])
                     this.layer.rect(26+a*(this.layer.width-52),580,32*this.anim.food[a],20*this.anim.food[a],5*this.anim.food[a])*/
-                    if(this.relicManager.hasRelic(191,a)){
+                    if(this.relicManager.hasRelic(191,a)||this.relicManager.hasRelic(887,a)){
                         this.layer.strokeWeight(3*this.anim.reroll[a])
                         //this.layer.rect(194+a*(this.layer.width-388),630-50*this.anim.rerollActive[a],32*this.anim.reroll[a],20*this.anim.reroll[a],5*this.anim.reroll[a])
                         this.layer.rect(152+a*(this.layer.width-388),630-50*this.anim.rerollActive[a],32*this.anim.reroll[a],20*this.anim.reroll[a],5*this.anim.reroll[a])
@@ -3323,7 +3323,7 @@ class battle{
                     this.layer.text('Relic',26+a*(this.layer.width-136),580+4*this.anim.sell[a])
                     /*this.layer.textSize(8*this.anim.food[a])
                     this.layer.text('Food',26+a*(this.layer.width-52),580)*/
-                    if(this.relicManager.hasRelic(191,a)){
+                    if(this.relicManager.hasRelic(191,a)||this.relicManager.hasRelic(887,a)){
                         this.layer.textSize(8*this.anim.reroll[a])
                         //this.layer.text('Reroll',194+a*(this.layer.width-388),630-50*this.anim.rerollActive[a]-4*this.anim.reroll[a])
                         this.layer.text('Reroll',152+a*(this.layer.width-388),630-50*this.anim.rerollActive[a]-4*this.anim.reroll[a])
@@ -4445,7 +4445,7 @@ class battle{
                                 if(!variants.business){
                                     if(!this.modded(48)&&!this.relicManager.hasRelic(289,a)){
                                         this.relicManager.activate(15,[a,1,reward,this.turn.total])
-                                        reward.push({type:2,value:[this.relicManager.makeRelicSelection([[0,0,0,1,1,2][floor(random(0,6))]])]})
+                                        reward.push({type:2,value:[this.relicManager.makeRelicSelection(this.relicManager.hasRelic(876,a)?[4]:[[0,0,0,1,1,2][floor(random(0,6))]])]})
                                     }
                                     if((floor(random(0,game.diff>=8?4:3))==0||this.relicManager.hasRelic(83,a))&&!this.modded(49)&&!this.relicManager.hasRelic(138,a)){
                                         reward.push({type:3,value:[this.itemManager.makeRandom()]})
@@ -4595,7 +4595,7 @@ class battle{
                     this.anim.dictionaryMulti[a]=smoothAnim(this.anim.dictionaryMulti[a],pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-220),y:580},width:32,height:20}),1,1.5,5)
                     this.anim.sell[a]=smoothAnim(this.anim.sell[a],pointInsideBox({position:inputs.rel},{position:{x:26+a*(this.layer.width-136),y:580},width:32,height:20}),1,1.5,5)
                     this.anim.reroll[a]=smoothAnim(this.anim.reroll[a],pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-388),y:630-this.anim.rerollActive[a]*50},width:32,height:20})&&!this.overlayManager.anyActive,1,1.5,5)
-                    this.anim.rerollActive[a]=smoothAnim(this.anim.rerollActive[a],!this.purchaseManager.rerollActive[a],0,1,5)
+                    this.anim.rerollActive[a]=smoothAnim(this.anim.rerollActive[a],!this.purchaseManager.rerollActive[a]||this.relicManager.hasRelic(887,a),0,1,5)
                 }
             break
             case 'victory': case 'defeat':
@@ -5097,7 +5097,7 @@ class battle{
                             this.overlayManager.overlays[27][a].active=true
                             this.overlayManager.overlays[27][a].activate()
                         }else if(pointInsideBox({position:inputs.rel},{position:{x:194+a*(this.layer.width-388),y:630-50*this.anim.rerollActive[a]},width:32,height:20})&&this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){*/
-                        if(pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-388),y:630-50*this.anim.rerollActive[a]},width:32,height:20})&&this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){
+                        if(pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-388),y:630-50*this.anim.rerollActive[a]},width:32,height:20})&&(this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]||this.relicManager.hasRelic(887,a))&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){
                             this.purchaseManager.reroll()
                             this.purchaseManager.rerollActive[a]=true
                             this.currency.money[a]-=50
@@ -5691,7 +5691,7 @@ class battle{
                                 this.overlayManager.overlays[27][a].activate()
                                 disabled=true
                             }
-                        }else */if(((key=='c'||key=='C')&&this.players==1||key=='c'&&a==0&&this.players==2||key=='C'&&a==1&&this.players==2)&&this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){
+                        }else */if(((key=='c'||key=='C')&&this.players==1||key=='c'&&a==0&&this.players==2||key=='C'&&a==1&&this.players==2)&&(this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]||this.relicManager.hasRelic(887,a))&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){
                             this.purchaseManager.reroll()
                             this.purchaseManager.rerollActive[a]=true
                             this.currency.money[a]-=50

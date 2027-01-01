@@ -12850,7 +12850,8 @@ class attack{
                     break
                     case 7192:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[2,3],57,[],[[3,53]]])
+                        //this.battle.overlayManager.overlays[10][this.player].activate([this.level,[2,3],57,[],[[3,53]]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[25],57,[],[[3,53]]])
                     break
                     case 7203: case 12137:
                         this.userManager.allEffectArgs(2,64,[this.effect[1]])
@@ -23707,7 +23708,7 @@ class attack{
                     break
                     case 9992:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[2,3],57,[0],[[3,64]]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[2,3],57,[0],[[3,64]],true])
                     break
                     case 9996:
                         this.userCombatant.metal+=this.effect[0]
@@ -29351,7 +29352,7 @@ class attack{
                     break
                     case 7134:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[3],57,[],[]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[3],57,[],[],1])
                     break
                     case 7135:
                         this.battle.overlayManager.overlays[10][this.player].active=true
@@ -29370,7 +29371,7 @@ class attack{
                     break
                     case 7143:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[5],57,[],[]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[5],57,[],[],1])
                     break
                     case 7144:
                         this.battle.overlayManager.overlays[10][this.player].active=true
@@ -29493,7 +29494,7 @@ class attack{
                     break
                     case 7188:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[7,constants.playerNumber+4,3],57,[],[]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[7,constants.playerNumber+4,3],57,[],[],1])
                     break
                     case 7191:
                         this.battle.overlayManager.overlays[10][this.player].active=true
@@ -30449,7 +30450,7 @@ class attack{
                     break
                     case 8671:
                         this.battle.overlayManager.overlays[10][this.player].active=true
-                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[2,3],57,[0],[[7,['Heal ','Health']]]])
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[2,3],57,[0],[[7,['Heal ','Health']]],true])
                     break
                     case 8689:
                         let result8689=this.userManager.drawReturn(this.effect[0])

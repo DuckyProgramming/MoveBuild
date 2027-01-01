@@ -1237,7 +1237,7 @@ class itemManager{
         }
         this.tempEffectiveness[player]=holdTempEffectiveness
         if(!types.item[type].temp){
-            this.battle.relicManager.activate(24,[type,player])
+            this.battle.relicManager.activate(24,[type,player,types.item[type].rarity])
         }
     }
     activatePreEndBattle(player,encounterClass){

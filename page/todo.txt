@@ -1,1 +1,14 @@
 CS 178 [ENDSIEG ULTIMATE]
+
+reward/lose money perks
+big max hp / curse
+there's no remove 2 / curse right?
+is there money / curse?
+
+[common] swear jar but it resets when you spend money not when you enter a shop
+[common] orange peel but it exhausts instead of destroying
+[rare] []
+[rare] []
+[reserve] thin seal - when taken, remove 2 strikes but get a defend
+[reserve] fat seal - when taken, remove 2 strikes but get a defend
+[reserve] buffet ticket - after all combats gain 1 max hp

@@ -271,7 +271,7 @@ class eventManager{
                 !(this.listing.event[a]==283&&userManager.deck.numberAbstract(9,[[3]])<4)&&
                 !(this.listing.event[a]==286&&(userCombatant.life>userCombatant.base.life-10||userManager.deck.numberAbstract(3,[1])<3))&&
                 !(this.listing.event[a]==287&&userCombatant.life<31)&&
-                !(this.listing.event[a]==288&&(userCombatant.base.life<17||!this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==288&&(userCombatant.base.life<7||!this.battle.itemManager.hasEmpty(this.player)))&&
                 !(this.listing.event[a]==290&&userCombatant.life<2)&&
                 !(this.listing.event[a]==291&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==292&&userCombatant.life<21)&&
@@ -4140,10 +4140,12 @@ He asks if you'd like to switch to Door ${4-this.selection[1]-this.selection[2]}
                         if(this.page==0&&a==0){
                             this.battle.itemManager.addItem(findName('Glowwater',types.item),this.player)
                         }else if(this.page==0&&a==1){
-                            this.harmMax(userCombatant,6)
+                            //this.harmMax(userCombatant,6)
+                            this.harmMax(userCombatant,3)
                             this.battle.itemManager.addItem(findName('Ambergris',types.item),this.player)
                         }else if(this.page==0&&a==2){
-                            this.harmMax(userCombatant,12)
+                            //this.harmMax(userCombatant,12)
+                            this.harmMax(userCombatant,6)
                             this.battle.overlayManager.overlays[0][this.player].active=true
                             this.battle.overlayManager.overlays[0][this.player].activate([0,[{type:2,value:[findInternal('Shiny Attack',types.relic)]}]])
                         }

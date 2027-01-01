@@ -587,8 +587,11 @@ There are lots of ways to work around this concept.`,
 `Another thing Certes can get value from is the Exhaust keyword.
 While all characters can exhaust cards, and in fact the keyword is common,
 Certes can get a lot of value from exhausting certain cards.`,
-`Remember that Shivs exhaust as well, so generating a lot of Shivs can feed
-an exhaust-based build. Also note that Fatigues exhaust as well.`,
+/*`Remember that Shivs exhaust as well, so generating a lot of Shivs can feed
+an exhaust-based build. Also note that Fatigues exhaust as well.`,*/
+`Remember that Shivs exhaust as well, so any build that generates
+a lot of Shivs can also become an exhaust-based build.
+The sample applies to cards like Fatigue and Initiative.`,
 `END OF TUTORIAL`,
                 ]
             break

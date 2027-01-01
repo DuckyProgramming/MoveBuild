@@ -688,6 +688,11 @@ class combatantManager{
                 case 1:
                     this.combatants[possible[floor(random(0,possible.length))]].statusEffect(args[0],args[1])
                 break
+                case 2:
+                    for(let a=0,la=args[2];a<la;a++){
+                        this.combatants[possible[floor(random(0,possible.length))]].takeDamage(args[0],args[1])
+                    }
+                break
             }
         }
     }

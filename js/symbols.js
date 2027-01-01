@@ -22001,6 +22001,25 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
             layer.triangle(3,-6,5,3,1,3)
             layer.rect(0,4,10,1)
         break
+        case 215:
+            layer.stroke(50,fade)
+            layer.strokeWeight(3)
+            layer.line(0,-4,0,13)
+            layer.line(-2,-8,-5,-14)
+            layer.line(2,-8,5,-14)
+            layer.arc(-6,0,8,8,90,300)
+            layer.arc(-6,8,8,8,60,270)
+            layer.arc(6,0,8,8,-120,90)
+            layer.arc(6,8,8,8,-90,120)
+        break
+        case 216:
+            layer.stroke(255,fade)
+            layer.strokeWeight(0.8)
+            layer.arc(0,0,10,10,-165,-105)
+            layer.arc(0,0,10,10,-75,-15)
+            layer.arc(0,0,10,10,15,75)
+            layer.arc(0,0,10,10,105,165)
+        break
         //mark g
     }
     layer.pop()
@@ -22216,4 +22235,6 @@ function displaySymbol(layer,x,y,type,direction,size,fade){
 212-Double Damage Turn
 213-Damage Taken Down
 214-Double Block Turn
+215-31311th Mixed Division
+216-Dodge
 */

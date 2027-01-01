@@ -4548,6 +4548,7 @@ class combatant{
                     this.battle.combatantManager.combatants[user].statusEffect('Vigor',ceil(damage))
                 }else{
                     if(damage>0){
+                        this.battle.relicManager.activate(6,[this.id],damage)
                         if(this.id<this.battle.players){
                             this.battle.stats.taken[this.id][0]+=damage
                         }
@@ -4622,7 +4623,7 @@ class combatant{
                             }
                             this.taken=damageLeft
                             this.turnStatus[1]+=damageLeft
-                            this.battle.relicManager.activate(6,[this.id])
+                            //this.battle.relicManager.activate(6,[this.id])
                             if(this.id<this.battle.players){
                                 this.battle.stats.taken[this.id][2]+=damageLeft
                             }

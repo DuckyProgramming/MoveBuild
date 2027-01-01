@@ -376,7 +376,10 @@ class group{
         this.battle.collectionManager.activate(types.card[type].name)
         game.id++
         this.lastSort=-1
-        if(type>=0&&type<types.card.length){
+        if(
+            type>=0&&type<types.card.length&&
+            !(this.battle.initialized&&types.card[type].list==constants.playerNumber+2&&this.battle.relicManager.hasRelic(885,this.player))
+        ){
             if(this.battle.initialized&&types.card[type].list==constants.playerNumber+2&&this.battle.relicManager.hasRelic(66,this.player)){
                 this.battle.relicManager.active[66][this.player+1]--
                 if(this.battle.relicManager.active[66][this.player+1]<=0){
@@ -1453,6 +1456,9 @@ class group{
                         this.cards[a].deSize=true
                         if(this.cards[a].spec.includes(10)){
                             this.cards[a].spec.splice(this.cards[a].spec.indexOf(10),1)
+                        }
+                        if(this.battle.relicManager.hasRelic(875,this.player)){
+                            this.cards[a].discardEffectBuffered.push(3)
                         }
                         /*switch(this.cards[a].attack){
                             case -11:
@@ -8244,6 +8250,10 @@ class group{
                                 }
                                 this.cards[a].discardEffectBuffered.splice(this.cards[a].discardEffectBuffered.indexOf(2),1)
                                 this.battle.particleManager.particlesBack.push(new particle(this.battle.layer,this.cards[a].position.x,this.cards[a].position.y,126,[20]))
+                            }
+                            if(this.cards[a].discardEffectBuffered.includes(3)){
+                                this.cards[a]=this.battle.cardManagers[this.player].transformCard(this.cards[a])
+                                this.cards[a].discardEffectBuffered.splice(this.cards[a].discardEffectBuffered.indexOf(3),1)
                             }
                             if(this.cards[a].spec.includes(72)){
                                 this.cards[a].spec.splice(this.cards[a].spec.indexOf(72))

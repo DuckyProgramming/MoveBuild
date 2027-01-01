@@ -10186,7 +10186,7 @@ motes of its decaying ammunition floating in the water.\n
 It's a story everyone on Konai grows up hearing,
 and now you can see it for yourself.`,
                 option:['Bottle Some Water','Rob the Wreckage','Take a Star','Leave'],
-                optionDesc:['Gain an Item - Glowwater','Lose 6 Max Health, Gain an Item - Ambergris','Lose 12 Max Health, Gain a Relic - Valosian Star',''],
+                optionDesc:['Gain an Item - Glowwater','Lose 3 Max Health, Gain an Item - Ambergris','Lose 6 Max Health, Gain a Relic - Valosian Star',''],
                 link:[1,2,3,-1],
             },{
                 desc:

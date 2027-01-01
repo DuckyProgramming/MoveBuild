@@ -577,6 +577,19 @@ class overlay{
                                         }
                                     }
                                 }
+                                if(this.battle.relicManager.hasRelic(877,this.player)){
+                                    this.cards.forEach(card=>{
+                                        let roll=floor(random(0,16))
+                                        card.edition=this.rollEdition(roll)
+                                    })
+                                }
+                                if(this.battle.relicManager.hasRelic(900,this.player)&&this.battle.relicManager.detail[900][this.player]==1){
+                                    this.battle.relicManager.detail[900][this.player]=0
+                                    this.cards.forEach(card=>{
+                                        let roll=floor(random(0,16))
+                                        card.edition=this.rollEdition(roll)
+                                    })
+                                }
                             }
                             if(this.editionKey>0){
                                 this.cards.forEach(card=>card.edition=this.editionKey)
@@ -1581,11 +1594,29 @@ class overlay{
                                         findName('Discus of Moon\nand Sky',types.card),
                                     ]
                                 break
+                                case 25:
+                                    list=copyArray(this.battle.cardManagers[this.player].listing.disband)
+                                break
                                 default:
                                     list=[]
                                 break
                             }
                             let tempCard
+                            //exhaust cards no longer appear as it creates the potential for infinite farming
+                            //this might be reverted at some point and some cards might just give 0 options
+                            //if(!(args[4].some(a=>a[0]==3&&(a[1]==1||a[1]==64)))){
+                            if(!args[5]){
+                                for(let a=0,la=list.length;a<la;a++){
+                                    if((
+                                        !variants.mtg&&types.card[list[a]].levels[args[0]].spec.includes(1)||
+                                        variants.mtg&&types.card[list[a]].mtg.levels[args[0]].spec.includes(1)
+                                    )){
+                                        list.splice(a,1)
+                                        a--
+                                        la--
+                                    }
+                                }
+                            }
                             for(let a=0,la=args[4].length;a<la;a++){
                                 switch(args[4][a][0]){
                                     case 0:
@@ -1804,6 +1835,12 @@ class overlay{
                                         randin(this.cards).edition=this.rollEdition(roll)
                                     }
                                 }
+                            }
+                            if(this.cards.length>0&&this.battle.relicManager.hasRelic(902,this.player)){
+                                this.cards.forEach(card=>{
+                                    let roll=floor(random(0,16))
+                                    card.edition=this.rollEdition(roll)
+                                })
                             }
                         break
                         case 58:
@@ -3970,6 +4007,12 @@ class overlay{
                                 }
                                 if(this.battle.relicManager.hasRelic(521,this.player)){
                                     bonuses.push('Potential Edition')
+                                }
+                                if(this.battle.relicManager.hasRelic(886,this.player)){
+                                    bonuses.push('80 Currency')
+                                }
+                                if(this.battle.relicManager.hasRelic(900,this.player)){
+                                    bonuses.push('Editions')
                                 }
                             }
                             this.layer.textSize(8)
@@ -7069,8 +7112,12 @@ class overlay{
                 break
                 case 33:
                     let finalTotal33=0
-                    for(let a=0,la=this.args[1].length;a<la;a++){
-                        finalTotal33+=this.battle.relicManager.allTotal[this.args[1][a]]
+                    if(this.args[1][0]==-3){
+                        finalTotal33+=this.battle.relicManager.allRelics.length
+                    }else{
+                        for(let a=0,la=this.args[1].length;a<la;a++){
+                            finalTotal33+=this.battle.relicManager.allTotal[this.args[1][a]]
+                        }
                     }
                     if(pointInsideBox({position:inputs.rel},{position:{x:this.layer.width/2-335,y:this.layer.height/2},width:40,height:40})&&this.page>0){
                         this.page--
@@ -8973,8 +9020,12 @@ class overlay{
                 break
                 case 33:
                     let finalTotal33=0
-                    for(let a=0,la=this.args[1].length;a<la;a++){
-                        finalTotal33+=this.battle.relicManager.allTotal[this.args[1][a]]
+                    if(this.args[1][0]==-3){
+                        finalTotal33+=this.battle.relicManager.allRelics.length
+                    }else{
+                        for(let a=0,la=this.args[1].length;a<la;a++){
+                            finalTotal33+=this.battle.relicManager.allTotal[this.args[1][a]]
+                        }
                     }
                     if(code==LEFT_ARROW&&this.page>0){
                         this.page--

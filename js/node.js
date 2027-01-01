@@ -80,21 +80,7 @@ class node{
                     index=floor(random(0,this.battle.nodeManager.unknownPossibilities.length))
                     this.reality=this.battle.nodeManager.unknownPossibilities[index]
                     this.battle.nodeManager.unknownPossibilities.splice(index,1)
-                    switch(this.reality){
-                        case 0:
-                            //list=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][4].length>0?4:
-                            //this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][3].length>0?3:this.reality
-                            list=this.tilePosition.y<=1?4:this.tilePosition.y<=(variants.shortMap?3:4)&&this.battle.nodeManager.world==0?3:0
-                            index=floor(random(0,this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][list].length))
-                            this.combat=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][list][index]
-                            this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][list].splice(index,1)
-                        break
-                        case 1: case 2:
-                            index=floor(random(0,this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.reality].length))
-                            this.combat=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.reality][index]
-                            this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.reality].splice(index,1)
-                        break
-                    }
+                    this.realityConstruct()
                 }
             break
             case 6:
@@ -146,6 +132,25 @@ class node{
             }else{
                 throw new Error(`Enemy Assignment Failure: ${this.reality}`)
             }
+        }
+    }
+    realityConstruct(){
+        let list
+        let index
+        switch(this.reality){
+            case 0:
+                //list=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][4].length>0?4:
+                //this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][3].length>0?3:this.reality
+                list=this.tilePosition.y<=1?4:this.tilePosition.y<=(variants.shortMap?3:4)&&this.battle.nodeManager.world==0?3:0
+                index=floor(random(0,this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][list].length))
+                this.combat=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][list][index]
+                this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][list].splice(index,1)
+            break
+            case 1: case 2:
+                index=floor(random(0,this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.reality].length))
+                this.combat=this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.reality][index]
+                this.battle.nodeManager.listing.encounter[this.battle.nodeManager.world][this.reality].splice(index,1)
+            break
         }
     }
     establish(x,y,baseX,baseY,tileX,tileY,type,readable,reality,combat,connections,extraConnections,scroll,complete){
@@ -360,7 +365,7 @@ class node{
                     if(this.battle.relicManager.hasRelic(98,-1)||this.readable){
                         let term=this.reality>=0&&this.reality<=2?types.encounter[this.combat].name:
                             this.combat!=-1&&this.reality==5?types.event[this.combat].name:
-                            ['','','','Rest','Shop','Event'][this.reality]
+                            ['','','','Rest','Shop','Event','Stash'][this.reality]
                         if(readable&&term.length>15){
                             //this.layer.rect(0,24.5,readable?term.length*4.2+13.5:30.5,15,3)
                             this.layer.textSize(9)
@@ -372,7 +377,7 @@ class node{
                         }else{
                             let term=this.reality>=0&&this.reality<=2?types.encounter[this.combat].name:
                                 this.combat!=-1&&this.reality==5?types.event[this.combat].name:
-                                ['','','','Rest','Shop','Event'][this.reality]
+                                ['','','','Rest','Shop','Event','Stash'][this.reality]
                             //this.layer.rect(0,24.5,readable?term.length*5.6+18:42,16,3)
                             this.layer.textSize(12)
                             //this.layer.rect(0,24.5,textWidth(readable?term:'Unknown')+6,16,3)
