@@ -126,7 +126,7 @@ constants.status={
         0,1,0,1,0,2,2,1,2,2,//6
         1,0,2,0,2,0,0,1,0,0,//7
         0,0,2,2,0,2,0,2,0,1,//8
-        0,2,2,2,0,0,0,0,2,2,//9
+        0,2,1,2,0,0,0,0,2,2,//9
         0,0,1,1,1,0,0,1,2,0,//10
         0,0,2,0,0,0,2,0,0,0,//11
         0,0,0,0,0,0,0,1,0,0,//12
@@ -2038,6 +2038,7 @@ class combatant{
                         &&!(this.attack[a].type==254&&b==1)
                         &&!(this.attack[a].type==271&&b==1)
                         &&!(this.attack[a].type==281&&b==1)
+                        &&!(this.attack[a].type==287&&b==1)
                         &&!(this.attack[a].type==329&&b==1)
                         &&!(this.attack[a].type==331&&b==1)
                         &&!(this.attack[a].type==342&&b==1)
@@ -6773,7 +6774,8 @@ class combatant{
                 }
                 let mult=1
                 if(
-                    this.status.name[status].includes('Counter')&&this.team==0&&this.battle.modded(19)||
+                    //this.status.name[status].includes('Counter')&&this.team==0&&this.battle.modded(19)||
+                    this.status.name[status].includes('Counter')&&!this.status.name[status].includes('Per Turn')&&this.team==0&&this.battle.modded(19)||
                     this.status.name[status]=='Strength'&&this.team==0&&this.battle.modded(284)
                 ){
                     mult*=2

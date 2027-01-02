@@ -349,16 +349,16 @@ class attack{
             case 11948: case 11949: case 11950: case 11953: case 11963: case 11964: case 11965: case 11969: case 11970: case 11971: case 11972: case 11973: case 11974: case 11975: case 11981: case 11982: case 11988: case 11991: case 11992: case 12001:
             case 12003: case 12004: case 12006: case 12012: case 12014: case 12015: case 12023: case 12024: case 12039: case 12040: case 12041: case 12044: case 12045: case 12046: case 12047: case 12051: case 12054: case 12055: case 12064: case 12066:
             case 12068: case 12071: case 12072: case 12076: case 12079: case 12080: case 12083: case 12089: case 12095: case 12098: case 12100: case 12101: case 12103: case 12104: case 12113: case 12114: case 12117: case 12128: case 12131: case 12136:
-            case 12138: case 12139: case 12140: case 12142: case 12151: case 12156: case 12157: case 12158: case 12159: case 12160: case 12161: case 12162: case 12177: case 12178: case 12191: case 12192: case 12197: case 12198: case 12199: case 12200:
-            case 12201: case 12202: case 12204: case 12205: case 12206: case 12207: case 12210: case 12211: case 12224: case 12226: case 12231: case 12232: case 12233: case 12234: case 12235: case 12236: case 12237: case 12239: case 12240: case 12242:
-            case 12250: case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291:
-            case 12297: case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318:
-            case 12324: case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386:
-            case 12387: case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459:
-            case 12463: case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543:
-            case 12544: case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604:
-            case 12607: case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658: case 12659:
-            case 12660: case 12664: case 12673: case 12682: case 12683: case 12684: case 12688: case 12689: case 12695:
+            case 12138: case 12139: case 12140: case 12142: case 12151: case 12156: case 12157: case 12158: case 12159: case 12160: case 12161: case 12177: case 12178: case 12191: case 12192: case 12197: case 12198: case 12199: case 12200: case 12201:
+            case 12202: case 12204: case 12205: case 12206: case 12207: case 12210: case 12211: case 12224: case 12226: case 12231: case 12232: case 12233: case 12234: case 12235: case 12236: case 12237: case 12239: case 12240: case 12242: case 12250:
+            case 12251: case 12254: case 12255: case 12261: case 12262: case 12264: case 12265: case 12266: case 12267: case 12272: case 12274: case 12276: case 12277: case 12281: case 12286: case 12287: case 12288: case 12289: case 12291: case 12297:
+            case 12298: case 12299: case 12300: case 12302: case 12303: case 12304: case 12305: case 12306: case 12307: case 12308: case 12309: case 12310: case 12311: case 12312: case 12313: case 12315: case 12316: case 12317: case 12318: case 12324:
+            case 12325: case 12326: case 12338: case 12343: case 12348: case 12349: case 12356: case 12357: case 12365: case 12367: case 12368: case 12372: case 12373: case 12376: case 12377: case 12378: case 12379: case 12384: case 12386: case 12387:
+            case 12390: case 12391: case 12392: case 12404: case 12405: case 12407: case 12415: case 12417: case 12421: case 12422: case 12429: case 12439: case 12442: case 12448: case 12449: case 12455: case 12457: case 12458: case 12459: case 12463:
+            case 12466: case 12468: case 12472: case 12481: case 12495: case 12497: case 12500: case 12501: case 12502: case 12514: case 12519: case 12520: case 12522: case 12523: case 12532: case 12533: case 12536: case 12537: case 12543: case 12544:
+            case 12545: case 12546: case 12547: case 12549: case 12551: case 12552: case 12553: case 12554: case 12555: case 12568: case 12569: case 12574: case 12577: case 12583: case 12584: case 12593: case 12596: case 12599: case 12604: case 12607:
+            case 12608: case 12609: case 12610: case 12614: case 12615: case 12616: case 12617: case 12619: case 12620: case 12621: case 12622: case 12639: case 12640: case 12641: case 12652: case 12654: case 12657: case 12658: case 12659: case 12660:
+            case 12664: case 12673: case 12682: case 12683: case 12684: case 12688: case 12689: case 12695:
                 //mark 1
                 this.targetCombatant=this.battle.combatantManager.combatants[this.target[0]]
 
@@ -13349,6 +13349,10 @@ class attack{
                         if(this.userManager.hand.numberAbstract(3,[84])>0){
                             this.userCombatant.statusEffect('Retain Block',this.effect[1])
                         }
+                    break
+                    case 8552:
+                        this.battle.overlayManager.overlays[10][this.player].active=true
+                        this.battle.overlayManager.overlays[10][this.player].activate([this.level,[0,0],57,[],[]])
                     break
                     case 8661:
                         this.battle.combatantManager.fullAllEffect(12,['Counter Once',this.effect[1]])
@@ -34874,6 +34878,10 @@ class attack{
                         this.userCombatant.statusEffect('Strength',this.effect[0])
                         this.userCombatant.statusEffect('Vulnerable',this.effect[1])
                         this.userManager.allEffect(2,2)
+                    break
+                    case 12711:
+                        this.userCombatant.heal(this.effect[0])
+                        this.userCombatant.loseHealth(this.effect[1])
                     break
 
                 }

@@ -1152,7 +1152,8 @@ function intentDescription(attack,user,info){
 			case 224: return `Deal ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage\nHits All Targets in Range\nPush 1 Tile Left\nRange 1-2`
 			case 225: return `Kill Self\nReturn Next Turn,\nHealed to Full`
 			case 228: return `Counter ${info?calculateIntent(attack.effect[0],user,0):`?`} All This Combat`
-			case 229: return `Apply ${info?calculateIntent(attack.effect[0],user,0):`?`} Take Per Turn`
+			//case 229: return `Apply ${info?calculateIntent(attack.effect[0],user,0):`?`} Take Per Turn`
+			case 229: return `Target Takes ${info?calculateIntent(attack.effect[0],user,0):`?`} Damage Per Turn`
 			case 230: return `Add ${info?attack.effect[0]:`?`} Block\nto Builder`
 			case 231: return `Builder Draws ${info?attack.effect[0]:`?`}\nCard${pl(attack.effect[0])}`
 			case 232: return `Builder and Allied Constructs\nGain ${info?attack.effect[0]:`?`}\nTemporary Strength`
@@ -3281,6 +3282,7 @@ function checkExists(start=-1,end=-1){
 		1122,2318,7187,12172,12173,12174,//nothings cards (deprecated subcard)
 		1123,//invalid nothings
 		1133,6862,//invalid baseball cards, using invalid subcard of worthless baseball card
+		1187,//orlando touch, using deprecated attributes
 		1192,1194,1195,8319,//invalid tutorial cards
 		1250,//invalid magic switch
 		1266,//invalid dice blaster

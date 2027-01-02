@@ -14377,6 +14377,48 @@ types.invalid=[
                 {effect:[1],attack:9288,cost:[15,-1],target:[0],spec:[1],class:11},
             ],
         },
+    },{
+        name:'Scale\nFine',rarity:-1,list:-8,
+        levels:[
+            {effect:[9],attack:2278,cost:1,target:[0],spec:[],class:4},
+            {effect:[14],attack:2278,cost:1,target:[0],spec:[],class:4},
+            {effect:[18],attack:2278,cost:1,target:[0],spec:[],class:4},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1,5],
+            levels:[
+                {effect:[15],attack:2278,cost:[1,5,-1],target:[0],spec:[],class:4},
+                {effect:[16],attack:2278,cost:[1,5],target:[0],spec:[],class:4},
+                {effect:[20],attack:2278,cost:[1,5],target:[0],spec:[],class:4},
+            ],
+        },
+    },{
+        name:'Orlando\nTouch',rarity:-1,list:-8,
+        levels:[
+            {effect:[4],attack:1187,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[6],attack:1187,cost:0,target:[2,1,1],spec:[],class:1},
+            {effect:[8],attack:1187,cost:0,target:[2,1,1],spec:[],class:1},
+        ],mtg:{
+            rarity:-1,list:-8,color:[3],
+            levels:[
+                {effect:[8],attack:1187,cost:[3],target:[2,1,1],spec:[],class:1},
+                {effect:[12],attack:1187,cost:[3],target:[2,1,1],spec:[],class:1},
+                {effect:[15],attack:1187,cost:[3],target:[2,1,1],spec:[],class:1},
+            ],
+        },
+    },{
+        name:'Derpy\nDefend',rarity:-1,list:-8,
+        levels:[
+            {effect:[7],attack:2,cost:1,target:[0],spec:[],class:2},
+            {effect:[10],attack:2,cost:1,target:[0],spec:[],class:2},
+            {effect:[14],attack:2,cost:1,target:[0],spec:[],class:2},
+        ],mtg:{
+            rarity:-1,list:-8,color:[0],
+            levels:[
+                {effect:[4],attack:2,cost:[-1],target:[0],spec:[],class:2},
+                {effect:[7],attack:2,cost:[-1],target:[0],spec:[],class:2},
+                {effect:[9],attack:2,cost:[-1],target:[0],spec:[],class:2},
+            ],
+        },
     },
 
     //mark er

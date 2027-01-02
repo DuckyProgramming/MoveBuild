@@ -6872,7 +6872,7 @@ Before you know it, the day is over. The fleet is here.`,
             },{
                 desc:
 `You decide to spend the time you have left meeting with
-your allies. Defeating the most powerful man in the galaxy
+your friends. Defeating the most powerful man in the galaxy
 won't be easy, but it'll be easier with their help.
 Before you know it, the day is over. The fleet is here.`,
                 option:[`It's Time`],

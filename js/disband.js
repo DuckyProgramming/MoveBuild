@@ -69918,20 +69918,6 @@ types.disband=[
             ],
         },
     },{
-        name:'Orlando\nTouch',rarity:-1,list:-8,
-        levels:[
-            {effect:[4],attack:1187,cost:0,target:[2,1,1],spec:[],class:1},
-            {effect:[6],attack:1187,cost:0,target:[2,1,1],spec:[],class:1},
-            {effect:[8],attack:1187,cost:0,target:[2,1,1],spec:[],class:1},
-        ],mtg:{
-            rarity:-1,list:-8,color:[3],
-            levels:[
-                {effect:[8],attack:1187,cost:[3],target:[2,1,1],spec:[],class:1},
-                {effect:[12],attack:1187,cost:[3],target:[2,1,1],spec:[],class:1},
-                {effect:[15],attack:1187,cost:[3],target:[2,1,1],spec:[],class:1},
-            ],
-        },
-    },{
         name:'Caesar\nSalad',rarity:-1,list:-8,
         levels:[
             {effect:[2,1,1],attack:11568,cost:1,target:[0],spec:[1],class:11},
@@ -69999,6 +69985,20 @@ types.disband=[
                 {effect:[2],attack:2805,cost:[1],target:[0],spec:[],class:11},
                 {effect:[2],attack:2805,cost:[],target:[0],spec:[],class:11},
                 {effect:[3],attack:2805,cost:[],target:[0],spec:[],class:11},
+            ],
+        },
+    },{
+        name:'Prescription',rarity:-1,list:-8,
+        levels:[
+            {effect:[2,25],attack:9865,cost:2,target:[0],spec:[1],class:11},
+            {effect:[3,25],attack:9865,cost:2,target:[0],spec:[1],class:11},
+            {effect:[4,30],attack:9865,cost:2,target:[0],spec:[1],class:11},
+        ],mtg:{
+            rarity:-1,list:-8,color:[1],
+            levels:[
+                {effect:[2,25],attack:9865,cost:[1,-1],target:[0],spec:[1],class:11},
+                {effect:[3,25],attack:9865,cost:[1,-1],target:[0],spec:[1],class:11},
+                {effect:[4,30],attack:9865,cost:[1,-1],target:[0],spec:[1],class:11},
             ],
         },
     },

@@ -3293,44 +3293,44 @@ class battle{
                     this.layer.stroke(this.colorDetail[a].stroke)
                     this.layer.strokeWeight(3*this.anim.deck[a])
                     //this.layer.rect(152+a*(this.layer.width-304),580,32*this.anim.deck[a],20*this.anim.deck[a],5*this.anim.deck[a])
-                    this.layer.rect(110+a*(this.layer.width-304),580,32*this.anim.deck[a],20*this.anim.deck[a],5*this.anim.deck[a])
+                    this.layer.rect(110+a*(this.layer.width-220),580,32*this.anim.deck[a],20*this.anim.deck[a],5*this.anim.deck[a])
                     this.layer.strokeWeight(3*this.anim.dictionaryMulti[a])
                     //this.layer.rect(110+a*(this.layer.width-220),580,32*this.anim.dictionaryMulti[a],20*this.anim.dictionaryMulti[a],5*this.anim.dictionaryMulti[a])
-                    this.layer.rect(68+a*(this.layer.width-220),580,32*this.anim.dictionaryMulti[a],20*this.anim.dictionaryMulti[a],5*this.anim.dictionaryMulti[a])
+                    this.layer.rect(68+a*(this.layer.width-136),580,32*this.anim.dictionaryMulti[a],20*this.anim.dictionaryMulti[a],5*this.anim.dictionaryMulti[a])
                     this.layer.strokeWeight(3*this.anim.sell[a])
                     //this.layer.rect(68+a*(this.layer.width-136),580,32*this.anim.sell[a],20*this.anim.sell[a],5*this.anim.sell[a])
-                    this.layer.rect(26+a*(this.layer.width-136),580,32*this.anim.sell[a],20*this.anim.sell[a],5*this.anim.sell[a])
+                    this.layer.rect(26+a*(this.layer.width-52),580,32*this.anim.sell[a],20*this.anim.sell[a],5*this.anim.sell[a])
                     /*this.layer.strokeWeight(3*this.anim.food[a])
                     this.layer.rect(26+a*(this.layer.width-52),580,32*this.anim.food[a],20*this.anim.food[a],5*this.anim.food[a])*/
                     if(this.relicManager.hasRelic(191,a)||this.relicManager.hasRelic(887,a)){
                         this.layer.strokeWeight(3*this.anim.reroll[a])
                         //this.layer.rect(194+a*(this.layer.width-388),630-50*this.anim.rerollActive[a],32*this.anim.reroll[a],20*this.anim.reroll[a],5*this.anim.reroll[a])
-                        this.layer.rect(152+a*(this.layer.width-388),630-50*this.anim.rerollActive[a],32*this.anim.reroll[a],20*this.anim.reroll[a],5*this.anim.reroll[a])
+                        this.layer.rect(152+a*(this.layer.width-304),630-50*this.anim.rerollActive[a],32*this.anim.reroll[a],20*this.anim.reroll[a],5*this.anim.reroll[a])
                     }
                     this.layer.fill(0)
                     this.layer.noStroke()
                     this.layer.textSize(8*this.anim.deck[a])
                     /*this.layer.text('Deck',152+a*(this.layer.width-304),580-4*this.anim.deck[a])
                     this.layer.text('('+this.cardManagers[a].deck.cards.length+')',152+a*(this.layer.width-304),580+4*this.anim.deck[a])*/
-                    this.layer.text('Deck',110+a*(this.layer.width-304),580-4*this.anim.deck[a])
-                    this.layer.text('('+this.cardManagers[a].deck.cards.length+')',110+a*(this.layer.width-304),580+4*this.anim.deck[a])
+                    this.layer.text('Deck',110+a*(this.layer.width-220),580-4*this.anim.deck[a])
+                    this.layer.text('('+this.cardManagers[a].deck.cards.length+')',110+a*(this.layer.width-220),580+4*this.anim.deck[a])
                     this.layer.textSize(7*this.anim.dictionaryMulti[a])
                     //this.layer.text('Dictionary',110+a*(this.layer.width-220),580)
-                    this.layer.text('Dictionary',68+a*(this.layer.width-220),580)
+                    this.layer.text('Dictionary',68+a*(this.layer.width-136),580)
                     this.layer.textSize(8*this.anim.sell[a])
                     /*this.layer.text('Sell',68+a*(this.layer.width-136),580-4*this.anim.sell[a])
                     this.layer.text('Relic',68+a*(this.layer.width-136),580+4*this.anim.sell[a])*/
-                    this.layer.text('Sell',26+a*(this.layer.width-136),580-4*this.anim.sell[a])
-                    this.layer.text('Relic',26+a*(this.layer.width-136),580+4*this.anim.sell[a])
+                    this.layer.text('Sell',26+a*(this.layer.width-52),580-4*this.anim.sell[a])
+                    this.layer.text('Relic',26+a*(this.layer.width-52),580+4*this.anim.sell[a])
                     /*this.layer.textSize(8*this.anim.food[a])
                     this.layer.text('Food',26+a*(this.layer.width-52),580)*/
                     if(this.relicManager.hasRelic(191,a)||this.relicManager.hasRelic(887,a)){
                         this.layer.textSize(8*this.anim.reroll[a])
                         //this.layer.text('Reroll',194+a*(this.layer.width-388),630-50*this.anim.rerollActive[a]-4*this.anim.reroll[a])
-                        this.layer.text('Reroll',152+a*(this.layer.width-388),630-50*this.anim.rerollActive[a]-4*this.anim.reroll[a])
+                        this.layer.text('Reroll',152+a*(this.layer.width-304),630-50*this.anim.rerollActive[a]-4*this.anim.reroll[a])
                         this.layer.textSize(6*this.anim.reroll[a])
                         //this.layer.text('50 Currency',194+a*(this.layer.width-388),630-50*this.anim.rerollActive[a]+4*this.anim.reroll[a])
-                        this.layer.text('50 Currency',152+a*(this.layer.width-388),630-50*this.anim.rerollActive[a]+4*this.anim.reroll[a])
+                        this.layer.text('50 Currency',152+a*(this.layer.width-304),630-50*this.anim.rerollActive[a]+4*this.anim.reroll[a])
                     }
                 }
                 this.purchaseManager.display()
@@ -4592,10 +4592,10 @@ class battle{
                     this.anim.sell[a]=smoothAnim(this.anim.sell[a],pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-136),y:580},width:32,height:20}),1,1.5,5)
                     this.anim.food[a]=smoothAnim(this.anim.food[a],pointInsideBox({position:inputs.rel},{position:{x:26+a*(this.layer.width-52),y:580},width:32,height:20})&&!this.overlayManager.anyActive,1,1.5,5)
                     this.anim.reroll[a]=smoothAnim(this.anim.reroll[a],pointInsideBox({position:inputs.rel},{position:{x:194+a*(this.layer.width-388),y:630-this.anim.rerollActive[a]*50},width:32,height:20})&&!this.overlayManager.anyActive,1,1.5,5)*/
-                    this.anim.deck[a]=smoothAnim(this.anim.deck[a],pointInsideBox({position:inputs.rel},{position:{x:110+a*(this.layer.width-304),y:580},width:32,height:20}),1,1.5,5)
-                    this.anim.dictionaryMulti[a]=smoothAnim(this.anim.dictionaryMulti[a],pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-220),y:580},width:32,height:20}),1,1.5,5)
-                    this.anim.sell[a]=smoothAnim(this.anim.sell[a],pointInsideBox({position:inputs.rel},{position:{x:26+a*(this.layer.width-136),y:580},width:32,height:20}),1,1.5,5)
-                    this.anim.reroll[a]=smoothAnim(this.anim.reroll[a],pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-388),y:630-this.anim.rerollActive[a]*50},width:32,height:20})&&!this.overlayManager.anyActive,1,1.5,5)
+                    this.anim.deck[a]=smoothAnim(this.anim.deck[a],pointInsideBox({position:inputs.rel},{position:{x:110+a*(this.layer.width-220),y:580},width:32,height:20}),1,1.5,5)
+                    this.anim.dictionaryMulti[a]=smoothAnim(this.anim.dictionaryMulti[a],pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-136),y:580},width:32,height:20}),1,1.5,5)
+                    this.anim.sell[a]=smoothAnim(this.anim.sell[a],pointInsideBox({position:inputs.rel},{position:{x:26+a*(this.layer.width-52),y:580},width:32,height:20}),1,1.5,5)
+                    this.anim.reroll[a]=smoothAnim(this.anim.reroll[a],pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-304),y:630-this.anim.rerollActive[a]*50},width:32,height:20})&&!this.overlayManager.anyActive,1,1.5,5)
                     this.anim.rerollActive[a]=smoothAnim(this.anim.rerollActive[a],!this.purchaseManager.rerollActive[a]||this.relicManager.hasRelic(887,a),0,1,5)
                 }
             break
@@ -5098,7 +5098,7 @@ class battle{
                             this.overlayManager.overlays[27][a].active=true
                             this.overlayManager.overlays[27][a].activate()
                         }else if(pointInsideBox({position:inputs.rel},{position:{x:194+a*(this.layer.width-388),y:630-50*this.anim.rerollActive[a]},width:32,height:20})&&this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){*/
-                        if(pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-388),y:630-50*this.anim.rerollActive[a]},width:32,height:20})&&(this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]||this.relicManager.hasRelic(887,a))&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){
+                        if(pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-304),y:630-50*this.anim.rerollActive[a]},width:32,height:20})&&(this.relicManager.hasRelic(191,a)&&!this.purchaseManager.rerollActive[a]||this.relicManager.hasRelic(887,a))&&this.currency.money[a]>=50-(this.relicManager.hasRelic(187,a)?200:0)){
                             this.purchaseManager.reroll()
                             this.purchaseManager.rerollActive[a]=true
                             this.currency.money[a]-=50
@@ -5107,17 +5107,17 @@ class battle{
                 }
                 for(let a=0,la=this.cardManagers.length;a<la;a++){
                     //if(pointInsideBox({position:inputs.rel},{position:{x:152+a*(this.layer.width-304),y:580},width:32,height:20})&&
-                    if(pointInsideBox({position:inputs.rel},{position:{x:110+a*(this.layer.width-304),y:580},width:32,height:20})&&
+                    if(pointInsideBox({position:inputs.rel},{position:{x:110+a*(this.layer.width-220),y:580},width:32,height:20})&&
                         !this.overlayManager.anyNotSpecificActive(3)
                     ){
                         this.overlayManager.overlays[4][a].active=true
                         this.overlayManager.overlays[4][a].activate()
                     //}else if(pointInsideBox({position:inputs.rel},{position:{x:110+a*(this.layer.width-220),y:580},width:32,height:20})){
-                    }else if(pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-220),y:580},width:32,height:20})){
+                    }else if(pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-136),y:580},width:32,height:20})){
                         this.overlayManager.overlays[24][a].active=true
                         this.overlayManager.overlays[24][a].activate()
                     //}else if(pointInsideBox({position:inputs.rel},{position:{x:68+a*(this.layer.width-136),y:580},width:32,height:20})){
-                    }else if(pointInsideBox({position:inputs.rel},{position:{x:26+a*(this.layer.width-136),y:580},width:32,height:20})){
+                    }else if(pointInsideBox({position:inputs.rel},{position:{x:26+a*(this.layer.width-52),y:580},width:32,height:20})){
                         this.overlayManager.overlays[16][a].active=true
                         this.overlayManager.overlays[16][a].activate()
                     }

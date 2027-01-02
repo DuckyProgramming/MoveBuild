@@ -40,8 +40,11 @@ class pack{
                         list[group[a]][index]
                     this.cards.push(new card(this.layer,this.battle,this.player,this.position.x-60+a*40,this.position.y-5+a%2*10,
                         type,variants.cursed?1:0,this.battle.standardColorize(type),a+this.id*4+this.player*12))
-                    let roll=floor(random(0,180))
-                    this.cards[this.cards.length-1].edition=roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:0
+                    //let roll=floor(random(0,180))
+                    let roll=floor(random(0,200))
+                    //this.cards[this.cards.length-1].edition=roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:0
+                    last(this.cards).edition=this.battle.relicManager.rollEdition(roll,this.player)
+                    last(this.cards).nonCalc=true
                     list[group[a]].splice(index,1)
                 }
             }

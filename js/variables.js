@@ -251,7 +251,7 @@ types={
         {name:'Zombie Duck',life:10,behavior:0,spec:[31],move:{type:0,speed:1},attack:[{type:1,effect:[6]},{type:31,effect:[3]}],description:`You again?`},
         {name:'Pistol Duck',life:24,behavior:0,spec:[31],move:{type:1,speed:1},attack:[{type:236,effect:[3]}],description:`Brought a gun to... a gun fight?`},
         {name:'Hit Squad',life:36,behavior:0,spec:[],move:{type:0,speed:1},attack:[{type:4,effect:[12]},{type:427,effect:[9,1]},{type:428,effect:[9,1]}],description:`Take him out!`},
-        {name:'Old Konaian',life:45,behavior:1,spec:[1],move:{type:14,speed:1},attack:[{type:429,effect:[13]},{type:430,effect:[9,2]}],description:`Classic style`},
+        {name:'Old Konaian',life:45,behavior:1,spec:[1],move:{type:14,speed:1},attack:[{type:429,effect:[13]},{type:430,effect:[9,1]}],description:`Classic style`},
         {name:'Caporegime',life:37,behavior:3,spec:[0],move:{type:12,speed:1},attack:[{type:431,effect:[2,'Hit Squad']},{type:21,effect:[1]}],description:`Won't do it himself`},
         {name:'Rocket Launcher Robot',life:99,behavior:2,spec:[0,19],move:{type:2,speed:1},attack:[{type:208,effect:[11]},{type:432,effect:[3]}],description:`Call in the artillery`},
         {name:'Rainbow Slime',life:48,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:270,effect:[14,1]},{type:22,effect:[6,1,'Colorblind']},{type:434,effect:[2,2,2]}],description:`Not made during pride month`},
@@ -436,6 +436,7 @@ types={
         //{name:'Big Slimoid',life:54,behavior:1,spec:[0],move:{type:0,speed:1},attack:[{type:6,effect:[18]},{type:32,effect:[9,1,'Hazard']},{type:33,effect:[2]}],description:`Recursion`},
         //{name:'General Zaroff',life:87,behavior:0,spec:[0],move:{type:2,speed:2},attack:[{type:81,effect:[10,1,'Hemorrhage']},{type:81,effect:[10,1,'Convulsive']},{type:81,effect:[10,1,'Hazard']}],description:`Loves his games`},
         //{name:'Rusty',life:23,behavior:11,spec:[0],move:{type:0,speed:1},attack:[{type:203,effect:[8]},{type:9,effect:[6]},{type:21,effect:[]}],description:`Pretty bad`},
+        //{name:'Old Konaian',life:45,behavior:1,spec:[1],move:{type:14,speed:1},attack:[{type:429,effect:[13]},{type:430,effect:[9,2]}],description:`Classic style`},
 
         {name:'Managerial',life:0,behavior:0,spec:[],move:{type:0,speed:0},attack:[],description:`But why?`},
 
@@ -1433,7 +1434,7 @@ types={
         {name:'Calcite Rod',internal:'Energy/Immediate Currency',id:283,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nWhen Taken, Lose 600 Currency'},
         {name:'Tobasco Sauce',internal:'Energy/Healing',id:284,rarity:4,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nAll Healing is 50% Less Effective'},
         {name:'Setminus',internal:'Energy/Trough',id:285,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Shuffle 1 Trough\nInto Draw on Turn 1'},
-        {name:'Gas Pipe',internal:'Energy/Fatigue Draw',id:286,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Fatigues Shuffle\nInto Draw Pile Instead of Discard Pile'},
+        {name:'Gas Pipe',internal:'Energy/Fatigue Draw',id:286,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Fatigues Shuffle\nInto Draw Pile Instead of Discard Pile'},
         {name:'Duck Food',internal:'Energy/Ducks',id:287,rarity:4,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy, Spawn a Duck at the\nStart of Combat (Type Varies by World)'},
         {name:'Runic D20',internal:'Energy/Crit Fail',id:288,rarity:-1,list:0,mtg:1,world:[0,3],description:'Gain 1 Base Energy,\nAll Cards Have a 5% Chance to Fail'},
         {name:'Grey Star',internal:'Energy/Elite Relics',id:289,rarity:-1,list:0,mtg:1,world:[0,2],description:'Gain 1 Base Energy,\nElites Drop 1 Less Relic'},
@@ -2119,6 +2120,8 @@ types={
         {name:'Chubby Seal',internal:'Strikes to Defends',id:907,rarity:-1,list:0,mtg:0,world:[0,3],description:'When Taken, Remove All Strikes\nAdd That Many Defends'},
         {name:'Immunivax Injector',internal:'Max Quick Heal',id:908,rarity:2,list:0,mtg:1,world:[0,2],description:'Gain 1 Max HP at\nthe End of Combat'},
         {name:'Razor Tooth',internal:'Upgrade All Played Card',id:909,rarity:-1,list:0,mtg:0,world:[0,3],description:'Upgrade Played Cards Temporarily'},
+
+        {name:'Membership Card',internal:'Cheap All',id:910,rarity:4,list:0,mtg:0,world:[0,1],description:'Everything in the Shop\nCosts 50% Less'},
 
         //mark mtg mark r
     ],item:[

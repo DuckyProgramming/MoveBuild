@@ -13,7 +13,14 @@ class eventManager{
         this.primaryFade=0
         this.fade=[]
 
-        this.listing={event:[],complete:[],all:[],sublist:[]}
+        this.listing={event:[],complete:[],all:[],offer:[],sublist:[]}
+        /*
+        event - starts with all listed events, decreases as they get picked
+        complete - starts empty, increases as they get picked
+        all - all listed events
+        offer - for dev testing only, keeps track of which listed events have been offered (not necessarily picked)
+        sublist - temporary
+        */
         this.posKey=this.layer.width/2+225*(this.player*2-this.battle.players+1)
 
         this.initial()
@@ -226,6 +233,7 @@ class eventManager{
                 !(this.listing.event[a]==233&&userCombatant.life<9)&&
                 !(this.listing.event[a]==234&&(this.battle.nodeManager.world!=1||this.battle.currency.money[this.player]<25))&&
                 !(this.listing.event[a]==235&&(userCombatant.life>userCombatant.base.life-20||!this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==236&&this.battle.nodeManager.world!=1)&&
                 !(this.listing.event[a]==237&&userManager.deck.numberAbstract(8,[])<=0)&&
                 !(this.listing.event[a]==238&&this.battle.currency.money[this.player]<100)&&
                 !(this.listing.event[a]==240&&this.battle.nodeManager.world!=0)&&
@@ -252,16 +260,17 @@ class eventManager{
                 !(this.listing.event[a]==262&&this.battle.relicManager.total[this.player]<2)&&
                 !(this.listing.event[a]==263&&this.battle.nodeManager.world!=0)&&
                 !(this.listing.event[a]==265&&(this.battle.currency.money[this.player]<80||this.battle.nodeManager.world!=0))&&
-                !(this.listing.event[a]==267&&this.battle.relicManager.getRandomRelicRarity([this.player],1,[0]).length<3)&&
-                !(this.listing.event[a]==268&&(userCombatant.life<9||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==267&&this.battle.relicManager.getRandomRelicRarity(this.player,3,[0]).length<3)&&
+                //!(this.listing.event[a]==268&&(userCombatant.life<9||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==268&&(userCombatant.life<9||this.battle.itemManager.total[this.player]<=1))&&
                 !(this.listing.event[a]==269&&userCombatant.life<11)&&
                 !(this.listing.event[a]==270&&(this.battle.currency.money[this.player]<50||this.battle.nodeManager.world!=1))&&
                 !(this.listing.event[a]==272&&(userCombatant.life<36||userCombatant.base.life<6))&&
                 !(this.listing.event[a]==273&&(this.battle.currency.money[this.player]<50||!this.battle.itemManager.hasEmpty(this.player)))&&
-                !(this.listing.event[a]==265&&(userCombatant.life<2||this.battle.nodeManager.world!=1))&&
-                !(this.listing.event[a]==274&&this.battle.nodeManager.world!=2)&&
+                !(this.listing.event[a]==274&&(userCombatant.life<2||this.battle.nodeManager.world!=2))&&
                 !(this.listing.event[a]==275&&userManager.deck.numberAbstract(4,[[4]])<2)&&
-                !(this.listing.event[a]==276&&this.battle.itemManager.hasEmpty(this.player))&&
+                //!(this.listing.event[a]==276&&this.battle.itemManager.hasEmpty(this.player))&&
+                !(this.listing.event[a]==276&&this.battle.itemManager.total[this.player]<=1)&&
                 !(this.listing.event[a]==277&&(userCombatant.life<21||userCombatant.base.life<21))&&
                 !(this.listing.event[a]==278&&this.battle.currency.money[this.player]<150)&&
                 !(this.listing.event[a]==279&&this.battle.nodeManager.world!=2)&&
@@ -275,7 +284,8 @@ class eventManager{
                 !(this.listing.event[a]==290&&userCombatant.life<2)&&
                 !(this.listing.event[a]==291&&this.battle.nodeManager.world!=2)&&
                 !(this.listing.event[a]==292&&userCombatant.life<21)&&
-                !(this.listing.event[a]==293&&(userCombatant.life<14||this.battle.itemManager.hasEmpty(this.player)))&&
+                //!(this.listing.event[a]==293&&(userCombatant.life<14||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==293&&(userCombatant.life<14||this.battle.itemManager.total[this.player]<=1))&&
                 !(this.listing.event[a]==294&&this.battle.currency.money[this.player]<120)&&
                 !(this.listing.event[a]==295&&(this.battle.currency.money[this.player]<40||userManager.deck.numberAbstract(30,[[1]])<2||userManager.deck.numberAbstract(30,[[2]])<2))&&
                 !(this.listing.event[a]==296&&(this.battle.relicManager.stashSkip.length<=0||this.battle.nodeManager.pastEncounters.length<3||userManager.remove.cards.length<=0))&&
@@ -335,7 +345,8 @@ class eventManager{
                 !(this.listing.event[a]==356&&userCombatant.life<16)&&
                 !(this.listing.event[a]==357&&(this.battle.currency.money[this.player]<200||userCombatant.base.life<13))&&
                 !(this.listing.event[a]==359&&(userCombatant.life>userCombatant.base.life-10||userManager.deck.cards.filter(card=>!card.basic&&!card.spec.includes(80)).length<2))&&
-                !(this.listing.event[a]==360&&(this.battle.currency.money[this.player]<50||userCombatant.life>userCombatant.base.life-10||this.battle.itemManager.hasEmpty(this.player)))&&
+                //!(this.listing.event[a]==360&&(this.battle.currency.money[this.player]<50||userCombatant.life>userCombatant.base.life-10||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==360&&(this.battle.currency.money[this.player]<50||userCombatant.life>userCombatant.base.life-10||this.battle.itemManager.total[this.player]<=1))&&
                 !(this.listing.event[a]==361&&this.battle.relicManager.total[this.player]<3)&&
                 !(this.listing.event[a]==362&&(userCombatant.base.life<2||userManager.deck.numberAbstract(9,[[1]])<2||userManager.deck.numberAbstract(9,[[2]])<2))&&
                 !(this.listing.event[a]==363&&(userCombatant.life<25||userCombatant.base.life<13||userManager.deck.numberAbstract(19,[1])<2))&&
@@ -351,7 +362,8 @@ class eventManager{
                 !(this.listing.event[a]==376&&(userCombatant.life>userCombatant.base.life-10||this.battle.nodeManager.world!=0))&&
                 !(this.listing.event[a]==377&&userCombatant.life<28)&&
                 !(this.listing.event[a]==378&&(userCombatant.life>userCombatant.base.life-10||userManager.deck.numberAbstract(3,[1])<3))&&
-                !(this.listing.event[a]==379&&(this.battle.currency.money[this.player]<100||this.battle.relicManager.total[this.player]<1||this.battle.itemManager.hasEmpty(this.player)))&&
+                //!(this.listing.event[a]==379&&(this.battle.currency.money[this.player]<100||this.battle.relicManager.total[this.player]<1||this.battle.itemManager.hasEmpty(this.player)))&&
+                !(this.listing.event[a]==379&&(this.battle.nodeManager.world!=0||this.battle.currency.money[this.player]<100||this.battle.itemManager.total[this.player]<=1))&&
                 !(this.listing.event[a]==380&&(userCombatant.life<12||userManager.deck.cards.filter(card=>card.class==11).length<1))&&
                 !(variants.mtg&&(
                     (this.listing.event[a]==23&&effectiveEnergy[3]<2)||
@@ -379,6 +391,9 @@ class eventManager{
                 ))
             ){
                 this.listing.sublist.push(this.listing.event[a])
+                if(!this.listing.offer.includes(this.listing.event[a])){
+                    this.listing.offer.push(this.listing.event[a])
+                }
             }
         }
         //mark split
@@ -398,6 +413,10 @@ class eventManager{
             }
             this.listing.complete.push(this.event)
         }
+        //current.eventManagers[0].listing.all.filter(a=>!current.eventManagers[0].listing.offer.includes(a))
+        //this outputs if any events haven't been offered yet, typically run once world 3 is over
+        //[].filter(a=>this.listing.sublist.includes(a)).forEach(a=>print(`event test found: ${a}`))
+        //this outputs if any events in the array (currently empty) ARE actually offered
     }
     setup(){
         this.complete=false

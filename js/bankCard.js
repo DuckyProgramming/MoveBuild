@@ -13019,6 +13019,7 @@ card.prototype.description=function(attack,effect,spec,target){
         case 12697: string+=`Transform a Card\nin Draw Pile\ninto a Dual Discus`; break
         case 12709: string+=`Draw ${effect[0]} Card${pl(effect[0])}\nGain ${effect[1]} Temporary\nDexterity\nNext Turn,\nDeal ${this.calculateEffect(effect[2],0)} Damage\nto the Enemy With\nthe Highest Health`; break
         case 12710: string+=`Deal ${this.calculateEffect(effect[0],0)} Splash Damage\nWhen You Play\n5 Cards in a Turn`; break
+        case 12711: string+=`Heal ${this.calculateEffect(effect[0],4)} Health\nLose ${effect[1]} Health`; break
 
         //mark p
         //mark q

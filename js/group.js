@@ -6470,6 +6470,7 @@ class group{
                     this.cards[a].spec.includes(12)&&this.cards[a].target[0]==64||
                     this.cards[a].spec.includes(12)&&this.cards[a].target[0]==66
                 ){
+                    let duplicate=false
                     this.battle.attackManager.spec=this.cards[a].spec
                     if(this.cards[a].spec.includes(73)&&!(this.cards[a].limit<=1&&this.cards[a].spec.includes(15))&&!options.oldDuplicate){
                         this.cards[a].spec.splice(this.cards[a].spec.indexOf(73))
@@ -6522,6 +6523,7 @@ class group{
                             }
                             this.cards[a].usable=true
                             this.cards[a].deSize=false
+                            duplicate=true
                         }
                     }
                     if(this.battle.modded(108)&&floor(random(0,50))==0){
@@ -6614,6 +6616,9 @@ class group{
                     }else{
                         this.selfCall(33,this.cards[a])
                     }
+                    if(duplicate){
+                        this.generalPostPlay(this.cards[a])
+                    }
                 }else{
                     this.selfCall(45,this.cards[a])
                 }
@@ -6639,6 +6644,7 @@ class group{
                 this.target=[]
                 this.cardInUse=-1
                 let mode=0
+                let duplicate=false
                 for(let b=0,lb=this.cards.length;b<lb;b++){
                     if(!this.cards[b].usable){
                         mode=this.battle.combatantManager.combatants[this.battle.attackManager.user].id==a?1:0
@@ -6698,6 +6704,7 @@ class group{
                                 this.cards[b].usable=true
                                 this.cards[b].deSize=false
                                 this.cards[b].select=false
+                                duplicate=true
                             }
                         }
                         if(this.battle.modded(108)&&floor(random(0,50))==0){
@@ -6808,6 +6815,9 @@ class group{
                         }
                     }
                 }
+                if(duplicate){
+                    this.generalPostPlay(this.cardInUse)
+                }
             break
             case 3:
                 if(this.battle.combatantManager.combatants[a].id!=this.battle.combatantManager.combatants[this.battle.attackManager.user].id){
@@ -6828,6 +6838,7 @@ class group{
                     this.target=[]
                     this.cardInUse=-1
                     let mode=0
+                    let duplicate=false
                     for(let b=0,lb=this.cards.length;b<lb;b++){
                         if(!this.cards[b].usable){
                             mode=targetInfo[0]==67?this.battle.attackManager.targetDistance==2?1:0:
@@ -6889,6 +6900,7 @@ class group{
                                     this.cards[b].usable=true
                                     this.cards[b].deSize=false
                                     this.cards[b].select=false
+                                    duplicate=true
                                 }
                             }
                             if(this.battle.modded(108)&&floor(random(0,50))==0){
@@ -6971,6 +6983,9 @@ class group{
                         this.battle.attackManager.execute()
                     }
                     this.battle.updateTargetting()
+                    if(duplicate){
+                        this.generalPostPlay(this.cardInUse)
+                    }
                 }
             break
             case 4:
@@ -6982,7 +6997,7 @@ class group{
             case 5:
                 this.battle.attackManager.user=this.battle.attackManager.targetInfo[0]==74?this.battle.combatantManager.getPlayerCombatantIndex(this.battle.players-1-this.player):this.battle.combatantManager.getPlayerCombatantIndex(this.player)
                 this.battle.attackManager.energy=this.battle.getEnergy(this.player)
-                this.battle.attackManager.relPos=[-1,this.cards.length-1]
+                //this.battle.attackManager.relPos=[-1,this.cards.length-1]
                 this.selfCall(60)
                 this.battle.attackManager.combo=this.battle.combatantManager.combatants[this.battle.attackManager.user].combo
                 this.battle.attackManager.fugue=this.battle.combatantManager.combatants[this.battle.attackManager.user].fugue
@@ -6992,6 +7007,7 @@ class group{
                 this.battle.attackManager.type=a[0]
                 this.battle.attackManager.effect=a[1]
                 this.battle.attackManager.attackClass=a[2]
+                this.battle.attackManager.relPos=[-1,this.cards.length-1]
                 if(a[3][0]==0){
                     this.selfCall(5,0)
                     this.battle.attackManager.execute()
@@ -7864,6 +7880,20 @@ class group{
             this.send(this.battle.cardManagers[this.player].exhaust.cards,a,a+1)
         }
     }
+    generalPostPlay(card){
+        card.edition=0
+        let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
+        if(userCombatant.getStatus('Play Evolve Time')>0&&card.spec.includes(79)){
+            card.evolve++
+            card.callEvolveEffect()
+        }
+        if(userCombatant.getStatus('Play Evolve')>0&&card.spec.includes(79)){
+            for(let a=0,la=userCombatant.getStatus('Play Evolve');a<la;a++){
+                card.evolve++
+                card.callEvolveEffect()
+            }
+        }
+    }
     update(scene,args){
         switch(scene){
             case 'battle':
@@ -8265,18 +8295,7 @@ class group{
                             }
                             //if(this.cards[a].usable){
                             if(this.cards[a].playing){
-                                this.cards[a].edition=0
-                                let userCombatant=this.battle.combatantManager.combatants[this.battle.combatantManager.getPlayerCombatantIndex(this.player)]
-                                if(userCombatant.getStatus('Play Evolve Time')>0&&this.cards[a].spec.includes(79)){
-                                    this.cards[a].evolve++
-                                    this.cards[a].callEvolveEffect()
-                                }
-                                if(userCombatant.getStatus('Play Evolve')>0&&this.cards[a].spec.includes(79)){
-                                    for(let a=0,la=userCombatant.getStatus('Play Evolve');a<la;a++){
-                                        this.cards[a].evolve++
-                                        this.cards[a].callEvolveEffect()
-                                    }
-                                }
+                                this.generalPostPlay(this.cards[a])
                             }else{
                                 this.battle.cardManagers[this.player].greenDiff--
                                 if(this.cards[a].usable){

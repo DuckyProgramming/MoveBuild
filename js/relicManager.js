@@ -977,7 +977,7 @@ class relicManager{
                 this.battle.overlayManager.overlays[187][player].active=true
                 this.battle.overlayManager.overlays[187][player].activate([11])
             break
-            case 529:
+            case 529: case 910:
                 this.battle.purchaseManager.costChange(player,-1,0.5)
             break
             case 531:
@@ -1986,6 +1986,9 @@ class relicManager{
                     this.battle.cardManagers[player].deck.add(findName('Strike',types.card),0,this.battle.player[player])
                 }
             break
+            case 910:
+                this.battle.purchaseManager.costChange(player,-1,2)
+            break
 
             //mark l
         }
@@ -2078,6 +2081,10 @@ class relicManager{
             this.reactivate(this.sinners[a][0],this.sinners[a][1])
         }
         this.sinners=[]
+    }
+    rollEdition(roll,player){
+        //return this.battle.relicManager.hasRelic(213,this.player)?0:roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:this.battle.relicManager.hasRelic(322,this.player)&&roll>=12&&roll<=11+this.battle.relicManager.active[322][this.player+1]*12?8:0
+        return this.battle.relicManager.hasRelic(213,player)?0:roll==0?4:roll==1?5:roll==2?6:roll==3?9:roll>=4&&roll<=6?1:roll>=7&&roll<=9?2:roll>=10&&roll<=12?3:roll>=13&&roll<=15?10:this.battle.relicManager.hasRelic(322,this.player)&&roll>=16&&roll<=15+this.battle.relicManager.active[322][this.player+1]*8?8:0
     }
     hasRelic(type,player=-1){
         return type>=0?this.active[type][player+1]>0:false

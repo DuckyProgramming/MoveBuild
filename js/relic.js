@@ -6998,6 +6998,15 @@ class relic{
                     displaySymbol(this.layer,0,-14,4,0,0.6,this.fade)
                     displaySymbol(this.layer,0,14,4,0,0.6,this.fade)
                 break
+                case 'Cheap All':
+                    displaySymbol(this.layer,-8,0,8,0,1,this.fade)
+                    displaySymbol(this.layer,-8,0,1,0,0.4,this.fade)
+                    displaySymbol(this.layer,8,0,28,0,0.6,this.fade)
+                    this.layer.fill(0,this.fade)
+                    this.layer.textSize(6)
+                    //this.layer.text('-50%',8,1)
+                    this.layer.text('-50%',8,0)
+                break
 
                 //mark p
             }

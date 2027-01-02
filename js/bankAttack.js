@@ -1115,7 +1115,7 @@ attack.prototype.update=function(){
         case 11667: case 11668: case 11669: case 11670: case 11701: case 11761: case 11887: case 11908: case 11922: case 11923:
         case 11954: case 12025: case 12026: case 12027: case 12035: case 12036: case 12068: case 12273: case 12275: case 12280:
         case 12301: case 12405: case 12426: case 12427: case 12460: case 12498: case 12499: case 12556: case 12572: case 12603:
-        case 12628: case 12629: case 12651: case 12671:
+        case 12628: case 12629: case 12651: case 12671: case 12711:
             //mark 6
             if(
                 this.type==1322&&this.userCombatant.energyParity(this.energy)==0||

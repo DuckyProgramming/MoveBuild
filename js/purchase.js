@@ -27,7 +27,7 @@ class purchase{
                 //roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                 roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                 //this.card.edition=this.battle.relicManager.hasRelic(213,player)?0:roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:this.battle.relicManager.hasRelic(322,this.player)&&roll>=12&&roll<=11+this.battle.relicManager.active[322][this.player+1]*12?8:0
-                this.card.edition=this.battle.relicManager.hasRelic(824,this.player)?randomEdition():this.rollEdition(roll)
+                this.card.edition=this.battle.relicManager.hasRelic(824,this.player)?randomEdition():this.battle.relicManager.rollEdition(roll,this.player)
                 if(this.player>=0&&this.battle.relicManager.active[110][this.player+1]){
                     for(let a=0,la=this.battle.relicManager.active[110][this.player+1];a<la;a++){
                         this.card=upgradeCard(this.card)
@@ -50,7 +50,7 @@ class purchase{
                 //roll=floor(random(0,360*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                 roll=floor(random(0,400*(this.battle.relicManager.hasRelic(180,this.player)?0.25:1)*(this.battle.relicManager.hasRelic(427,this.player)?0.5:1)))
                 //this.card.edition=this.battle.relicManager.hasRelic(213,player)?0:roll==0?6:roll==1?5:roll==2?4:roll>=3&&roll<=5?3:roll>=6&&roll<=8?2:roll>=9&&roll<=11?1:0
-                this.card.edition=this.battle.relicManager.hasRelic(824,this.player)?randomEdition():this.rollEdition(roll)
+                this.card.edition=this.battle.relicManager.hasRelic(824,this.player)?randomEdition():this.battle.relicManager.rollEdition(roll,this.player)
                 this.card.position={x:80,y:0}
             break
             case 6:
